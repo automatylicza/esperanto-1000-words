@@ -1,6 +1,6 @@
 la	de, het
 mi	ik, mij
-esti	zijn
+esti	zijn (werkwoord)
 vi	jij, je, u, jullie
 ne	nee, niet
 li	hij, hem
@@ -15,13 +15,13 @@ ni	wij, ons
 ŝi	zij, haar (enkelvoud)
 tiu	die, dat, die daar
 mia	mijn
-por	voor, om te
+por	voor (ten behoeve van), om te
 povi	kunnen
 kiu	wie, welke, die
 havi	hebben
 ili	zij, ze, hen (meervoud)
 ĉi	hier, deze (zoals in tiu ĉi)
-ĝi	het
+ĝi	het, hij, zij (ding of dier)
 sia	zijn eigen, haar eigen, hun eigen
 pri	over (een onderwerp)
 fari	doen, maken
@@ -29,7 +29,7 @@ kio	wat
 via	jouw, uw, jullie
 diri	zeggen
 voli	willen
-pli	meer
+pli	meer (grotere hoeveelheid)
 kun	met
 kiel	hoe, zoals
 scii	weten
@@ -53,8 +53,8 @@ vidi	zien
 sur	op
 plej	meest (overtreffende trap)
 homo	mens
-per	met, door middel van
-bona	goed
+per	door middel van, met
+bona	goed (bijvoeglijk)
 unu	een, één
 je	om, op, aan (algemeen voorzetsel)
 nia	ons, onze
@@ -69,7 +69,7 @@ tiel	zo, op die manier
 pro	wegens, vanwege
 jam	al, reeds
 neniam	nooit
-bone	goed
+bone	goed (bijwoord)
 kie	waar
 si	zich
 iu	iemand, een zekere
@@ -79,11 +79,11 @@ tempo	tijd
 ĉiam	altijd
 pensi	denken
 granda	groot
-multa	veel
+multa	veel, vele
 manĝi	eten
 bezoni	nodig hebben
 aŭ	of
-antaŭ	voor, vóór
+antaŭ	voor, vóór (in plaats en tijd)
 neniu	niemand, geen
 libro	boek
 infano	kind
@@ -92,7 +92,7 @@ lingvo	taal
 multe	veel, erg
 kiom	hoeveel
 vere	echt, werkelijk
-vivo	leven
+vivo	leven (het leven)
 tago	dag
 okazi	gebeuren, plaatsvinden
 ŝia	haar (van haar)
@@ -106,7 +106,7 @@ nenio	niets
 hodiaŭ	vandaag
 tro	te, te veel
 ankaŭ	ook
-plu	verder, langer
+plu	verder, langer (ne plu: niet meer)
 helpi	helpen
 aĉeti	kopen
 resti	blijven
@@ -126,7 +126,7 @@ laboro	werk, arbeid
 labori	werken
 ĝis	tot
 jen	kijk, hier is
-vivi	leven
+vivi	leven (werkwoord)
 iom	wat, een beetje
 atendi	wachten, verwachten
 laŭ	volgens, langs
@@ -213,7 +213,7 @@ timi	vrezen, bang zijn
 ilia	hun
 sufiĉe	genoeg, voldoende
 dormi	slapen
-longe	lang
+longe	lang (tijdsduur)
 pordo	deur
 knabo	jongen
 ĉesi	ophouden, stoppen
@@ -226,7 +226,7 @@ mano	hand
 vero	waarheid
 tiam	toen, dan
 knabino	meisje
-malbona	slecht
+malbona	slecht (bijvoeglijk)
 edzino	echtgenote, vrouw
 renkonti	ontmoeten
 ideo	idee
@@ -239,7 +239,7 @@ persono	persoon
 serĉi	zoeken
 studi	studeren
 gepatro	ouder (vader of moeder)
-vojo	weg
+vojo	weg, route
 meti	zetten, plaatsen, leggen
 montri	tonen, laten zien
 baldaŭ	binnenkort
@@ -249,7 +249,7 @@ lasta	laatste
 memori	zich herinneren, onthouden
 ebli	mogelijk zijn
 grava	belangrijk
-longa	lang
+longa	lang (van lengte)
 feliĉa	gelukkig
 eraro	fout, vergissing
 amo	liefde
@@ -267,7 +267,7 @@ antaŭe	eerder, vroeger
 decidi	beslissen, besluiten
 malgranda	klein
 nokto	nacht
-eliri	naar buiten gaan, verlaten
+eliri	naar buiten gaan, uitgaan
 respondi	antwoorden
 vespere	's avonds
 semajno	week
@@ -278,8 +278,8 @@ sama	dezelfde, gelijk
 vera	waar, echt
 poste	daarna, later
 sub	onder
-familio	familie
-fariĝi	worden
+familio	familie, gezin
+fariĝi	worden, ontstaan
 frue	vroeg
 esperanto	Esperanto (de taal)
 ĵus	net, zojuist
@@ -303,7 +303,7 @@ gravi	belangrijk zijn
 tamen	toch, echter
 ĉirkaŭ	rond, om, ongeveer
 filmo	film
-malnova	oud
+malnova	oud (van dingen)
 trajno	trein
 rakonti	vertellen
 forlasi	verlaten
@@ -317,7 +317,7 @@ sendi	sturen, zenden
 sinjoro	meneer, heer
 blanka	wit
 malfermi	openen
-manki	ontbreken, missen
+manki	ontbreken
 naĝi	zwemmen
 matene	's ochtends
 opinio	mening
@@ -344,7 +344,7 @@ verda	groen
 monato	maand
 kapo	hoofd
 dua	tweede
-porti	dragen, brengen
+porti	dragen (bij zich)
 plenumi	vervullen, uitvoeren
 bedaŭri	betreuren, spijt hebben
 ĉiutage	elke dag, dagelijks
@@ -378,12 +378,12 @@ mil	duizend
 birdo	vogel
 nigra	zwart
 situacio	situatie, toestand
-vetero	weer
+vetero	weer (zon, regen)
 surhavi	aanhebben, dragen (kleding)
 suno	zon
 naskiĝi	geboren worden
 elekti	kiezen, uitkiezen
-plia	verder, extra
+plia	extra, bijkomend
 kapti	vangen, grijpen
 malfacila	moeilijk, lastig
 arbaro	bos
@@ -417,7 +417,7 @@ plori	huilen, wenen
 vino	wijn
 ekstere	buiten
 novaĵo	nieuws, nieuwtje
-ĝia	zijn (van het)
+ĝia	zijn, haar (van een ding of dier)
 malfrue	laat
 temi	gaan over
 kvankam	hoewel
@@ -426,7 +426,7 @@ funkcii	functioneren, werken
 fakte	in feite, eigenlijk
 alporti	brengen, halen
 pardoni	vergeven
-for	weg
+for	weg (niet meer hier)
 ĝuste	precies, juist
 kies	wiens
 kreski	groeien
@@ -460,7 +460,7 @@ skatolo	doos
 fumi	roken
 rimarki	opmerken, merken
 traduki	vertalen
-venki	overwinnen, winnen
+venki	overwinnen, verslaan
 foto	foto
 popolo	volk
 restoracio	restaurant
@@ -492,7 +492,7 @@ super	boven, over
 malfrui	te laat zijn
 fiŝo	vis
 supozi	veronderstellen, aannemen
-haro	haar
+haro	haar (één haar)
 leĝo	wet
 ĝoji	blij zijn, zich verheugen
 fakto	feit
@@ -535,7 +535,7 @@ komenciĝi	beginnen (onovergankelijk)
 sukceso	succes
 rifuzi	weigeren, afwijzen
 laca	moe
-glaso	glas
+glaso	glas (om te drinken)
 eta	klein, piepklein
 konstrui	bouwen
 preta	klaar, gereed
@@ -586,7 +586,7 @@ hotelo	hotel
 decido	besluit, beslissing
 ĝeni	storen, hinderen
 rezigni	opgeven, afzien van
-fine	eindelijk, tot slot
+fine	tot slot, ten slotte
 frukto	fruit, vrucht
 panjo	mama
 danci	dansen
@@ -610,7 +610,7 @@ regulo	regel
 ses	zes
 estonteco	toekomst
 farita	gedaan, gemaakt
-okupata	bezig, bezet
+okupata	bezig (met iets), druk
 ovo	ei
 projekto	project, plan
 starigi	oprichten, rechtop zetten
@@ -618,7 +618,7 @@ starigi	oprichten, rechtop zetten
 aldoni	toevoegen
 fama	beroemd, befaamd
 prezenti	voorstellen, presenteren
-aĝa	bejaard, op leeftijd
+aĝa	… jaar oud, op leeftijd
 fajro	vuur
 bonega	uitstekend, geweldig
 kristnasko	Kerstmis
@@ -636,7 +636,7 @@ danki	bedanken, danken
 najbaro	buur
 ŝanĝiĝi	veranderen (onovergankelijk)
 flanko	kant, zijde
-malbone	slecht
+malbone	slecht (bijwoord)
 propono	voorstel, aanbod
 trakti	behandelen
 neĝo	sneeuw
@@ -647,7 +647,7 @@ vilaĝo	dorp
 enlitiĝi	naar bed gaan
 edziĝi	trouwen (van een man)
 ellitiĝi	opstaan (uit bed)
-proksime	dichtbij, nabij
+proksime	dichtbij, in de buurt
 registaro	regering
 insulo	eiland
 rajto	recht
@@ -655,7 +655,7 @@ prefere	liever, bij voorkeur
 aviadilo	vliegtuig
 boni	goed zijn
 ĉapelo	hoed
-malmulta	weinig
+malmulta	weinig, weinige
 emi	geneigd zijn, neigen
 valori	waard zijn, gelden
 inviti	uitnodigen
@@ -667,8 +667,8 @@ klaso	klas
 facila	gemakkelijk, eenvoudig
 ĉina	Chinees
 robo	jurk
-vesto	kledingstuk
-stiri	sturen, besturen
+vesto	kleding, kledingstuk
+stiri	besturen, sturen
 terura	verschrikkelijk, afschuwelijk
 tuŝi	aanraken
 diskuti	bespreken, discussiëren
@@ -677,7 +677,7 @@ sufiĉi	volstaan, genoeg zijn
 interesi	interesseren
 romano	roman
 nuntempe	tegenwoordig
-proksima	dichtbij, nabij
+proksima	nabij, dichtbij gelegen
 malsama	verschillend, anders
 okazo	gelegenheid, geval
 stelo	ster
@@ -705,15 +705,15 @@ malfermita	open, geopend
 inteligenta	intelligent, slim
 celi	mikken op, beogen
 dento	tand
-vestaĵo	kledingstuk
+vestaĵo	kledingstuk (één stuk)
 luno	maan
 leciono	les
-malmulte	weinig
+malmulte	weinig (bijwoord)
 situi	gelegen zijn, zich bevinden
 aero	lucht
 doloro	pijn
 forigi	verwijderen, wegdoen
-brako	arm
+brako	arm (lichaamsdeel)
 arto	kunst
 neniel	op geen enkele manier
 avo	grootvader, opa
@@ -731,7 +731,7 @@ universitato	universiteit
 plezuro	plezier, genoegen
 rusa	Russisch
 sako	zak
-revo	droom
+revo	droom (wens), dagdroom
 daŭrigi	voortzetten, doorgaan met
 manĝo	maaltijd, eten
 biblioteko	bibliotheek
@@ -757,7 +757,7 @@ amuza	grappig, amusant
 pardono	vergeving
 elteni	verdragen, uithouden
 diversa	verschillend, divers
-lago	meer
+lago	meer (water)
 partopreni	deelnemen
 koleri	boos zijn
 saĝa	wijs
@@ -812,8 +812,8 @@ ferio	vakantie, vrije dag
 kontenta	tevreden
 mensogo	leugen
 ie	ergens
-neniom	niets, in het geheel niet
-stacidomo	station
+neniom	niets (geen hoeveelheid), in het geheel niet
+stacidomo	station (gebouw), treinstation
 ŝtono	steen
 surmeti	aantrekken, opzetten
 gazeto	krant, tijdschrift
@@ -862,7 +862,7 @@ krii	schreeuwen, roepen
 kaŭzo	oorzaak
 ordo	orde
 supo	soep
-okupita	bezig, bezet
+okupita	bezet, bezig
 enamiĝi	verliefd worden
 forte	sterk, krachtig
 politiko	politiek
@@ -872,7 +872,7 @@ entrepreno	onderneming, project
 peco	stuk
 turni	draaien, keren
 klare	duidelijk
-mirinda	wonderlijk, verbazingwekkend
+mirinda	wonderbaarlijk, verbazingwekkend
 marŝi	lopen, marcheren
 rideti	glimlachen
 ĉefa	hoofd-, voornaamste
@@ -894,10 +894,10 @@ ok	acht
 traduko	vertaling
 rimedo	middel
 ripozi	rusten, uitrusten
-malriĉa	arm
+malriĉa	arm (niet rijk)
 rapida	snel, vlug
 regiono	streek, regio
-banko	bank
+banko	bank (geldinstelling)
 lundo	maandag
 kutimo	gewoonte
 malsati	honger hebben
@@ -941,7 +941,7 @@ memoro	geheugen, herinnering
 nutri	voeden
 serioza	serieus, ernstig
 artikolo	artikel
-hararo	haar, haardos
+hararo	haar (op het hoofd), haardos
 kolekti	verzamelen
 libereco	vrijheid
 trans	over, aan de overkant van

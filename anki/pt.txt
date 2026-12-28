@@ -29,7 +29,7 @@ kio	o que
 via	seu, teu, vosso
 diri	dizer
 voli	querer
-pli	mais
+pli	mais (comparação)
 kun	com
 kiel	como
 scii	saber (um fato)
@@ -75,7 +75,7 @@ si	se, si mesmo (reflexivo)
 iu	alguém, algum
 ĉio	tudo
 ankoraŭ	ainda
-tempo	tempo
+tempo	tempo (que passa)
 ĉiam	sempre
 pensi	pensar
 granda	grande
@@ -106,7 +106,7 @@ nenio	nada
 hodiaŭ	hoje
 tro	demais, excessivamente
 ankaŭ	também
-plu	mais (continuação)
+plu	mais (continuação); ne plu: não … mais
 helpi	ajudar
 aĉeti	comprar
 resti	ficar, permanecer
@@ -169,7 +169,7 @@ hieraŭ	ontem
 preni	pegar, tomar
 opinii	achar, ser da opinião
 iam	alguma vez, um dia
-ludi	brincar, jogar
+ludi	brincar, jogar, tocar (um instrumento)
 patrino	mãe
 virino	mulher
 ĉambro	cômodo, quarto
@@ -221,7 +221,7 @@ plaĉi	agradar, ser do agrado de
 frato	irmão
 esperi	ter esperança, esperar que
 okulo	olho
-komenci	começar
+komenci	começar (algo)
 mano	mão
 vero	verdade
 tiam	então, naquele tempo
@@ -284,11 +284,11 @@ frue	cedo
 esperanto	esperanto (a língua)
 ĵus	há pouco, agora mesmo
 ambaŭ	ambos
-sidi	sentar-se, estar sentado
+sidi	estar sentado
 pagi	pagar
 eniri	entrar
 alta	alto
-ŝanĝi	mudar, trocar
+ŝanĝi	mudar (algo), trocar
 kafo	café
 kvin	cinco
 kuracisto	médico
@@ -336,14 +336,14 @@ floro	flor
 teni	segurar, manter
 kune	juntos, em conjunto
 instrui	ensinar
-fini	terminar, acabar
+fini	terminar (algo), acabar
 konsideri	considerar
 gajni	ganhar
 filino	filha
 verda	verde
 monato	mês
 kapo	cabeça
-dua	segundo
+dua	segundo (2.º)
 porti	carregar, levar
 plenumi	cumprir, realizar
 bedaŭri	lamentar
@@ -354,10 +354,10 @@ kuri	correr
 besto	animal, bicho
 festo	festa
 agi	agir
-historio	história
+historio	história (o passado)
 ĉielo	céu
 zorgi	cuidar de, preocupar-se
-finfine	finalmente, por fim
+finfine	finalmente, até que enfim
 signifi	significar, querer dizer
 iomete	um pouquinho
 manĝaĵo	comida
@@ -383,7 +383,7 @@ surhavi	usar, estar vestindo
 suno	sol
 naskiĝi	nascer
 elekti	escolher
-plia	mais, adicional
+plia	adicional, mais um
 kapti	pegar, capturar
 malfacila	difícil
 arbaro	floresta, bosque
@@ -396,7 +396,7 @@ krom	exceto, além de
 parto	parte
 fidi	confiar
 plano	plano
-certi	ter certeza, estar certo
+certi	ter certeza
 germana	alemão
 pluvi	chover
 edzo	marido, esposo
@@ -412,7 +412,7 @@ vizaĝo	rosto, cara
 vendi	vender
 kvar	quatro
 komputilo	computador
-certa	certo, seguro
+certa	seguro, certo (sem dúvida)
 plori	chorar
 vino	vinho
 ekstere	fora, do lado de fora
@@ -450,7 +450,7 @@ ludo	jogo, brincadeira
 lito	cama
 interesa	interessante
 ĉevalo	cavalo
-stulta	bobo, tolo
+stulta	estúpido, tolo
 stranga	estranho
 promesi	prometer
 tasko	tarefa
@@ -464,7 +464,7 @@ venki	vencer
 foto	foto, fotografia
 popolo	povo
 restoracio	restaurante
-finiĝi	acabar, terminar
+finiĝi	acabar, terminar (chegar ao fim)
 parko	parque
 tial	por isso, portanto
 buso	ônibus
@@ -507,12 +507,12 @@ oficejo	escritório
 ulo	sujeito, cara, indivíduo
 amikino	amiga
 bildo	imagem, figura, quadro
-lernanto	aprendiz, aluno
+lernanto	aluno, aprendiz
 tridek	trinta
 biciklo	bicicleta
 malsana	doente
 korpo	corpo
-nokte	à noite, de noite
+nokte	de noite, durante a noite
 plura	vários, diversos
 ŝuo	sapato
 konsilo	conselho
@@ -552,7 +552,7 @@ pluvo	chuva
 hejmo	lar
 rezulto	resultado
 ŝipo	navio, barco
-rakonto	história, conto
+rakonto	conto, história (narrada)
 telefono	telefone
 ŝanco	chance, sorte
 rompi	quebrar, romper
@@ -586,7 +586,7 @@ hotelo	hotel
 decido	decisão
 ĝeni	incomodar, atrapalhar
 rezigni	desistir, renunciar
-fine	por fim, finalmente
+fine	no fim, finalmente
 frukto	fruta, fruto
 panjo	mamãe
 danci	dançar
@@ -610,15 +610,15 @@ regulo	regra
 ses	seis
 estonteco	futuro
 farita	feito, fabricado
-okupata	ocupado
+okupata	ocupado (fazendo algo)
 ovo	ovo
 projekto	projeto
 starigi	erguer, instalar, fundar
-ŝatata	preferido, querido
+ŝatata	apreciado, preferido
 aldoni	acrescentar, adicionar
 fama	famoso
 prezenti	apresentar
-aĝa	idoso, com certa idade
+aĝa	de … anos (de idade), idoso
 fajro	fogo
 bonega	ótimo, excelente
 kristnasko	Natal
@@ -667,7 +667,7 @@ klaso	classe, turma
 facila	fácil
 ĉina	chinês
 robo	vestido
-vesto	roupa, peça de roupa
+vesto	roupa, vestimenta
 stiri	dirigir, guiar, pilotar
 terura	terrível
 tuŝi	tocar
@@ -677,9 +677,9 @@ sufiĉi	bastar, ser suficiente
 interesi	interessar
 romano	romance
 nuntempe	hoje em dia, atualmente
-proksima	próximo, perto
+proksima	próximo (que está perto)
 malsama	diferente
-okazo	ocasião, oportunidade
+okazo	ocasião, caso
 stelo	estrela
 danĝera	perigoso
 viando	carne
@@ -705,7 +705,7 @@ malfermita	aberto
 inteligenta	inteligente
 celi	visar, ter por objetivo
 dento	dente
-vestaĵo	roupa, peça de roupa
+vestaĵo	peça de roupa
 luno	lua
 leciono	lição, aula
 malmulte	pouco
@@ -731,7 +731,7 @@ universitato	universidade
 plezuro	prazer
 rusa	russo
 sako	saco, sacola
-revo	sonho
+revo	sonho (desejo)
 daŭrigi	continuar, prosseguir
 manĝo	refeição
 biblioteko	biblioteca
@@ -773,7 +773,7 @@ scio	conhecimento, saber
 konsili	aconselhar
 multekosta	caro
 danĝero	perigo
-pura	puro, limpo
+pura	limpo, puro
 bruo	barulho, ruído
 esprimi	expressar
 timo	medo
@@ -809,10 +809,10 @@ kontroli	verificar, controlar
 junulo	jovem, rapaz
 prezidanto	presidente
 ferio	férias, feriado
-kontenta	contente, satisfeito
+kontenta	satisfeito, contente
 mensogo	mentira
 ie	em algum lugar
-neniom	nada, nenhum
+neniom	nada (nenhuma quantidade)
 stacidomo	estação ferroviária
 ŝtono	pedra
 surmeti	vestir, pôr sobre si
@@ -821,7 +821,7 @@ kruro	perna
 medikamento	remédio, medicamento
 malgraŭ	apesar de
 ĉarma	encantador, charmoso
-maljunulo	velho, idoso
+maljunulo	homem idoso, velho
 bati	bater
 france	em francês
 avino	avó
@@ -860,9 +860,9 @@ veri	ser verdade
 eskapi	escapar, fugir
 krii	gritar
 kaŭzo	causa
-ordo	ordem
+ordo	ordem (boa organização)
 supo	sopa
-okupita	ocupado
+okupita	ocupado (não livre)
 enamiĝi	apaixonar-se
 forte	fortemente, com força
 politiko	política
@@ -880,13 +880,13 @@ fermita	fechado
 observi	observar
 papero	papel
 ties	daquele(a), de tal
-sonĝo	sonho
+sonĝo	sonho (ao dormir)
 teksto	texto
 demeti	tirar (roupa), pôr no chão
 akompani	acompanhar
 antikva	antigo
 aserti	afirmar, declarar
-ŝtato	estado
+ŝtato	Estado (país)
 elekto	escolha, eleição
 ĝojo	alegria
 maltrafi	perder (o trem), errar o alvo
@@ -897,7 +897,7 @@ ripozi	descansar
 malriĉa	pobre
 rapida	rápido
 regiono	região
-banko	banco
+banko	banco (instituição financeira)
 lundo	segunda-feira
 kutimo	costume, hábito
 malsati	ter fome
@@ -924,7 +924,7 @@ supre	em cima, no alto
 kapablo	capacidade
 raporto	relatório, relato
 veki	acordar (alguém)
-komuna	comum, em comum
+komuna	comum (a todos), compartilhado
 okulvitro	óculos
 loĝejo	moradia, residência
 kara	querido, caro

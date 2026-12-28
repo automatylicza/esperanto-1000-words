@@ -1,0 +1,1000 @@
+la	(정관사) 그
+mi	나, 저
+esti	~이다, 있다, 되어 있다
+vi	너, 당신, 여러분
+ne	아니, ~지 않다
+li	그, 그 사람(남성)
+de	~의, ~로부터, ~에 의한
+al	~에게, ~(으)로, ~을 향해
+en	~안에, ~안으로
+ke	~라는 것, ~라고(종속절을 이끄는 접속사)
+kaj	그리고, ~와
+tio	그것, 그 일
+ĉu	~인가요?(예/아니요 의문), ~인지 아닌지
+ni	우리
+ŝi	그녀
+tiu	그, 그것, 그 사람
+mia	나의, 내
+por	~을 위해, ~하기 위해
+povi	~할 수 있다
+kiu	누구, 어느, ~하는(사람·것)
+havi	가지다, 있다
+ili	그들, 그것들
+ĉi	이, 여기(tiu ĉi: 이것)
+ĝi	그것, 그(사물·동물)
+sia	자기 자신의, 제 (주어 자신의 것)
+pri	~에 대해, ~에 관해
+fari	하다, 만들다
+kio	무엇
+via	너의, 당신의, 여러분의
+diri	말하다, ~라고 하다
+voli	원하다, ~하고 싶다
+pli	더, 더욱
+kun	~와 함께
+kiel	어떻게, ~처럼, ~로서
+scii	알다(사실을)
+oni	(일반적인) 사람들
+ĉiu	모든, 각각의, 누구나
+da	~의(수량 뒤에 쓰임: 물 한 잔)
+devi	~해야 한다
+iri	가다
+tie	거기, 그곳에
+sed	그러나, 하지만
+kiam	언제, ~할 때
+tre	매우, 아주
+el	~에서(밖으로), ~로 이루어진
+se	만약 ~라면
+ŝati	좋아하다
+ol	~보다(비교)
+lia	그의
+paroli	말하다, 이야기하다
+nur	오직, 단지, ~뿐
+vidi	보다, 보이다
+sur	~위에
+plej	가장, 제일
+homo	사람, 인간
+per	~으로(수단·도구)
+bona	좋은
+unu	하나, 1
+je	(일반 전치사: je la tria 3시에)
+nia	우리의
+veni	오다
+dum	~하는 동안, ~중에
+alia	다른, 또 다른
+kial	왜
+io	무언가, 어떤 것
+nun	지금, 이제
+kredi	믿다
+tiel	그렇게, 그처럼
+pro	~때문에(명사 뒤)
+jam	이미, 벌써
+neniam	결코 ~않다, 한 번도 ~않다
+bone	잘, 좋게
+kie	어디에, 어디서
+si	자기 자신(을), 자신
+iu	누군가, 어떤 사람·것
+ĉio	모든 것, 전부
+ankoraŭ	아직, 여전히
+tempo	시간, 때
+ĉiam	항상, 언제나
+pensi	생각하다
+granda	큰
+multa	많은
+manĝi	먹다
+bezoni	필요로 하다
+aŭ	또는, 혹은
+antaŭ	~앞에, ~전에
+neniu	아무도 ~않다, 어느 누구도
+libro	책
+infano	아이, 어린이
+jaro	해, 년
+lingvo	언어
+multe	많이
+kiom	얼마나, 몇
+vere	정말로, 참으로
+vivo	삶, 생명
+tago	날, 하루, 낮
+okazi	일어나다, 발생하다
+ŝia	그녀의
+trovi	찾아내다, 발견하다
+du	둘, 2
+doni	주다
+post	~후에, ~뒤에
+domo	집
+ĉe	~에(서), ~곁에
+nenio	아무것도 ~않다
+hodiaŭ	오늘
+tro	너무, 지나치게
+ankaŭ	또한, ~도
+plu	계속해서, 더 이상(ne plu: 더 이상 ~않다)
+helpi	돕다
+aĉeti	사다, 구입하다
+resti	남다, 머무르다
+mono	돈
+afero	일, 사안, 용건
+ĉar	왜냐하면, ~(이)기 때문에
+amiko	친구
+bela	아름다운, 예쁜
+nova	새로운
+tute	완전히, 전혀
+peti	부탁하다, 요청하다
+kompreni	이해하다
+eĉ	~조차, 심지어
+tuta	전체의, 온
+bonvoli	친절하게 ~해 주다(bonvolu: ~해 주세요)
+laboro	일, 직업, 노동
+labori	일하다
+ĝis	~까지
+jen	여기 ~이(가) 있다, 보라
+vivi	살다, 살아 있다
+iom	조금, 약간
+atendi	기다리다
+laŭ	~에 따라, ~을 따라
+patro	아버지
+sen	~없이
+rigardi	바라보다, 지켜보다
+provi	시도하다, 해 보다
+lerni	배우다
+aŭto	자동차
+tiom	그만큼, 그렇게 많이
+legi	읽다
+vorto	단어
+tri	셋, 3
+kelka	몇몇의, 약간의
+aŭdi	듣다, 들리다
+ami	사랑하다
+loĝi	살다, 거주하다
+horo	시간(60분), ~시
+deziri	바라다, 원하다
+ofte	자주
+ajn	~든지, 아무~라도(ki-, i- 형태의 단어와 함께)
+senti	느끼다
+sola	혼자의, 유일한
+mem	스스로, 자신이(강조)
+mondo	세계, 세상
+problemo	문제
+viro	남자, 남성
+hundo	개
+kia	어떤 종류의, 어떠한
+eble	어쩌면, 혹시
+lasi	내버려 두다, 허락하다, 남기다
+koni	알다, 안면이 있다(사람·장소를)
+tia	그런, 그러한
+ŝajni	~처럼 보이다, ~인 듯하다
+hejme	집에(서)
+lando	나라, 땅
+uzi	사용하다
+morgaŭ	내일
+hieraŭ	어제
+preni	집다, 가져가다, 취하다
+opinii	생각하다(의견을 가지다)
+iam	언젠가, 한때
+ludi	놀다, 연주하다, (경기를) 하다
+patrino	어머니
+virino	여자, 여성
+ĉambro	방
+inter	~사이에, ~중에
+alveni	도착하다
+kontraŭ	~에 맞서, ~반대편에
+ekzisti	존재하다
+unua	첫 번째의
+akvo	물
+morti	죽다
+skribi	쓰다
+lernejo	학교
+franca	프랑스의, 프랑스어의
+sukcesi	성공하다
+ja	참으로, 분명히(강조)
+demandi	묻다, 질문하다
+urbo	도시
+foriri	떠나가다, 가 버리다
+forgesi	잊다
+trinki	마시다
+angla	영국의, 영어의
+rajti	~할 권리가 있다, ~해도 된다
+do	그러므로, 그렇다면, 그래서
+frazo	문장
+dek	열, 10
+tuj	곧바로, 즉시
+nomo	이름
+aspekti	~해 보이다, ~한 모습이다
+demando	질문
+kato	고양이
+iĝi	~이(가) 되다, ~해지다
+viziti	방문하다
+kapabli	~할 능력이 있다
+perdi	잃다, (경기에) 지다
+ricevi	받다
+dio	신, 하느님
+reveni	돌아오다
+rapide	빨리, 빠르게
+preskaŭ	거의
+timi	두려워하다, 무서워하다
+ilia	그들의
+sufiĉe	충분히, 꽤
+dormi	자다
+longe	오래, 길게
+pordo	문
+knabo	소년, 남자아이
+ĉesi	그치다, 그만두다
+plaĉi	마음에 들다, 좋게 느껴지다
+frato	형제(형, 오빠, 남동생)
+esperi	희망하다, 바라다
+okulo	눈(신체)
+komenci	시작하다
+mano	손
+vero	진실, 진리
+tiam	그때, 그 경우에
+knabino	소녀, 여자아이
+malbona	나쁜
+edzino	아내
+renkonti	만나다, 마주치다
+ideo	아이디어, 착상
+instruisto	선생님, 교사
+loko	장소, 곳
+simple	간단히, 그저
+necesi	필요하다
+filo	아들
+persono	사람, 인물
+serĉi	찾다, 구하다
+studi	공부하다, 연구하다
+gepatro	부모(아버지 또는 어머니)
+vojo	길, 도로
+meti	놓다, 두다
+montri	보여 주다
+baldaŭ	곧, 머지않아
+denove	다시, 또
+juna	젊은
+lasta	마지막의, 최근의
+memori	기억하다
+ebli	가능하다
+grava	중요한
+longa	긴
+feliĉa	행복한
+eraro	실수, 오류
+amo	사랑
+tra	~을 통해, ~을 가로질러
+letero	편지
+atingi	도달하다, 이르다
+troviĝi	있다, 발견되다
+aŭskulti	귀 기울여 듣다
+fratino	자매(누나, 언니, 여동생)
+arbo	나무
+apud	~옆에
+scipovi	~할 줄 알다
+nek	~도 아니고, ~도 아니다
+antaŭe	전에, 앞서
+decidi	결정하다
+malgranda	작은
+nokto	밤
+eliri	나가다
+respondi	대답하다
+vespere	저녁에
+semajno	주, 일주일
+propra	자기 자신의, 고유한
+certe	분명히, 틀림없이
+fojo	번, 횟수
+sama	같은, 동일한
+vera	참된, 진짜의
+poste	나중에, 그 후에
+sub	~아래에
+familio	가족
+fariĝi	~이(가) 되다, 생기다
+frue	일찍
+esperanto	에스페란토(언어)
+ĵus	방금, 막
+ambaŭ	둘 다
+sidi	앉아 있다
+pagi	지불하다
+eniri	들어가다
+alta	높은, 키가 큰
+ŝanĝi	바꾸다
+kafo	커피
+kvin	다섯, 5
+kuracisto	의사
+facile	쉽게
+ekde	~부터(시점)
+malpli	덜
+helpo	도움
+tablo	탁자, 테이블
+ruĝa	빨간
+fenestro	창문
+gravi	중요하다
+tamen	그래도, 그럼에도
+ĉirkaŭ	~주위에, 약
+filmo	영화
+malnova	오래된, 낡은
+trajno	기차
+rakonti	이야기하다, 들려주다
+forlasi	(~을) 떠나다, 버리다
+koro	심장, 마음
+akcepti	받아들이다
+tero	땅, 지구, 흙
+kanti	노래하다
+pasigi	보내다(시간을)
+jes	네, 예
+sendi	보내다
+sinjoro	~씨(남성), 신사
+blanka	하얀
+malfermi	열다
+manki	부족하다, 없다
+naĝi	수영하다
+matene	아침에
+opinio	의견
+kvazaŭ	마치 ~처럼
+igi	~하게 하다, 만들다
+mortigi	죽이다
+preferi	더 좋아하다, 선호하다
+morto	죽음
+intenci	의도하다, ~할 작정이다
+stari	서다, 서 있다
+minuto	분
+strato	거리, 길
+verŝajne	아마도, 십중팔구
+malfacile	어렵게
+floro	꽃
+teni	들고 있다, 유지하다
+kune	함께
+instrui	가르치다
+fini	끝내다
+konsideri	여기다, 고려하다
+gajni	(돈을) 벌다, (경기·상을) 따내다
+filino	딸
+verda	초록의
+monato	달(기간), 개월
+kapo	머리
+dua	두 번째의
+porti	나르다, 가지고 가다, 입고 있다
+plenumi	이행하다, 완수하다
+bedaŭri	유감이다, 안타깝게 생각하다
+ĉiutage	날마다, 매일
+muziko	음악
+ĝardeno	정원
+kuri	달리다
+besto	동물
+festo	축제, 파티
+agi	행동하다, 행하다
+historio	역사
+ĉielo	하늘
+zorgi	걱정하다, 돌보다
+finfine	마침내, 결국
+signifi	의미하다
+iomete	아주 조금, 살짝
+manĝaĵo	음식
+fali	떨어지다, 넘어지다
+sekvi	따르다, 뒤따르다
+ege	몹시, 극도로
+rivero	강
+respondo	대답
+kutime	보통, 대개
+telefoni	전화하다
+maniero	방식, 방법
+nomi	이름 짓다, ~라고 부르다
+klarigi	설명하다
+studento	대학생
+forta	강한
+milito	전쟁
+mil	천, 1000
+birdo	새
+nigra	검은
+situacio	상황
+vetero	날씨
+surhavi	입고 있다, 걸치고 있다
+suno	해, 태양
+naskiĝi	태어나다
+elekti	고르다, 선택하다
+plia	추가의, 그 이상의
+kapti	붙잡다, 잡다
+malfacila	어려운
+arbaro	숲
+veturi	(탈것으로) 가다, 타고 가다
+momento	순간
+danko	감사
+kosti	값이 ~이다, 비용이 들다
+plena	가득한, 완전한
+krom	~을 제외하고, ~외에
+parto	부분
+fidi	신뢰하다
+plano	계획
+certi	확신하다
+germana	독일의, 독일어의
+pluvi	비가 오다
+edzo	남편
+maljuna	나이 든
+mensogi	거짓말하다
+celo	목표, 목적
+konsenti	동의하다
+permesi	허락하다
+atenti	주의하다, 조심하다
+same	똑같이, 마찬가지로
+japana	일본의, 일본어의
+vizaĝo	얼굴
+vendi	팔다
+kvar	넷, 4
+komputilo	컴퓨터
+certa	확실한
+plori	울다
+vino	포도주, 와인
+ekstere	밖에, 바깥에
+novaĵo	새 소식, 새로운 것
+ĝia	그것의
+malfrue	늦게
+temi	~에 관한 것이다, 다루다
+kvankam	비록 ~이지만
+pano	빵
+funkcii	작동하다
+fakte	실제로, 사실은
+alporti	가져오다
+pardoni	용서하다
+for	떠나서, 저 멀리로
+ĝuste	바로, 꼭 맞게
+kies	누구의
+kreski	자라다, 성장하다
+daŭri	계속되다, 지속되다
+konduki	이끌다, 데려가다
+lumo	빛
+blua	파란
+akiri	얻다, 획득하다
+vojaĝi	여행하다
+teo	차(茶)
+akcidento	사고
+riĉa	부유한
+kaŝi	숨기다
+ho	아, 오(감탄사)
+pomo	사과
+malami	미워하다, 증오하다
+lavi	씻다
+maro	바다
+donaco	선물
+ludo	놀이, 게임
+lito	침대
+interesa	흥미로운
+ĉevalo	말(馬)
+stulta	어리석은
+stranga	이상한
+promesi	약속하다
+tasko	과제, 임무
+homa	인간의, 사람의
+pasi	지나가다
+skatolo	상자
+fumi	담배를 피우다, 연기를 내다
+rimarki	알아차리다
+traduki	번역하다
+venki	(상대를) 이기다, 무찌르다
+foto	사진
+popolo	민족, 국민
+restoracio	식당, 레스토랑
+finiĝi	끝나다
+parko	공원
+tial	그 때문에, 그래서
+buso	버스
+fermi	닫다
+aparteni	속하다, ~의 것이다
+muro	벽
+polico	경찰
+spekti	구경하다, 관람하다
+vojaĝo	여행
+regi	다스리다, 지배하다
+multo	많음, 다수
+trafi	맞히다, 적중하다
+kaŭzi	일으키다, 초래하다
+ridi	웃다
+unue	먼저, 첫째로
+venonta	다가오는, 다음의
+ekzameno	시험
+farti	지내다(건강 상태가 ~하다)
+lakto	우유
+ĝui	즐기다, 누리다
+nomiĝi	이름이 ~이다, ~라고 불리다
+aperi	나타나다
+ĝusta	옳은, 올바른
+super	~위쪽에(떨어져서), ~을 넘어
+malfrui	늦다, 지각하다
+fiŝo	물고기, 생선
+supozi	추측하다, 가정하다
+haro	머리카락, 털
+leĝo	법
+ĝoji	기뻐하다
+fakto	사실
+ĉeesti	참석하다, 출석하다
+kuŝi	누워 있다
+imagi	상상하다
+daŭre	계속해서, 끊임없이
+pravi	옳다
+kisi	입맞춤하다, 키스하다
+oficejo	사무실
+ŝategi	아주 좋아하다
+ulo	녀석, 사람
+amikino	여성 친구
+bildo	그림, 이미지
+lernanto	학생, 배우는 사람
+tridek	서른, 30
+biciklo	자전거
+malsana	아픈
+korpo	몸
+nokte	밤에
+plura	여러, 여럿의
+ŝuo	신발
+konsilo	조언
+kialo	이유
+reĝo	왕
+sento	느낌, 감정
+monto	산
+almenaŭ	적어도
+apenaŭ	거의 ~않다, 간신히
+pasinta	지난, 과거의
+precize	정확히
+nu	자, 글쎄, 그래(감탄사)
+simili	닮다
+voĉo	목소리
+voki	부르다
+suferi	고통받다
+fino	끝
+ŝlosilo	열쇠
+komenciĝi	시작되다
+sukceso	성공
+rifuzi	거절하다
+laca	피곤한
+glaso	유리잔, 컵
+eta	작은, 조그만
+konstrui	짓다, 건설하다
+preta	준비된
+verki	저술하다, 창작하다
+alvoki	호소하다, 불러 모으다
+kuiri	요리하다, 끓이다
+dudek	스물, 20
+temo	주제
+libera	자유로운
+prepari	준비하다
+solvi	풀다, 해결하다
+flugi	날다
+pluvo	비
+hejmo	가정, 집(사는 곳)
+rezulto	결과
+ŝipo	배(선박)
+rakonto	이야기
+telefono	전화
+ŝanco	기회, 운
+rompi	부수다, 깨다
+ŝteli	훔치다
+aĝo	나이
+malantaŭ	~뒤에(위치)
+feliĉo	행복, 행운
+eviti	피하다
+konstruaĵo	건물
+seĝo	의자
+ekscii	알게 되다
+ĵeti	던지다
+biero	맥주
+purigi	깨끗이 하다, 청소하다
+subite	갑자기
+malamiko	적
+postuli	요구하다
+preti	준비되어 있다
+vento	바람
+kanto	노래
+prezo	가격
+dolaro	달러
+des	그만큼 더(ju pli … des pli: ~할수록 더 ~)
+sano	건강
+ŝajne	보아하니, 겉보기에
+sinjorino	부인, ~씨(여성)
+kuko	케이크
+forto	힘
+vortaro	사전
+hotelo	호텔
+decido	결정
+ĝeni	불편하게 하다, 성가시게 하다
+rezigni	포기하다
+fine	끝으로, 마지막에
+frukto	과일
+panjo	엄마
+danci	춤추다
+simpla	단순한, 간단한
+duono	절반
+proponi	제안하다
+scivoli	궁금해하다
+koloro	색, 색깔
+malsano	병, 질병
+varma	따뜻한, 더운
+reiri	되돌아가다
+kelkfoje	가끔, 몇 번
+bebo	아기
+pripensi	곰곰이 생각하다
+aĵo	물건, 것
+piedo	발
+nepre	꼭, 반드시
+bedaŭrinde	안타깝게도, 유감스럽게도
+folio	잎, 낱장
+regulo	규칙
+ses	여섯, 6
+estonteco	미래
+farita	행해진, 만들어진
+okupata	바쁜
+ovo	알, 달걀
+projekto	프로젝트, 계획
+starigi	세우다, 설립하다
+ŝatata	좋아하는, 마음에 드는
+aldoni	더하다, 덧붙이다
+fama	유명한
+prezenti	소개하다, 보여 주다, 공연하다
+aĝa	나이가 ~인, ~살의
+fajro	불
+bonega	훌륭한, 아주 좋은
+kristnasko	크리스마스, 성탄절
+halti	멈추다, 정지하다
+bruna	갈색의
+posedi	소유하다
+diferenco	차이
+ia	일종의, 어떤
+penso	생각
+promeni	산책하다
+krei	창조하다, 만들어 내다
+erari	잘못 알다, 틀리다
+animo	영혼, 마음
+danki	감사하다
+najbaro	이웃
+ŝanĝiĝi	변하다
+flanko	옆, 쪽, 측면
+malbone	나쁘게, 잘못
+propono	제안
+trakti	다루다, 취급하다
+neĝo	눈(雪)
+malvarma	차가운, 추운
+usona	미국의
+ju	~할수록(ju pli … des pli: ~할수록 더 ~)
+vilaĝo	마을
+enlitiĝi	잠자리에 들다
+edziĝi	결혼하다(남자가)
+ellitiĝi	잠자리에서 일어나다
+proksime	가까이
+registaro	정부
+insulo	섬
+rajto	권리
+prefere	오히려, 차라리
+aviadilo	비행기
+boni	좋다
+ĉapelo	모자
+malmulta	적은
+emi	~하는 경향이 있다
+valori	가치가 있다
+inviti	초대하다
+ĉemizo	셔츠
+anstataŭ	~대신에
+konfesi	고백하다, 인정하다
+malaperi	사라지다
+klaso	반, 학급
+facila	쉬운
+ĉina	중국의, 중국어의
+robo	원피스, 드레스
+vesto	옷
+stiri	조종하다, 운전하다
+terura	끔찍한
+tuŝi	만지다, 건드리다
+diskuti	토론하다, 논의하다
+afabla	친절한, 상냥한
+sufiĉi	충분하다
+interesi	흥미를 끌다
+romano	소설
+nuntempe	요즘, 오늘날
+proksima	가까운
+malsama	같지 않은, 서로 다른
+okazo	경우, 계기
+stelo	별
+danĝera	위험한
+viando	고기
+kuirejo	부엌
+savi	구조하다, 구해 내다
+horloĝo	시계
+malŝati	싫어하다
+proksimume	대략, 약
+relative	비교적
+ekiri	출발하다
+mateno	아침
+paco	평화
+vespermanĝo	저녁 식사
+ĉie	어디에나, 곳곳에
+espero	희망
+kastelo	성
+naturo	자연
+nombro	수, 수량
+sekreto	비밀
+kampo	들판, 밭
+konsisti	~로 이루어지다
+malfermita	열린
+inteligenta	똑똑한, 지적인
+celi	겨냥하다, 목표로 하다
+dento	이, 치아
+vestaĵo	의복, 옷가지
+luno	달(하늘의)
+leciono	수업, 과(課)
+malmulte	적게, 거의 없이
+situi	위치하다
+aero	공기
+doloro	통증, 아픔
+forigi	없애다, 치우다
+brako	팔
+arto	예술
+neniel	결코 ~않게, 전혀 ~않게
+avo	할아버지
+mesaĝo	메시지
+plani	계획하다
+aĝi	~살이다
+informo	정보
+vespero	저녁
+religio	종교
+kutimi	~하는 습관이 있다, 늘 ~하다
+ree	다시
+flava	노란
+ago	행동, 행위
+universitato	대학교
+plezuro	즐거움
+rusa	러시아의, 러시아어의
+sako	자루, 가방
+revo	꿈(바라는 것), 몽상
+daŭrigi	계속하다
+manĝo	식사
+biblioteko	도서관
+foje	한 번, 언젠가
+interesiĝi	관심을 가지다
+onklo	삼촌, 아저씨
+mallonga	짧은
+nutraĵo	먹을거리, 식품
+fremda	낯선, 외국의
+ripari	수리하다, 고치다
+sperto	경험
+taso	찻잔, 컵
+ŝajnigi	~인 척하다
+konduti	행동하다, 처신하다
+soni	소리 나다
+rapidi	서두르다
+konservi	보존하다, 간직하다
+tria	세 번째의
+rilato	관계
+malkovri	새로 발견하다, 밝혀내다
+vekiĝi	잠에서 깨다
+amuza	재미있는
+pardono	용서
+elteni	견디다
+diversa	여러 가지의, 다양한
+lago	호수
+partopreni	참가하다
+koleri	화내다
+saĝa	현명한
+dika	굵은, 뚱뚱한, 두꺼운
+cent	백, 100
+teamo	팀
+kunveno	모임, 회의
+agrabla	유쾌한, 기분 좋은
+butiko	가게
+konduto	행동, 태도
+eblo	가능성
+scio	지식
+konsili	조언하다
+multekosta	비싼
+danĝero	위험
+pura	깨끗한, 순수한
+bruo	소음
+esprimi	표현하다
+timo	두려움
+deziro	소망, 소원
+planedo	행성
+ĉefurbo	수도
+kalkuli	계산하다, 세다
+mortinta	죽은
+malofte	드물게
+silenti	침묵하다, 조용히 하다
+taŭgi	알맞다, 적합하다
+buŝo	입
+malrapide	천천히
+dolori	아프다(통증)
+hejmtasko	숙제
+estro	우두머리, 상사
+renkontiĝi	서로 만나다
+rozo	장미
+orelo	귀
+konata	알려진, 아는
+grupo	그룹, 집단
+kioma	몇 번째의, 몇 ~
+solvo	해결(책)
+somero	여름
+ŝerco	농담
+hispana	스페인의, 스페인어의
+sep	일곱, 7
+posteno	직위, 자리
+sciigi	알리다
+freneza	미친, 정신 나간
+plendi	불평하다
+kontroli	확인하다, 검사하다, 통제하다
+junulo	청년
+prezidanto	대통령, 회장
+ferio	휴가, 휴일
+kontenta	만족한
+mensogo	거짓말
+ie	어딘가에
+neniom	조금도 ~않다
+stacidomo	(기차)역
+ŝtono	돌
+surmeti	입다, 위에 놓다
+gazeto	신문, 잡지
+kruro	다리(신체)
+medikamento	약, 의약품
+malgraŭ	~에도 불구하고
+ĉarma	매력적인
+maljunulo	노인
+bati	때리다
+france	프랑스어로
+avino	할머니
+jarcento	세기, 100년
+levi	들어 올리다
+gasto	손님
+meriti	~할 만하다, 받을 자격이 있다
+aliulo	다른 사람
+komenco	시작
+malfacili	어렵다
+belega	아주 아름다운
+paĉjo	아빠
+posttagmeze	오후에
+edziniĝi	결혼하다(여자가)
+tranĉilo	칼
+dependi	~에 달려 있다, 의존하다
+menso	정신, 마음
+botelo	병(유리병, 물병)
+donaci	선물하다
+fojfoje	이따금
+koramikino	여자 친구(연인)
+griza	회색의
+konscii	의식하다, 알고 있다
+ponto	다리(橋)
+rekoni	알아보다, 인정하다
+batali	싸우다
+disponi	자유로이 쓸 수 있다
+malsanulejo	병원
+formo	모양, 형태
+ene	안에
+drinki	술을 마시다
+enhavi	담고 있다, 포함하다
+klopodi	애쓰다
+veri	참이다, 사실이다
+ĝustatempe	제시간에
+eskapi	달아나다
+krii	소리치다, 외치다
+kaŭzo	원인
+ordo	질서, 순서
+supo	수프
+okupita	사용 중인, 차 있는, 바쁜
+enamiĝi	사랑에 빠지다
+forte	세게, 강하게
+politiko	정치
+bongusta	맛있는
+televido	텔레비전
+entrepreno	사업, 기업
+peco	조각
+turni	돌리다
+klare	분명히, 또렷하게
+mirinda	놀라운, 멋진
+marŝi	걷다, 행진하다
+rideti	미소 짓다
+ĉefa	주된, 주요한
+fermita	닫힌
+observi	관찰하다, 지키다
+papero	종이
+ties	그것의, 그 사람의(소유)
+sonĝo	꿈(잠잘 때)
+teksto	글, 본문
+demeti	벗다, 내려놓다
+akompani	동행하다, 반주하다
+antikva	고대의
+aserti	주장하다
+ŝtato	국가, 주(州)
+elekto	선택, 선거
+ĝojo	기쁨
+maltrafi	놓치다, 빗나가다
+ok	여덟, 8
+traduko	번역
+rimedo	수단, 방법
+ripozi	쉬다
+malriĉa	가난한
+rapida	빠른
+regiono	지역
+banko	은행
+lundo	월요일
+kutimo	습관, 관습
+malsati	배고프다
+scienco	과학
+sekva	다음의, 뒤따르는
+subteni	지지하다, 떠받치다
+preĝejo	교회
+sistemo	체계, 시스템
+superi	능가하다, 넘어서다
+konvinki	납득시키다, 설득하다
+malproksime	멀리
+vintro	겨울
+saluto	인사
+miliono	백만
+matematiko	수학
+soldato	군인
+firmao	회사
+frapi	치다, 두드리다
+grandega	거대한
+kompreneble	물론
+kulturo	문화
+mendi	주문하다
+supre	위에, 위쪽에
+kapablo	능력
+raporto	보고, 보고서
+veki	깨우다
+komuna	공통의, 공동의
+okulvitro	안경
+loĝejo	거처, 주거
+kara	사랑하는, 소중한, 비싼
+paŝo	걸음
+sango	피
+sorto	운명, 운
+homaro	인류
+malhelpi	방해하다, 막다
+bileto	표, 티켓
+kinejo	영화관
+eksterlande	외국에서, 해외에
+sperti	겪다, 경험하다
+memoro	기억, 기억력
+nutri	먹여 키우다, 영양을 주다
+serioza	진지한, 심각한
+artikolo	기사, 글
+hararo	머리털(전체)
+kolekti	모으다
+libereco	자유
+trans	~건너편에, ~너머로
+mantelo	외투, 코트
+sukero	설탕
+samtempe	동시에
+nubo	구름
+internacia	국제적인
+koncerne	~에 관해서
+perfekta	완벽한
+sidiĝi	앉다
+utili	쓸모 있다, 도움이 되다
+parolado	연설
+tagmanĝo	점심 식사
+malplena	빈
+rigardo	눈길, 시선
+freŝa	신선한
+premi	누르다
+devo	의무
+haltigi	멈추게 하다
+malsukcesi	실패하다
+krimo	범죄
+manko	부족
+adreso	주소
+socio	사회
+sesa	여섯 번째의
+trompi	속이다
+ĵurnalo	신문
+promeso	약속
+malsani	병을 앓다, 아프다
+nazo	코
+utila	쓸모 있는, 유용한
+itala	이탈리아의, 이탈리아어의
+stacio	역, 정거장
+fieri	자랑스러워하다
+kurso	강좌, 과정
+armilo	무기
+prizorgi	돌보다, 챙기다
+advokato	변호사
+flughaveno	공항
+numero	번호
+dubi	의심하다
+plenigi	채우다
+verko	작품
+eŭropa	유럽의
+tagmanĝi	점심을 먹다
+antaŭa	이전의
+maltrankviliĝi	불안해지다
+protekti	보호하다
+redoni	돌려주다
+malfacilaĵo	어려움, 어려운 일
+natura	자연의, 자연스러운
+necesa	필요한
+taŭga	알맞은, 적합한
+malbono	악, 나쁜 것
+fingro	손가락

@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,swedish,per_million
+1,la,article,bestämd artikel (motsvarar -en/-et),60872.6
+2,mi,pronoun,"jag, mig",44461.8
+3,esti,verb,vara,40933.8
+4,vi,pronoun,"du, ni (inte svenskans ”vi”)",25023.8
+5,ne,particle,"nej, inte",24162.6
+6,li,pronoun,"han, honom",16212.2
+7,de,preposition,"av, från (uttrycker även ägande, som genitiv)",15991.5
+8,al,preposition,"till, åt",14901.9
+9,en,preposition,"i, in i",14241.1
+10,ke,conjunction,att (konjunktion),11849.6
+11,kaj,conjunction,och,11331.8
+12,tio,correlative,"det, det där",10763.0
+13,ĉu,particle,om; inleder en ja/nej-fråga,10352.5
+14,ni,pronoun,"vi, oss (inte svenskans ”ni”)",10077.2
+15,ŝi,pronoun,"hon, henne",8607.8
+16,tiu,correlative,"den där, den",8421.1
+17,mia,possessive,"min, mitt, mina",7759.4
+18,por,preposition,"för, för att",7021.5
+19,povi,verb,"kunna, få",6606.7
+20,kiu,correlative,"vem, vilken, som",6485.8
+21,havi,verb,ha,6342.6
+22,ili,pronoun,"de, dem",5824.4
+23,ĉi,particle,"här, denna (som i tiu ĉi)",5538.4
+24,ĝi,pronoun,"den, det",5272.9
+25,sia,possessive,"sin, sitt, sina (egen)",5229.9
+26,pri,preposition,"om, angående",5222.0
+27,fari,verb,göra (inte ”fara”),5113.3
+28,kio,correlative,vad,5080.7
+29,via,possessive,"din, ditt, dina; er, ert, era",4979.4
+30,diri,verb,säga,4600.4
+31,voli,verb,vilja,4553.1
+32,pli,adverb,mer,4279.7
+33,kun,preposition,med,4041.4
+34,kiel,correlative,"hur, som",4040.2
+35,scii,verb,veta,3648.9
+36,oni,pronoun,man (folk i allmänhet),3517.9
+37,ĉiu,correlative,"varje, alla",3377.8
+38,da,preposition,av (efter mängdord),3185.5
+39,devi,verb,"måste, böra",3152.1
+40,iri,verb,"gå, åka",3050.1
+41,tie,correlative,där,2985.3
+42,sed,conjunction,men,2967.6
+43,kiam,correlative,när,2860.3
+44,tre,adverb,"mycket, väldigt (inte siffran ”tre”; det heter tri)",2826.6
+45,el,preposition,"ur, av (ut ur)",2797.5
+46,se,conjunction,"om, ifall",2632.5
+47,ŝati,verb,"gilla, tycka om",2560.2
+48,ol,conjunction,än (vid jämförelse),2485.4
+49,lia,possessive,hans,2398.3
+50,paroli,verb,"tala, prata",2367.4
+51,nur,adverb,"bara, endast",2360.0
+52,vidi,verb,se,2349.9
+53,sur,preposition,på,2309.1
+54,plej,adverb,mest (superlativ),2189.4
+55,homo,noun,människa,2181.0
+56,per,preposition,"med, genom (om medel)",2181.0
+57,bona,adjective,"bra, god",1958.4
+58,unu,numeral,"ett, en",1926.9
+59,je,preposition,allmän preposition (je la tria: klockan tre),1855.0
+60,nia,possessive,"vår, vårt, våra",1837.9
+61,veni,verb,komma,1815.4
+62,dum,preposition,"under, medan",1759.7
+63,alia,adjective,annan,1727.1
+64,kial,correlative,varför,1704.3
+65,io,correlative,något,1669.7
+66,nun,adverb,nu,1629.6
+67,kredi,verb,tro,1629.4
+68,tiel,correlative,"så, på det sättet",1620.8
+69,pro,preposition,"på grund av, för",1616.5
+70,jam,adverb,redan,1597.7
+71,neniam,correlative,aldrig,1591.3
+72,bone,adverb,"bra, väl",1587.2
+73,kie,correlative,var,1567.1
+74,si,pronoun,"sig, sig själv",1565.4
+75,iu,correlative,"någon, en viss",1564.6
+76,ĉio,correlative,allt,1541.9
+77,ankoraŭ,adverb,"fortfarande, ännu",1528.0
+78,tempo,noun,tid,1523.1
+79,ĉiam,correlative,alltid,1495.1
+80,pensi,verb,tänka,1480.5
+81,granda,adjective,stor,1473.3
+82,multa,adjective,"mycket, många",1448.0
+83,manĝi,verb,äta,1443.3
+84,bezoni,verb,behöva,1431.7
+85,aŭ,conjunction,eller,1408.2
+86,antaŭ,preposition,"före, framför",1401.0
+87,neniu,correlative,ingen,1310.1
+88,libro,noun,bok,1296.7
+89,infano,noun,barn,1290.7
+90,jaro,noun,år,1289.9
+91,lingvo,noun,språk,1247.2
+92,multe,adverb,mycket,1222.8
+93,kiom,correlative,"hur mycket, hur många",1217.3
+94,vere,adverb,verkligen,1214.6
+95,vivo,noun,liv,1210.8
+96,tago,noun,dag,1197.8
+97,okazi,verb,"hända, ske",1193.7
+98,ŝia,possessive,hennes,1186.3
+99,trovi,verb,hitta,1186.1
+100,du,numeral,två,1185.9
+101,doni,verb,ge,1146.0
+102,post,preposition,"efter, bakom",1135.5
+103,domo,noun,hus,1132.8
+104,ĉe,preposition,"hos, vid",1130.7
+105,nenio,correlative,ingenting,1129.9
+106,hodiaŭ,adverb,i dag,1124.7
+107,tro,adverb,"för mycket, alltför",1119.9
+108,ankaŭ,adverb,"också, även",1112.4
+109,plu,adverb,"vidare, längre (ne plu: inte längre)",1108.8
+110,helpi,verb,hjälpa,1100.0
+111,aĉeti,verb,köpa,1090.3
+112,resti,verb,"stanna, förbli",1079.6
+113,mono,noun,pengar,1078.1
+114,afero,noun,"sak, angelägenhet",1074.0
+115,ĉar,conjunction,eftersom,1073.6
+116,amiko,noun,vän,1040.9
+117,bela,adjective,"vacker, fin",1007.4
+118,nova,adjective,ny,1001.4
+119,tute,adverb,"helt, alldeles",999.5
+120,peti,verb,"be (om), anhålla om",976.2
+121,kompreni,verb,förstå,950.7
+122,eĉ,adverb,till och med,940.6
+123,tuta,adjective,hel,931.3
+124,bonvoli,verb,vara så vänlig att (bonvolu: var snäll och),917.2
+125,laboro,noun,"arbete, jobb",901.1
+126,labori,verb,arbeta,897.5
+127,ĝis,preposition,"till, tills",893.4
+128,jen,particle,"se här, här är",888.6
+129,vivi,verb,leva,886.5
+130,iom,correlative,"något, lite",879.7
+131,atendi,verb,vänta,875.2
+132,laŭ,preposition,"enligt, längs",873.0
+133,patro,noun,far,860.1
+134,sen,preposition,utan,846.4
+135,rigardi,verb,titta på,845.7
+136,provi,verb,"försöka, prova",845.4
+137,lerni,verb,lära sig,842.3
+138,aŭto,noun,bil,836.6
+139,tiom,correlative,"så mycket, så många",834.6
+140,legi,verb,läsa,827.6
+141,vorto,noun,ord,821.7
+142,tri,numeral,tre,819.5
+143,kelka,adjective,några,803.7
+144,aŭdi,verb,höra,800.5
+145,ami,verb,älska,792.9
+146,loĝi,verb,bo,789.0
+147,horo,noun,timme,784.7
+148,deziri,verb,önska,777.7
+149,ofte,adverb,ofta,773.4
+150,ajn,particle,"än, som helst (kiu ajn: vem som helst)",765.6
+151,senti,verb,känna (en känsla),764.4
+152,sola,adjective,"ensam, enda",758.4
+153,mem,particle,själv,756.7
+154,mondo,noun,värld,752.4
+155,problemo,noun,problem,751.6
+156,viro,noun,man (mansperson),746.3
+157,hundo,noun,hund,742.8
+158,kia,correlative,"hurdan, vad för slags",740.1
+159,eble,adverb,"kanske, möjligen",738.7
+160,lasi,verb,"låta, lämna",735.1
+161,koni,verb,känna (en person eller plats),726.9
+162,tia,correlative,sådan,725.5
+163,ŝajni,verb,"verka, tyckas",724.7
+164,hejme,adverb,hemma,716.1
+165,lando,noun,land,698.8
+166,uzi,verb,använda,697.4
+167,morgaŭ,adverb,i morgon,677.3
+168,hieraŭ,adverb,i går,674.6
+169,preni,verb,ta,672.9
+170,opinii,verb,"tycka, anse",672.7
+171,iam,correlative,någon gång,666.7
+172,ludi,verb,"leka, spela",666.5
+173,patrino,noun,mor,663.3
+174,virino,noun,kvinna,662.8
+175,ĉambro,noun,rum,653.8
+176,inter,preposition,"mellan, bland",653.3
+177,alveni,verb,anlända,640.0
+178,kontraŭ,preposition,mot,637.7
+179,ekzisti,verb,"finnas, existera",635.2
+180,unua,adjective,första,634.1
+181,akvo,noun,vatten,630.7
+182,morti,verb,dö,628.0
+183,skribi,verb,skriva,628.0
+184,lernejo,noun,skola,626.1
+185,franca,adjective,fransk,625.9
+186,sukcesi,verb,lyckas,624.7
+187,ja,particle,"ju, verkligen (förstärkande; ”ja” heter jes)",619.9
+188,demandi,verb,fråga (verb),617.3
+189,urbo,noun,stad,613.2
+190,foriri,verb,"gå därifrån, ge sig iväg",611.7
+191,forgesi,verb,glömma,592.1
+192,trinki,verb,dricka,588.7
+193,angla,adjective,engelsk,582.5
+194,rajti,verb,"få, ha rätt att",579.1
+195,do,particle,"alltså, så",576.2
+196,frazo,noun,"mening, fras",572.7
+197,dek,numeral,tio,568.1
+198,tuj,adverb,"genast, direkt",563.5
+199,nomo,noun,namn,556.6
+200,aspekti,verb,se ut,553.7
+201,demando,noun,fråga (substantiv),550.6
+202,kato,noun,katt,550.6
+203,iĝi,verb,bli,543.6
+204,viziti,verb,besöka,533.0
+205,kapabli,verb,"kunna, vara i stånd till",526.6
+206,perdi,verb,förlora,520.9
+207,ricevi,verb,"få, ta emot",520.1
+208,dio,noun,gud,517.3
+209,reveni,verb,komma tillbaka,516.8
+210,rapide,adverb,snabbt,514.8
+211,preskaŭ,adverb,nästan,512.0
+212,timi,verb,"frukta, vara rädd",510.1
+213,ilia,possessive,deras,510.0
+214,sufiĉe,adverb,"tillräckligt, ganska",507.4
+215,dormi,verb,sova,505.5
+216,longe,adverb,länge,504.8
+217,pordo,noun,dörr,494.2
+218,knabo,noun,pojke,491.5
+219,ĉesi,verb,"sluta, upphöra",483.2
+220,plaĉi,verb,"behaga, falla i smaken",482.5
+221,frato,noun,bror,480.8
+222,esperi,verb,hoppas,479.5
+223,okulo,noun,öga,478.9
+224,komenci,verb,börja,476.9
+225,mano,noun,hand,475.5
+226,vero,noun,sanning,472.8
+227,tiam,correlative,"då, vid den tiden",470.2
+228,knabino,noun,flicka,469.7
+229,malbona,adjective,dålig,468.3
+230,edzino,noun,"hustru, fru",461.8
+231,renkonti,verb,"möta, träffa",461.1
+232,ideo,noun,idé,459.0
+233,instruisto,noun,lärare,450.8
+234,loko,noun,plats,450.8
+235,simple,adverb,"enkelt, helt enkelt",449.6
+236,necesi,verb,vara nödvändig,444.6
+237,filo,noun,son,444.3
+238,persono,noun,person,443.8
+239,serĉi,verb,"söka, leta efter",435.4
+240,studi,verb,studera,435.0
+241,gepatro,noun,förälder,431.4
+242,vojo,noun,väg,430.6
+243,meti,verb,"lägga, sätta, ställa",429.2
+244,montri,verb,visa,428.9
+245,baldaŭ,adverb,snart,428.7
+246,denove,adverb,"igen, på nytt",424.9
+247,juna,adjective,ung,423.9
+248,lasta,adjective,sista,420.6
+249,memori,verb,"minnas, komma ihåg",417.0
+250,ebli,verb,vara möjlig,414.8
+251,grava,adjective,viktig,410.0
+252,longa,adjective,lång,406.4
+253,feliĉa,adjective,lycklig,405.7
+254,eraro,noun,"fel, misstag",398.2
+255,amo,noun,kärlek,397.0
+256,tra,preposition,genom,392.2
+257,letero,noun,brev,391.3
+258,atingi,verb,"nå, uppnå",388.9
+259,troviĝi,verb,"finnas, befinna sig",388.2
+260,aŭskulti,verb,lyssna,388.1
+261,fratino,noun,syster,388.1
+262,arbo,noun,träd,387.2
+263,apud,preposition,"bredvid, intill",385.8
+264,scipovi,verb,kunna (ha lärt sig),385.5
+265,nek,conjunction,"inte heller, varken … eller",383.1
+266,antaŭe,adverb,"förut, tidigare",382.6
+267,decidi,verb,"bestämma, besluta",381.9
+268,malgranda,adjective,liten,381.7
+269,nokto,noun,natt,381.2
+270,eliri,verb,gå ut,380.9
+271,respondi,verb,svara,378.8
+272,vespere,adverb,på kvällen,377.9
+273,semajno,noun,vecka,376.7
+274,propra,adjective,egen,369.7
+275,certe,adverb,"säkert, visst",368.2
+276,fojo,noun,"gång, tillfälle",366.8
+277,sama,adjective,samma,366.8
+278,vera,adjective,"sann, verklig",362.0
+279,poste,adverb,"sedan, efteråt",361.0
+280,sub,preposition,under,355.3
+281,familio,noun,familj,355.1
+282,fariĝi,verb,"bli, uppstå",354.3
+283,frue,adverb,tidigt,350.7
+284,esperanto,noun,esperanto (språket),349.3
+285,ĵus,adverb,nyss,349.3
+286,ambaŭ,adjective,båda,348.1
+287,sidi,verb,sitta,342.8
+288,pagi,verb,betala,341.1
+289,eniri,verb,gå in,339.2
+290,alta,adjective,"hög, lång (om person)",337.0
+291,ŝanĝi,verb,"ändra, byta",336.1
+292,kafo,noun,kaffe,330.4
+293,kvin,numeral,fem,330.1
+294,kuracisto,noun,läkare,329.9
+295,facile,adverb,"lätt, enkelt",328.4
+296,ekde,preposition,"från och med, sedan (om tidpunkt)",327.9
+297,malpli,adverb,mindre,325.8
+298,helpo,noun,hjälp,325.3
+299,tablo,noun,bord,324.8
+300,ruĝa,adjective,röd,322.2
+301,fenestro,noun,fönster,321.2
+302,gravi,verb,"vara viktig, spela roll",320.1
+303,tamen,adverb,"ändå, dock",316.7
+304,ĉirkaŭ,preposition,"runt, omkring, ungefär",313.6
+305,filmo,noun,film,312.9
+306,malnova,adjective,gammal (om sak),309.7
+307,trajno,noun,tåg,309.5
+308,rakonti,verb,berätta,309.3
+309,forlasi,verb,"lämna, överge",309.0
+310,koro,noun,hjärta,308.0
+311,akcepti,verb,"acceptera, ta emot",307.8
+312,tero,noun,"jord, mark",307.6
+313,kanti,verb,sjunga,307.3
+314,pasigi,verb,tillbringa (tid),306.3
+315,jes,particle,ja,306.1
+316,sendi,verb,skicka,305.4
+317,sinjoro,noun,herr,305.4
+318,blanka,adjective,vit (inte ”blank”),305.2
+319,malfermi,verb,öppna,305.1
+320,manki,verb,"saknas, fattas",303.9
+321,naĝi,verb,simma,303.7
+322,matene,adverb,på morgonen,300.9
+323,opinio,noun,"åsikt, mening",300.8
+324,kvazaŭ,conjunction,som om,299.9
+325,igi,verb,"få att, göra till",298.2
+326,mortigi,verb,döda,295.5
+327,preferi,verb,föredra,293.9
+328,morto,noun,död (substantiv),293.1
+329,intenci,verb,"avse, ha för avsikt",292.5
+330,stari,verb,stå,292.2
+331,minuto,noun,minut,291.7
+332,strato,noun,gata,289.1
+333,verŝajne,adverb,"sannolikt, troligen",286.9
+334,malfacile,adverb,"svårt, med svårighet",286.2
+335,floro,noun,blomma,285.9
+336,teni,verb,"hålla, hålla kvar",285.3
+337,kune,adverb,tillsammans,285.0
+338,instrui,verb,"undervisa, lära ut",283.5
+339,fini,verb,"avsluta, göra färdigt",283.1
+340,konsideri,verb,"betrakta, anse",282.8
+341,gajni,verb,"tjäna, vinna",281.9
+342,filino,noun,dotter,280.2
+343,verda,adjective,grön,279.9
+344,monato,noun,månad,278.8
+345,kapo,noun,huvud,278.5
+346,dua,adjective,andra,277.6
+347,porti,verb,bära,277.3
+348,plenumi,verb,"uppfylla, genomföra",276.6
+349,bedaŭri,verb,"beklaga, ångra",275.4
+350,ĉiutage,adverb,dagligen,275.1
+351,muziko,noun,musik,270.1
+352,ĝardeno,noun,trädgård,267.8
+353,kuri,verb,springa,265.8
+354,besto,noun,djur,265.4
+355,festo,noun,fest,265.3
+356,agi,verb,"handla, agera",264.8
+357,historio,noun,historia,264.1
+358,ĉielo,noun,himmel,262.5
+359,zorgi,verb,"ta hand om, sörja för, bekymra sig om",262.4
+360,finfine,adverb,"till slut, äntligen",262.0
+361,signifi,verb,betyda,260.5
+362,iomete,adverb,lite grann,260.0
+363,manĝaĵo,noun,mat,259.3
+364,fali,verb,falla,259.1
+365,sekvi,verb,följa,258.9
+366,ege,adverb,"ytterst, mycket",257.9
+367,rivero,noun,flod,257.2
+368,respondo,noun,svar,256.2
+369,kutime,adverb,vanligtvis,255.7
+370,telefoni,verb,"ringa, telefonera",251.6
+371,maniero,noun,sätt,250.5
+372,nomi,verb,"kalla, benämna",249.8
+373,klarigi,verb,förklara,247.6
+374,studento,noun,student,247.6
+375,forta,adjective,stark,246.6
+376,milito,noun,krig,246.2
+377,mil,numeral,tusen,245.9
+378,birdo,noun,fågel,244.5
+379,nigra,adjective,svart,244.5
+380,situacio,noun,"situation, läge",244.5
+381,vetero,noun,väder,244.0
+382,surhavi,verb,ha på sig (kläder),243.3
+383,suno,noun,sol,243.0
+384,naskiĝi,verb,födas,242.5
+385,elekti,verb,välja,242.1
+386,plia,adjective,"ytterligare, en till",241.3
+387,kapti,verb,fånga,240.4
+388,malfacila,adjective,svår,240.4
+389,arbaro,noun,skog,239.6
+390,veturi,verb,"åka, färdas (med fordon)",239.6
+391,momento,noun,ögonblick,238.5
+392,danko,noun,tack,237.5
+393,kosti,verb,kosta,237.3
+394,plena,adjective,"full, fullständig",236.0
+395,krom,preposition,"förutom, utom",235.8
+396,parto,noun,del,235.6
+397,fidi,verb,lita på,235.3
+398,plano,noun,plan,234.2
+399,certi,verb,vara säker,234.1
+400,germana,adjective,tysk,234.1
+401,pluvi,verb,regna,233.6
+402,edzo,noun,make,232.5
+403,maljuna,adjective,gammal (om människor),232.4
+404,mensogi,verb,ljuga,232.4
+405,celo,noun,"mål, syfte",229.6
+406,konsenti,verb,"hålla med, samtycka",227.6
+407,permesi,verb,tillåta,226.5
+408,atenti,verb,"ge akt på, vara uppmärksam",225.5
+409,same,adverb,"likaså, på samma sätt",225.5
+410,japana,adjective,japansk,224.6
+411,vizaĝo,noun,ansikte,224.3
+412,vendi,verb,sälja,224.1
+413,kvar,numeral,fyra,223.8
+414,komputilo,noun,dator,223.4
+415,certa,adjective,"säker, viss",222.9
+416,plori,verb,gråta,221.7
+417,vino,noun,vin,220.7
+418,ekstere,adverb,"utanför, ute",220.2
+419,novaĵo,noun,nyhet,219.5
+420,ĝia,possessive,dess,218.5
+421,malfrue,adverb,sent,218.5
+422,temi,verb,handla om,218.3
+423,kvankam,conjunction,"fastän, även om",217.4
+424,pano,noun,bröd,217.1
+425,funkcii,verb,fungera,216.2
+426,fakte,adverb,"faktiskt, i själva verket",215.9
+427,alporti,verb,"hämta, ta med",213.8
+428,pardoni,verb,förlåta,213.8
+429,for,adverb,bort,212.8
+430,ĝuste,adverb,"precis, just",212.5
+431,kies,correlative,vars,211.8
+432,kreski,verb,växa,211.8
+433,daŭri,verb,"pågå, vara (i tid)",210.7
+434,konduki,verb,"leda, föra",209.7
+435,lumo,noun,ljus,209.4
+436,blua,adjective,blå,209.0
+437,akiri,verb,"skaffa, förvärva",208.7
+438,vojaĝi,verb,resa (verb),208.0
+439,teo,noun,te,207.8
+440,akcidento,noun,olycka,207.7
+441,riĉa,adjective,rik,206.6
+442,kaŝi,verb,"gömma, dölja",206.5
+443,ho,interjection,"åh, oj",206.3
+444,pomo,noun,äpple,206.1
+445,malami,verb,hata,205.6
+446,lavi,verb,tvätta,205.4
+447,maro,noun,hav,205.3
+448,donaco,noun,"present, gåva",204.9
+449,ludo,noun,"spel, lek",204.7
+450,lito,noun,säng,204.4
+451,interesa,adjective,intressant,203.9
+452,ĉevalo,noun,häst,202.2
+453,stulta,adjective,dum,202.2
+454,stranga,adjective,"konstig, märklig",202.0
+455,promesi,verb,lova,201.1
+456,tasko,noun,uppgift,199.9
+457,homa,adjective,mänsklig,199.8
+458,pasi,verb,"gå förbi, passera",199.6
+459,skatolo,noun,"ask, låda",199.6
+460,fumi,verb,röka,199.4
+461,rimarki,verb,lägga märke till,199.1
+462,traduki,verb,översätta,198.4
+463,venki,verb,"besegra, segra",197.7
+464,foto,noun,foto,197.4
+465,popolo,noun,folk,195.5
+466,restoracio,noun,restaurang,195.5
+467,finiĝi,verb,"ta slut, avslutas",195.1
+468,parko,noun,park,195.0
+469,tial,correlative,därför,194.8
+470,buso,noun,buss,194.5
+471,fermi,verb,stänga,193.3
+472,aparteni,verb,tillhöra,193.1
+473,muro,noun,"mur, vägg",193.1
+474,polico,noun,polis,193.1
+475,spekti,verb,"titta på (föreställning, film)",192.6
+476,vojaĝo,noun,resa (substantiv),191.7
+477,regi,verb,"styra, härska",190.5
+478,multo,noun,"stor mängd, mycket",190.3
+479,trafi,verb,träffa (ett mål),190.2
+480,kaŭzi,verb,orsaka,189.8
+481,ridi,verb,skratta,189.5
+482,unue,adverb,först,189.5
+483,venonta,adjective,"nästa, kommande",188.8
+484,ekzameno,noun,"prov, examen",188.3
+485,farti,verb,må,187.6
+486,lakto,noun,mjölk,187.6
+487,ĝui,verb,njuta av,187.4
+488,nomiĝi,verb,heta,187.3
+489,aperi,verb,"dyka upp, visa sig",186.7
+490,ĝusta,adjective,"rätt, riktig",186.7
+491,super,preposition,"över, ovanför",186.4
+492,malfrui,verb,komma för sent,185.5
+493,fiŝo,noun,fisk,185.4
+494,supozi,verb,anta,184.7
+495,haro,noun,hårstrå,184.5
+496,leĝo,noun,lag (rättsregel),184.3
+497,ĝoji,verb,"glädja sig, vara glad",184.0
+498,fakto,noun,faktum,183.7
+499,ĉeesti,verb,"närvara, vara med",183.0
+500,kuŝi,verb,ligga,182.6
+501,imagi,verb,föreställa sig,182.5
+502,daŭre,adverb,"ständigt, oavbrutet",181.3
+503,pravi,verb,ha rätt,181.1
+504,kisi,verb,kyssa,180.7
+505,oficejo,noun,kontor,180.2
+506,ŝategi,verb,tycka mycket om,180.2
+507,ulo,noun,"kille, typ",179.9
+508,amikino,noun,väninna,179.7
+509,bildo,noun,bild,179.5
+510,lernanto,noun,elev,179.0
+511,tridek,numeral,trettio,179.0
+512,biciklo,noun,cykel,178.0
+513,malsana,adjective,sjuk,177.8
+514,korpo,noun,kropp,177.7
+515,nokte,adverb,på natten,177.7
+516,plura,adjective,flera,177.5
+517,ŝuo,noun,sko,176.6
+518,konsilo,noun,råd,176.5
+519,kialo,noun,"orsak, skäl",176.3
+520,reĝo,noun,kung,175.9
+521,sento,noun,känsla,175.9
+522,monto,noun,berg,175.6
+523,almenaŭ,adverb,åtminstone,175.3
+524,apenaŭ,adverb,knappt,175.3
+525,pasinta,adjective,"förfluten, förra",175.3
+526,precize,adverb,"exakt, precis",175.3
+527,nu,particle,"nå, nåväl",175.1
+528,simili,verb,likna,174.9
+529,voĉo,noun,röst,174.4
+530,voki,verb,"ropa på, kalla på",174.2
+531,suferi,verb,lida,174.1
+532,fino,noun,slut,173.9
+533,ŝlosilo,noun,nyckel,173.5
+534,komenciĝi,verb,börja (utan objekt),173.4
+535,sukceso,noun,framgång,173.4
+536,rifuzi,verb,vägra,173.2
+537,laca,adjective,trött,173.0
+538,glaso,noun,glas (dryckeskärl),172.5
+539,eta,adjective,"liten, pytteliten",171.8
+540,konstrui,verb,bygga,171.8
+541,preta,adjective,"färdig, redo",171.3
+542,verki,verb,"skriva (ett verk), författa",170.8
+543,alvoki,verb,"uppmana, kalla på",170.4
+544,kuiri,verb,"laga mat, koka",170.3
+545,dudek,numeral,tjugo,170.1
+546,temo,noun,"ämne, tema",169.2
+547,libera,adjective,fri,168.6
+548,prepari,verb,förbereda,168.4
+549,solvi,verb,lösa,167.5
+550,flugi,verb,flyga,167.4
+551,pluvo,noun,regn,167.2
+552,hejmo,noun,hem,166.3
+553,rezulto,noun,resultat,166.2
+554,ŝipo,noun,"skepp, fartyg",166.0
+555,rakonto,noun,berättelse,165.8
+556,telefono,noun,telefon,165.3
+557,ŝanco,noun,"chans, tur",164.3
+558,rompi,verb,"bryta, slå sönder",163.4
+559,ŝteli,verb,stjäla,162.4
+560,aĝo,noun,ålder,162.0
+561,malantaŭ,preposition,bakom,161.5
+562,feliĉo,noun,lycka,161.4
+563,eviti,verb,undvika,161.0
+564,konstruaĵo,noun,byggnad,161.0
+565,seĝo,noun,stol,160.7
+566,ekscii,verb,"få veta, få reda på",160.3
+567,ĵeti,verb,kasta,160.2
+568,biero,noun,öl,159.5
+569,purigi,verb,"rengöra, städa",159.5
+570,subite,adverb,plötsligt,159.0
+571,malamiko,noun,fiende,158.8
+572,postuli,verb,kräva,158.6
+573,preti,verb,"vara färdig, vara redo",158.4
+574,vento,noun,vind,158.3
+575,kanto,noun,sång,157.8
+576,prezo,noun,pris,157.8
+577,dolaro,noun,dollar,157.1
+578,des,particle,desto (ju pli … des pli: ju mer … desto mer),156.9
+579,sano,noun,hälsa,156.9
+580,ŝajne,adverb,"tydligen, till synes",156.7
+581,sinjorino,noun,fru,156.7
+582,kuko,noun,"tårta, kaka",156.6
+583,forto,noun,"styrka, kraft",156.0
+584,vortaro,noun,ordbok,156.0
+585,hotelo,noun,hotell,155.9
+586,decido,noun,beslut,155.5
+587,ĝeni,verb,"störa, genera",155.5
+588,rezigni,verb,"ge upp, avstå",155.4
+589,fine,adverb,"slutligen, till sist",155.2
+590,frukto,noun,frukt,154.7
+591,panjo,noun,mamma,154.0
+592,danci,verb,dansa,153.8
+593,simpla,adjective,enkel,153.8
+594,duono,noun,hälft,152.3
+595,proponi,verb,föreslå,152.3
+596,scivoli,verb,"vara nyfiken, undra",151.9
+597,koloro,noun,färg,151.6
+598,malsano,noun,sjukdom,151.6
+599,varma,adjective,varm,151.6
+600,reiri,verb,gå tillbaka,151.2
+601,kelkfoje,adverb,"ibland, några gånger",151.1
+602,bebo,noun,bebis,150.9
+603,pripensi,verb,"fundera på, tänka igenom",150.4
+604,aĵo,noun,"sak, föremål",150.2
+605,piedo,noun,fot,150.2
+606,nepre,adverb,"absolut, ovillkorligen",150.0
+607,bedaŭrinde,adverb,tyvärr,149.9
+608,folio,noun,blad,149.9
+609,regulo,noun,regel,149.7
+610,ses,numeral,sex,149.7
+611,estonteco,noun,framtid,149.5
+612,farita,adjective,gjord,149.5
+613,okupata,adjective,upptagen (med något),149.4
+614,ovo,noun,ägg,149.4
+615,projekto,noun,projekt,149.2
+616,starigi,verb,"resa, ställa upp, inrätta",148.8
+617,ŝatata,adjective,"omtyckt, favorit-",148.7
+618,aldoni,verb,lägga till,148.5
+619,fama,adjective,berömd,148.0
+620,prezenti,verb,"presentera, framföra",148.0
+621,aĝa,adjective,gammal (till åldern),147.6
+622,fajro,noun,eld,147.3
+623,bonega,adjective,"utmärkt, jättebra",147.1
+624,kristnasko,noun,jul,147.0
+625,halti,verb,"stanna, stoppa",146.6
+626,bruna,adjective,brun,145.8
+627,posedi,verb,äga,145.8
+628,diferenco,noun,skillnad,145.4
+629,ia,correlative,någon slags,145.2
+630,penso,noun,tanke,144.7
+631,promeni,verb,"promenera, ta en promenad",144.7
+632,krei,verb,skapa,144.4
+633,erari,verb,"ta fel, misstaga sig",144.2
+634,animo,noun,"själ, sinne",143.9
+635,danki,verb,tacka,143.7
+636,najbaro,noun,granne,142.8
+637,ŝanĝiĝi,verb,"förändras, ändras",142.5
+638,flanko,noun,sida,142.3
+639,malbone,adverb,dåligt,142.0
+640,propono,noun,förslag,142.0
+641,trakti,verb,behandla (ett ämne),141.8
+642,neĝo,noun,snö,141.1
+643,malvarma,adjective,kall,140.8
+644,usona,adjective,amerikansk (USA:s),140.3
+645,ju,particle,ju (ju pli … des pli: ju mer … desto mer),139.2
+646,vilaĝo,noun,by,139.1
+647,enlitiĝi,verb,gå och lägga sig,138.9
+648,edziĝi,verb,gifta sig (om en man),138.7
+649,ellitiĝi,verb,stiga upp (ur sängen),138.7
+650,proksime,adverb,"nära, i närheten",138.6
+651,registaro,noun,regering,138.6
+652,insulo,noun,ö,138.4
+653,rajto,noun,rättighet,138.2
+654,prefere,adverb,"helst, hellre",137.7
+655,aviadilo,noun,flygplan,137.2
+656,boni,verb,vara bra,137.2
+657,ĉapelo,noun,hatt,136.7
+658,malmulta,adjective,"få (inte många), liten (om mängd)",136.3
+659,emi,verb,vara benägen att,136.2
+660,valori,verb,vara värd,136.2
+661,inviti,verb,bjuda in,136.0
+662,ĉemizo,noun,skjorta,135.8
+663,anstataŭ,preposition,i stället för,135.5
+664,konfesi,verb,"erkänna, bekänna",135.5
+665,malaperi,verb,försvinna,135.5
+666,klaso,noun,klass,135.1
+667,facila,adjective,"lätt, enkel",135.0
+668,ĉina,adjective,kinesisk,134.6
+669,robo,noun,klänning,134.6
+670,vesto,noun,"kläder, klädesplagg",134.4
+671,stiri,verb,styra (ett fordon),134.3
+672,terura,adjective,"förskräcklig, fruktansvärd",134.1
+673,tuŝi,verb,röra (vid),133.8
+674,diskuti,verb,diskutera,133.2
+675,afabla,adjective,vänlig,133.1
+676,sufiĉi,verb,räcka,132.9
+677,interesi,verb,intressera,132.2
+678,romano,noun,roman,132.2
+679,nuntempe,adverb,nu för tiden,132.0
+680,proksima,adjective,"nära, närbelägen",132.0
+681,malsama,adjective,"olik, annorlunda",131.7
+682,okazo,noun,"tillfälle, händelse",131.5
+683,stelo,noun,stjärna,131.4
+684,danĝera,adjective,farlig,131.2
+685,viando,noun,kött,131.0
+686,kuirejo,noun,kök,130.8
+687,savi,verb,rädda,130.8
+688,horloĝo,noun,"klocka, ur",130.7
+689,malŝati,verb,"ogilla, tycka illa om",130.3
+690,proksimume,adverb,ungefär,130.3
+691,relative,adverb,relativt,130.3
+692,ekiri,verb,ge sig av,129.8
+693,mateno,noun,morgon,129.3
+694,paco,noun,fred,129.3
+695,vespermanĝo,noun,"middag, kvällsmat",129.3
+696,ĉie,correlative,överallt,129.1
+697,espero,noun,hopp,128.8
+698,kastelo,noun,slott,128.8
+699,naturo,noun,natur,128.6
+700,nombro,noun,"tal, antal",128.6
+701,sekreto,noun,hemlighet,128.1
+702,kampo,noun,"fält, åker",127.9
+703,konsisti,verb,bestå (av),127.9
+704,malfermita,adjective,"öppen, öppnad",127.8
+705,inteligenta,adjective,intelligent,127.6
+706,celi,verb,"sikta på, syfta till",127.4
+707,dento,noun,tand,127.2
+708,vestaĵo,noun,"plagg, klädesplagg",127.2
+709,luno,noun,måne,126.7
+710,leciono,noun,lektion,126.2
+711,malmulte,adverb,"lite, inte mycket",126.0
+712,situi,verb,"ligga, vara belägen",126.0
+713,aero,noun,luft,125.7
+714,doloro,noun,smärta,125.7
+715,forigi,verb,"ta bort, avlägsna",125.7
+716,brako,noun,arm,125.5
+717,arto,noun,konst,125.4
+718,neniel,correlative,inte på något sätt,125.2
+719,avo,noun,"farfar, morfar",124.5
+720,mesaĝo,noun,meddelande,124.5
+721,plani,verb,planera,124.3
+722,aĝi,verb,vara … år gammal,124.1
+723,informo,noun,"upplysning, information",124.1
+724,vespero,noun,kväll,124.1
+725,religio,noun,religion,124.0
+726,kutimi,verb,"bruka, ha för vana",123.6
+727,ree,adverb,"åter, igen",123.6
+728,flava,adjective,gul,123.3
+729,ago,noun,"handling, gärning",123.1
+730,universitato,noun,universitet,122.9
+731,plezuro,noun,"nöje, glädje",122.6
+732,rusa,adjective,rysk,122.4
+733,sako,noun,"säck, påse",122.4
+734,revo,noun,"dröm (önskan), dagdröm",121.9
+735,daŭrigi,verb,fortsätta (med något),121.7
+736,manĝo,noun,måltid,121.7
+737,biblioteko,noun,bibliotek,121.6
+738,foje,adverb,en gång,121.6
+739,interesiĝi,verb,"vara intresserad, intressera sig",121.6
+740,onklo,noun,"farbror, morbror",121.6
+741,mallonga,adjective,kort,121.4
+742,nutraĵo,noun,"föda, livsmedel",121.4
+743,fremda,adjective,"främmande, utländsk",121.2
+744,ripari,verb,reparera,120.9
+745,sperto,noun,erfarenhet,120.5
+746,taso,noun,kopp,120.2
+747,ŝajnigi,verb,låtsas,120.0
+748,konduti,verb,"uppträda, bete sig",119.7
+749,soni,verb,"låta, ljuda",119.7
+750,rapidi,verb,skynda sig,119.5
+751,konservi,verb,"bevara, behålla",119.2
+752,tria,adjective,tredje,119.2
+753,rilato,noun,"förhållande, relation",119.0
+754,malkovri,verb,upptäcka,118.8
+755,vekiĝi,verb,vakna,118.7
+756,amuza,adjective,rolig,118.1
+757,pardono,noun,förlåtelse,117.6
+758,elteni,verb,"uthärda, stå ut med",117.5
+759,diversa,adjective,"olika, skiftande",117.3
+760,lago,noun,sjö,117.3
+761,partopreni,verb,delta,117.1
+762,koleri,verb,vara arg,116.9
+763,saĝa,adjective,"klok, vis",116.8
+764,dika,adjective,tjock,116.4
+765,cent,numeral,hundra,116.3
+766,teamo,noun,"lag (grupp), team",116.1
+767,kunveno,noun,möte,115.9
+768,agrabla,adjective,"trevlig, behaglig",115.7
+769,butiko,noun,"affär, butik",115.7
+770,konduto,noun,"uppförande, beteende",115.7
+771,eblo,noun,möjlighet,115.2
+772,scio,noun,kunskap,115.2
+773,konsili,verb,"ge råd, råda",115.1
+774,multekosta,adjective,dyr,115.1
+775,danĝero,noun,fara,114.9
+776,pura,adjective,ren,114.7
+777,bruo,noun,"oljud, buller",114.5
+778,esprimi,verb,uttrycka,114.5
+779,timo,noun,rädsla,114.5
+780,deziro,noun,önskan,114.4
+781,planedo,noun,planet,114.4
+782,ĉefurbo,noun,huvudstad,114.2
+783,kalkuli,verb,"räkna, beräkna",114.2
+784,mortinta,adjective,"död, avliden",114.2
+785,malofte,adverb,sällan,114.0
+786,silenti,verb,"vara tyst, tiga",114.0
+787,taŭgi,verb,"passa, vara lämplig",113.9
+788,buŝo,noun,mun,113.5
+789,malrapide,adverb,långsamt,113.5
+790,dolori,verb,göra ont,113.3
+791,hejmtasko,noun,läxa,113.3
+792,estro,noun,"chef, ledare",113.0
+793,renkontiĝi,verb,träffas,113.0
+794,rozo,noun,ros,112.8
+795,orelo,noun,öra,112.7
+796,konata,adjective,"känd, bekant",112.1
+797,grupo,noun,grupp,112.0
+798,kioma,adjective,vilken i ordningen (kioma horo: hur mycket klockan är),112.0
+799,solvo,noun,lösning,112.0
+800,somero,noun,sommar,112.0
+801,ŝerco,noun,skämt,111.8
+802,hispana,adjective,spansk,111.5
+803,sep,numeral,sju,111.3
+804,posteno,noun,"tjänst, post",111.1
+805,sciigi,verb,"meddela, underrätta",111.1
+806,freneza,adjective,galen,110.9
+807,plendi,verb,klaga,110.9
+808,kontroli,verb,kontrollera,110.4
+809,junulo,noun,"ung man, ungdom",110.1
+810,prezidanto,noun,"ordförande, president",110.1
+811,ferio,noun,"semester, lov",109.7
+812,kontenta,adjective,nöjd,109.1
+813,mensogo,noun,lögn,109.1
+814,ie,correlative,någonstans,108.7
+815,neniom,correlative,"inte alls, ingenting av",108.7
+816,stacidomo,noun,järnvägsstation,108.7
+817,ŝtono,noun,sten,108.7
+818,surmeti,verb,ta på sig,108.7
+819,gazeto,noun,"tidning, tidskrift",108.5
+820,kruro,noun,ben,108.5
+821,medikamento,noun,"medicin, läkemedel",108.5
+822,malgraŭ,preposition,trots,108.4
+823,ĉarma,adjective,charmig,107.9
+824,maljunulo,noun,"gammal man, gammal människa",107.9
+825,bati,verb,slå,107.7
+826,france,adverb,på franska,107.7
+827,avino,noun,"farmor, mormor",107.3
+828,jarcento,noun,århundrade,107.2
+829,levi,verb,lyfta,107.2
+830,gasto,noun,gäst,107.0
+831,meriti,verb,förtjäna,107.0
+832,aliulo,noun,någon annan,106.8
+833,komenco,noun,början,106.8
+834,malfacili,verb,vara svår,106.8
+835,belega,adjective,"praktfull, mycket vacker",106.7
+836,paĉjo,noun,pappa,106.7
+837,posttagmeze,adverb,på eftermiddagen,106.7
+838,edziniĝi,verb,gifta sig (om en kvinna),106.5
+839,tranĉilo,noun,kniv,106.5
+840,dependi,verb,bero (på),106.3
+841,menso,noun,"sinne, förstånd",106.3
+842,botelo,noun,flaska,106.0
+843,donaci,verb,"skänka, ge bort",106.0
+844,fojfoje,adverb,då och då,106.0
+845,koramikino,noun,flickvän,106.0
+846,griza,adjective,grå,105.8
+847,konscii,verb,vara medveten,105.5
+848,ponto,noun,bro,105.3
+849,rekoni,verb,känna igen,105.3
+850,batali,verb,"slåss, kämpa",104.9
+851,disponi,verb,ha till sitt förfogande,104.9
+852,malsanulejo,noun,sjukhus,104.9
+853,formo,noun,form,104.8
+854,ene,adverb,"inuti, inne",104.3
+855,drinki,verb,"dricka alkohol, supa",103.9
+856,enhavi,verb,innehålla,103.7
+857,klopodi,verb,"sträva, anstränga sig",103.7
+858,veri,verb,vara sant,103.7
+859,ĝustatempe,adverb,i tid,103.6
+860,eskapi,verb,"fly, undkomma",103.4
+861,krii,verb,"skrika, ropa",103.4
+862,kaŭzo,noun,orsak,103.1
+863,ordo,noun,ordning,103.1
+864,supo,noun,soppa,103.1
+865,okupita,adjective,upptagen (inte ledig),102.9
+866,enamiĝi,verb,bli förälskad,102.7
+867,forte,adverb,"starkt, kraftigt",102.7
+868,politiko,noun,politik,102.7
+869,bongusta,adjective,"god, välsmakande",102.4
+870,televido,noun,television,102.4
+871,entrepreno,noun,"företag, satsning",102.0
+872,peco,noun,bit,102.0
+873,turni,verb,"vända, vrida",102.0
+874,klare,adverb,"tydligt, klart",101.9
+875,mirinda,adjective,"underbar, förunderlig",101.7
+876,marŝi,verb,"gå, marschera",101.3
+877,rideti,verb,le,101.3
+878,ĉefa,adjective,"huvud-, främsta",101.0
+879,fermita,adjective,stängd,101.0
+880,observi,verb,"observera, iaktta",100.8
+881,papero,noun,papper,100.8
+882,ties,correlative,"dennes, den där personens",100.8
+883,sonĝo,noun,dröm (under sömnen),100.5
+884,teksto,noun,text,100.5
+885,demeti,verb,"ta av, lägga ner",100.3
+886,akompani,verb,"följa med, ackompanjera",100.1
+887,antikva,adjective,"forntida, antik",100.1
+888,aserti,verb,påstå,100.1
+889,ŝtato,noun,stat,99.8
+890,elekto,noun,val,99.6
+891,ĝojo,noun,glädje,99.6
+892,maltrafi,verb,missa,99.6
+893,ok,numeral,åtta,99.6
+894,traduko,noun,översättning,99.6
+895,rimedo,noun,medel,99.1
+896,ripozi,verb,vila,98.9
+897,malriĉa,adjective,fattig,98.8
+898,rapida,adjective,snabb,98.8
+899,regiono,noun,"region, område",98.6
+900,banko,noun,bank,97.9
+901,lundo,noun,måndag,97.9
+902,kutimo,noun,"vana, sedvänja",97.6
+903,malsati,verb,vara hungrig,97.4
+904,scienco,noun,vetenskap,97.2
+905,sekva,adjective,"nästa, följande",96.5
+906,subteni,verb,stödja,96.4
+907,preĝejo,noun,kyrka,95.7
+908,sistemo,noun,system,95.7
+909,superi,verb,"överträffa, överskrida",95.7
+910,konvinki,verb,övertyga,95.5
+911,malproksime,adverb,långt borta,95.5
+912,vintro,noun,vinter,95.3
+913,saluto,noun,hälsning,95.2
+914,miliono,noun,miljon,95.0
+915,matematiko,noun,matematik,94.8
+916,soldato,noun,soldat,94.8
+917,firmao,noun,"företag, firma",94.7
+918,frapi,verb,"slå, knacka",94.7
+919,grandega,adjective,"enorm, jättestor",94.7
+920,kompreneble,adverb,"naturligtvis, förstås",94.7
+921,kulturo,noun,kultur,94.7
+922,mendi,verb,beställa,94.7
+923,supre,adverb,"uppe, ovanför",94.7
+924,kapablo,noun,förmåga,94.5
+925,raporto,noun,rapport,94.3
+926,veki,verb,väcka,94.3
+927,komuna,adjective,gemensam,94.1
+928,okulvitro,noun,glasögon,94.1
+929,loĝejo,noun,bostad,94.0
+930,kara,adjective,kär; dyr,93.8
+931,paŝo,noun,steg,93.8
+932,sango,noun,blod,93.8
+933,sorto,noun,"öde, lycka",93.8
+934,homaro,noun,mänskligheten,93.6
+935,malhelpi,verb,hindra,93.6
+936,bileto,noun,biljett,93.1
+937,kinejo,noun,biograf,92.8
+938,eksterlande,adverb,utomlands,92.6
+939,sperti,verb,"uppleva, erfara",92.6
+940,memoro,noun,minne,92.4
+941,nutri,verb,"mata, ge näring",92.4
+942,serioza,adjective,"allvarlig, seriös",92.4
+943,artikolo,noun,artikel,92.3
+944,hararo,noun,hår (på huvudet),92.3
+945,kolekti,verb,samla,91.9
+946,libereco,noun,frihet,91.9
+947,trans,preposition,"över, på andra sidan",91.9
+948,mantelo,noun,"kappa, rock",91.7
+949,sukero,noun,socker,91.7
+950,samtempe,adverb,samtidigt,91.6
+951,nubo,noun,moln,91.2
+952,internacia,adjective,internationell,91.1
+953,koncerne,adverb,"beträffande, angående",91.1
+954,perfekta,adjective,"perfekt, felfri",91.1
+955,sidiĝi,verb,sätta sig,91.1
+956,utili,verb,vara till nytta,91.1
+957,parolado,noun,"tal, föredrag",90.9
+958,tagmanĝo,noun,lunch,90.9
+959,malplena,adjective,tom,90.7
+960,rigardo,noun,blick,90.7
+961,freŝa,adjective,"färsk, fräsch",90.5
+962,premi,verb,"trycka, pressa",90.5
+963,devo,noun,"plikt, skyldighet",90.2
+964,haltigi,verb,"stoppa, hejda",90.2
+965,malsukcesi,verb,misslyckas,90.2
+966,krimo,noun,brott,90.0
+967,manko,noun,brist,90.0
+968,adreso,noun,adress,89.9
+969,socio,noun,samhälle,89.9
+970,sesa,adjective,sjätte,89.7
+971,trompi,verb,"bedra, lura",89.7
+972,ĵurnalo,noun,"dagstidning, tidning",89.5
+973,promeso,noun,löfte,89.5
+974,malsani,verb,vara sjuk,89.3
+975,nazo,noun,näsa,89.3
+976,utila,adjective,nyttig,89.3
+977,itala,adjective,italiensk,89.0
+978,stacio,noun,station,89.0
+979,fieri,verb,vara stolt,88.7
+980,kurso,noun,kurs,88.5
+981,armilo,noun,vapen,88.3
+982,prizorgi,verb,"ta hand om, sköta",88.1
+983,advokato,noun,advokat,88.0
+984,flughaveno,noun,flygplats,88.0
+985,numero,noun,nummer,88.0
+986,dubi,verb,tvivla,87.8
+987,plenigi,verb,fylla,87.8
+988,verko,noun,verk,87.8
+989,eŭropa,adjective,europeisk,87.5
+990,tagmanĝi,verb,äta lunch,87.5
+991,antaŭa,adjective,"föregående, tidigare",87.1
+992,maltrankviliĝi,verb,bli orolig,87.1
+993,protekti,verb,skydda,87.1
+994,redoni,verb,ge tillbaka,87.1
+995,malfacilaĵo,noun,svårighet,86.8
+996,natura,adjective,naturlig,86.8
+997,necesa,adjective,nödvändig,86.8
+998,taŭga,adjective,"lämplig, passande",86.6
+999,malbono,noun,"ont, något dåligt",86.4
+1000,fingro,noun,finger,86.3

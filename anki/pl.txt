@@ -21,7 +21,7 @@ kiu	kto, który
 havi	mieć
 ili	oni, one
 ĉi	tu, ten (tiu ĉi = ten tu)
-ĝi	ono; on, ona (o rzeczach)
+ĝi	on, ona, ono (o rzeczach i zwierzętach)
 sia	swój
 pri	o (czymś)
 fari	robić, czynić
@@ -53,7 +53,7 @@ vidi	widzieć
 sur	na
 plej	najbardziej, naj-
 homo	człowiek
-per	przez, za pomocą
+per	za pomocą, przez (np. telefon)
 bona	dobry
 unu	jeden
 je	przyimek ogólny (je la tria: o trzeciej)
@@ -106,7 +106,7 @@ nenio	nic
 hodiaŭ	dziś, dzisiaj
 tro	zbyt, za (dużo)
 ankaŭ	także, również
-plu	dalej, nadal
+plu	dalej, nadal (ne plu: już nie)
 helpi	pomagać
 aĉeti	kupować
 resti	zostawać, pozostawać
@@ -124,7 +124,7 @@ tuta	cały, całkowity
 bonvoli	raczyć (bonvolu: proszę)
 laboro	praca
 labori	pracować
-ĝis	do, aż do; (na) razie
+ĝis	do, aż do; na razie! (pożegnanie)
 jen	oto
 vivi	żyć
 iom	trochę, nieco
@@ -172,7 +172,7 @@ iam	kiedyś
 ludi	grać, bawić się
 patrino	matka
 virino	kobieta
-ĉambro	pokój
+ĉambro	pokój (pomieszczenie)
 inter	między, wśród
 alveni	przybyć, przybywać
 kontraŭ	przeciw(ko), naprzeciw
@@ -200,7 +200,7 @@ nomo	imię, nazwa
 aspekti	wyglądać
 demando	pytanie
 kato	kot
-iĝi	stawać się, zostać
+iĝi	stawać się, zostać (por. -iĝ-)
 viziti	odwiedzać, zwiedzać
 kapabli	potrafić, móc
 perdi	tracić, gubić
@@ -233,7 +233,7 @@ ideo	idea, pomysł
 instruisto	nauczyciel
 loko	miejsce
 simple	po prostu, prosto
-necesi	być potrzebnym, być konieczne
+necesi	być potrzebnym, być koniecznym
 filo	syn
 persono	osoba
 serĉi	szukać
@@ -253,7 +253,7 @@ longa	długi
 feliĉa	szczęśliwy
 eraro	błąd, pomyłka
 amo	miłość
-tra	przez
+tra	przez, poprzez (np. las)
 letero	list
 atingi	osiągać, dosięgać
 troviĝi	znajdować się
@@ -279,7 +279,7 @@ vera	prawdziwy
 poste	potem, później
 sub	pod
 familio	rodzina
-fariĝi	stawać się, zostać
+fariĝi	stawać się, zostać (kimś)
 frue	wcześnie
 esperanto	esperanto (język)
 ĵus	właśnie, dopiero co
@@ -293,7 +293,7 @@ kafo	kawa
 kvin	pięć
 kuracisto	lekarz
 facile	łatwo
-ekde	od (czasu), z (miejsca)
+ekde	od (czasu, miejsca), począwszy od
 malpli	mniej
 helpo	pomoc
 tablo	stół
@@ -312,7 +312,7 @@ akcepti	przyjmować, akceptować
 tero	ziemia, grunt
 kanti	śpiewać
 pasigi	spędzać (czas)
-jes	tak
+jes	tak (potwierdzenie)
 sendi	wysyłać
 sinjoro	pan
 blanka	biały
@@ -321,7 +321,7 @@ manki	brakować
 naĝi	pływać
 matene	rano
 opinio	opinia, zdanie
-kvazaŭ	jakby, jakoby
+kvazaŭ	jakby, jak gdyby
 igi	sprawiać, że; czynić (jakimś)
 mortigi	zabijać
 preferi	woleć, preferować
@@ -383,7 +383,7 @@ surhavi	mieć na sobie, nosić
 suno	słońce
 naskiĝi	rodzić się, urodzić się
 elekti	wybierać
-plia	dalszy, dodatkowy
+plia	dodatkowy, dalszy
 kapti	łapać, chwytać
 malfacila	trudny
 arbaro	las
@@ -417,7 +417,7 @@ plori	płakać
 vino	wino
 ekstere	na zewnątrz
 novaĵo	nowina, wiadomość
-ĝia	jego, jej (o rzeczach)
+ĝia	jego, jej (rzeczy, zwierzęcia)
 malfrue	późno
 temi	dotyczyć, chodzić o
 kvankam	chociaż, choć
@@ -426,7 +426,7 @@ funkcii	działać, funkcjonować
 fakte	faktycznie, w rzeczywistości
 alporti	przynosić
 pardoni	wybaczać, przebaczać
-for	precz, daleko
+for	precz, z dala
 ĝuste	właśnie, dokładnie
 kies	czyj
 kreski	rosnąć
@@ -493,10 +493,10 @@ malfrui	spóźniać się, być spóźnionym
 fiŝo	ryba
 supozi	przypuszczać
 haro	włos, włosy
-leĝo	prawo, ustawa
+leĝo	ustawa, prawo
 ĝoji	cieszyć się, radować się
 fakto	fakt
-ĉeesti	być obecnym, uczestniczyć
+ĉeesti	być obecnym
 kuŝi	leżeć
 imagi	wyobrażać sobie
 daŭre	wciąż, nieprzerwanie
@@ -513,10 +513,10 @@ biciklo	rower
 malsana	chory
 korpo	ciało
 nokte	w nocy, nocą
-plura	kilka, wiele
+plura	kilka, więcej niż jeden
 ŝuo	but
 konsilo	rada, porada
-kialo	powód, przyczyna
+kialo	powód (dlaczego), przyczyna
 reĝo	król
 sento	uczucie, poczucie
 monto	góra
@@ -536,7 +536,7 @@ sukceso	sukces
 rifuzi	odmawiać, odrzucać
 laca	zmęczony
 glaso	szklanka, kieliszek
-eta	mały, drobny
+eta	drobny, mały
 konstrui	budować
 preta	gotowy
 verki	tworzyć, pisać (dzieło)
@@ -586,7 +586,7 @@ hotelo	hotel
 decido	decyzja
 ĝeni	przeszkadzać, krępować
 rezigni	rezygnować
-fine	w końcu, nareszcie
+fine	na koniec, w końcu
 frukto	owoc
 panjo	mama, mamusia
 danci	tańczyć
@@ -597,7 +597,7 @@ scivoli	być ciekawym, chcieć wiedzieć
 koloro	kolor
 malsano	choroba
 varma	ciepły, gorący
-reiri	wracać, iść z powrotem
+reiri	iść z powrotem, wracać
 kelkfoje	czasem, niekiedy
 bebo	niemowlę
 pripensi	przemyśleć, zastanowić się
@@ -610,7 +610,7 @@ regulo	reguła, zasada
 ses	sześć
 estonteco	przyszłość
 farita	zrobiony, wykonany
-okupata	zajęty
+okupata	zajęty (czymś)
 ovo	jajko
 projekto	projekt
 starigi	postawić, ustawić
@@ -618,7 +618,7 @@ starigi	postawić, ustawić
 aldoni	dodawać
 fama	sławny, słynny
 prezenti	przedstawiać, prezentować
-aĝa	w wieku…, mający lat
+aĝa	w wieku…, mający … lat
 fajro	ogień
 bonega	wspaniały, znakomity
 kristnasko	Boże Narodzenie
@@ -678,15 +678,15 @@ interesi	interesować
 romano	powieść
 nuntempe	obecnie, dziś
 proksima	bliski, najbliższy
-malsama	inny, różny
-okazo	okazja, wypadek
+malsama	różny, inny (niż coś)
+okazo	okazja, przypadek
 stelo	gwiazda
 danĝera	niebezpieczny
 viando	mięso
 kuirejo	kuchnia
 savi	ratować
 horloĝo	zegar, zegarek
-malŝati	nie lubić
+malŝati	nie lubić, lekceważyć
 proksimume	około, mniej więcej
 relative	względnie, stosunkowo
 ekiri	wyruszać
@@ -695,7 +695,7 @@ paco	pokój (brak wojny)
 vespermanĝo	kolacja
 ĉie	wszędzie
 espero	nadzieja
-kastelo	zamek
+kastelo	zamek (budowla)
 naturo	natura, przyroda
 nombro	liczba
 sekreto	sekret, tajemnica
@@ -709,7 +709,7 @@ vestaĵo	ubranie, część garderoby
 luno	księżyc
 leciono	lekcja
 malmulte	mało, niewiele
-situi	znajdować się, leżeć
+situi	być położonym, znajdować się
 aero	powietrze
 doloro	ból
 forigi	usuwać
@@ -719,19 +719,19 @@ neniel	w żaden sposób
 avo	dziadek
 mesaĝo	wiadomość
 plani	planować
-aĝi	mieć lat, być w wieku
+aĝi	mieć … lat, być w wieku
 informo	informacja
 vespero	wieczór
 religio	religia
 kutimi	mieć zwyczaj, zwykle coś robić
-ree	znowu, ponownie
+ree	znowu, jeszcze raz (por. re-)
 flava	żółty
 ago	czyn, działanie
 universitato	uniwersytet
 plezuro	przyjemność
 rusa	rosyjski
 sako	worek, torba
-revo	sen, marzenie
+revo	marzenie
 daŭrigi	kontynuować
 manĝo	posiłek, jedzenie
 biblioteko	biblioteka
@@ -756,7 +756,7 @@ vekiĝi	budzić się
 amuza	zabawny
 pardono	wybaczenie, przebaczenie
 elteni	wytrzymać, znosić
-diversa	różny, rozmaity
+diversa	rozmaity, różny
 lago	jezioro
 partopreni	brać udział
 koleri	gniewać się, złościć się
@@ -859,10 +859,10 @@ veri	być prawdą
 ĝustatempe	na czas, w porę
 eskapi	uciekać
 krii	krzyczeć
-kaŭzo	przyczyna, powód
+kaŭzo	przyczyna (skutku), powód
 ordo	porządek, ład
 supo	zupa
-okupita	zajęty
+okupita	zajęty (np. o miejscu)
 enamiĝi	zakochać się
 forte	mocno, silnie
 politiko	polityka
@@ -886,7 +886,7 @@ demeti	zdejmować, odkładać
 akompani	towarzyszyć
 antikva	starożytny
 aserti	twierdzić
-ŝtato	państwo, stan
+ŝtato	państwo; stan (np. w USA)
 elekto	wybór
 ĝojo	radość
 maltrafi	chybić
@@ -944,7 +944,7 @@ artikolo	artykuł
 hararo	włosy (na głowie)
 kolekti	zbierać, kolekcjonować
 libereco	wolność
-trans	przez, za, po drugiej stronie
+trans	po drugiej stronie, za; przez
 mantelo	płaszcz
 sukero	cukier
 samtempe	jednocześnie, równocześnie

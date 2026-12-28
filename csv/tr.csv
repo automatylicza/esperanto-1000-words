@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,turkish,per_million
+1,la,article,belirli tanımlık (Türkçede yok),60872.6
+2,mi,pronoun,ben,44461.8
+3,esti,verb,"olmak, bulunmak",40933.8
+4,vi,pronoun,"sen, siz",25023.8
+5,ne,particle,"değil, hayır",24162.6
+6,li,pronoun,o (erkek),16212.2
+7,de,preposition,"-den/-dan (ayrılma, kaynak); -in/-ın/-un/-ün (aitlik); tarafından",15991.5
+8,al,preposition,-e/-a (yönelme); -e doğru,14901.9
+9,en,preposition,"içinde, içine; -de/-da",14241.1
+10,ke,conjunction,ki (biliyorum ki…); -diğini/-dığını gibi ekler,11849.6
+11,kaj,conjunction,ve,11331.8
+12,tio,correlative,"o, şu (şey)",10763.0
+13,ĉu,particle,mı/mi/mu/mü (evet/hayır sorusu); olup olmadığı,10352.5
+14,ni,pronoun,biz,10077.2
+15,ŝi,pronoun,o (kadın),8607.8
+16,tiu,correlative,"o, şu (belirli kişi veya nesne)",8421.1
+17,mia,possessive,benim,7759.4
+18,por,preposition,için; -mek/-mak için,7021.5
+19,povi,verb,-ebilmek/-abilmek; gücü yetmek,6606.7
+20,kiu,correlative,"kim, hangisi; olan (ilgi zamiri)",6485.8
+21,havi,verb,sahip olmak (… var),6342.6
+22,ili,pronoun,onlar,5824.4
+23,ĉi,particle,yakınlık parçacığı (tiu ĉi = bu),5538.4
+24,ĝi,pronoun,"o (nesne, hayvan)",5272.9
+25,sia,possessive,kendi (öznenin kendisine ait; 3. kişi),5229.9
+26,pri,preposition,"hakkında, -e dair",5222.0
+27,fari,verb,"yapmak, etmek",5113.3
+28,kio,correlative,ne,5080.7
+29,via,possessive,"senin, sizin",4979.4
+30,diri,verb,"söylemek, demek",4600.4
+31,voli,verb,istemek,4553.1
+32,pli,adverb,"daha, daha fazla",4279.7
+33,kun,preposition,"ile, birlikte",4041.4
+34,kiel,correlative,nasıl; gibi,4040.2
+35,scii,verb,bilmek (bir olguyu),3648.9
+36,oni,pronoun,"insan, insanlar (belirsiz özne; çoğu zaman edilgen yapı)",3517.9
+37,ĉiu,correlative,"her, her biri, herkes",3377.8
+38,da,preposition,"miktardan sonra gelir, Türkçede karşılığı yok (kilogramo da sukero = bir kilogram şeker)",3185.5
+39,devi,verb,"zorunda olmak, -meli/-malı",3152.1
+40,iri,verb,gitmek,3050.1
+41,tie,correlative,orada,2985.3
+42,sed,conjunction,"ama, fakat",2967.6
+43,kiam,correlative,ne zaman; -diğinde/-dığında,2860.3
+44,tre,adverb,"çok, pek",2826.6
+45,el,preposition,"-den/-dan (içinden, gruptan)",2797.5
+46,se,conjunction,"eğer, -se/-sa",2632.5
+47,ŝati,verb,"hoşlanmak, beğenmek, sevmek",2560.2
+48,ol,conjunction,-den/-dan (karşılaştırmada),2485.4
+49,lia,possessive,onun (erkeğin),2398.3
+50,paroli,verb,konuşmak,2367.4
+51,nur,adverb,"sadece, yalnızca",2360.0
+52,vidi,verb,görmek,2349.9
+53,sur,preposition,"üstünde, üzerine",2309.1
+54,plej,adverb,en (üstünlük),2189.4
+55,homo,noun,insan,2181.0
+56,per,preposition,"ile (araç), aracılığıyla",2181.0
+57,bona,adjective,iyi (sıfat),1958.4
+58,unu,numeral,bir,1926.9
+59,je,preposition,genel edat (je la tria = saat üçte),1855.0
+60,nia,possessive,bizim,1837.9
+61,veni,verb,gelmek,1815.4
+62,dum,preposition,sırasında; -ken,1759.7
+63,alia,adjective,"başka, diğer",1727.1
+64,kial,correlative,"neden, niçin",1704.3
+65,io,correlative,bir şey,1669.7
+66,nun,adverb,şimdi,1629.6
+67,kredi,verb,inanmak,1629.4
+68,tiel,correlative,"öyle, böyle",1620.8
+69,pro,preposition,"yüzünden, -den dolayı",1616.5
+70,jam,adverb,"çoktan, zaten",1597.7
+71,neniam,correlative,"asla, hiçbir zaman",1591.3
+72,bone,adverb,iyi (zarf),1587.2
+73,kie,correlative,nerede,1567.1
+74,si,pronoun,"kendini, kendine (dönüşlü zamir)",1565.4
+75,iu,correlative,"biri, bir (belirsiz)",1564.6
+76,ĉio,correlative,her şey,1541.9
+77,ankoraŭ,adverb,"hâlâ, henüz",1528.0
+78,tempo,noun,"zaman, vakit",1523.1
+79,ĉiam,correlative,"her zaman, hep",1495.1
+80,pensi,verb,düşünmek,1480.5
+81,granda,adjective,büyük,1473.3
+82,multa,adjective,"çok, birçok",1448.0
+83,manĝi,verb,"yemek, yemek yemek",1443.3
+84,bezoni,verb,"ihtiyaç duymak, ihtiyacı olmak",1431.7
+85,aŭ,conjunction,"veya, ya da",1408.2
+86,antaŭ,preposition,önünde; önce,1401.0
+87,neniu,correlative,"hiç kimse, hiçbir",1310.1
+88,libro,noun,kitap,1296.7
+89,infano,noun,çocuk,1290.7
+90,jaro,noun,yıl,1289.9
+91,lingvo,noun,dil,1247.2
+92,multe,adverb,çok (zarf),1222.8
+93,kiom,correlative,"ne kadar, kaç",1217.3
+94,vere,adverb,gerçekten,1214.6
+95,vivo,noun,"yaşam, hayat",1210.8
+96,tago,noun,gün,1197.8
+97,okazi,verb,"meydana gelmek, gerçekleşmek",1193.7
+98,ŝia,possessive,onun (kadının),1186.3
+99,trovi,verb,bulmak,1186.1
+100,du,numeral,iki,1185.9
+101,doni,verb,vermek,1146.0
+102,post,preposition,sonra; arkasında,1135.5
+103,domo,noun,ev (bina),1132.8
+104,ĉe,preposition,"yanında, -de/-da",1130.7
+105,nenio,correlative,hiçbir şey,1129.9
+106,hodiaŭ,adverb,bugün,1124.7
+107,tro,adverb,"fazla, aşırı",1119.9
+108,ankaŭ,adverb,de/da; ayrıca (mi ankaŭ = ben de),1112.4
+109,plu,adverb,daha öte; artık (ne plu = artık … değil),1108.8
+110,helpi,verb,yardım etmek,1100.0
+111,aĉeti,verb,satın almak,1090.3
+112,resti,verb,kalmak,1079.6
+113,mono,noun,para,1078.1
+114,afero,noun,"mesele, iş, şey",1074.0
+115,ĉar,conjunction,çünkü,1073.6
+116,amiko,noun,"arkadaş, dost",1040.9
+117,bela,adjective,güzel,1007.4
+118,nova,adjective,yeni,1001.4
+119,tute,adverb,"tamamen, bütünüyle",999.5
+120,peti,verb,"rica etmek, istemek",976.2
+121,kompreni,verb,anlamak,950.7
+122,eĉ,adverb,"bile, hatta",940.6
+123,tuta,adjective,"bütün, tüm, tam",931.3
+124,bonvoli,verb,"lütfetmek, zahmet etmek (bonvolu = lütfen)",917.2
+125,laboro,noun,"iş, çalışma",901.1
+126,labori,verb,çalışmak,897.5
+127,ĝis,preposition,-e/-a kadar (ĝis = görüşürüz),893.4
+128,jen,particle,"işte, bakın",888.6
+129,vivi,verb,yaşamak,886.5
+130,iom,correlative,"biraz, bir miktar",879.7
+131,atendi,verb,beklemek,875.2
+132,laŭ,preposition,-e/-a göre; boyunca,873.0
+133,patro,noun,baba,860.1
+134,sen,preposition,olmadan; -siz/-sız/-suz/-süz,846.4
+135,rigardi,verb,"bakmak, izlemek",845.7
+136,provi,verb,denemek,845.4
+137,lerni,verb,öğrenmek,842.3
+138,aŭto,noun,"araba, otomobil",836.6
+139,tiom,correlative,"o kadar, bu kadar",834.6
+140,legi,verb,okumak,827.6
+141,vorto,noun,kelime,821.7
+142,tri,numeral,üç,819.5
+143,kelka,adjective,"bazı, birkaç",803.7
+144,aŭdi,verb,duymak,800.5
+145,ami,verb,sevmek (derin sevgiyle),792.9
+146,loĝi,verb,"ikamet etmek, oturmak (bir yerde)",789.0
+147,horo,noun,saat (zaman birimi),784.7
+148,deziri,verb,"arzulamak, dilemek",777.7
+149,ofte,adverb,"sık sık, sıkça",773.4
+150,ajn,particle,olursa olsun (kiu ajn = kim olursa olsun),765.6
+151,senti,verb,hissetmek,764.4
+152,sola,adjective,"yalnız, tek",758.4
+153,mem,particle,"kendi, bizzat (mi mem = ben kendim)",756.7
+154,mondo,noun,dünya,752.4
+155,problemo,noun,"sorun, problem",751.6
+156,viro,noun,"erkek, adam",746.3
+157,hundo,noun,köpek,742.8
+158,kia,correlative,"nasıl bir, ne tür",740.1
+159,eble,adverb,"belki, olabilir",738.7
+160,lasi,verb,"bırakmak, izin vermek",735.1
+161,koni,verb,"tanımak (kişiyi, yeri)",726.9
+162,tia,correlative,"öyle bir, böyle bir",725.5
+163,ŝajni,verb,"görünmek, gibi gelmek",724.7
+164,hejme,adverb,evde,716.1
+165,lando,noun,ülke,698.8
+166,uzi,verb,kullanmak,697.4
+167,morgaŭ,adverb,yarın,677.3
+168,hieraŭ,adverb,dün,674.6
+169,preni,verb,"almak, tutmak",672.9
+170,opinii,verb,"sanmak, fikrinde olmak",672.7
+171,iam,correlative,"bir gün, bir zamanlar; hiç (soruda)",666.7
+172,ludi,verb,oynamak; (çalgı) çalmak,666.5
+173,patrino,noun,anne,663.3
+174,virino,noun,kadın,662.8
+175,ĉambro,noun,oda,653.8
+176,inter,preposition,arasında,653.3
+177,alveni,verb,"varmak, ulaşmak",640.0
+178,kontraŭ,preposition,karşı; karşısında,637.7
+179,ekzisti,verb,var olmak,635.2
+180,unua,adjective,"birinci, ilk",634.1
+181,akvo,noun,su,630.7
+182,morti,verb,ölmek,628.0
+183,skribi,verb,yazmak,628.0
+184,lernejo,noun,okul,626.1
+185,franca,adjective,Fransız; Fransızca,625.9
+186,sukcesi,verb,"başarılı olmak, başarmak",624.7
+187,ja,particle,"elbette, ne de olsa, ya (vurgu)",619.9
+188,demandi,verb,sormak,617.3
+189,urbo,noun,"şehir, kent",613.2
+190,foriri,verb,"ayrılmak, çekip gitmek",611.7
+191,forgesi,verb,unutmak,592.1
+192,trinki,verb,içmek,588.7
+193,angla,adjective,İngiliz; İngilizce,582.5
+194,rajti,verb,"hakkı olmak, izni olmak",579.1
+195,do,particle,"o hâlde, öyleyse, yani",576.2
+196,frazo,noun,"cümle, tümce",572.7
+197,dek,numeral,on,568.1
+198,tuj,adverb,hemen,563.5
+199,nomo,noun,"ad, isim",556.6
+200,aspekti,verb,görünmek (dış görünüş),553.7
+201,demando,noun,soru,550.6
+202,kato,noun,kedi,550.6
+203,iĝi,verb,"olmak, -leşmek/-laşmak (değişim)",543.6
+204,viziti,verb,ziyaret etmek,533.0
+205,kapabli,verb,"yeteneği olmak, becerebilmek",526.6
+206,perdi,verb,kaybetmek,520.9
+207,ricevi,verb,almak (kendisine verileni),520.1
+208,dio,noun,"Tanrı, tanrı",517.3
+209,reveni,verb,"geri gelmek, dönmek",516.8
+210,rapide,adverb,"hızlıca, çabuk",514.8
+211,preskaŭ,adverb,neredeyse,512.0
+212,timi,verb,korkmak,510.1
+213,ilia,possessive,onların,510.0
+214,sufiĉe,adverb,yeterince,507.4
+215,dormi,verb,uyumak,505.5
+216,longe,adverb,uzun süre,504.8
+217,pordo,noun,kapı,494.2
+218,knabo,noun,"oğlan, erkek çocuk",491.5
+219,ĉesi,verb,"sona ermek, kesilmek; -meyi/-mayı bırakmak",483.2
+220,plaĉi,verb,hoşuna gitmek,482.5
+221,frato,noun,erkek kardeş,480.8
+222,esperi,verb,"ummak, umut etmek",479.5
+223,okulo,noun,göz,478.9
+224,komenci,verb,başlamak (bir şeye),476.9
+225,mano,noun,el,475.5
+226,vero,noun,"gerçek, hakikat",472.8
+227,tiam,correlative,o zaman,470.2
+228,knabino,noun,"kız, kız çocuğu",469.7
+229,malbona,adjective,kötü (sıfat),468.3
+230,edzino,noun,eş (kadın),461.8
+231,renkonti,verb,"karşılaşmak, rastlamak (birine)",461.1
+232,ideo,noun,"fikir, düşünce",459.0
+233,instruisto,noun,öğretmen,450.8
+234,loko,noun,yer,450.8
+235,simple,adverb,"basitçe, sade bir şekilde",449.6
+236,necesi,verb,"gerekmek, lazım olmak",444.6
+237,filo,noun,oğul,444.3
+238,persono,noun,kişi,443.8
+239,serĉi,verb,aramak,435.4
+240,studi,verb,"ders çalışmak, öğrenim görmek",435.0
+241,gepatro,noun,ebeveyn (anne veya baba),431.4
+242,vojo,noun,yol,430.6
+243,meti,verb,koymak,429.2
+244,montri,verb,göstermek,428.9
+245,baldaŭ,adverb,"yakında, birazdan",428.7
+246,denove,adverb,"yeniden, tekrar",424.9
+247,juna,adjective,genç,423.9
+248,lasta,adjective,"son, sonuncu",420.6
+249,memori,verb,"hatırlamak, anımsamak",417.0
+250,ebli,verb,mümkün olmak,414.8
+251,grava,adjective,önemli,410.0
+252,longa,adjective,uzun,406.4
+253,feliĉa,adjective,mutlu,405.7
+254,eraro,noun,"hata, yanlış",398.2
+255,amo,noun,"sevgi, aşk",397.0
+256,tra,preposition,"içinden, -den geçerek; boyunca",392.2
+257,letero,noun,mektup,391.3
+258,atingi,verb,"ulaşmak, erişmek",388.9
+259,troviĝi,verb,bulunmak (bir yerde),388.2
+260,aŭskulti,verb,dinlemek,388.1
+261,fratino,noun,kız kardeş,388.1
+262,arbo,noun,ağaç,387.2
+263,apud,preposition,"yanında, yakınında",385.8
+264,scipovi,verb,-meyi/-mayı bilmek; becerebilmek,385.5
+265,nek,conjunction,ne … ne de,383.1
+266,antaŭe,adverb,"önceden, daha önce",382.6
+267,decidi,verb,karar vermek,381.9
+268,malgranda,adjective,küçük,381.7
+269,nokto,noun,gece,381.2
+270,eliri,verb,dışarı çıkmak,380.9
+271,respondi,verb,"cevap vermek, yanıtlamak",378.8
+272,vespere,adverb,"akşam, akşamleyin",377.9
+273,semajno,noun,hafta,376.7
+274,propra,adjective,"kendi, kendine ait",369.7
+275,certe,adverb,"kesinlikle, elbette",368.2
+276,fojo,noun,"kez, defa, kere",366.8
+277,sama,adjective,aynı,366.8
+278,vera,adjective,"gerçek, doğru",362.0
+279,poste,adverb,"sonra, daha sonra",361.0
+280,sub,preposition,altında,355.3
+281,familio,noun,aile,355.1
+282,fariĝi,verb,"olmak, hâline gelmek",354.3
+283,frue,adverb,erken,350.7
+284,esperanto,noun,Esperanto (dil),349.3
+285,ĵus,adverb,"az önce, demin",349.3
+286,ambaŭ,adjective,"her ikisi, ikisi de",348.1
+287,sidi,verb,oturmak (oturur durumda),342.8
+288,pagi,verb,ödemek,341.1
+289,eniri,verb,"girmek, içeri girmek",339.2
+290,alta,adjective,"yüksek, uzun boylu",337.0
+291,ŝanĝi,verb,değiştirmek,336.1
+292,kafo,noun,kahve,330.4
+293,kvin,numeral,beş,330.1
+294,kuracisto,noun,"doktor, hekim",329.9
+295,facile,adverb,kolayca,328.4
+296,ekde,preposition,"-den beri, -den itibaren",327.9
+297,malpli,adverb,daha az,325.8
+298,helpo,noun,yardım,325.3
+299,tablo,noun,masa,324.8
+300,ruĝa,adjective,kırmızı,322.2
+301,fenestro,noun,pencere,321.2
+302,gravi,verb,"önemli olmak, önem taşımak",320.1
+303,tamen,adverb,"yine de, gene de",316.7
+304,ĉirkaŭ,preposition,"etrafında, çevresinde; yaklaşık",313.6
+305,filmo,noun,film,312.9
+306,malnova,adjective,eski,309.7
+307,trajno,noun,tren,309.5
+308,rakonti,verb,anlatmak,309.3
+309,forlasi,verb,"terk etmek, bırakıp gitmek",309.0
+310,koro,noun,"kalp, yürek",308.0
+311,akcepti,verb,kabul etmek,307.8
+312,tero,noun,"toprak, yer; Dünya (gezegen)",307.6
+313,kanti,verb,şarkı söylemek,307.3
+314,pasigi,verb,geçirmek (vakit),306.3
+315,jes,particle,evet,306.1
+316,sendi,verb,göndermek,305.4
+317,sinjoro,noun,"bay, beyefendi",305.4
+318,blanka,adjective,beyaz,305.2
+319,malfermi,verb,açmak,305.1
+320,manki,verb,"eksik olmak, yetmemek",303.9
+321,naĝi,verb,yüzmek,303.7
+322,matene,adverb,"sabah, sabahleyin",300.9
+323,opinio,noun,"görüş, fikir",300.8
+324,kvazaŭ,conjunction,"sanki, güya",299.9
+325,igi,verb,"yaptırmak, hâline getirmek (ettirgen)",298.2
+326,mortigi,verb,öldürmek,295.5
+327,preferi,verb,"tercih etmek, yeğlemek",293.9
+328,morto,noun,ölüm,293.1
+329,intenci,verb,"niyet etmek, niyetinde olmak",292.5
+330,stari,verb,ayakta durmak,292.2
+331,minuto,noun,dakika,291.7
+332,strato,noun,"sokak, cadde",289.1
+333,verŝajne,adverb,"muhtemelen, büyük olasılıkla",286.9
+334,malfacile,adverb,zor; zorlukla,286.2
+335,floro,noun,çiçek,285.9
+336,teni,verb,tutmak,285.3
+337,kune,adverb,"birlikte, beraber",285.0
+338,instrui,verb,öğretmek,283.5
+339,fini,verb,bitirmek,283.1
+340,konsideri,verb,"göz önünde bulundurmak, saymak",282.8
+341,gajni,verb,kazanmak,281.9
+342,filino,noun,kız evlat,280.2
+343,verda,adjective,yeşil,279.9
+344,monato,noun,ay (takvimde),278.8
+345,kapo,noun,"baş, kafa",278.5
+346,dua,adjective,ikinci,277.6
+347,porti,verb,taşımak,277.3
+348,plenumi,verb,yerine getirmek,276.6
+349,bedaŭri,verb,"üzülmek, pişman olmak",275.4
+350,ĉiutage,adverb,her gün,275.1
+351,muziko,noun,müzik,270.1
+352,ĝardeno,noun,bahçe,267.8
+353,kuri,verb,koşmak,265.8
+354,besto,noun,hayvan,265.4
+355,festo,noun,"kutlama, parti, şenlik",265.3
+356,agi,verb,"harekete geçmek, davranmak",264.8
+357,historio,noun,tarih (geçmiş),264.1
+358,ĉielo,noun,"gökyüzü, gök; cennet",262.5
+359,zorgi,verb,"ilgilenmek, özen göstermek; endişelenmek",262.4
+360,finfine,adverb,"sonunda, nihayet",262.0
+361,signifi,verb,anlamına gelmek,260.5
+362,iomete,adverb,"biraz, azıcık",260.0
+363,manĝaĵo,noun,yiyecek,259.3
+364,fali,verb,düşmek,259.1
+365,sekvi,verb,"takip etmek, ardından gelmek",258.9
+366,ege,adverb,"son derece, çok",257.9
+367,rivero,noun,"nehir, ırmak",257.2
+368,respondo,noun,"cevap, yanıt",256.2
+369,kutime,adverb,genellikle,255.7
+370,telefoni,verb,"telefon etmek, aramak",251.6
+371,maniero,noun,"biçim, tarz",250.5
+372,nomi,verb,"adlandırmak, ad vermek",249.8
+373,klarigi,verb,açıklamak,247.6
+374,studento,noun,öğrenci (üniversite),247.6
+375,forta,adjective,"güçlü, kuvvetli",246.6
+376,milito,noun,savaş,246.2
+377,mil,numeral,bin,245.9
+378,birdo,noun,kuş,244.5
+379,nigra,adjective,"siyah, kara",244.5
+380,situacio,noun,durum,244.5
+381,vetero,noun,hava (hava durumu),244.0
+382,surhavi,verb,"üzerinde olmak (giysi), giymek",243.3
+383,suno,noun,güneş,243.0
+384,naskiĝi,verb,doğmak,242.5
+385,elekti,verb,seçmek,242.1
+386,plia,adjective,"ek, ilave",241.3
+387,kapti,verb,yakalamak,240.4
+388,malfacila,adjective,zor,240.4
+389,arbaro,noun,orman,239.6
+390,veturi,verb,araçla gitmek,239.6
+391,momento,noun,an,238.5
+392,danko,noun,teşekkür,237.5
+393,kosti,verb,mal olmak,237.3
+394,plena,adjective,"dolu, tam",236.0
+395,krom,preposition,"hariç, -den başka",235.8
+396,parto,noun,"parça, kısım",235.6
+397,fidi,verb,güvenmek,235.3
+398,plano,noun,plan,234.2
+399,certi,verb,emin olmak,234.1
+400,germana,adjective,Alman; Almanca,234.1
+401,pluvi,verb,yağmur yağmak,233.6
+402,edzo,noun,"koca, eş (erkek)",232.5
+403,maljuna,adjective,yaşlı,232.4
+404,mensogi,verb,yalan söylemek,232.4
+405,celo,noun,"amaç, hedef",229.6
+406,konsenti,verb,"aynı fikirde olmak, razı olmak",227.6
+407,permesi,verb,izin vermek,226.5
+408,atenti,verb,dikkat etmek,225.5
+409,same,adverb,aynı şekilde,225.5
+410,japana,adjective,Japon; Japonca,224.6
+411,vizaĝo,noun,"yüz, çehre",224.3
+412,vendi,verb,satmak,224.1
+413,kvar,numeral,dört,223.8
+414,komputilo,noun,bilgisayar,223.4
+415,certa,adjective,"kesin, emin; belli bir",222.9
+416,plori,verb,ağlamak,221.7
+417,vino,noun,şarap,220.7
+418,ekstere,adverb,dışarıda,220.2
+419,novaĵo,noun,"haber, yenilik",219.5
+420,ĝia,possessive,"onun (nesnenin, hayvanın)",218.5
+421,malfrue,adverb,geç,218.5
+422,temi,verb,"konusu olmak, ilgili olmak",218.3
+423,kvankam,conjunction,her ne kadar … -se de; -e rağmen,217.4
+424,pano,noun,ekmek,217.1
+425,funkcii,verb,"çalışmak (makine), işlemek",216.2
+426,fakte,adverb,"aslında, gerçekte",215.9
+427,alporti,verb,getirmek,213.8
+428,pardoni,verb,"affetmek, bağışlamak",213.8
+429,for,adverb,"uzağa, uzaklara",212.8
+430,ĝuste,adverb,"tam, tam da",212.5
+431,kies,correlative,kimin,211.8
+432,kreski,verb,büyümek,211.8
+433,daŭri,verb,"sürmek, devam etmek",210.7
+434,konduki,verb,"yönlendirmek, götürmek; (araç) sürmek",209.7
+435,lumo,noun,ışık,209.4
+436,blua,adjective,mavi,209.0
+437,akiri,verb,"edinmek, elde etmek",208.7
+438,vojaĝi,verb,"seyahat etmek, yolculuk etmek",208.0
+439,teo,noun,çay,207.8
+440,akcidento,noun,kaza,207.7
+441,riĉa,adjective,zengin,206.6
+442,kaŝi,verb,"saklamak, gizlemek",206.5
+443,ho,interjection,"ah, oh (ünlem)",206.3
+444,pomo,noun,elma,206.1
+445,malami,verb,nefret etmek,205.6
+446,lavi,verb,yıkamak,205.4
+447,maro,noun,deniz,205.3
+448,donaco,noun,"hediye, armağan",204.9
+449,ludo,noun,oyun,204.7
+450,lito,noun,yatak,204.4
+451,interesa,adjective,ilginç,203.9
+452,ĉevalo,noun,at,202.2
+453,stulta,adjective,"aptal, akılsız",202.2
+454,stranga,adjective,"garip, tuhaf",202.0
+455,promesi,verb,söz vermek,201.1
+456,tasko,noun,"görev, iş",199.9
+457,homa,adjective,"insani, insana ait",199.8
+458,pasi,verb,geçmek (yanından; zaman),199.6
+459,skatolo,noun,kutu,199.6
+460,fumi,verb,sigara içmek; tütmek,199.4
+461,rimarki,verb,fark etmek,199.1
+462,traduki,verb,"çevirmek, tercüme etmek",198.4
+463,venki,verb,"yenmek, galip gelmek",197.7
+464,foto,noun,fotoğraf,197.4
+465,popolo,noun,"halk, millet",195.5
+466,restoracio,noun,"restoran, lokanta",195.5
+467,finiĝi,verb,"bitmek, sona ermek",195.1
+468,parko,noun,park,195.0
+469,tial,correlative,"bu yüzden, bu nedenle",194.8
+470,buso,noun,otobüs,194.5
+471,fermi,verb,kapatmak,193.3
+472,aparteni,verb,ait olmak,193.1
+473,muro,noun,duvar,193.1
+474,polico,noun,polis,193.1
+475,spekti,verb,"izlemek (gösteri, maç)",192.6
+476,vojaĝo,noun,"yolculuk, seyahat",191.7
+477,regi,verb,"hüküm sürmek, yönetmek",190.5
+478,multo,noun,"çokluk, bir sürü",190.3
+479,trafi,verb,"isabet etmek, hedefi vurmak",190.2
+480,kaŭzi,verb,"neden olmak, sebep olmak",189.8
+481,ridi,verb,gülmek,189.5
+482,unue,adverb,"ilk olarak, önce",189.5
+483,venonta,adjective,"gelecek, önümüzdeki",188.8
+484,ekzameno,noun,sınav,188.3
+485,farti,verb,"(hâl, sağlık) olmak (kiel vi fartas? = nasılsınız?)",187.6
+486,lakto,noun,süt,187.6
+487,ĝui,verb,"keyfini çıkarmak, zevk almak",187.4
+488,nomiĝi,verb,adı … olmak,187.3
+489,aperi,verb,"ortaya çıkmak, belirmek",186.7
+490,ĝusta,adjective,doğru (hatasız),186.7
+491,super,preposition,"üstünde, yukarısında (temas etmeden)",186.4
+492,malfrui,verb,"gecikmek, geç kalmak",185.5
+493,fiŝo,noun,balık,185.4
+494,supozi,verb,"varsaymak, farz etmek",184.7
+495,haro,noun,"saç (teli); kıl, tüy",184.5
+496,leĝo,noun,"yasa, kanun",184.3
+497,ĝoji,verb,sevinmek,184.0
+498,fakto,noun,olgu,183.7
+499,ĉeesti,verb,"hazır bulunmak, orada olmak",183.0
+500,kuŝi,verb,"yatmak, uzanmak",182.6
+501,imagi,verb,hayal etmek,182.5
+502,daŭre,adverb,"sürekli, durmadan",181.3
+503,pravi,verb,haklı olmak,181.1
+504,kisi,verb,öpmek,180.7
+505,oficejo,noun,"ofis, büro",180.2
+506,ŝategi,verb,"çok hoşlanmak, bayılmak",180.2
+507,ulo,noun,"adam, kişi (günlük dilde)",179.9
+508,amikino,noun,kadın arkadaş,179.7
+509,bildo,noun,"resim, görüntü",179.5
+510,lernanto,noun,öğrenci (öğrenen),179.0
+511,tridek,numeral,otuz,179.0
+512,biciklo,noun,bisiklet,178.0
+513,malsana,adjective,hasta,177.8
+514,korpo,noun,"beden, vücut",177.7
+515,nokte,adverb,"geceleyin, gece vakti",177.7
+516,plura,adjective,"birkaç, birçok",177.5
+517,ŝuo,noun,ayakkabı,176.6
+518,konsilo,noun,"öğüt, tavsiye",176.5
+519,kialo,noun,"neden, gerekçe",176.3
+520,reĝo,noun,kral,175.9
+521,sento,noun,"duygu, his",175.9
+522,monto,noun,dağ,175.6
+523,almenaŭ,adverb,"en azından, hiç değilse",175.3
+524,apenaŭ,adverb,"zar zor, güçlükle",175.3
+525,pasinta,adjective,"geçen, geçmiş",175.3
+526,precize,adverb,"tam olarak, tam",175.3
+527,nu,particle,"peki, hadi (söz başı)",175.1
+528,simili,verb,benzemek,174.9
+529,voĉo,noun,ses,174.4
+530,voki,verb,"çağırmak, seslenmek",174.2
+531,suferi,verb,"acı çekmek, çekmek",174.1
+532,fino,noun,"son, bitiş",173.9
+533,ŝlosilo,noun,anahtar,173.5
+534,komenciĝi,verb,başlamak (kendiliğinden),173.4
+535,sukceso,noun,başarı,173.4
+536,rifuzi,verb,reddetmek,173.2
+537,laca,adjective,yorgun,173.0
+538,glaso,noun,bardak,172.5
+539,eta,adjective,"küçük, minik",171.8
+540,konstrui,verb,"inşa etmek, yapmak",171.8
+541,preta,adjective,hazır,171.3
+542,verki,verb,"eser yazmak, bestelemek",170.8
+543,alvoki,verb,"yanına çağırmak, çağrıda bulunmak",170.4
+544,kuiri,verb,pişirmek,170.3
+545,dudek,numeral,yirmi,170.1
+546,temo,noun,"konu, tema",169.2
+547,libera,adjective,"özgür, serbest; boş",168.6
+548,prepari,verb,hazırlamak,168.4
+549,solvi,verb,çözmek,167.5
+550,flugi,verb,uçmak,167.4
+551,pluvo,noun,yağmur,167.2
+552,hejmo,noun,"yuva, ev",166.3
+553,rezulto,noun,sonuç,166.2
+554,ŝipo,noun,gemi,166.0
+555,rakonto,noun,"hikâye, öykü",165.8
+556,telefono,noun,telefon,165.3
+557,ŝanco,noun,şans,164.3
+558,rompi,verb,kırmak,163.4
+559,ŝteli,verb,çalmak (hırsızlıkla),162.4
+560,aĝo,noun,yaş,162.0
+561,malantaŭ,preposition,arkasında,161.5
+562,feliĉo,noun,mutluluk,161.4
+563,eviti,verb,"kaçınmak, sakınmak",161.0
+564,konstruaĵo,noun,"yapı, bina",161.0
+565,seĝo,noun,"sandalye, koltuk",160.7
+566,ekscii,verb,"öğrenmek (haber almak), haberdar olmak",160.3
+567,ĵeti,verb,"atmak, fırlatmak",160.2
+568,biero,noun,bira,159.5
+569,purigi,verb,temizlemek,159.5
+570,subite,adverb,"aniden, birden",159.0
+571,malamiko,noun,düşman,158.8
+572,postuli,verb,"talep etmek, istemek, gerektirmek",158.6
+573,preti,verb,hazır olmak,158.4
+574,vento,noun,rüzgâr,158.3
+575,kanto,noun,şarkı,157.8
+576,prezo,noun,fiyat,157.8
+577,dolaro,noun,dolar,157.1
+578,des,particle,o kadar (ju pli … des pli … = ne kadar … o kadar …),156.9
+579,sano,noun,sağlık,156.9
+580,ŝajne,adverb,"görünüşe göre, anlaşılan",156.7
+581,sinjorino,noun,"bayan, hanımefendi",156.7
+582,kuko,noun,"pasta, kek",156.6
+583,forto,noun,"güç, kuvvet",156.0
+584,vortaro,noun,sözlük,156.0
+585,hotelo,noun,otel,155.9
+586,decido,noun,karar,155.5
+587,ĝeni,verb,rahatsız etmek,155.5
+588,rezigni,verb,"vazgeçmek, feragat etmek",155.4
+589,fine,adverb,"son olarak, sonunda",155.2
+590,frukto,noun,meyve,154.7
+591,panjo,noun,anne (çocuk dilinde),154.0
+592,danci,verb,dans etmek,153.8
+593,simpla,adjective,"basit, sade",153.8
+594,duono,noun,"yarı, yarım",152.3
+595,proponi,verb,"önermek, teklif etmek",152.3
+596,scivoli,verb,merak etmek,151.9
+597,koloro,noun,renk,151.6
+598,malsano,noun,hastalık,151.6
+599,varma,adjective,"sıcak, ılık",151.6
+600,reiri,verb,"geri gitmek, dönmek",151.2
+601,kelkfoje,adverb,"bazen, birkaç kez",151.1
+602,bebo,noun,bebek,150.9
+603,pripensi,verb,"üzerinde düşünmek, düşünüp taşınmak",150.4
+604,aĵo,noun,"şey, nesne",150.2
+605,piedo,noun,ayak,150.2
+606,nepre,adverb,"mutlaka, kesinlikle",150.0
+607,bedaŭrinde,adverb,"maalesef, ne yazık ki",149.9
+608,folio,noun,"yaprak (bitki, kâğıt)",149.9
+609,regulo,noun,kural,149.7
+610,ses,numeral,altı,149.7
+611,estonteco,noun,gelecek (zaman),149.5
+612,farita,adjective,"yapılmış, yapılan",149.5
+613,okupata,adjective,meşgul (kişi),149.4
+614,ovo,noun,yumurta,149.4
+615,projekto,noun,"proje, plan",149.2
+616,starigi,verb,"dikmek, kurmak, ayağa kaldırmak",148.8
+617,ŝatata,adjective,"sevilen, beğenilen; gözde",148.7
+618,aldoni,verb,eklemek,148.5
+619,fama,adjective,"ünlü, meşhur",148.0
+620,prezenti,verb,"sunmak, tanıtmak",148.0
+621,aĝa,adjective,yaşında (naŭ jarojn aĝa = dokuz yaşında),147.6
+622,fajro,noun,ateş,147.3
+623,bonega,adjective,"harika, mükemmel",147.1
+624,kristnasko,noun,Noel,147.0
+625,halti,verb,"durmak, duraklamak",146.6
+626,bruna,adjective,kahverengi,145.8
+627,posedi,verb,"malik olmak, sahip olmak",145.8
+628,diferenco,noun,fark,145.4
+629,ia,correlative,"bir tür, bir çeşit",145.2
+630,penso,noun,düşünce,144.7
+631,promeni,verb,"gezinmek, yürüyüşe çıkmak",144.7
+632,krei,verb,yaratmak,144.4
+633,erari,verb,yanılmak,144.2
+634,animo,noun,"ruh, can",143.9
+635,danki,verb,teşekkür etmek,143.7
+636,najbaro,noun,komşu,142.8
+637,ŝanĝiĝi,verb,değişmek,142.5
+638,flanko,noun,"yan, taraf",142.3
+639,malbone,adverb,"kötü (zarf), fena",142.0
+640,propono,noun,"öneri, teklif",142.0
+641,trakti,verb,"ele almak, işlemek (konu)",141.8
+642,neĝo,noun,kar,141.1
+643,malvarma,adjective,soğuk,140.8
+644,usona,adjective,Amerikan (ABD’ye ait),140.3
+645,ju,particle,ne kadar (ju pli … des pli … = ne kadar … o kadar …),139.2
+646,vilaĝo,noun,köy,139.1
+647,enlitiĝi,verb,"yatmaya gitmek, yatağa girmek",138.9
+648,edziĝi,verb,evlenmek (erkek için),138.7
+649,ellitiĝi,verb,yataktan kalkmak,138.7
+650,proksime,adverb,"yakınlarda, yakın",138.6
+651,registaro,noun,hükümet,138.6
+652,insulo,noun,ada,138.4
+653,rajto,noun,hak,138.2
+654,prefere,adverb,"tercihen, daha çok",137.7
+655,aviadilo,noun,uçak,137.2
+656,boni,verb,iyi olmak,137.2
+657,ĉapelo,noun,şapka,136.7
+658,malmulta,adjective,"az, çok az",136.3
+659,emi,verb,"eğilimli olmak, yatkın olmak",136.2
+660,valori,verb,"değerinde olmak, değmek",136.2
+661,inviti,verb,davet etmek,136.0
+662,ĉemizo,noun,gömlek,135.8
+663,anstataŭ,preposition,yerine,135.5
+664,konfesi,verb,itiraf etmek,135.5
+665,malaperi,verb,"kaybolmak, yok olmak",135.5
+666,klaso,noun,sınıf,135.1
+667,facila,adjective,kolay,135.0
+668,ĉina,adjective,Çin; Çince,134.6
+669,robo,noun,elbise,134.6
+670,vesto,noun,"giysi, kıyafet",134.4
+671,stiri,verb,"(araç) sürmek, dümen kullanmak",134.3
+672,terura,adjective,"korkunç, dehşet verici",134.1
+673,tuŝi,verb,dokunmak,133.8
+674,diskuti,verb,"tartışmak, görüşmek",133.2
+675,afabla,adjective,"nazik, cana yakın",133.1
+676,sufiĉi,verb,"yetmek, yeterli olmak",132.9
+677,interesi,verb,"ilgisini çekmek, ilgilendirmek",132.2
+678,romano,noun,roman,132.2
+679,nuntempe,adverb,"günümüzde, bugünlerde",132.0
+680,proksima,adjective,yakın,132.0
+681,malsama,adjective,farklı,131.7
+682,okazo,noun,"vesile, fırsat; durum",131.5
+683,stelo,noun,yıldız,131.4
+684,danĝera,adjective,tehlikeli,131.2
+685,viando,noun,et,131.0
+686,kuirejo,noun,mutfak,130.8
+687,savi,verb,kurtarmak,130.8
+688,horloĝo,noun,saat (duvar veya kol saati),130.7
+689,malŝati,verb,"hoşlanmamak, sevmemek",130.3
+690,proksimume,adverb,yaklaşık olarak,130.3
+691,relative,adverb,"nispeten, göreceli olarak",130.3
+692,ekiri,verb,"yola çıkmak, hareket etmek",129.8
+693,mateno,noun,sabah,129.3
+694,paco,noun,barış,129.3
+695,vespermanĝo,noun,akşam yemeği,129.3
+696,ĉie,correlative,her yerde,129.1
+697,espero,noun,umut,128.8
+698,kastelo,noun,"şato, kale",128.8
+699,naturo,noun,doğa,128.6
+700,nombro,noun,sayı,128.6
+701,sekreto,noun,sır,128.1
+702,kampo,noun,"tarla, alan",127.9
+703,konsisti,verb,-den/-dan oluşmak,127.9
+704,malfermita,adjective,açık,127.8
+705,inteligenta,adjective,"akıllı, zeki",127.6
+706,celi,verb,"hedeflemek, amaçlamak",127.4
+707,dento,noun,diş,127.2
+708,vestaĵo,noun,giysi (tek parça),127.2
+709,luno,noun,ay (gökyüzünde),126.7
+710,leciono,noun,ders,126.2
+711,malmulte,adverb,"az, az miktarda",126.0
+712,situi,verb,"yer almak, bulunmak (coğrafi konum)",126.0
+713,aero,noun,hava (atmosfer),125.7
+714,doloro,noun,"acı, ağrı",125.7
+715,forigi,verb,"ortadan kaldırmak, uzaklaştırmak",125.7
+716,brako,noun,kol,125.5
+717,arto,noun,sanat,125.4
+718,neniel,correlative,hiçbir şekilde,125.2
+719,avo,noun,"büyükbaba, dede",124.5
+720,mesaĝo,noun,"mesaj, ileti",124.5
+721,plani,verb,planlamak,124.3
+722,aĝi,verb,yaşında olmak (li aĝas dek jarojn = on yaşında),124.1
+723,informo,noun,"bilgi, haber",124.1
+724,vespero,noun,akşam,124.1
+725,religio,noun,din,124.0
+726,kutimi,verb,"alışkanlığı olmak, genellikle yapmak",123.6
+727,ree,adverb,"yeniden, bir daha (krş. re-)",123.6
+728,flava,adjective,sarı,123.3
+729,ago,noun,"eylem, hareket",123.1
+730,universitato,noun,üniversite,122.9
+731,plezuro,noun,"zevk, keyif",122.6
+732,rusa,adjective,Rus; Rusça,122.4
+733,sako,noun,"torba, çuval",122.4
+734,revo,noun,"hayal, düş",121.9
+735,daŭrigi,verb,"sürdürmek, devam ettirmek",121.7
+736,manĝo,noun,"yemek, öğün",121.7
+737,biblioteko,noun,kütüphane,121.6
+738,foje,adverb,"bir keresinde, bir gün",121.6
+739,interesiĝi,verb,"ilgilenmek, ilgi duymak",121.6
+740,onklo,noun,"amca, dayı, enişte",121.6
+741,mallonga,adjective,kısa,121.4
+742,nutraĵo,noun,"besin, gıda",121.4
+743,fremda,adjective,yabancı,121.2
+744,ripari,verb,"onarmak, tamir etmek",120.9
+745,sperto,noun,"deneyim, tecrübe",120.5
+746,taso,noun,fincan,120.2
+747,ŝajnigi,verb,"-mış/-miş gibi yapmak, numara yapmak",120.0
+748,konduti,verb,davranmak,119.7
+749,soni,verb,"ses çıkarmak, kulağa gelmek",119.7
+750,rapidi,verb,acele etmek,119.5
+751,konservi,verb,"saklamak (bozulmadan), korumak",119.2
+752,tria,adjective,üçüncü,119.2
+753,rilato,noun,ilişki,119.0
+754,malkovri,verb,keşfetmek,118.8
+755,vekiĝi,verb,uyanmak,118.7
+756,amuza,adjective,"eğlenceli, komik",118.1
+757,pardono,noun,"af, bağışlama",117.6
+758,elteni,verb,"dayanmak, katlanmak",117.5
+759,diversa,adjective,"çeşitli, türlü",117.3
+760,lago,noun,göl,117.3
+761,partopreni,verb,katılmak,117.1
+762,koleri,verb,"kızgın olmak, öfkelenmek",116.9
+763,saĝa,adjective,"bilge, akıllı",116.8
+764,dika,adjective,"kalın, şişman",116.4
+765,cent,numeral,yüz (sayı),116.3
+766,teamo,noun,"takım, ekip",116.1
+767,kunveno,noun,toplantı,115.9
+768,agrabla,adjective,"hoş, tatlı",115.7
+769,butiko,noun,"dükkân, mağaza",115.7
+770,konduto,noun,davranış,115.7
+771,eblo,noun,"olanak, imkân",115.2
+772,scio,noun,"bilgi, bilme",115.2
+773,konsili,verb,"öğüt vermek, tavsiye etmek",115.1
+774,multekosta,adjective,pahalı,115.1
+775,danĝero,noun,tehlike,114.9
+776,pura,adjective,"temiz, saf",114.7
+777,bruo,noun,gürültü,114.5
+778,esprimi,verb,ifade etmek,114.5
+779,timo,noun,korku,114.5
+780,deziro,noun,"arzu, dilek",114.4
+781,planedo,noun,gezegen,114.4
+782,ĉefurbo,noun,başkent,114.2
+783,kalkuli,verb,hesaplamak,114.2
+784,mortinta,adjective,"ölü, ölmüş",114.2
+785,malofte,adverb,"nadiren, seyrek",114.0
+786,silenti,verb,"susmak, sessiz olmak",114.0
+787,taŭgi,verb,"uygun olmak, elverişli olmak",113.9
+788,buŝo,noun,ağız,113.5
+789,malrapide,adverb,yavaşça,113.5
+790,dolori,verb,"ağrımak, acımak",113.3
+791,hejmtasko,noun,ev ödevi,113.3
+792,estro,noun,"şef, lider, patron",113.0
+793,renkontiĝi,verb,"buluşmak, karşılaşmak",113.0
+794,rozo,noun,gül,112.8
+795,orelo,noun,kulak,112.7
+796,konata,adjective,"tanıdık, bilinen",112.1
+797,grupo,noun,"grup, küme",112.0
+798,kioma,adjective,kaçıncı (sıra),112.0
+799,solvo,noun,çözüm,112.0
+800,somero,noun,yaz,112.0
+801,ŝerco,noun,şaka,111.8
+802,hispana,adjective,İspanyol; İspanyolca,111.5
+803,sep,numeral,yedi,111.3
+804,posteno,noun,"görev, makam",111.1
+805,sciigi,verb,"haber vermek, bildirmek",111.1
+806,freneza,adjective,"çılgın, deli",110.9
+807,plendi,verb,şikâyet etmek,110.9
+808,kontroli,verb,"kontrol etmek, denetlemek",110.4
+809,junulo,noun,"genç (kişi), delikanlı",110.1
+810,prezidanto,noun,"başkan, cumhurbaşkanı",110.1
+811,ferio,noun,tatil,109.7
+812,kontenta,adjective,"memnun, hoşnut",109.1
+813,mensogo,noun,yalan,109.1
+814,ie,correlative,bir yerde,108.7
+815,neniom,correlative,"hiç, zerre kadar",108.7
+816,stacidomo,noun,"gar, istasyon",108.7
+817,ŝtono,noun,taş,108.7
+818,surmeti,verb,"giymek, takmak",108.7
+819,gazeto,noun,gazete; dergi,108.5
+820,kruro,noun,bacak,108.5
+821,medikamento,noun,ilaç,108.5
+822,malgraŭ,preposition,-e rağmen,108.4
+823,ĉarma,adjective,"çekici, şirin",107.9
+824,maljunulo,noun,"yaşlı adam, ihtiyar",107.9
+825,bati,verb,"vurmak, dövmek",107.7
+826,france,adverb,Fransızca olarak,107.7
+827,avino,noun,"büyükanne, nine",107.3
+828,jarcento,noun,yüzyıl,107.2
+829,levi,verb,kaldırmak,107.2
+830,gasto,noun,"konuk, misafir",107.0
+831,meriti,verb,hak etmek,107.0
+832,aliulo,noun,"başkası, bir başka kişi",106.8
+833,komenco,noun,başlangıç,106.8
+834,malfacili,verb,zor olmak,106.8
+835,belega,adjective,"muhteşem, çok güzel",106.7
+836,paĉjo,noun,baba (çocuk dilinde),106.7
+837,posttagmeze,adverb,öğleden sonra,106.7
+838,edziniĝi,verb,evlenmek (kadın için),106.5
+839,tranĉilo,noun,bıçak,106.5
+840,dependi,verb,bağlı olmak,106.3
+841,menso,noun,"zihin, akıl",106.3
+842,botelo,noun,şişe,106.0
+843,donaci,verb,"hediye etmek, bağışlamak",106.0
+844,fojfoje,adverb,"ara sıra, zaman zaman",106.0
+845,koramikino,noun,kız arkadaş (sevgili),106.0
+846,griza,adjective,gri,105.8
+847,konscii,verb,farkında olmak,105.5
+848,ponto,noun,köprü,105.3
+849,rekoni,verb,tanımak (daha önce görüleni),105.3
+850,batali,verb,"savaşmak, dövüşmek",104.9
+851,disponi,verb,"elinde bulundurmak, kullanabilmek",104.9
+852,malsanulejo,noun,hastane,104.9
+853,formo,noun,"biçim, şekil",104.8
+854,ene,adverb,"içeride, içinde",104.3
+855,drinki,verb,içki içmek,103.9
+856,enhavi,verb,içermek,103.7
+857,klopodi,verb,"çabalamak, uğraşmak",103.7
+858,veri,verb,doğru olmak,103.7
+859,ĝustatempe,adverb,zamanında,103.6
+860,eskapi,verb,"kaçmak, kurtulmak",103.4
+861,krii,verb,bağırmak,103.4
+862,kaŭzo,noun,"neden, sebep",103.1
+863,ordo,noun,"düzen, sıra",103.1
+864,supo,noun,çorba,103.1
+865,okupita,adjective,"dolu (yer için), meşgul",102.9
+866,enamiĝi,verb,âşık olmak,102.7
+867,forte,adverb,"güçlü biçimde, kuvvetle",102.7
+868,politiko,noun,"siyaset, politika",102.7
+869,bongusta,adjective,lezzetli,102.4
+870,televido,noun,televizyon,102.4
+871,entrepreno,noun,"girişim, teşebbüs",102.0
+872,peco,noun,parça,102.0
+873,turni,verb,"çevirmek, döndürmek",102.0
+874,klare,adverb,"açıkça, net olarak",101.9
+875,mirinda,adjective,"harika, şaşırtıcı",101.7
+876,marŝi,verb,yürümek,101.3
+877,rideti,verb,gülümsemek,101.3
+878,ĉefa,adjective,"ana, başlıca",101.0
+879,fermita,adjective,kapalı,101.0
+880,observi,verb,gözlemlemek,100.8
+881,papero,noun,kâğıt,100.8
+882,ties,correlative,"onun, şunun",100.8
+883,sonĝo,noun,"rüya, düş (uykuda)",100.5
+884,teksto,noun,metin,100.5
+885,demeti,verb,"çıkarmak, yere bırakmak",100.3
+886,akompani,verb,eşlik etmek,100.1
+887,antikva,adjective,antik,100.1
+888,aserti,verb,"iddia etmek, öne sürmek",100.1
+889,ŝtato,noun,devlet; eyalet,99.8
+890,elekto,noun,"seçim, seçenek",99.6
+891,ĝojo,noun,sevinç,99.6
+892,maltrafi,verb,"ıskalamak, kaçırmak",99.6
+893,ok,numeral,sekiz,99.6
+894,traduko,noun,"çeviri, tercüme",99.6
+895,rimedo,noun,"çare, araç",99.1
+896,ripozi,verb,dinlenmek,98.9
+897,malriĉa,adjective,"fakir, yoksul",98.8
+898,rapida,adjective,"hızlı, çabuk (sıfat)",98.8
+899,regiono,noun,bölge,98.6
+900,banko,noun,banka,97.9
+901,lundo,noun,pazartesi,97.9
+902,kutimo,noun,"alışkanlık, âdet",97.6
+903,malsati,verb,aç olmak,97.4
+904,scienco,noun,bilim,97.2
+905,sekva,adjective,"sonraki, ertesi",96.5
+906,subteni,verb,desteklemek,96.4
+907,preĝejo,noun,"kilise, ibadethane",95.7
+908,sistemo,noun,sistem,95.7
+909,superi,verb,"aşmak, üstün gelmek",95.7
+910,konvinki,verb,ikna etmek,95.5
+911,malproksime,adverb,uzakta,95.5
+912,vintro,noun,kış,95.3
+913,saluto,noun,"selam, selamlama",95.2
+914,miliono,noun,milyon,95.0
+915,matematiko,noun,matematik,94.8
+916,soldato,noun,asker,94.8
+917,firmao,noun,"firma, şirket",94.7
+918,frapi,verb,"vurmak, çarpmak; kapıyı çalmak",94.7
+919,grandega,adjective,"kocaman, devasa",94.7
+920,kompreneble,adverb,"elbette, tabii ki",94.7
+921,kulturo,noun,kültür,94.7
+922,mendi,verb,sipariş vermek,94.7
+923,supre,adverb,"yukarıda, üstte",94.7
+924,kapablo,noun,"yetenek, kabiliyet",94.5
+925,raporto,noun,rapor,94.3
+926,veki,verb,uyandırmak,94.3
+927,komuna,adjective,ortak,94.1
+928,okulvitro,noun,gözlük,94.1
+929,loĝejo,noun,konut,94.0
+930,kara,adjective,"sevgili, değerli",93.8
+931,paŝo,noun,adım,93.8
+932,sango,noun,kan,93.8
+933,sorto,noun,"kader, talih",93.8
+934,homaro,noun,"insanlık, insanoğlu",93.6
+935,malhelpi,verb,engellemek,93.6
+936,bileto,noun,bilet,93.1
+937,kinejo,noun,sinema (salon),92.8
+938,eksterlande,adverb,yurt dışında,92.6
+939,sperti,verb,"deneyimlemek, yaşayıp görmek",92.6
+940,memoro,noun,"bellek, hafıza",92.4
+941,nutri,verb,beslemek,92.4
+942,serioza,adjective,ciddi,92.4
+943,artikolo,noun,"makale, yazı; madde; tanımlık",92.3
+944,hararo,noun,"saç, saçlar",92.3
+945,kolekti,verb,"toplamak, biriktirmek",91.9
+946,libereco,noun,özgürlük,91.9
+947,trans,preposition,"ötesinde; öte yanında, karşısında",91.9
+948,mantelo,noun,"palto, manto",91.7
+949,sukero,noun,şeker,91.7
+950,samtempe,adverb,aynı anda,91.6
+951,nubo,noun,bulut,91.2
+952,internacia,adjective,uluslararası,91.1
+953,koncerne,adverb,"ilgili olarak, -e gelince",91.1
+954,perfekta,adjective,mükemmel,91.1
+955,sidiĝi,verb,oturmak (yerine geçerek),91.1
+956,utili,verb,yararlı olmak,91.1
+957,parolado,noun,"konuşma, söylev",90.9
+958,tagmanĝo,noun,öğle yemeği,90.9
+959,malplena,adjective,boş,90.7
+960,rigardo,noun,bakış,90.7
+961,freŝa,adjective,taze,90.5
+962,premi,verb,"basmak, sıkmak",90.5
+963,devo,noun,"görev, yükümlülük",90.2
+964,haltigi,verb,durdurmak,90.2
+965,malsukcesi,verb,başarısız olmak,90.2
+966,krimo,noun,suç,90.0
+967,manko,noun,"eksiklik, yokluk",90.0
+968,adreso,noun,adres,89.9
+969,socio,noun,toplum,89.9
+970,sesa,adjective,altıncı,89.7
+971,trompi,verb,aldatmak,89.7
+972,ĵurnalo,noun,gazete (günlük),89.5
+973,promeso,noun,"söz, vaat",89.5
+974,malsani,verb,hasta olmak,89.3
+975,nazo,noun,burun,89.3
+976,utila,adjective,"faydalı, yararlı",89.3
+977,itala,adjective,İtalyan; İtalyanca,89.0
+978,stacio,noun,"istasyon, durak",89.0
+979,fieri,verb,gurur duymak,88.7
+980,kurso,noun,kurs,88.5
+981,armilo,noun,silah,88.3
+982,prizorgi,verb,"bakmak, ilgilenmek",88.1
+983,advokato,noun,avukat,88.0
+984,flughaveno,noun,"havalimanı, havaalanı",88.0
+985,numero,noun,numara,88.0
+986,dubi,verb,"şüphe etmek, kuşkulanmak",87.8
+987,plenigi,verb,doldurmak,87.8
+988,verko,noun,"eser, yapıt",87.8
+989,eŭropa,adjective,Avrupa; Avrupalı,87.5
+990,tagmanĝi,verb,öğle yemeği yemek,87.5
+991,antaŭa,adjective,"önceki, eski",87.1
+992,maltrankviliĝi,verb,"endişelenmek, tedirgin olmak",87.1
+993,protekti,verb,korumak,87.1
+994,redoni,verb,"geri vermek, iade etmek",87.1
+995,malfacilaĵo,noun,"zorluk, güçlük",86.8
+996,natura,adjective,doğal,86.8
+997,necesa,adjective,"gerekli, zorunlu",86.8
+998,taŭga,adjective,"uygun, elverişli",86.6
+999,malbono,noun,"kötülük, kötü şey",86.4
+1000,fingro,noun,parmak,86.3

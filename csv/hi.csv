@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,hindi,per_million
+1,la,article,निश्चयवाचक उपपद (अंग्रेज़ी “the” जैसा),60872.6
+2,mi,pronoun,"मैं, मुझे",44461.8
+3,esti,verb,होना,40933.8
+4,vi,pronoun,"तुम, आप",25023.8
+5,ne,particle,"नहीं, न",24162.6
+6,li,pronoun,"वह (पुरुष), उसे",16212.2
+7,de,preposition,"का, से, द्वारा",15991.5
+8,al,preposition,"को, की ओर",14901.9
+9,en,preposition,में,14241.1
+10,ke,conjunction,कि,11849.6
+11,kaj,conjunction,और,11331.8
+12,tio,correlative,वह (चीज़),10763.0
+13,ĉu,particle,क्या (हाँ/नहीं वाले सवाल की शुरुआत में); कि … या नहीं,10352.5
+14,ni,pronoun,"हम, हमें",10077.2
+15,ŝi,pronoun,"वह (स्त्री), उसे",8607.8
+16,tiu,correlative,"वह, वह वाला",8421.1
+17,mia,possessive,मेरा,7759.4
+18,por,preposition,के लिए,7021.5
+19,povi,verb,"सकना, समर्थ होना",6606.7
+20,kiu,correlative,"कौन, जो",6485.8
+21,havi,verb,"के पास होना, रखना",6342.6
+22,ili,pronoun,"वे, उन्हें",5824.4
+23,ĉi,particle,"यह, यहाँ (tiu ĉi जैसे रूपों में)",5538.4
+24,ĝi,pronoun,"यह, वह (वस्तु या जानवर)",5272.9
+25,sia,possessive,अपना (केवल अन्य पुरुष के कर्ता का),5229.9
+26,pri,preposition,के बारे में,5222.0
+27,fari,verb,"करना, बनाना",5113.3
+28,kio,correlative,"क्या, जो (चीज़)",5080.7
+29,via,possessive,"तुम्हारा, आपका",4979.4
+30,diri,verb,"कहना, बताना",4600.4
+31,voli,verb,चाहना,4553.1
+32,pli,adverb,"ज़्यादा, और अधिक",4279.7
+33,kun,preposition,के साथ,4041.4
+34,kiel,correlative,"कैसे, जैसे",4040.2
+35,scii,verb,जानना (कोई तथ्य),3648.9
+36,oni,pronoun,लोग (सामान्य रूप से),3517.9
+37,ĉiu,correlative,"हर एक, हर कोई",3377.8
+38,da,preposition,का (मात्रा के बाद),3185.5
+39,devi,verb,"करना पड़ना, करना चाहिए",3152.1
+40,iri,verb,जाना,3050.1
+41,tie,correlative,वहाँ,2985.3
+42,sed,conjunction,"लेकिन, पर",2967.6
+43,kiam,correlative,"कब, जब",2860.3
+44,tre,adverb,बहुत (विशेषण या क्रियाविशेषण से पहले),2826.6
+45,el,preposition,"में से, से बाहर",2797.5
+46,se,conjunction,"अगर, यदि",2632.5
+47,ŝati,verb,पसंद करना,2560.2
+48,ol,conjunction,से (तुलना में),2485.4
+49,lia,possessive,उसका (पुरुष का),2398.3
+50,paroli,verb,"बोलना, बात करना",2367.4
+51,nur,adverb,"केवल, सिर्फ़",2360.0
+52,vidi,verb,देखना,2349.9
+53,sur,preposition,"पर, के ऊपर (सटकर)",2309.1
+54,plej,adverb,सबसे,2189.4
+55,homo,noun,"इंसान, मनुष्य",2181.0
+56,per,preposition,"से, के ज़रिए",2181.0
+57,bona,adjective,अच्छा,1958.4
+58,unu,numeral,एक,1926.9
+59,je,preposition,सामान्य पूर्वसर्ग (je la tria: तीन बजे),1855.0
+60,nia,possessive,हमारा,1837.9
+61,veni,verb,आना,1815.4
+62,dum,preposition,"के दौरान, जब तक",1759.7
+63,alia,adjective,"अन्य, दूसरा (अलग)",1727.1
+64,kial,correlative,क्यों,1704.3
+65,io,correlative,"कुछ, कोई चीज़",1669.7
+66,nun,adverb,अब,1629.6
+67,kredi,verb,"मानना, विश्वास करना",1629.4
+68,tiel,correlative,"इस तरह, ऐसे",1620.8
+69,pro,preposition,के कारण,1616.5
+70,jam,adverb,"पहले ही, पहले से",1597.7
+71,neniam,correlative,कभी नहीं,1591.3
+72,bone,adverb,"अच्छी तरह, ठीक से",1587.2
+73,kie,correlative,"कहाँ, जहाँ",1567.1
+74,si,pronoun,"खुद, अपने आप (केवल अन्य पुरुष के कर्ता के लिए)",1565.4
+75,iu,correlative,कोई,1564.6
+76,ĉio,correlative,सब कुछ,1541.9
+77,ankoraŭ,adverb,"अभी भी, अब तक",1528.0
+78,tempo,noun,समय,1523.1
+79,ĉiam,correlative,हमेशा,1495.1
+80,pensi,verb,सोचना,1480.5
+81,granda,adjective,बड़ा,1473.3
+82,multa,adjective,"बहुत सारा, अनेक",1448.0
+83,manĝi,verb,खाना,1443.3
+84,bezoni,verb,की ज़रूरत होना,1431.7
+85,aŭ,conjunction,या,1408.2
+86,antaŭ,preposition,"से पहले, के सामने",1401.0
+87,neniu,correlative,कोई नहीं,1310.1
+88,libro,noun,किताब,1296.7
+89,infano,noun,बच्चा,1290.7
+90,jaro,noun,"साल, वर्ष",1289.9
+91,lingvo,noun,भाषा,1247.2
+92,multe,adverb,बहुत (मात्रा में),1222.8
+93,kiom,correlative,"कितना, जितना",1217.3
+94,vere,adverb,"सच में, वाकई",1214.6
+95,vivo,noun,"जीवन, ज़िंदगी",1210.8
+96,tago,noun,दिन,1197.8
+97,okazi,verb,"घटित होना, (घटना) होना",1193.7
+98,ŝia,possessive,उसका (स्त्री का),1186.3
+99,trovi,verb,"ढूँढ लेना, पाना",1186.1
+100,du,numeral,दो,1185.9
+101,doni,verb,देना,1146.0
+102,post,preposition,"के बाद, के पीछे",1135.5
+103,domo,noun,"घर, मकान",1132.8
+104,ĉe,preposition,"के यहाँ, के पास, पर",1130.7
+105,nenio,correlative,कुछ नहीं,1129.9
+106,hodiaŭ,adverb,आज,1124.7
+107,tro,adverb,"बहुत ज़्यादा, अत्यधिक",1119.9
+108,ankaŭ,adverb,भी,1112.4
+109,plu,adverb,"आगे, और (ne plu: अब और नहीं)",1108.8
+110,helpi,verb,मदद करना,1100.0
+111,aĉeti,verb,खरीदना,1090.3
+112,resti,verb,"बने रहना, रह जाना",1079.6
+113,mono,noun,"पैसा, धन",1078.1
+114,afero,noun,"बात, मामला",1074.0
+115,ĉar,conjunction,क्योंकि,1073.6
+116,amiko,noun,दोस्त,1040.9
+117,bela,adjective,सुंदर,1007.4
+118,nova,adjective,नया,1001.4
+119,tute,adverb,"बिल्कुल, पूरी तरह से",999.5
+120,peti,verb,"माँगना, अनुरोध करना",976.2
+121,kompreni,verb,समझना,950.7
+122,eĉ,adverb,यहाँ तक कि,940.6
+123,tuta,adjective,"पूरा, समूचा",931.3
+124,bonvoli,verb,कृपा करना (bonvolu: कृपया),917.2
+125,laboro,noun,"काम, नौकरी",901.1
+126,labori,verb,काम करना,897.5
+127,ĝis,preposition,तक,893.4
+128,jen,particle,"यह रहा, देखिए",888.6
+129,vivi,verb,"जीना, जीवित रहना",886.5
+130,iom,correlative,"कुछ, थोड़ा",879.7
+131,atendi,verb,इंतज़ार करना,875.2
+132,laŭ,preposition,"के अनुसार, के किनारे-किनारे",873.0
+133,patro,noun,पिता,860.1
+134,sen,preposition,के बिना,846.4
+135,rigardi,verb,(ध्यान से) देखना,845.7
+136,provi,verb,"कोशिश करना, आज़माना",845.4
+137,lerni,verb,सीखना,842.3
+138,aŭto,noun,"कार, गाड़ी",836.6
+139,tiom,correlative,उतना,834.6
+140,legi,verb,पढ़ना,827.6
+141,vorto,noun,शब्द,821.7
+142,tri,numeral,तीन,819.5
+143,kelka,adjective,कुछ (गिनती में),803.7
+144,aŭdi,verb,सुनना,800.5
+145,ami,verb,प्यार करना,792.9
+146,loĝi,verb,"रहना, निवास करना",789.0
+147,horo,noun,घंटा,784.7
+148,deziri,verb,"इच्छा करना, कामना करना",777.7
+149,ofte,adverb,"अक्सर, बार-बार",773.4
+150,ajn,particle,"कोई भी, चाहे जो (ki- और i- वाले शब्दों के साथ)",765.6
+151,senti,verb,महसूस करना,764.4
+152,sola,adjective,"अकेला, एकमात्र",758.4
+153,mem,particle,"खुद, स्वयं",756.7
+154,mondo,noun,"दुनिया, संसार",752.4
+155,problemo,noun,समस्या,751.6
+156,viro,noun,"पुरुष, आदमी",746.3
+157,hundo,noun,कुत्ता,742.8
+158,kia,correlative,"कैसा, जैसा",740.1
+159,eble,adverb,"शायद, हो सकता है",738.7
+160,lasi,verb,"छोड़ना, करने देना",735.1
+161,koni,verb,"जानना (व्यक्ति या जगह को), परिचित होना",726.9
+162,tia,correlative,ऐसा,725.5
+163,ŝajni,verb,"लगना, प्रतीत होना",724.7
+164,hejme,adverb,घर पर,716.1
+165,lando,noun,देश,698.8
+166,uzi,verb,इस्तेमाल करना,697.4
+167,morgaŭ,adverb,कल (आने वाला),677.3
+168,hieraŭ,adverb,कल (बीता हुआ),674.6
+169,preni,verb,लेना,672.9
+170,opinii,verb,"राय रखना, मानना",672.7
+171,iam,correlative,कभी (किसी समय),666.7
+172,ludi,verb,"खेलना, बजाना (वाद्य)",666.5
+173,patrino,noun,माँ,663.3
+174,virino,noun,"महिला, औरत",662.8
+175,ĉambro,noun,कमरा,653.8
+176,inter,preposition,के बीच,653.3
+177,alveni,verb,पहुँचना,640.0
+178,kontraŭ,preposition,"के खिलाफ़, के विरुद्ध, के सामने",637.7
+179,ekzisti,verb,"मौजूद होना, अस्तित्व में होना",635.2
+180,unua,adjective,पहला,634.1
+181,akvo,noun,"पानी, जल",630.7
+182,morti,verb,मरना,628.0
+183,skribi,verb,लिखना,628.0
+184,lernejo,noun,"स्कूल, पाठशाला",626.1
+185,franca,adjective,"फ़्रांसीसी, फ़्रेंच",625.9
+186,sukcesi,verb,सफल होना,624.7
+187,ja,particle,"सचमुच, बेशक (ज़ोर देने के लिए)",619.9
+188,demandi,verb,पूछना,617.3
+189,urbo,noun,शहर,613.2
+190,foriri,verb,चला जाना,611.7
+191,forgesi,verb,भूलना,592.1
+192,trinki,verb,पीना,588.7
+193,angla,adjective,अंग्रेज़ी,582.5
+194,rajti,verb,"अधिकार होना, इजाज़त होना",579.1
+195,do,particle,"तो, इसलिए",576.2
+196,frazo,noun,वाक्य,572.7
+197,dek,numeral,दस,568.1
+198,tuj,adverb,"तुरंत, अभी",563.5
+199,nomo,noun,नाम,556.6
+200,aspekti,verb,"(किसी रूप में) दिखना, नज़र आना",553.7
+201,demando,noun,"सवाल, प्रश्न",550.6
+202,kato,noun,बिल्ली,550.6
+203,iĝi,verb,"बनना, होना",543.6
+204,viziti,verb,"मिलने जाना, देखने जाना",533.0
+205,kapabli,verb,"सक्षम होना, समर्थ होना",526.6
+206,perdi,verb,"खोना, गँवाना",520.9
+207,ricevi,verb,"पाना, प्राप्त करना",520.1
+208,dio,noun,"ईश्वर, भगवान",517.3
+209,reveni,verb,"लौटना, वापस आना",516.8
+210,rapide,adverb,तेज़ी से,514.8
+211,preskaŭ,adverb,"लगभग, करीब-करीब",512.0
+212,timi,verb,डरना,510.1
+213,ilia,possessive,उनका,510.0
+214,sufiĉe,adverb,"काफ़ी, पर्याप्त",507.4
+215,dormi,verb,सोना,505.5
+216,longe,adverb,"देर तक, लंबे समय तक",504.8
+217,pordo,noun,दरवाज़ा,494.2
+218,knabo,noun,लड़का,491.5
+219,ĉesi,verb,"बंद होना, थमना",483.2
+220,plaĉi,verb,पसंद आना,482.5
+221,frato,noun,भाई,480.8
+222,esperi,verb,उम्मीद करना,479.5
+223,okulo,noun,आँख,478.9
+224,komenci,verb,शुरू करना,476.9
+225,mano,noun,हाथ,475.5
+226,vero,noun,"सच, सत्य",472.8
+227,tiam,correlative,तब,470.2
+228,knabino,noun,लड़की,469.7
+229,malbona,adjective,बुरा,468.3
+230,edzino,noun,पत्नी,461.8
+231,renkonti,verb,मिलना,461.1
+232,ideo,noun,"विचार, आइडिया",459.0
+233,instruisto,noun,शिक्षक,450.8
+234,loko,noun,"जगह, स्थान",450.8
+235,simple,adverb,"सरलता से, बस",449.6
+236,necesi,verb,ज़रूरी होना,444.6
+237,filo,noun,बेटा,444.3
+238,persono,noun,व्यक्ति,443.8
+239,serĉi,verb,ढूँढना,435.4
+240,studi,verb,"पढ़ाई करना, अध्ययन करना",435.0
+241,gepatro,noun,माता या पिता,431.4
+242,vojo,noun,"रास्ता, सड़क",430.6
+243,meti,verb,रखना,429.2
+244,montri,verb,दिखाना,428.9
+245,baldaŭ,adverb,"जल्दी ही, शीघ्र",428.7
+246,denove,adverb,"फिर से, एक बार फिर",424.9
+247,juna,adjective,"युवा, जवान",423.9
+248,lasta,adjective,"आखिरी, अंतिम",420.6
+249,memori,verb,"याद होना, याद रखना",417.0
+250,ebli,verb,संभव होना,414.8
+251,grava,adjective,"महत्वपूर्ण, अहम",410.0
+252,longa,adjective,लंबा,406.4
+253,feliĉa,adjective,"खुश, सुखी",405.7
+254,eraro,noun,"गलती, भूल",398.2
+255,amo,noun,"प्यार, प्रेम",397.0
+256,tra,preposition,"से होकर, के आर-पार",392.2
+257,letero,noun,"पत्र, चिट्ठी",391.3
+258,atingi,verb,"(तक) पहुँचना, हासिल करना",388.9
+259,troviĝi,verb,"पाया जाना, (कहीं) होना",388.2
+260,aŭskulti,verb,ध्यान से सुनना,388.1
+261,fratino,noun,बहन,388.1
+262,arbo,noun,पेड़,387.2
+263,apud,preposition,"के बगल में, के पास",385.8
+264,scipovi,verb,"आना, जानना (कोई काम करना)",385.5
+265,nek,conjunction,"न, और न ही",383.1
+266,antaŭe,adverb,पहले,382.6
+267,decidi,verb,"तय करना, फ़ैसला करना",381.9
+268,malgranda,adjective,छोटा,381.7
+269,nokto,noun,रात,381.2
+270,eliri,verb,"बाहर जाना, निकलना",380.9
+271,respondi,verb,जवाब देना,378.8
+272,vespere,adverb,शाम को,377.9
+273,semajno,noun,"हफ़्ता, सप्ताह",376.7
+274,propra,adjective,अपना (निजी),369.7
+275,certe,adverb,"निश्चित रूप से, पक्के तौर पर",368.2
+276,fojo,noun,बार,366.8
+277,sama,adjective,"वही, समान",366.8
+278,vera,adjective,"सच्चा, असली",362.0
+279,poste,adverb,बाद में,361.0
+280,sub,preposition,के नीचे,355.3
+281,familio,noun,परिवार,355.1
+282,fariĝi,verb,"बनना, हो जाना",354.3
+283,frue,adverb,"जल्दी (समय से पहले), सवेरे",350.7
+284,esperanto,noun,एस्पेरांतो (भाषा),349.3
+285,ĵus,adverb,अभी-अभी,349.3
+286,ambaŭ,adjective,दोनों,348.1
+287,sidi,verb,बैठे होना,342.8
+288,pagi,verb,"भुगतान करना, पैसे देना",341.1
+289,eniri,verb,"अंदर जाना, प्रवेश करना",339.2
+290,alta,adjective,"ऊँचा, लंबा (कद में)",337.0
+291,ŝanĝi,verb,बदलना (किसी चीज़ को),336.1
+292,kafo,noun,कॉफ़ी,330.4
+293,kvin,numeral,पाँच,330.1
+294,kuracisto,noun,"डॉक्टर, चिकित्सक",329.9
+295,facile,adverb,आसानी से,328.4
+296,ekde,preposition,से (समय की शुरुआत),327.9
+297,malpli,adverb,कम (तुलना में),325.8
+298,helpo,noun,"मदद, सहायता",325.3
+299,tablo,noun,मेज़,324.8
+300,ruĝa,adjective,लाल,322.2
+301,fenestro,noun,खिड़की,321.2
+302,gravi,verb,"मायने रखना, महत्व होना",320.1
+303,tamen,adverb,"फिर भी, तथापि",316.7
+304,ĉirkaŭ,preposition,"के चारों ओर, लगभग",313.6
+305,filmo,noun,फ़िल्म,312.9
+306,malnova,adjective,पुराना,309.7
+307,trajno,noun,रेलगाड़ी,309.5
+308,rakonti,verb,"सुनाना, कहानी सुनाना",309.3
+309,forlasi,verb,छोड़ देना,309.0
+310,koro,noun,"दिल, हृदय",308.0
+311,akcepti,verb,स्वीकार करना,307.8
+312,tero,noun,"धरती, ज़मीन",307.6
+313,kanti,verb,गीत गाना,307.3
+314,pasigi,verb,बिताना,306.3
+315,jes,particle,हाँ,306.1
+316,sendi,verb,भेजना,305.4
+317,sinjoro,noun,"श्रीमान, सज्जन",305.4
+318,blanka,adjective,सफ़ेद,305.2
+319,malfermi,verb,खोलना,305.1
+320,manki,verb,"कम पड़ना, कमी होना",303.9
+321,naĝi,verb,तैरना,303.7
+322,matene,adverb,सुबह को,300.9
+323,opinio,noun,"राय, मत",300.8
+324,kvazaŭ,conjunction,"मानो, जैसे कि",299.9
+325,igi,verb,"कराना, बनाना (कारण बनना)",298.2
+326,mortigi,verb,मार डालना,295.5
+327,preferi,verb,ज़्यादा पसंद करना,293.9
+328,morto,noun,"मृत्यु, मौत",293.1
+329,intenci,verb,इरादा रखना,292.5
+330,stari,verb,खड़ा होना,292.2
+331,minuto,noun,मिनट,291.7
+332,strato,noun,"सड़क, गली",289.1
+333,verŝajne,adverb,संभवतः,286.9
+334,malfacile,adverb,मुश्किल से,286.2
+335,floro,noun,फूल,285.9
+336,teni,verb,"थामे रखना, पकड़े रहना",285.3
+337,kune,adverb,साथ में,285.0
+338,instrui,verb,"पढ़ाना, सिखाना",283.5
+339,fini,verb,खत्म करना,283.1
+340,konsideri,verb,"मानना, विचार करना",282.8
+341,gajni,verb,"कमाना, जीतना",281.9
+342,filino,noun,बेटी,280.2
+343,verda,adjective,हरा,279.9
+344,monato,noun,महीना,278.8
+345,kapo,noun,सिर,278.5
+346,dua,adjective,दूसरा (क्रम में),277.6
+347,porti,verb,"उठाकर ले जाना, पहनना",277.3
+348,plenumi,verb,पूरा करना,276.6
+349,bedaŭri,verb,"खेद होना, अफ़सोस होना",275.4
+350,ĉiutage,adverb,"हर दिन, रोज़",275.1
+351,muziko,noun,संगीत,270.1
+352,ĝardeno,noun,बगीचा,267.8
+353,kuri,verb,दौड़ना,265.8
+354,besto,noun,"जानवर, पशु",265.4
+355,festo,noun,"उत्सव, पार्टी",265.3
+356,agi,verb,"कदम उठाना, कार्रवाई करना",264.8
+357,historio,noun,इतिहास,264.1
+358,ĉielo,noun,"आकाश, आसमान",262.5
+359,zorgi,verb,"चिंता करना, ध्यान रखना",262.4
+360,finfine,adverb,आखिरकार,262.0
+361,signifi,verb,मतलब होना,260.5
+362,iomete,adverb,थोड़ा-सा,260.0
+363,manĝaĵo,noun,खाने की चीज़,259.3
+364,fali,verb,गिरना,259.1
+365,sekvi,verb,"पीछे चलना, अनुसरण करना",258.9
+366,ege,adverb,"बेहद, अत्यंत",257.9
+367,rivero,noun,नदी,257.2
+368,respondo,noun,"जवाब, उत्तर",256.2
+369,kutime,adverb,आम तौर पर,255.7
+370,telefoni,verb,फ़ोन करना,251.6
+371,maniero,noun,"तरीका, ढंग",250.5
+372,nomi,verb,"नाम रखना, पुकारना",249.8
+373,klarigi,verb,समझाना,247.6
+374,studento,noun,कॉलेज या विश्वविद्यालय का छात्र,247.6
+375,forta,adjective,"मज़बूत, ताकतवर",246.6
+376,milito,noun,"युद्ध, जंग",246.2
+377,mil,numeral,हज़ार,245.9
+378,birdo,noun,"पक्षी, चिड़िया",244.5
+379,nigra,adjective,काला,244.5
+380,situacio,noun,"हालत, स्थिति",244.5
+381,vetero,noun,मौसम,244.0
+382,surhavi,verb,पहने होना,243.3
+383,suno,noun,"सूरज, सूर्य",243.0
+384,naskiĝi,verb,"जन्म लेना, पैदा होना",242.5
+385,elekti,verb,चुनना,242.1
+386,plia,adjective,"अतिरिक्त, एक और",241.3
+387,kapti,verb,पकड़ना,240.4
+388,malfacila,adjective,"मुश्किल, कठिन",240.4
+389,arbaro,noun,जंगल,239.6
+390,veturi,verb,"सवारी करना, गाड़ी से जाना",239.6
+391,momento,noun,"पल, क्षण",238.5
+392,danko,noun,धन्यवाद,237.5
+393,kosti,verb,"कीमत होना, दाम होना",237.3
+394,plena,adjective,"भरा हुआ, पूरा",236.0
+395,krom,preposition,"के अलावा, को छोड़कर",235.8
+396,parto,noun,"हिस्सा, भाग",235.6
+397,fidi,verb,भरोसा करना,235.3
+398,plano,noun,योजना,234.2
+399,certi,verb,"यकीन होना, पक्का होना",234.1
+400,germana,adjective,जर्मन,234.1
+401,pluvi,verb,बारिश होना,233.6
+402,edzo,noun,पति,232.5
+403,maljuna,adjective,बूढ़ा,232.4
+404,mensogi,verb,झूठ बोलना,232.4
+405,celo,noun,"लक्ष्य, उद्देश्य",229.6
+406,konsenti,verb,सहमत होना,227.6
+407,permesi,verb,इजाज़त देना,226.5
+408,atenti,verb,ध्यान देना,225.5
+409,same,adverb,"उसी तरह, वैसे ही",225.5
+410,japana,adjective,जापानी,224.6
+411,vizaĝo,noun,चेहरा,224.3
+412,vendi,verb,बेचना,224.1
+413,kvar,numeral,चार,223.8
+414,komputilo,noun,कंप्यूटर,223.4
+415,certa,adjective,"पक्का, निश्चित",222.9
+416,plori,verb,रोना,221.7
+417,vino,noun,"वाइन, अंगूर की शराब",220.7
+418,ekstere,adverb,बाहर,220.2
+419,novaĵo,noun,"खबर, नई बात",219.5
+420,ĝia,possessive,"इसका, उसका (वस्तु या जानवर का)",218.5
+421,malfrue,adverb,देर से,218.5
+422,temi,verb,के बारे में होना,218.3
+423,kvankam,conjunction,हालाँकि,217.4
+424,pano,noun,"डबलरोटी, ब्रेड, रोटी",217.1
+425,funkcii,verb,"चलना, काम करना (मशीन आदि का)",216.2
+426,fakte,adverb,"असल में, दरअसल",215.9
+427,alporti,verb,लाना,213.8
+428,pardoni,verb,माफ़ करना,213.8
+429,for,adverb,"दूर, परे",212.8
+430,ĝuste,adverb,"ठीक, बिल्कुल",212.5
+431,kies,correlative,"किसका, जिसका",211.8
+432,kreski,verb,"बढ़ना, उगना",211.8
+433,daŭri,verb,"जारी रहना, चलते रहना",210.7
+434,konduki,verb,"ले जाना, राह दिखाना",209.7
+435,lumo,noun,"रोशनी, प्रकाश",209.4
+436,blua,adjective,नीला,209.0
+437,akiri,verb,"हासिल करना, पाना",208.7
+438,vojaĝi,verb,यात्रा करना,208.0
+439,teo,noun,चाय,207.8
+440,akcidento,noun,दुर्घटना,207.7
+441,riĉa,adjective,अमीर,206.6
+442,kaŝi,verb,छिपाना,206.5
+443,ho,interjection,ओह,206.3
+444,pomo,noun,सेब,206.1
+445,malami,verb,नफ़रत करना,205.6
+446,lavi,verb,धोना,205.4
+447,maro,noun,"समुद्र, सागर",205.3
+448,donaco,noun,"उपहार, तोहफ़ा",204.9
+449,ludo,noun,खेल,204.7
+450,lito,noun,"बिस्तर, पलंग",204.4
+451,interesa,adjective,दिलचस्प,203.9
+452,ĉevalo,noun,घोड़ा,202.2
+453,stulta,adjective,"बेवकूफ़, मूर्ख",202.2
+454,stranga,adjective,"अजीब, विचित्र",202.0
+455,promesi,verb,वादा करना,201.1
+456,tasko,noun,"कार्य, सौंपा गया काम",199.9
+457,homa,adjective,"मानवीय, इंसानी",199.8
+458,pasi,verb,गुज़रना,199.6
+459,skatolo,noun,"डिब्बा, बक्सा",199.6
+460,fumi,verb,"धूम्रपान करना, धुआँ छोड़ना",199.4
+461,rimarki,verb,"गौर करना, ध्यान में आना",199.1
+462,traduki,verb,अनुवाद करना,198.4
+463,venki,verb,"हराना, विजय पाना",197.7
+464,foto,noun,"तस्वीर, फ़ोटो",197.4
+465,popolo,noun,"जनता, (किसी राष्ट्र के) लोग",195.5
+466,restoracio,noun,रेस्तराँ,195.5
+467,finiĝi,verb,खत्म होना,195.1
+468,parko,noun,"पार्क, उद्यान",195.0
+469,tial,correlative,इसलिए,194.8
+470,buso,noun,बस,194.5
+471,fermi,verb,बंद करना,193.3
+472,aparteni,verb,"का होना, (किसी समूह का) हिस्सा होना",193.1
+473,muro,noun,दीवार,193.1
+474,polico,noun,पुलिस,193.1
+475,spekti,verb,देखना (कोई प्रदर्शन),192.6
+476,vojaĝo,noun,यात्रा,191.7
+477,regi,verb,शासन करना,190.5
+478,multo,noun,"बहुत सारा, बड़ी मात्रा",190.3
+479,trafi,verb,"निशाने पर लगना, जा लगना",190.2
+480,kaŭzi,verb,कारण बनना,189.8
+481,ridi,verb,हँसना,189.5
+482,unue,adverb,सबसे पहले,189.5
+483,venonta,adjective,"आने वाला, आगामी",188.8
+484,ekzameno,noun,परीक्षा,188.3
+485,farti,verb,"हाल होना, तबीयत होना",187.6
+486,lakto,noun,दूध,187.6
+487,ĝui,verb,आनंद लेना,187.4
+488,nomiĝi,verb,"नाम होना, कहलाना",187.3
+489,aperi,verb,"दिखाई देना, प्रकट होना",186.7
+490,ĝusta,adjective,सही,186.7
+491,super,preposition,के ऊपर (बिना छुए),186.4
+492,malfrui,verb,देर होना,185.5
+493,fiŝo,noun,मछली,185.4
+494,supozi,verb,"मान लेना, अनुमान लगाना",184.7
+495,haro,noun,बाल (एक बाल),184.5
+496,leĝo,noun,कानून,184.3
+497,ĝoji,verb,खुश होना,184.0
+498,fakto,noun,तथ्य,183.7
+499,ĉeesti,verb,"उपस्थित होना, हाज़िर होना",183.0
+500,kuŝi,verb,"लेटा होना, पड़ा होना",182.6
+501,imagi,verb,कल्पना करना,182.5
+502,daŭre,adverb,लगातार,181.3
+503,pravi,verb,सही होना,181.1
+504,kisi,verb,चूमना,180.7
+505,oficejo,noun,दफ़्तर,180.2
+506,ŝategi,verb,बहुत पसंद करना,180.2
+507,ulo,noun,"आदमी, शख्स",179.9
+508,amikino,noun,"सहेली, महिला दोस्त",179.7
+509,bildo,noun,"चित्र, तस्वीर",179.5
+510,lernanto,noun,"विद्यार्थी, सीखने वाला",179.0
+511,tridek,numeral,तीस,179.0
+512,biciklo,noun,साइकिल,178.0
+513,malsana,adjective,बीमार,177.8
+514,korpo,noun,शरीर,177.7
+515,nokte,adverb,रात को,177.7
+516,plura,adjective,कई,177.5
+517,ŝuo,noun,जूता,176.6
+518,konsilo,noun,सलाह,176.5
+519,kialo,noun,"वजह, तर्क",176.3
+520,reĝo,noun,राजा,175.9
+521,sento,noun,"एहसास, भावना",175.9
+522,monto,noun,"पहाड़, पर्वत",175.6
+523,almenaŭ,adverb,कम से कम,175.3
+524,apenaŭ,adverb,"बमुश्किल, मुश्किल से ही",175.3
+525,pasinta,adjective,"बीता हुआ, पिछला",175.3
+526,precize,adverb,"ठीक-ठीक, सटीक रूप से",175.3
+527,nu,particle,"अच्छा, तो (बातचीत में)",175.1
+528,simili,verb,"जैसा दिखना, मिलना-जुलना",174.9
+529,voĉo,noun,आवाज़,174.4
+530,voki,verb,"बुलाना, पुकारना",174.2
+531,suferi,verb,"कष्ट सहना, पीड़ित होना",174.1
+532,fino,noun,"अंत, समाप्ति",173.9
+533,ŝlosilo,noun,चाबी,173.5
+534,komenciĝi,verb,शुरू होना,173.4
+535,sukceso,noun,सफलता,173.4
+536,rifuzi,verb,"मना करना, इनकार करना",173.2
+537,laca,adjective,थका हुआ,173.0
+538,glaso,noun,गिलास,172.5
+539,eta,adjective,"नन्हा, छोटा-सा",171.8
+540,konstrui,verb,"निर्माण करना, (इमारत आदि) बनाना",171.8
+541,preta,adjective,तैयार,171.3
+542,verki,verb,"रचना करना, लिखना (रचना)",170.8
+543,alvoki,verb,"पुकारना, आह्वान करना",170.4
+544,kuiri,verb,"पकाना, खाना बनाना",170.3
+545,dudek,numeral,बीस,170.1
+546,temo,noun,विषय,169.2
+547,libera,adjective,"आज़ाद, स्वतंत्र, खाली",168.6
+548,prepari,verb,तैयार करना,168.4
+549,solvi,verb,हल करना,167.5
+550,flugi,verb,उड़ना,167.4
+551,pluvo,noun,बारिश,167.2
+552,hejmo,noun,"घर, निवास",166.3
+553,rezulto,noun,"नतीजा, परिणाम",166.2
+554,ŝipo,noun,जहाज़,166.0
+555,rakonto,noun,कहानी,165.8
+556,telefono,noun,फ़ोन,165.3
+557,ŝanco,noun,"मौका, चांस",164.3
+558,rompi,verb,तोड़ना,163.4
+559,ŝteli,verb,चुराना,162.4
+560,aĝo,noun,"उम्र, आयु",162.0
+561,malantaŭ,preposition,के पीछे,161.5
+562,feliĉo,noun,"सुख, खुशी",161.4
+563,eviti,verb,"बचना, टालना",161.0
+564,konstruaĵo,noun,इमारत,161.0
+565,seĝo,noun,कुर्सी,160.7
+566,ekscii,verb,"पता चलना, जान लेना",160.3
+567,ĵeti,verb,फेंकना,160.2
+568,biero,noun,बीयर,159.5
+569,purigi,verb,साफ़ करना,159.5
+570,subite,adverb,अचानक,159.0
+571,malamiko,noun,दुश्मन,158.8
+572,postuli,verb,"माँग करना, अपेक्षा रखना",158.6
+573,preti,verb,तैयार होना,158.4
+574,vento,noun,"बहती हवा, पवन",158.3
+575,kanto,noun,"गीत, गाना",157.8
+576,prezo,noun,"कीमत, दाम",157.8
+577,dolaro,noun,डॉलर,157.1
+578,des,particle,उतना (ju pli … des pli: जितना ज़्यादा … उतना ज़्यादा),156.9
+579,sano,noun,"स्वास्थ्य, सेहत",156.9
+580,ŝajne,adverb,"लगता है, प्रतीत होता है",156.7
+581,sinjorino,noun,"श्रीमती, महोदया",156.7
+582,kuko,noun,केक,156.6
+583,forto,noun,"ताकत, शक्ति",156.0
+584,vortaro,noun,शब्दकोश,156.0
+585,hotelo,noun,होटल,155.9
+586,decido,noun,"फ़ैसला, निर्णय",155.5
+587,ĝeni,verb,"परेशान करना, तंग करना",155.5
+588,rezigni,verb,"हार मान लेना, त्याग देना",155.4
+589,fine,adverb,"अंत में, आखिर में",155.2
+590,frukto,noun,फल,154.7
+591,panjo,noun,"माँ, मम्मी",154.0
+592,danci,verb,नाचना,153.8
+593,simpla,adjective,"सरल, साधारण",153.8
+594,duono,noun,"आधा, आधा हिस्सा",152.3
+595,proponi,verb,"प्रस्ताव रखना, सुझाना",152.3
+596,scivoli,verb,"जिज्ञासा होना, जानने की इच्छा होना",151.9
+597,koloro,noun,रंग,151.6
+598,malsano,noun,बीमारी,151.6
+599,varma,adjective,गर्म,151.6
+600,reiri,verb,वापस जाना,151.2
+601,kelkfoje,adverb,कभी-कभी,151.1
+602,bebo,noun,"शिशु, नन्हा बच्चा",150.9
+603,pripensi,verb,सोच-विचार करना,150.4
+604,aĵo,noun,"चीज़, वस्तु",150.2
+605,piedo,noun,पैर,150.2
+606,nepre,adverb,"ज़रूर, हर हाल में",150.0
+607,bedaŭrinde,adverb,"दुर्भाग्य से, अफ़सोस की बात है कि",149.9
+608,folio,noun,"पत्ता, पन्ना",149.9
+609,regulo,noun,नियम,149.7
+610,ses,numeral,छह,149.7
+611,estonteco,noun,भविष्य,149.5
+612,farita,adjective,"किया हुआ, बना हुआ",149.5
+613,okupata,adjective,व्यस्त,149.4
+614,ovo,noun,अंडा,149.4
+615,projekto,noun,"परियोजना, योजना",149.2
+616,starigi,verb,"खड़ा करना, स्थापित करना",148.8
+617,ŝatata,adjective,पसंदीदा,148.7
+618,aldoni,verb,जोड़ना,148.5
+619,fama,adjective,"मशहूर, प्रसिद्ध",148.0
+620,prezenti,verb,"प्रस्तुत करना, पेश करना",148.0
+621,aĝa,adjective,"(इतनी) उम्र का, उम्रदराज़",147.6
+622,fajro,noun,आग,147.3
+623,bonega,adjective,"बहुत बढ़िया, उत्कृष्ट",147.1
+624,kristnasko,noun,क्रिसमस,147.0
+625,halti,verb,"रुकना, ठहर जाना",146.6
+626,bruna,adjective,भूरा,145.8
+627,posedi,verb,"मालिक होना, रखना",145.8
+628,diferenco,noun,"फ़र्क, अंतर",145.4
+629,ia,correlative,किसी तरह का,145.2
+630,penso,noun,"सोच, विचार",144.7
+631,promeni,verb,टहलना,144.7
+632,krei,verb,"सृजन करना, बनाना",144.4
+633,erari,verb,"गलती करना, भूल करना",144.2
+634,animo,noun,"आत्मा, मन",143.9
+635,danki,verb,धन्यवाद देना,143.7
+636,najbaro,noun,पड़ोसी,142.8
+637,ŝanĝiĝi,verb,बदलना (अपने आप),142.5
+638,flanko,noun,"तरफ़, ओर",142.3
+639,malbone,adverb,"बुरी तरह, खराब ढंग से",142.0
+640,propono,noun,"प्रस्ताव, सुझाव",142.0
+641,trakti,verb,"(किसी से) बर्ताव करना, निपटना",141.8
+642,neĝo,noun,बर्फ़,141.1
+643,malvarma,adjective,ठंडा,140.8
+644,usona,adjective,अमेरिकी,140.3
+645,ju,particle,जितना (ju pli … des pli: जितना ज़्यादा … उतना ज़्यादा),139.2
+646,vilaĝo,noun,गाँव,139.1
+647,enlitiĝi,verb,"सोने जाना, बिस्तर पर जाना",138.9
+648,edziĝi,verb,शादी करना (पुरुष का),138.7
+649,ellitiĝi,verb,बिस्तर से उठना,138.7
+650,proksime,adverb,पास में,138.6
+651,registaro,noun,सरकार,138.6
+652,insulo,noun,द्वीप,138.4
+653,rajto,noun,अधिकार,138.2
+654,prefere,adverb,बेहतर होगा कि,137.7
+655,aviadilo,noun,हवाई जहाज़,137.2
+656,boni,verb,अच्छा होना,137.2
+657,ĉapelo,noun,टोपी,136.7
+658,malmulta,adjective,"थोड़ा, कम (संज्ञा के साथ)",136.3
+659,emi,verb,"झुकाव होना, प्रवृत्ति होना",136.2
+660,valori,verb,"मूल्य रखना, के लायक होना",136.2
+661,inviti,verb,"आमंत्रित करना, न्योता देना",136.0
+662,ĉemizo,noun,कमीज़,135.8
+663,anstataŭ,preposition,"की जगह, के बजाय",135.5
+664,konfesi,verb,"कबूल करना, (गलती) मान लेना",135.5
+665,malaperi,verb,गायब होना,135.5
+666,klaso,noun,कक्षा,135.1
+667,facila,adjective,आसान,135.0
+668,ĉina,adjective,चीनी (चीन का),134.6
+669,robo,noun,"पोशाक, गाउन",134.6
+670,vesto,noun,"कपड़ा, परिधान",134.4
+671,stiri,verb,"चलाना, दिशा देना",134.3
+672,terura,adjective,"भयानक, डरावना",134.1
+673,tuŝi,verb,छूना,133.8
+674,diskuti,verb,"चर्चा करना, बहस करना",133.2
+675,afabla,adjective,"मिलनसार, दयालु",133.1
+676,sufiĉi,verb,काफ़ी होना,132.9
+677,interesi,verb,दिलचस्पी जगाना,132.2
+678,romano,noun,उपन्यास,132.2
+679,nuntempe,adverb,आजकल,132.0
+680,proksima,adjective,"नज़दीकी, पास का",132.0
+681,malsama,adjective,"अलग, भिन्न",131.7
+682,okazo,noun,"अवसर, प्रसंग",131.5
+683,stelo,noun,"तारा, सितारा",131.4
+684,danĝera,adjective,खतरनाक,131.2
+685,viando,noun,"मांस, गोश्त",131.0
+686,kuirejo,noun,रसोईघर,130.8
+687,savi,verb,बचाना,130.8
+688,horloĝo,noun,घड़ी,130.7
+689,malŝati,verb,नापसंद करना,130.3
+690,proksimume,adverb,"लगभग, तकरीबन",130.3
+691,relative,adverb,अपेक्षाकृत,130.3
+692,ekiri,verb,"रवाना होना, निकल पड़ना",129.8
+693,mateno,noun,सुबह,129.3
+694,paco,noun,शांति,129.3
+695,vespermanĝo,noun,रात का खाना,129.3
+696,ĉie,correlative,हर जगह,129.1
+697,espero,noun,"उम्मीद, आशा",128.8
+698,kastelo,noun,"किला, महल",128.8
+699,naturo,noun,प्रकृति,128.6
+700,nombro,noun,संख्या,128.6
+701,sekreto,noun,"राज़, रहस्य",128.1
+702,kampo,noun,"खेत, मैदान",127.9
+703,konsisti,verb,से बना होना,127.9
+704,malfermita,adjective,खुला हुआ,127.8
+705,inteligenta,adjective,बुद्धिमान,127.6
+706,celi,verb,"निशाना लगाना, लक्ष्य रखना",127.4
+707,dento,noun,दाँत,127.2
+708,vestaĵo,noun,"वस्त्र, पहनने का कपड़ा",127.2
+709,luno,noun,"चाँद, चंद्रमा",126.7
+710,leciono,noun,पाठ,126.2
+711,malmulte,adverb,"थोड़ा, कम (क्रिया के साथ)",126.0
+712,situi,verb,स्थित होना,126.0
+713,aero,noun,"हवा (साँस लेने की), वायु",125.7
+714,doloro,noun,दर्द,125.7
+715,forigi,verb,"हटाना, दूर करना",125.7
+716,brako,noun,बाँह,125.5
+717,arto,noun,कला,125.4
+718,neniel,correlative,किसी तरह नहीं,125.2
+719,avo,noun,दादा / नाना,124.5
+720,mesaĝo,noun,संदेश,124.5
+721,plani,verb,योजना बनाना,124.3
+722,aĝi,verb,उम्र होना,124.1
+723,informo,noun,"जानकारी, सूचना",124.1
+724,vespero,noun,शाम,124.1
+725,religio,noun,धर्म,124.0
+726,kutimi,verb,"आदत होना, आम तौर पर करना",123.6
+727,ree,adverb,"फिर, दोबारा",123.6
+728,flava,adjective,पीला,123.3
+729,ago,noun,"कृत्य, कार्रवाई",123.1
+730,universitato,noun,विश्वविद्यालय,122.9
+731,plezuro,noun,"आनंद, मज़ा",122.6
+732,rusa,adjective,रूसी,122.4
+733,sako,noun,"थैला, बोरा",122.4
+734,revo,noun,सपना (मन की चाह),121.9
+735,daŭrigi,verb,जारी रखना,121.7
+736,manĝo,noun,भोजन,121.7
+737,biblioteko,noun,"पुस्तकालय, लाइब्रेरी",121.6
+738,foje,adverb,"एक बार, कभी",121.6
+739,interesiĝi,verb,दिलचस्पी रखना,121.6
+740,onklo,noun,चाचा / मामा,121.6
+741,mallonga,adjective,"छोटा, संक्षिप्त",121.4
+742,nutraĵo,noun,"आहार, खाद्य पदार्थ",121.4
+743,fremda,adjective,"विदेशी, पराया, अजनबी",121.2
+744,ripari,verb,मरम्मत करना,120.9
+745,sperto,noun,अनुभव,120.5
+746,taso,noun,"प्याला, कप",120.2
+747,ŝajnigi,verb,"दिखावा करना, बहाना करना",120.0
+748,konduti,verb,व्यवहार करना,119.7
+749,soni,verb,"आवाज़ आना, सुनाई देना",119.7
+750,rapidi,verb,जल्दी करना,119.5
+751,konservi,verb,"सँभालकर रखना, संरक्षित करना",119.2
+752,tria,adjective,तीसरा,119.2
+753,rilato,noun,"रिश्ता, संबंध",119.0
+754,malkovri,verb,"खोज निकालना, पता लगाना",118.8
+755,vekiĝi,verb,"जागना, नींद से उठना",118.7
+756,amuza,adjective,मज़ेदार,118.1
+757,pardono,noun,"माफ़ी, क्षमा",117.6
+758,elteni,verb,"सहना, बर्दाश्त करना",117.5
+759,diversa,adjective,"अलग-अलग, तरह-तरह का",117.3
+760,lago,noun,झील,117.3
+761,partopreni,verb,हिस्सा लेना,117.1
+762,koleri,verb,गुस्सा होना,116.9
+763,saĝa,adjective,"समझदार, बुद्धिमान",116.8
+764,dika,adjective,मोटा,116.4
+765,cent,numeral,सौ,116.3
+766,teamo,noun,"टीम, दल",116.1
+767,kunveno,noun,"बैठक, सभा",115.9
+768,agrabla,adjective,"सुखद, मनभावन",115.7
+769,butiko,noun,दुकान,115.7
+770,konduto,noun,"व्यवहार, आचरण",115.7
+771,eblo,noun,संभावना,115.2
+772,scio,noun,"ज्ञान, जानकारी",115.2
+773,konsili,verb,सलाह देना,115.1
+774,multekosta,adjective,महँगा,115.1
+775,danĝero,noun,खतरा,114.9
+776,pura,adjective,"साफ़, शुद्ध",114.7
+777,bruo,noun,शोर,114.5
+778,esprimi,verb,"व्यक्त करना, ज़ाहिर करना",114.5
+779,timo,noun,डर,114.5
+780,deziro,noun,"इच्छा, चाह",114.4
+781,planedo,noun,ग्रह,114.4
+782,ĉefurbo,noun,राजधानी,114.2
+783,kalkuli,verb,"गिनना, गणना करना",114.2
+784,mortinta,adjective,"मरा हुआ, दिवंगत",114.2
+785,malofte,adverb,"बहुत कम, शायद ही कभी",114.0
+786,silenti,verb,चुप रहना,114.0
+787,taŭgi,verb,"उपयुक्त होना, ठीक बैठना",113.9
+788,buŝo,noun,मुँह,113.5
+789,malrapide,adverb,धीरे-धीरे,113.5
+790,dolori,verb,दर्द होना,113.3
+791,hejmtasko,noun,"गृहकार्य, होमवर्क",113.3
+792,estro,noun,"नेता, मुखिया",113.0
+793,renkontiĝi,verb,एक-दूसरे से मिलना,113.0
+794,rozo,noun,गुलाब,112.8
+795,orelo,noun,कान,112.7
+796,konata,adjective,जाना-पहचाना,112.1
+797,grupo,noun,"समूह, दल",112.0
+798,kioma,adjective,कौन-सा (क्रम में),112.0
+799,solvo,noun,"हल, समाधान",112.0
+800,somero,noun,गर्मी का मौसम,112.0
+801,ŝerco,noun,"मज़ाक, चुटकुला",111.8
+802,hispana,adjective,"स्पेनी, स्पेनिश",111.5
+803,sep,numeral,सात,111.3
+804,posteno,noun,"पद, नौकरी",111.1
+805,sciigi,verb,"सूचित करना, खबर देना",111.1
+806,freneza,adjective,पागल,110.9
+807,plendi,verb,शिकायत करना,110.9
+808,kontroli,verb,"जाँचना, नियंत्रण करना",110.4
+809,junulo,noun,"युवक, नौजवान",110.1
+810,prezidanto,noun,"अध्यक्ष, राष्ट्रपति",110.1
+811,ferio,noun,छुट्टी,109.7
+812,kontenta,adjective,"संतुष्ट, खुश",109.1
+813,mensogo,noun,झूठ,109.1
+814,ie,correlative,कहीं,108.7
+815,neniom,correlative,"बिल्कुल नहीं, ज़रा भी नहीं",108.7
+816,stacidomo,noun,रेलवे स्टेशन,108.7
+817,ŝtono,noun,पत्थर,108.7
+818,surmeti,verb,"पहनना, ऊपर रखना",108.7
+819,gazeto,noun,"अखबार, पत्रिका",108.5
+820,kruro,noun,टाँग,108.5
+821,medikamento,noun,दवा,108.5
+822,malgraŭ,preposition,के बावजूद,108.4
+823,ĉarma,adjective,"आकर्षक, मनमोहक",107.9
+824,maljunulo,noun,बूढ़ा आदमी,107.9
+825,bati,verb,"पीटना, मारना",107.7
+826,france,adverb,फ़्रेंच में,107.7
+827,avino,noun,दादी / नानी,107.3
+828,jarcento,noun,सदी,107.2
+829,levi,verb,उठाना,107.2
+830,gasto,noun,"मेहमान, अतिथि",107.0
+831,meriti,verb,के योग्य होना,107.0
+832,aliulo,noun,कोई और,106.8
+833,komenco,noun,शुरुआत,106.8
+834,malfacili,verb,मुश्किल होना,106.8
+835,belega,adjective,बेहद सुंदर,106.7
+836,paĉjo,noun,"पापा, पिताजी",106.7
+837,posttagmeze,adverb,दोपहर बाद,106.7
+838,edziniĝi,verb,शादी करना (स्त्री का),106.5
+839,tranĉilo,noun,चाकू,106.5
+840,dependi,verb,निर्भर होना,106.3
+841,menso,noun,"मन, दिमाग",106.3
+842,botelo,noun,बोतल,106.0
+843,donaci,verb,उपहार देना,106.0
+844,fojfoje,adverb,"बीच-बीच में, यदा-कदा",106.0
+845,koramikino,noun,"प्रेमिका, गर्लफ़्रेंड",106.0
+846,griza,adjective,"धूसर, स्लेटी",105.8
+847,konscii,verb,"अवगत होना, पता होना",105.5
+848,ponto,noun,पुल,105.3
+849,rekoni,verb,पहचानना,105.3
+850,batali,verb,"लड़ना, संघर्ष करना",104.9
+851,disponi,verb,"अपने पास होना, उपलब्ध होना",104.9
+852,malsanulejo,noun,अस्पताल,104.9
+853,formo,noun,"रूप, आकार",104.8
+854,ene,adverb,अंदर,104.3
+855,drinki,verb,शराब पीना,103.9
+856,enhavi,verb,"शामिल होना, समाए होना",103.7
+857,klopodi,verb,"प्रयास करना, मेहनत करना",103.7
+858,veri,verb,सच होना,103.7
+859,ĝustatempe,adverb,समय पर,103.6
+860,eskapi,verb,भाग निकलना,103.4
+861,krii,verb,चिल्लाना,103.4
+862,kaŭzo,noun,कारण,103.1
+863,ordo,noun,"क्रम, व्यवस्था",103.1
+864,supo,noun,सूप,103.1
+865,okupita,adjective,"व्यस्त, (जगह) खाली नहीं",102.9
+866,enamiĝi,verb,प्यार हो जाना,102.7
+867,forte,adverb,"मज़बूती से, ज़ोर से",102.7
+868,politiko,noun,राजनीति,102.7
+869,bongusta,adjective,स्वादिष्ट,102.4
+870,televido,noun,टेलीविज़न,102.4
+871,entrepreno,noun,"उद्यम, कारोबार",102.0
+872,peco,noun,टुकड़ा,102.0
+873,turni,verb,"मोड़ना, घुमाना",102.0
+874,klare,adverb,साफ़-साफ़,101.9
+875,mirinda,adjective,"अद्भुत, अचरज भरा",101.7
+876,marŝi,verb,"चलना, पैदल चलना",101.3
+877,rideti,verb,मुस्कुराना,101.3
+878,ĉefa,adjective,"मुख्य, प्रधान",101.0
+879,fermita,adjective,बंद,101.0
+880,observi,verb,"निरीक्षण करना, गौर से देखना",100.8
+881,papero,noun,कागज़,100.8
+882,ties,correlative,उसका (उस व्यक्ति या चीज़ का),100.8
+883,sonĝo,noun,सपना (नींद में),100.5
+884,teksto,noun,"टेक्स्ट, लिखित सामग्री",100.5
+885,demeti,verb,"उतारना, नीचे रखना",100.3
+886,akompani,verb,साथ जाना,100.1
+887,antikva,adjective,प्राचीन,100.1
+888,aserti,verb,दावा करना,100.1
+889,ŝtato,noun,राज्य,99.8
+890,elekto,noun,"चुनाव, पसंद",99.6
+891,ĝojo,noun,"हर्ष, खुशी",99.6
+892,maltrafi,verb,चूकना,99.6
+893,ok,numeral,आठ,99.6
+894,traduko,noun,अनुवाद,99.6
+895,rimedo,noun,"उपाय, साधन",99.1
+896,ripozi,verb,आराम करना,98.9
+897,malriĉa,adjective,गरीब,98.8
+898,rapida,adjective,तेज़,98.8
+899,regiono,noun,क्षेत्र,98.6
+900,banko,noun,बैंक,97.9
+901,lundo,noun,सोमवार,97.9
+902,kutimo,noun,"आदत, रिवाज",97.6
+903,malsati,verb,भूख लगना,97.4
+904,scienco,noun,विज्ञान,97.2
+905,sekva,adjective,"अगला, इसके बाद का",96.5
+906,subteni,verb,"समर्थन करना, सहारा देना",96.4
+907,preĝejo,noun,"गिरजाघर, चर्च",95.7
+908,sistemo,noun,"व्यवस्था, प्रणाली",95.7
+909,superi,verb,"से आगे निकलना, पार करना",95.7
+910,konvinki,verb,"कायल करना, राज़ी करना",95.5
+911,malproksime,adverb,दूर,95.5
+912,vintro,noun,सर्दी का मौसम,95.3
+913,saluto,noun,अभिवादन,95.2
+914,miliono,noun,दस लाख,95.0
+915,matematiko,noun,गणित,94.8
+916,soldato,noun,सैनिक,94.8
+917,firmao,noun,"कंपनी, फ़र्म",94.7
+918,frapi,verb,"खटखटाना, चोट करना",94.7
+919,grandega,adjective,विशाल,94.7
+920,kompreneble,adverb,"बेशक, ज़ाहिर है",94.7
+921,kulturo,noun,संस्कृति,94.7
+922,mendi,verb,"ऑर्डर करना, मँगवाना",94.7
+923,supre,adverb,ऊपर,94.7
+924,kapablo,noun,"क्षमता, योग्यता",94.5
+925,raporto,noun,"रिपोर्ट, विवरण",94.3
+926,veki,verb,जगाना,94.3
+927,komuna,adjective,"साझा, सामान्य",94.1
+928,okulvitro,noun,चश्मा,94.1
+929,loĝejo,noun,"निवास, रहने की जगह",94.0
+930,kara,adjective,प्रिय,93.8
+931,paŝo,noun,कदम,93.8
+932,sango,noun,"खून, रक्त",93.8
+933,sorto,noun,"किस्मत, भाग्य",93.8
+934,homaro,noun,"मानव-जाति, मानवता",93.6
+935,malhelpi,verb,"बाधा डालना, रोकना",93.6
+936,bileto,noun,टिकट,93.1
+937,kinejo,noun,सिनेमाघर,92.8
+938,eksterlande,adverb,विदेश में,92.6
+939,sperti,verb,अनुभव करना,92.6
+940,memoro,noun,"याददाश्त, स्मृति",92.4
+941,nutri,verb,"खिलाना, पोषण देना",92.4
+942,serioza,adjective,गंभीर,92.4
+943,artikolo,noun,लेख,92.3
+944,hararo,noun,"बाल, केश (सिर के)",92.3
+945,kolekti,verb,इकट्ठा करना,91.9
+946,libereco,noun,"आज़ादी, स्वतंत्रता",91.9
+947,trans,preposition,के पार,91.9
+948,mantelo,noun,"कोट, लबादा",91.7
+949,sukero,noun,"चीनी, शक्कर",91.7
+950,samtempe,adverb,एक ही समय में,91.6
+951,nubo,noun,बादल,91.2
+952,internacia,adjective,अंतरराष्ट्रीय,91.1
+953,koncerne,adverb,"के संबंध में, को लेकर",91.1
+954,perfekta,adjective,"परिपूर्ण, बेहतरीन",91.1
+955,sidiĝi,verb,बैठ जाना,91.1
+956,utili,verb,"काम का होना, उपयोगी होना",91.1
+957,parolado,noun,भाषण,90.9
+958,tagmanĝo,noun,दोपहर का खाना,90.9
+959,malplena,adjective,खाली,90.7
+960,rigardo,noun,"नज़र, निगाह",90.7
+961,freŝa,adjective,ताज़ा,90.5
+962,premi,verb,दबाना,90.5
+963,devo,noun,"कर्तव्य, फ़र्ज़",90.2
+964,haltigi,verb,रोकना,90.2
+965,malsukcesi,verb,असफल होना,90.2
+966,krimo,noun,अपराध,90.0
+967,manko,noun,कमी,90.0
+968,adreso,noun,पता,89.9
+969,socio,noun,समाज,89.9
+970,sesa,adjective,छठा,89.7
+971,trompi,verb,धोखा देना,89.7
+972,ĵurnalo,noun,"अखबार, समाचार-पत्र",89.5
+973,promeso,noun,वादा,89.5
+974,malsani,verb,बीमार होना,89.3
+975,nazo,noun,नाक,89.3
+976,utila,adjective,"उपयोगी, काम का",89.3
+977,itala,adjective,इतालवी,89.0
+978,stacio,noun,स्टेशन,89.0
+979,fieri,verb,गर्व करना,88.7
+980,kurso,noun,कोर्स,88.5
+981,armilo,noun,हथियार,88.3
+982,prizorgi,verb,देखभाल करना,88.1
+983,advokato,noun,वकील,88.0
+984,flughaveno,noun,हवाई अड्डा,88.0
+985,numero,noun,"नंबर, क्रमांक",88.0
+986,dubi,verb,"शक करना, संदेह करना",87.8
+987,plenigi,verb,भरना,87.8
+988,verko,noun,"रचना, कृति",87.8
+989,eŭropa,adjective,यूरोपीय,87.5
+990,tagmanĝi,verb,दोपहर का खाना खाना,87.5
+991,antaŭa,adjective,"पिछला, पहले का",87.1
+992,maltrankviliĝi,verb,"बेचैन होना, घबराना",87.1
+993,protekti,verb,"रक्षा करना, सुरक्षा करना",87.1
+994,redoni,verb,"लौटाना, वापस देना",87.1
+995,malfacilaĵo,noun,"कठिनाई, मुश्किल बात",86.8
+996,natura,adjective,"प्राकृतिक, स्वाभाविक",86.8
+997,necesa,adjective,ज़रूरी,86.8
+998,taŭga,adjective,उपयुक्त,86.6
+999,malbono,noun,"बुराई, बुरी बात",86.4
+1000,fingro,noun,उँगली,86.3

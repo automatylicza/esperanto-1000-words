@@ -22,7 +22,7 @@ rank,word,part_of_speech,spanish,per_million
 21,havi,verb,tener,6342.6
 22,ili,pronoun,"ellos, ellas",5824.4
 23,ĉi,particle,"aquí, este (como en tiu ĉi)",5538.4
-24,ĝi,pronoun,ello (cosa o animal),5272.9
+24,ĝi,pronoun,"él, ella (cosa o animal)",5272.9
 25,sia,possessive,su (propio),5229.9
 26,pri,preposition,"sobre, acerca de",5222.0
 27,fari,verb,hacer,5113.3
@@ -45,7 +45,7 @@ rank,word,part_of_speech,spanish,per_million
 44,tre,adverb,muy,2826.6
 45,el,preposition,"de, de entre, fuera de",2797.5
 46,se,conjunction,si (condicional),2632.5
-47,ŝati,verb,"gustar, apreciar",2560.2
+47,ŝati,verb,"gustar, apreciar (mi ŝatas = me gusta)",2560.2
 48,ol,conjunction,que (en comparaciones),2485.4
 49,lia,possessive,su (de él),2398.3
 50,paroli,verb,hablar,2367.4
@@ -54,7 +54,7 @@ rank,word,part_of_speech,spanish,per_million
 53,sur,preposition,"sobre, encima de",2309.1
 54,plej,adverb,"el más, lo más",2189.4
 55,homo,noun,"persona, ser humano",2181.0
-56,per,preposition,"con, mediante",2181.0
+56,per,preposition,"mediante, con (un instrumento)",2181.0
 57,bona,adjective,bueno,1958.4
 58,unu,numeral,"uno, un",1926.9
 59,je,preposition,preposición general (je la tria: a las tres),1855.0
@@ -76,21 +76,21 @@ rank,word,part_of_speech,spanish,per_million
 75,iu,correlative,"alguien, algún",1564.6
 76,ĉio,correlative,todo,1541.9
 77,ankoraŭ,adverb,"aún, todavía",1528.0
-78,tempo,noun,tiempo,1523.1
+78,tempo,noun,tiempo (que pasa),1523.1
 79,ĉiam,correlative,siempre,1495.1
 80,pensi,verb,pensar,1480.5
 81,granda,adjective,grande,1473.3
-82,multa,adjective,mucho,1448.0
+82,multa,adjective,"mucho, muchos",1448.0
 83,manĝi,verb,comer,1443.3
 84,bezoni,verb,necesitar,1431.7
 85,aŭ,conjunction,o,1408.2
 86,antaŭ,preposition,"antes de, delante de",1401.0
 87,neniu,correlative,"nadie, ningún",1310.1
 88,libro,noun,libro,1296.7
-89,infano,noun,"niño, niña",1290.7
+89,infano,noun,"niño, niña (en general)",1290.7
 90,jaro,noun,año,1289.9
 91,lingvo,noun,"lengua, idioma",1247.2
-92,multe,adverb,mucho,1222.8
+92,multe,adverb,mucho (adverbio),1222.8
 93,kiom,correlative,cuánto,1217.3
 94,vere,adverb,"de verdad, realmente",1214.6
 95,vivo,noun,vida,1210.8
@@ -107,7 +107,7 @@ rank,word,part_of_speech,spanish,per_million
 106,hodiaŭ,adverb,hoy,1124.7
 107,tro,adverb,demasiado,1119.9
 108,ankaŭ,adverb,también,1112.4
-109,plu,adverb,"más, además (ne plu: ya no)",1108.8
+109,plu,adverb,"más, más tiempo (ne plu: ya no)",1108.8
 110,helpi,verb,ayudar,1100.0
 111,aĉeti,verb,comprar,1090.3
 112,resti,verb,"quedarse, permanecer",1079.6
@@ -129,7 +129,7 @@ rank,word,part_of_speech,spanish,per_million
 128,jen,particle,"he aquí, aquí está",888.6
 129,vivi,verb,vivir,886.5
 130,iom,correlative,"algo, un poco",879.7
-131,atendi,verb,esperar,875.2
+131,atendi,verb,esperar (a alguien o algo),875.2
 132,laŭ,preposition,"según, a lo largo de",873.0
 133,patro,noun,padre,860.1
 134,sen,preposition,sin,846.4
@@ -165,9 +165,9 @@ rank,word,part_of_speech,spanish,per_million
 164,hejme,adverb,en casa,716.1
 165,lando,noun,"país, tierra",698.8
 166,uzi,verb,"usar, utilizar",697.4
-167,morgaŭ,adverb,mañana,677.3
+167,morgaŭ,adverb,mañana (el día siguiente),677.3
 168,hieraŭ,adverb,ayer,674.6
-169,preni,verb,"tomar, coger",672.9
+169,preni,verb,"tomar, agarrar",672.9
 170,opinii,verb,"opinar, ser de la opinión",672.7
 171,iam,correlative,"alguna vez, algún día",666.7
 172,ludi,verb,"jugar, tocar (un instrumento)",666.5
@@ -222,10 +222,10 @@ rank,word,part_of_speech,spanish,per_million
 221,frato,noun,hermano,480.8
 222,esperi,verb,"esperar, tener esperanza",479.5
 223,okulo,noun,ojo,478.9
-224,komenci,verb,"comenzar, empezar",476.9
+224,komenci,verb,"comenzar (algo), empezar",476.9
 225,mano,noun,mano,475.5
 226,vero,noun,verdad,472.8
-227,tiam,correlative,entonces,470.2
+227,tiam,correlative,"entonces, en ese momento",470.2
 228,knabino,noun,"niña, chica",469.7
 229,malbona,adjective,malo,468.3
 230,edzino,noun,esposa,461.8
@@ -270,7 +270,7 @@ rank,word,part_of_speech,spanish,per_million
 269,nokto,noun,noche,381.2
 270,eliri,verb,salir,380.9
 271,respondi,verb,"responder, contestar",378.8
-272,vespere,adverb,"por la tarde, al anochecer",377.9
+272,vespere,adverb,"por la tarde (al caer el día), al anochecer",377.9
 273,semajno,noun,semana,376.7
 274,propra,adjective,propio,369.7
 275,certe,adverb,"seguro, por supuesto",368.2
@@ -289,7 +289,7 @@ rank,word,part_of_speech,spanish,per_million
 288,pagi,verb,pagar,341.1
 289,eniri,verb,entrar,339.2
 290,alta,adjective,alto,337.0
-291,ŝanĝi,verb,cambiar,336.1
+291,ŝanĝi,verb,cambiar (algo),336.1
 292,kafo,noun,café,330.4
 293,kvin,numeral,cinco,330.1
 294,kuracisto,noun,médico,329.9
@@ -337,15 +337,15 @@ rank,word,part_of_speech,spanish,per_million
 336,teni,verb,"sostener, mantener",285.3
 337,kune,adverb,"juntos, en compañía",285.0
 338,instrui,verb,enseñar,283.5
-339,fini,verb,"terminar, acabar",283.1
+339,fini,verb,"terminar (algo), acabar",283.1
 340,konsideri,verb,considerar,282.8
 341,gajni,verb,ganar,281.9
 342,filino,noun,hija,280.2
 343,verda,adjective,verde,279.9
 344,monato,noun,mes,278.8
 345,kapo,noun,cabeza,278.5
-346,dua,adjective,segundo,277.6
-347,porti,verb,"llevar, traer",277.3
+346,dua,adjective,segundo (2.º),277.6
+347,porti,verb,"llevar, cargar",277.3
 348,plenumi,verb,"cumplir, realizar",276.6
 349,bedaŭri,verb,"lamentar, sentir",275.4
 350,ĉiutage,adverb,"cada día, a diario",275.1
@@ -361,7 +361,7 @@ rank,word,part_of_speech,spanish,per_million
 360,finfine,adverb,"por fin, finalmente",262.0
 361,signifi,verb,significar,260.5
 362,iomete,adverb,un poco,260.0
-363,manĝaĵo,noun,comida,259.3
+363,manĝaĵo,noun,comida (lo que se come),259.3
 364,fali,verb,caer,259.1
 365,sekvi,verb,seguir,258.9
 366,ege,adverb,"sumamente, extremadamente",257.9
@@ -397,7 +397,7 @@ rank,word,part_of_speech,spanish,per_million
 396,parto,noun,parte,235.6
 397,fidi,verb,confiar,235.3
 398,plano,noun,plan,234.2
-399,certi,verb,"estar seguro, ser cierto",234.1
+399,certi,verb,estar seguro,234.1
 400,germana,adjective,alemán,234.1
 401,pluvi,verb,llover,233.6
 402,edzo,noun,"esposo, marido",232.5
@@ -418,7 +418,7 @@ rank,word,part_of_speech,spanish,per_million
 417,vino,noun,vino,220.7
 418,ekstere,adverb,"fuera, afuera",220.2
 419,novaĵo,noun,"noticia, novedad",219.5
-420,ĝia,possessive,su (de ello),218.5
+420,ĝia,possessive,su (de una cosa o animal),218.5
 421,malfrue,adverb,tarde,218.5
 422,temi,verb,tratar de (un tema),218.3
 423,kvankam,conjunction,aunque,217.4
@@ -427,7 +427,7 @@ rank,word,part_of_speech,spanish,per_million
 426,fakte,adverb,"de hecho, en realidad",215.9
 427,alporti,verb,traer,213.8
 428,pardoni,verb,perdonar,213.8
-429,for,adverb,"lejos, fuera",212.8
+429,for,adverb,"lejos (de aquí), fuera",212.8
 430,ĝuste,adverb,"exactamente, justo",212.5
 431,kies,correlative,"cuyo, de quién",211.8
 432,kreski,verb,crecer,211.8
@@ -463,9 +463,9 @@ rank,word,part_of_speech,spanish,per_million
 462,traduki,verb,traducir,198.4
 463,venki,verb,vencer,197.7
 464,foto,noun,"foto, fotografía",197.4
-465,popolo,noun,pueblo,195.5
+465,popolo,noun,pueblo (nación),195.5
 466,restoracio,noun,restaurante,195.5
-467,finiĝi,verb,"terminar, acabarse",195.1
+467,finiĝi,verb,"acabarse, terminar (llegar a su fin)",195.1
 468,parko,noun,parque,195.0
 469,tial,correlative,"por eso, por esa razón",194.8
 470,buso,noun,autobús,194.5
@@ -555,7 +555,7 @@ rank,word,part_of_speech,spanish,per_million
 554,ŝipo,noun,"barco, buque",166.0
 555,rakonto,noun,"cuento, relato",165.8
 556,telefono,noun,teléfono,165.3
-557,ŝanco,noun,"suerte, oportunidad",164.3
+557,ŝanco,noun,"oportunidad, suerte",164.3
 558,rompi,verb,romper,163.4
 559,ŝteli,verb,robar,162.4
 560,aĝo,noun,edad,162.0
@@ -611,15 +611,15 @@ rank,word,part_of_speech,spanish,per_million
 610,ses,numeral,seis,149.7
 611,estonteco,noun,"futuro, porvenir",149.5
 612,farita,adjective,"hecho, realizado",149.5
-613,okupata,adjective,ocupado,149.4
+613,okupata,adjective,ocupado (haciendo algo),149.4
 614,ovo,noun,huevo,149.4
 615,projekto,noun,"proyecto, plan",149.2
 616,starigi,verb,"erigir, establecer",148.8
-617,ŝatata,adjective,"querido, favorito",148.7
+617,ŝatata,adjective,"apreciado, favorito",148.7
 618,aldoni,verb,"añadir, agregar",148.5
 619,fama,adjective,famoso,148.0
 620,prezenti,verb,presentar,148.0
-621,aĝa,adjective,"mayor, de edad",147.6
+621,aĝa,adjective,"de … años (de edad), mayor",147.6
 622,fajro,noun,fuego,147.3
 623,bonega,adjective,"excelente, estupendo",147.1
 624,kristnasko,noun,Navidad,147.0
@@ -644,7 +644,7 @@ rank,word,part_of_speech,spanish,per_million
 643,malvarma,adjective,frío,140.8
 644,usona,adjective,estadounidense,140.3
 645,ju,particle,cuanto (ju pli… des pli: cuanto más… más),139.2
-646,vilaĝo,noun,"pueblo, aldea",139.1
+646,vilaĝo,noun,"pueblo (localidad), aldea",139.1
 647,enlitiĝi,verb,acostarse,138.9
 648,edziĝi,verb,casarse (el hombre),138.7
 649,ellitiĝi,verb,levantarse (de la cama),138.7
@@ -656,7 +656,7 @@ rank,word,part_of_speech,spanish,per_million
 655,aviadilo,noun,avión,137.2
 656,boni,verb,ser bueno,137.2
 657,ĉapelo,noun,sombrero,136.7
-658,malmulta,adjective,poco,136.3
+658,malmulta,adjective,"poco, pocos",136.3
 659,emi,verb,"tender a, ser propenso a",136.2
 660,valori,verb,valer,136.2
 661,inviti,verb,invitar,136.0
@@ -668,7 +668,7 @@ rank,word,part_of_speech,spanish,per_million
 667,facila,adjective,fácil,135.0
 668,ĉina,adjective,chino,134.6
 669,robo,noun,vestido (de mujer),134.6
-670,vesto,noun,prenda de vestir,134.4
+670,vesto,noun,"ropa, vestimenta",134.4
 671,stiri,verb,"dirigir, pilotar",134.3
 672,terura,adjective,"terrible, espantoso",134.1
 673,tuŝi,verb,tocar,133.8
@@ -680,7 +680,7 @@ rank,word,part_of_speech,spanish,per_million
 679,nuntempe,adverb,"actualmente, hoy en día",132.0
 680,proksima,adjective,"cercano, próximo",132.0
 681,malsama,adjective,"diferente, distinto",131.7
-682,okazo,noun,"ocasión, oportunidad",131.5
+682,okazo,noun,"ocasión, caso",131.5
 683,stelo,noun,estrella,131.4
 684,danĝera,adjective,peligroso,131.2
 685,viando,noun,carne,131.0
@@ -691,7 +691,7 @@ rank,word,part_of_speech,spanish,per_million
 690,proksimume,adverb,aproximadamente,130.3
 691,relative,adverb,relativamente,130.3
 692,ekiri,verb,"ponerse en marcha, partir",129.8
-693,mateno,noun,mañana,129.3
+693,mateno,noun,mañana (parte del día),129.3
 694,paco,noun,paz,129.3
 695,vespermanĝo,noun,cena,129.3
 696,ĉie,correlative,en todas partes,129.1
@@ -706,10 +706,10 @@ rank,word,part_of_speech,spanish,per_million
 705,inteligenta,adjective,inteligente,127.6
 706,celi,verb,"apuntar, tener como meta",127.4
 707,dento,noun,diente,127.2
-708,vestaĵo,noun,prenda de vestir,127.2
+708,vestaĵo,noun,"prenda de vestir, pieza de ropa",127.2
 709,luno,noun,luna,126.7
 710,leciono,noun,lección,126.2
-711,malmulte,adverb,poco,126.0
+711,malmulte,adverb,poco (adverbio),126.0
 712,situi,verb,estar situado,126.0
 713,aero,noun,aire,125.7
 714,doloro,noun,dolor,125.7
@@ -722,7 +722,7 @@ rank,word,part_of_speech,spanish,per_million
 721,plani,verb,"planear, planificar",124.3
 722,aĝi,verb,tener cierta edad,124.1
 723,informo,noun,"información, dato",124.1
-724,vespero,noun,"tarde, atardecer",124.1
+724,vespero,noun,"tarde (al caer el día), atardecer",124.1
 725,religio,noun,religión,124.0
 726,kutimi,verb,"soler, acostumbrar",123.6
 727,ree,adverb,de nuevo,123.6
@@ -732,9 +732,9 @@ rank,word,part_of_speech,spanish,per_million
 731,plezuro,noun,"placer, gusto",122.6
 732,rusa,adjective,ruso,122.4
 733,sako,noun,"saco, bolsa",122.4
-734,revo,noun,"ensueño, anhelo",121.9
+734,revo,noun,"sueño (deseo), ensueño",121.9
 735,daŭrigi,verb,"continuar, proseguir",121.7
-736,manĝo,noun,comida,121.7
+736,manĝo,noun,"comida (desayuno, cena…)",121.7
 737,biblioteko,noun,biblioteca,121.6
 738,foje,adverb,"una vez, en una ocasión",121.6
 739,interesiĝi,verb,interesarse,121.6
@@ -774,7 +774,7 @@ rank,word,part_of_speech,spanish,per_million
 773,konsili,verb,aconsejar,115.1
 774,multekosta,adjective,"caro, costoso",115.1
 775,danĝero,noun,peligro,114.9
-776,pura,adjective,"puro, limpio",114.7
+776,pura,adjective,"limpio, puro",114.7
 777,bruo,noun,ruido,114.5
 778,esprimi,verb,expresar,114.5
 779,timo,noun,"miedo, temor",114.5
@@ -810,10 +810,10 @@ rank,word,part_of_speech,spanish,per_million
 809,junulo,noun,"joven, muchacho",110.1
 810,prezidanto,noun,presidente,110.1
 811,ferio,noun,"vacaciones, día festivo",109.7
-812,kontenta,adjective,"contento, satisfecho",109.1
+812,kontenta,adjective,"satisfecho, contento",109.1
 813,mensogo,noun,mentira,109.1
 814,ie,correlative,en alguna parte,108.7
-815,neniom,correlative,"nada, en absoluto",108.7
+815,neniom,correlative,"nada (ninguna cantidad), en absoluto",108.7
 816,stacidomo,noun,estación (de tren),108.7
 817,ŝtono,noun,piedra,108.7
 818,surmeti,verb,ponerse (ropa),108.7
@@ -835,7 +835,7 @@ rank,word,part_of_speech,spanish,per_million
 834,malfacili,verb,ser difícil,106.8
 835,belega,adjective,"magnífico, precioso",106.7
 836,paĉjo,noun,papá,106.7
-837,posttagmeze,adverb,por la tarde,106.7
+837,posttagmeze,adverb,por la tarde (después del mediodía),106.7
 838,edziniĝi,verb,casarse (la mujer),106.5
 839,tranĉilo,noun,cuchillo,106.5
 840,dependi,verb,depender,106.3
@@ -861,9 +861,9 @@ rank,word,part_of_speech,spanish,per_million
 860,eskapi,verb,escapar,103.4
 861,krii,verb,gritar,103.4
 862,kaŭzo,noun,causa,103.1
-863,ordo,noun,orden,103.1
+863,ordo,noun,orden (buena organización),103.1
 864,supo,noun,sopa,103.1
-865,okupita,adjective,ocupado,102.9
+865,okupita,adjective,ocupado (no libre),102.9
 866,enamiĝi,verb,enamorarse,102.7
 867,forte,adverb,"con fuerza, fuertemente",102.7
 868,politiko,noun,política,102.7
@@ -883,14 +883,14 @@ rank,word,part_of_speech,spanish,per_million
 882,ties,correlative,"de ese, de aquel",100.8
 883,sonĝo,noun,sueño (al dormir),100.5
 884,teksto,noun,texto,100.5
-885,demeti,verb,"quitarse, dejar",100.3
+885,demeti,verb,"quitarse (ropa), depositar",100.3
 886,akompani,verb,acompañar,100.1
 887,antikva,adjective,antiguo,100.1
 888,aserti,verb,"afirmar, sostener",100.1
-889,ŝtato,noun,estado,99.8
+889,ŝtato,noun,Estado (país),99.8
 890,elekto,noun,"elección, opción",99.6
 891,ĝojo,noun,alegría,99.6
-892,maltrafi,verb,"fallar, no acertar",99.6
+892,maltrafi,verb,"no acertar, perder (el tren)",99.6
 893,ok,numeral,ocho,99.6
 894,traduko,noun,traducción,99.6
 895,rimedo,noun,"medio, remedio",99.1
@@ -898,7 +898,7 @@ rank,word,part_of_speech,spanish,per_million
 897,malriĉa,adjective,pobre,98.8
 898,rapida,adjective,rápido,98.8
 899,regiono,noun,región,98.6
-900,banko,noun,banco,97.9
+900,banko,noun,banco (entidad financiera),97.9
 901,lundo,noun,lunes,97.9
 902,kutimo,noun,"costumbre, hábito",97.6
 903,malsati,verb,tener hambre,97.4
@@ -925,7 +925,7 @@ rank,word,part_of_speech,spanish,per_million
 924,kapablo,noun,capacidad,94.5
 925,raporto,noun,informe,94.3
 926,veki,verb,despertar (a alguien),94.3
-927,komuna,adjective,común,94.1
+927,komuna,adjective,"común, compartido",94.1
 928,okulvitro,noun,"gafas, lentes",94.1
 929,loĝejo,noun,"vivienda, domicilio",94.0
 930,kara,adjective,querido,93.8

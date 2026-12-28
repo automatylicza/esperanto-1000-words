@@ -1,0 +1,1000 @@
+la	ο, η, το (οριστικό άρθρο)
+mi	εγώ, με
+esti	είμαι
+vi	εσύ, εσείς
+ne	όχι, δεν
+li	αυτός, αυτόν
+de	από, του/της (κτήση)
+al	προς, σε
+en	σε, μέσα σε
+ke	ότι (σύνδεσμος)
+kaj	και
+tio	εκείνο (πράγμα)
+ĉu	αν (πλάγια ερώτηση)· εισάγει ερώτηση ναι/όχι
+ni	εμείς, μας
+ŝi	αυτή, αυτήν
+tiu	εκείνος, εκείνη
+mia	μου, δικός μου
+por	για, για να
+povi	μπορώ
+kiu	ποιος, που
+havi	έχω
+ili	αυτοί, αυτές, αυτά
+ĉi	εδώ, αυτός εδώ (όπως στο tiu ĉi)
+ĝi	αυτός, αυτή, αυτό (για πράγμα ή ζώο)
+sia	δικός του/της/τους (του υποκειμένου)
+pri	για, σχετικά με
+fari	κάνω
+kio	τι
+via	σου, δικός σου, σας
+diri	λέω
+voli	θέλω
+pli	πιο, περισσότερο
+kun	με, μαζί με
+kiel	πώς, όπως
+scii	ξέρω (ένα γεγονός)
+oni	κανείς, ο κόσμος (γενικά)
+ĉiu	κάθε, καθένας
+da	(μετά από ποσότητα· στα ελληνικά δεν μεταφράζεται: glaso da akvo «ένα ποτήρι νερό»)
+devi	πρέπει, οφείλω
+iri	πηγαίνω
+tie	εκεί
+sed	αλλά
+kiam	πότε, όταν
+tre	πολύ (πριν από επίθετο ή επίρρημα)
+el	από, μέσα από
+se	αν
+ŝati	μου αρέσει, συμπαθώ
+ol	παρά, από (σύγκριση)
+lia	του, δικός του
+paroli	μιλώ
+nur	μόνο
+vidi	βλέπω
+sur	πάνω σε
+plej	ο πιο … απ’ όλους, περισσότερο απ’ όλα
+homo	άνθρωπος
+per	με (μέσο), μέσω
+bona	καλός
+unu	ένα
+je	γενική πρόθεση (je la tria: στις τρεις)
+nia	μας, δικός μας
+veni	έρχομαι
+dum	κατά τη διάρκεια, ενώ
+alia	άλλος
+kial	γιατί
+io	κάτι
+nun	τώρα
+kredi	πιστεύω
+tiel	έτσι, τόσο
+pro	εξαιτίας, λόγω
+jam	ήδη
+neniam	ποτέ
+bone	καλά
+kie	πού
+si	τον εαυτό του/της/τους (του υποκειμένου)
+iu	κάποιος
+ĉio	τα πάντα, όλα
+ankoraŭ	ακόμη
+tempo	χρόνος
+ĉiam	πάντα
+pensi	σκέφτομαι
+granda	μεγάλος
+multa	πολύς
+manĝi	τρώω
+bezoni	χρειάζομαι
+aŭ	ή
+antaŭ	πριν, μπροστά από
+neniu	κανείς, κανένας
+libro	βιβλίο
+infano	παιδί
+jaro	έτος, χρονιά
+lingvo	γλώσσα
+multe	πολύ (σε ποσότητα)
+kiom	πόσο, πόσοι
+vere	αλήθεια, πραγματικά
+vivo	ζωή
+tago	ημέρα
+okazi	συμβαίνει, γίνεται
+ŝia	της, δικός της
+trovi	βρίσκω
+du	δύο
+doni	δίνω
+post	μετά, πίσω από
+domo	σπίτι
+ĉe	σε, κοντά σε
+nenio	τίποτα
+hodiaŭ	σήμερα
+tro	υπερβολικά, πάρα πολύ
+ankaŭ	επίσης, και
+plu	περαιτέρω, πια (ne plu: όχι πια)
+helpi	βοηθώ
+aĉeti	αγοράζω
+resti	μένω, παραμένω
+mono	χρήματα
+afero	πράγμα, υπόθεση
+ĉar	επειδή
+amiko	φίλος
+bela	όμορφος
+nova	καινούργιος, νέος
+tute	εντελώς
+peti	ζητώ, παρακαλώ
+kompreni	καταλαβαίνω
+eĉ	ακόμη και
+tuta	ολόκληρος
+bonvoli	έχω την καλοσύνη να (bonvolu: παρακαλώ)
+laboro	δουλειά, εργασία
+labori	δουλεύω, εργάζομαι
+ĝis	μέχρι
+jen	να, ιδού
+vivi	ζω
+iom	λίγο, κάπως
+atendi	περιμένω
+laŭ	σύμφωνα με, κατά μήκος
+patro	πατέρας
+sen	χωρίς
+rigardi	κοιτάζω, παρακολουθώ
+provi	δοκιμάζω
+lerni	μαθαίνω
+aŭto	αυτοκίνητο
+tiom	τόσο (πολύ)
+legi	διαβάζω
+vorto	λέξη
+tri	τρία
+kelka	μερικοί, κάποιοι
+aŭdi	ακούω
+ami	αγαπώ
+loĝi	κατοικώ, μένω
+horo	ώρα
+deziri	επιθυμώ, εύχομαι
+ofte	συχνά
+ajn	οποιοσδήποτε, -δήποτε (με λέξεις σε ki- και i-)
+senti	νιώθω
+sola	μόνος, μοναδικός
+mem	ο ίδιος (έμφαση)
+mondo	κόσμος
+problemo	πρόβλημα
+viro	άντρας
+hundo	σκύλος
+kia	τι είδους
+eble	ίσως
+lasi	αφήνω
+koni	γνωρίζω (πρόσωπο ή τόπο)
+tia	τέτοιος
+ŝajni	φαίνομαι, δίνω την εντύπωση
+hejme	στο σπίτι
+lando	χώρα
+uzi	χρησιμοποιώ
+morgaŭ	αύριο
+hieraŭ	χθες
+preni	παίρνω
+opinii	νομίζω (έχω γνώμη)
+iam	κάποτε, ποτέ (σε ερώτηση)
+ludi	παίζω
+patrino	μητέρα
+virino	γυναίκα
+ĉambro	δωμάτιο
+inter	ανάμεσα σε
+alveni	φτάνω
+kontraŭ	εναντίον, απέναντι από
+ekzisti	υπάρχω
+unua	πρώτος
+akvo	νερό
+morti	πεθαίνω
+skribi	γράφω
+lernejo	σχολείο
+franca	γαλλικός
+sukcesi	πετυχαίνω, τα καταφέρνω
+ja	πράγματι, βέβαια (έμφαση)
+demandi	ρωτώ
+urbo	πόλη
+foriri	φεύγω
+forgesi	ξεχνώ
+trinki	πίνω
+angla	αγγλικός
+rajti	έχω το δικαίωμα, επιτρέπεται
+do	λοιπόν, άρα
+frazo	πρόταση (λόγου), φράση
+dek	δέκα
+tuj	αμέσως
+nomo	όνομα
+aspekti	δείχνω (εξωτερικά), φαίνομαι
+demando	ερώτηση
+kato	γάτα
+iĝi	γίνομαι
+viziti	επισκέπτομαι
+kapabli	είμαι ικανός
+perdi	χάνω
+ricevi	λαμβάνω, παίρνω
+dio	Θεός, θεός
+reveni	επιστρέφω
+rapide	γρήγορα
+preskaŭ	σχεδόν
+timi	φοβάμαι
+ilia	τους, δικός τους
+sufiĉe	αρκετά
+dormi	κοιμάμαι
+longe	για πολύ, πολλή ώρα
+pordo	πόρτα, πύλη
+knabo	αγόρι
+ĉesi	σταματώ, παύω
+plaĉi	αρέσω (σε κάποιον)
+frato	αδελφός
+esperi	ελπίζω
+okulo	μάτι
+komenci	αρχίζω
+mano	χέρι
+vero	αλήθεια
+tiam	τότε
+knabino	κορίτσι
+malbona	κακός
+edzino	σύζυγος (γυναίκα)
+renkonti	συναντώ
+ideo	ιδέα
+instruisto	δάσκαλος, εκπαιδευτικός
+loko	τόπος, μέρος
+simple	απλά
+necesi	είναι απαραίτητο
+filo	γιος
+persono	άτομο, πρόσωπο (άνθρωπος)
+serĉi	ψάχνω
+studi	σπουδάζω, μελετώ
+gepatro	γονέας
+vojo	δρόμος, διαδρομή
+meti	βάζω
+montri	δείχνω
+baldaŭ	σύντομα
+denove	ξανά
+juna	νέος (σε ηλικία)
+lasta	τελευταίος
+memori	θυμάμαι
+ebli	είναι δυνατό
+grava	σημαντικός
+longa	μακρύς
+feliĉa	ευτυχισμένος
+eraro	λάθος
+amo	αγάπη
+tra	μέσα από, διαμέσου
+letero	γράμμα, επιστολή
+atingi	φτάνω σε, επιτυγχάνω
+troviĝi	βρίσκομαι
+aŭskulti	ακούω (προσεκτικά)
+fratino	αδελφή
+arbo	δέντρο
+apud	δίπλα σε
+scipovi	ξέρω να
+nek	ούτε
+antaŭe	πριν, νωρίτερα
+decidi	αποφασίζω
+malgranda	μικρός
+nokto	νύχτα
+eliri	βγαίνω
+respondi	απαντώ
+vespere	το βράδυ
+semajno	εβδομάδα
+propra	δικός (του)
+certe	βέβαια, σίγουρα
+fojo	φορά
+sama	ίδιος
+vera	αληθινός
+poste	μετά, αργότερα
+sub	κάτω από
+familio	οικογένεια
+fariĝi	γίνομαι, συμβαίνω
+frue	νωρίς
+esperanto	Εσπεράντο (η γλώσσα)
+ĵus	μόλις τώρα
+ambaŭ	και οι δύο
+sidi	κάθομαι (είμαι καθιστός)
+pagi	πληρώνω
+eniri	μπαίνω
+alta	ψηλός, υψηλός
+ŝanĝi	αλλάζω (κάτι)
+kafo	καφές
+kvin	πέντε
+kuracisto	γιατρός
+facile	εύκολα
+ekde	από (χρονικά), εδώ και
+malpli	λιγότερο
+helpo	βοήθεια
+tablo	τραπέζι
+ruĝa	κόκκινος
+fenestro	παράθυρο
+gravi	είναι σημαντικό
+tamen	ωστόσο
+ĉirkaŭ	γύρω από, περίπου
+filmo	ταινία
+malnova	παλιός
+trajno	τρένο
+rakonti	διηγούμαι
+forlasi	εγκαταλείπω, αφήνω
+koro	καρδιά
+akcepti	δέχομαι
+tero	γη, έδαφος
+kanti	τραγουδώ
+pasigi	περνώ (χρόνο)
+jes	ναι
+sendi	στέλνω
+sinjoro	κύριος (τίτλος)
+blanka	άσπρος
+malfermi	ανοίγω
+manki	λείπει
+naĝi	κολυμπώ
+matene	το πρωί
+opinio	γνώμη
+kvazaŭ	σαν να
+igi	κάνω να, προκαλώ
+mortigi	σκοτώνω
+preferi	προτιμώ
+morto	θάνατος
+intenci	σκοπεύω
+stari	στέκομαι
+minuto	λεπτό
+strato	δρόμος (σε πόλη), οδός
+verŝajne	πιθανώς
+malfacile	δύσκολα
+floro	λουλούδι
+teni	κρατώ
+kune	μαζί
+instrui	διδάσκω
+fini	τελειώνω
+konsideri	εξετάζω, θεωρώ
+gajni	κερδίζω
+filino	κόρη
+verda	πράσινος
+monato	μήνας
+kapo	κεφάλι
+dua	δεύτερος
+porti	κουβαλώ
+plenumi	εκπληρώνω
+bedaŭri	λυπάμαι
+ĉiutage	κάθε μέρα
+muziko	μουσική
+ĝardeno	κήπος
+kuri	τρέχω
+besto	ζώο
+festo	γιορτή
+agi	ενεργώ
+historio	ιστορία
+ĉielo	ουρανός
+zorgi	νοιάζομαι, φροντίζω, ανησυχώ
+finfine	επιτέλους
+signifi	σημαίνω
+iomete	λίγο, λιγάκι
+manĝaĵo	φαγητό
+fali	πέφτω
+sekvi	ακολουθώ
+ege	εξαιρετικά
+rivero	ποτάμι
+respondo	απάντηση
+kutime	συνήθως
+telefoni	τηλεφωνώ
+maniero	τρόπος
+nomi	ονομάζω
+klarigi	εξηγώ
+studento	φοιτητής
+forta	δυνατός
+milito	πόλεμος
+mil	χίλια
+birdo	πουλί
+nigra	μαύρος
+situacio	κατάσταση
+vetero	καιρός
+surhavi	φορώ
+suno	ήλιος
+naskiĝi	γεννιέμαι
+elekti	επιλέγω
+plia	επιπλέον
+kapti	πιάνω
+malfacila	δύσκολος
+arbaro	δάσος
+veturi	μετακινούμαι με όχημα
+momento	στιγμή
+danko	ευχαριστίες
+kosti	κοστίζω
+plena	γεμάτος
+krom	εκτός από
+parto	μέρος (ενός συνόλου), τμήμα
+fidi	εμπιστεύομαι
+plano	σχέδιο
+certi	είμαι βέβαιος
+germana	γερμανικός
+pluvi	βρέχει
+edzo	σύζυγος (άνδρας)
+maljuna	ηλικιωμένος
+mensogi	λέω ψέματα
+celo	στόχος, σκοπός
+konsenti	συμφωνώ
+permesi	επιτρέπω
+atenti	προσέχω
+same	εξίσου, ομοίως
+japana	ιαπωνικός
+vizaĝo	πρόσωπο (μέρος του κεφαλιού)
+vendi	πουλώ
+kvar	τέσσερα
+komputilo	υπολογιστής
+certa	βέβαιος
+plori	κλαίω
+vino	κρασί
+ekstere	έξω
+novaĵo	νέο, είδηση
+ĝia	του, της (πράγματος ή ζώου)
+malfrue	αργά (όχι νωρίς)
+temi	πρόκειται για
+kvankam	αν και
+pano	ψωμί
+funkcii	λειτουργώ
+fakte	στην πραγματικότητα
+alporti	φέρνω
+pardoni	συγχωρώ
+for	μακριά (απομάκρυνση)
+ĝuste	σωστά, ακριβώς
+kies	ποιανού, του οποίου
+kreski	μεγαλώνω
+daŭri	διαρκώ, συνεχίζομαι
+konduki	οδηγώ (κάποιον)
+lumo	φως
+blua	μπλε
+akiri	αποκτώ
+vojaĝi	ταξιδεύω
+teo	τσάι
+akcidento	ατύχημα
+riĉa	πλούσιος
+kaŝi	κρύβω
+ho	ω
+pomo	μήλο
+malami	μισώ
+lavi	πλένω
+maro	θάλασσα
+donaco	δώρο
+ludo	παιχνίδι
+lito	κρεβάτι
+interesa	ενδιαφέρων
+ĉevalo	άλογο
+stulta	ανόητος
+stranga	παράξενος
+promesi	υπόσχομαι
+tasko	εργασία, καθήκον
+homa	ανθρώπινος
+pasi	περνώ
+skatolo	κουτί
+fumi	καπνίζω
+rimarki	παρατηρώ, αντιλαμβάνομαι
+traduki	μεταφράζω
+venki	νικώ
+foto	φωτογραφία
+popolo	λαός
+restoracio	εστιατόριο
+finiĝi	τελειώνω (αμετάβατο), λήγω
+parko	πάρκο
+tial	γι’ αυτό
+buso	λεωφορείο
+fermi	κλείνω
+aparteni	ανήκω
+muro	τοίχος
+polico	αστυνομία
+spekti	παρακολουθώ (θέαμα)
+vojaĝo	ταξίδι
+regi	κυβερνώ
+multo	μεγάλη ποσότητα, πολλά
+trafi	βρίσκω τον στόχο, χτυπώ
+kaŭzi	προκαλώ
+ridi	γελώ
+unue	πρώτα
+venonta	ερχόμενος, προσεχής
+ekzameno	εξέταση
+farti	αισθάνομαι (για την υγεία)
+lakto	γάλα
+ĝui	απολαμβάνω
+nomiĝi	ονομάζομαι
+aperi	εμφανίζομαι
+ĝusta	σωστός
+super	πάνω από
+malfrui	αργώ
+fiŝo	ψάρι
+supozi	υποθέτω
+haro	τρίχα, μαλλιά
+leĝo	νόμος
+ĝoji	χαίρομαι
+fakto	γεγονός
+ĉeesti	παρευρίσκομαι
+kuŝi	είμαι ξαπλωμένος
+imagi	φαντάζομαι
+daŭre	συνεχώς
+pravi	έχω δίκιο
+kisi	φιλώ
+oficejo	γραφείο
+ŝategi	μου αρέσει πολύ, λατρεύω
+ulo	τύπος, άτομο
+amikino	φίλη
+bildo	εικόνα
+lernanto	μαθητής, εκπαιδευόμενος
+tridek	τριάντα
+biciklo	ποδήλατο
+malsana	άρρωστος
+korpo	σώμα
+nokte	τη νύχτα
+plura	αρκετοί, διάφοροι
+ŝuo	παπούτσι
+konsilo	συμβουλή
+kialo	λόγος (το γιατί)
+reĝo	βασιλιάς
+sento	αίσθημα, συναίσθημα
+monto	βουνό
+almenaŭ	τουλάχιστον
+apenaŭ	μόλις, ελάχιστα
+pasinta	περασμένος
+precize	με ακρίβεια, ακριβώς
+nu	λοιπόν, ε
+simili	μοιάζω
+voĉo	φωνή
+voki	καλώ, φωνάζω (κάποιον)
+suferi	υποφέρω
+fino	τέλος
+ŝlosilo	κλειδί
+komenciĝi	αρχίζω (αμετάβατο)
+sukceso	επιτυχία
+rifuzi	αρνούμαι
+laca	κουρασμένος
+glaso	ποτήρι
+eta	μικρούλης, πολύ μικρός
+konstrui	χτίζω, κατασκευάζω
+preta	έτοιμος
+verki	συγγράφω, συνθέτω
+alvoki	καλώ, επικαλούμαι
+kuiri	μαγειρεύω
+dudek	είκοσι
+temo	θέμα
+libera	ελεύθερος
+prepari	ετοιμάζω
+solvi	λύνω
+flugi	πετώ
+pluvo	βροχή
+hejmo	σπιτικό, εστία
+rezulto	αποτέλεσμα
+ŝipo	πλοίο
+rakonto	ιστορία, διήγημα
+telefono	τηλέφωνο
+ŝanco	ευκαιρία, τύχη
+rompi	σπάω
+ŝteli	κλέβω
+aĝo	ηλικία
+malantaŭ	πίσω από
+feliĉo	ευτυχία
+eviti	αποφεύγω
+konstruaĵo	κτίριο
+seĝo	καρέκλα
+ekscii	μαθαίνω (ένα νέο), πληροφορούμαι
+ĵeti	ρίχνω
+biero	μπύρα
+purigi	καθαρίζω
+subite	ξαφνικά
+malamiko	εχθρός
+postuli	απαιτώ
+preti	είμαι έτοιμος
+vento	άνεμος
+kanto	τραγούδι
+prezo	τιμή
+dolaro	δολάριο
+des	τόσο (ju pli … des pli: όσο περισσότερο … τόσο περισσότερο)
+sano	υγεία
+ŝajne	φαινομενικά, κατά τα φαινόμενα
+sinjorino	κυρία
+kuko	κέικ, τούρτα
+forto	δύναμη
+vortaro	λεξικό
+hotelo	ξενοδοχείο
+decido	απόφαση
+ĝeni	ενοχλώ
+rezigni	παραιτούμαι, τα παρατώ
+fine	τελικά, επιτέλους
+frukto	φρούτο
+panjo	μαμά
+danci	χορεύω
+simpla	απλός
+duono	μισό
+proponi	προτείνω
+scivoli	αναρωτιέμαι, έχω περιέργεια
+koloro	χρώμα
+malsano	ασθένεια
+varma	ζεστός
+reiri	γυρίζω πίσω, ξαναπηγαίνω
+kelkfoje	μερικές φορές
+bebo	μωρό
+pripensi	σκέφτομαι καλά, εξετάζω
+aĵo	πράγμα (αντικείμενο)
+piedo	πόδι (κάτω από τον αστράγαλο), πατούσα
+nepre	οπωσδήποτε
+bedaŭrinde	δυστυχώς
+folio	φύλλο
+regulo	κανόνας
+ses	έξι
+estonteco	μέλλον
+farita	φτιαγμένος, που έχει γίνει
+okupata	απασχολημένος
+ovo	αυγό
+projekto	έργο (προς υλοποίηση), σχέδιο
+starigi	στήνω, τοποθετώ όρθιο
+ŝatata	αγαπημένος
+aldoni	προσθέτω
+fama	διάσημος
+prezenti	παρουσιάζω
+aĝa	(τόσων) ετών, μεγάλος σε ηλικία
+fajro	φωτιά
+bonega	εξαιρετικός, υπέροχος
+kristnasko	Χριστούγεννα
+halti	σταματώ (παύω να κινούμαι)
+bruna	καφέ
+posedi	κατέχω
+diferenco	διαφορά
+ia	κάποιου είδους
+penso	σκέψη
+promeni	κάνω βόλτα
+krei	δημιουργώ
+erari	κάνω λάθος
+animo	ψυχή
+danki	ευχαριστώ
+najbaro	γείτονας
+ŝanĝiĝi	αλλάζω (αμετάβατο), μεταβάλλομαι
+flanko	πλευρά
+malbone	άσχημα, κακώς
+propono	πρόταση (προς αποδοχή)
+trakti	χειρίζομαι, πραγματεύομαι
+neĝo	χιόνι
+malvarma	κρύος
+usona	αμερικανικός (των ΗΠΑ)
+ju	όσο (ju pli … des pli: όσο περισσότερο … τόσο περισσότερο)
+vilaĝo	χωριό
+enlitiĝi	πηγαίνω για ύπνο
+edziĝi	παντρεύομαι (για άνδρα)
+ellitiĝi	σηκώνομαι από το κρεβάτι
+proksime	κοντά
+registaro	κυβέρνηση
+insulo	νησί
+rajto	δικαίωμα
+prefere	κατά προτίμηση
+aviadilo	αεροπλάνο
+boni	είναι καλό
+ĉapelo	καπέλο
+malmulta	λίγος
+emi	έχω τάση να
+valori	αξίζω (έχω αξία)
+inviti	προσκαλώ
+ĉemizo	πουκάμισο
+anstataŭ	αντί για
+konfesi	ομολογώ
+malaperi	εξαφανίζομαι
+klaso	τάξη
+facila	εύκολος
+ĉina	κινεζικός
+robo	φόρεμα
+vesto	ρούχο, ένδυμα
+stiri	κατευθύνω, οδηγώ
+terura	τρομερός
+tuŝi	αγγίζω
+diskuti	συζητώ
+afabla	φιλικός, ευγενικός
+sufiĉi	αρκεί
+interesi	ενδιαφέρω
+romano	μυθιστόρημα
+nuntempe	στις μέρες μας
+proksima	κοντινός
+malsama	διαφορετικός
+okazo	περίσταση, περίπτωση
+stelo	αστέρι
+danĝera	επικίνδυνος
+viando	κρέας
+kuirejo	κουζίνα
+savi	σώζω
+horloĝo	ρολόι
+malŝati	αντιπαθώ
+proksimume	περίπου
+relative	σχετικά
+ekiri	ξεκινώ
+mateno	πρωί
+paco	ειρήνη
+vespermanĝo	δείπνο
+ĉie	παντού
+espero	ελπίδα
+kastelo	κάστρο
+naturo	φύση
+nombro	αριθμός (ποσότητα)
+sekreto	μυστικό
+kampo	χωράφι, πεδίο
+konsisti	αποτελούμαι
+malfermita	ανοιχτός
+inteligenta	έξυπνος
+celi	στοχεύω
+dento	δόντι
+vestaĵo	ρούχο, κομμάτι ρουχισμού
+luno	φεγγάρι
+leciono	μάθημα
+malmulte	λίγο (όχι πολύ)
+situi	βρίσκομαι (σε θέση)
+aero	αέρας
+doloro	πόνος
+forigi	αφαιρώ, απομακρύνω
+brako	βραχίονας, μπράτσο
+arto	τέχνη
+neniel	με κανέναν τρόπο
+avo	παππούς
+mesaĝo	μήνυμα
+plani	σχεδιάζω
+aĝi	είμαι (κάποιας) ηλικίας
+informo	πληροφορία
+vespero	βράδυ
+religio	θρησκεία
+kutimi	συνηθίζω
+ree	πάλι
+flava	κίτρινος
+ago	πράξη
+universitato	πανεπιστήμιο
+plezuro	ευχαρίστηση
+rusa	ρωσικός
+sako	σάκος, τσάντα
+revo	όνειρο (επιθυμία), ονειροπόληση
+daŭrigi	συνεχίζω (κάτι)
+manĝo	γεύμα
+biblioteko	βιβλιοθήκη
+foje	μία φορά, κάποτε
+interesiĝi	ενδιαφέρομαι
+onklo	θείος
+mallonga	κοντός, σύντομος
+nutraĵo	τροφή
+fremda	ξένος
+ripari	επισκευάζω
+sperto	εμπειρία
+taso	φλιτζάνι
+ŝajnigi	προσποιούμαι
+konduti	συμπεριφέρομαι
+soni	ηχώ, ακούγομαι
+rapidi	βιάζομαι
+konservi	διατηρώ
+tria	τρίτος
+rilato	σχέση
+malkovri	ανακαλύπτω
+vekiĝi	ξυπνώ
+amuza	αστείος, διασκεδαστικός
+pardono	συγχώρεση, συγγνώμη
+elteni	αντέχω
+diversa	διάφορος
+lago	λίμνη
+partopreni	συμμετέχω
+koleri	είμαι θυμωμένος
+saĝa	σοφός
+dika	χοντρός
+cent	εκατό
+teamo	ομάδα (αθλητική, εργασίας)
+kunveno	συνάντηση, σύσκεψη
+agrabla	ευχάριστος
+butiko	μαγαζί
+konduto	συμπεριφορά
+eblo	δυνατότητα
+scio	γνώση
+konsili	συμβουλεύω
+multekosta	ακριβός
+danĝero	κίνδυνος
+pura	καθαρός
+bruo	θόρυβος
+esprimi	εκφράζω
+timo	φόβος
+deziro	επιθυμία
+planedo	πλανήτης
+ĉefurbo	πρωτεύουσα
+kalkuli	υπολογίζω
+mortinta	νεκρός
+malofte	σπάνια
+silenti	σιωπώ
+taŭgi	είμαι κατάλληλος, ταιριάζω
+buŝo	στόμα
+malrapide	αργά (όχι γρήγορα)
+dolori	πονάει
+hejmtasko	εργασία για το σπίτι
+estro	αρχηγός, αφεντικό
+renkontiĝi	συναντιόμαστε
+rozo	τριαντάφυλλο
+orelo	αυτί
+konata	γνωστός
+grupo	ομάδα, γκρουπ
+kioma	ο πόστος, ποιος στη σειρά
+solvo	λύση
+somero	καλοκαίρι
+ŝerco	αστείο
+hispana	ισπανικός
+sep	επτά
+posteno	θέση εργασίας
+sciigi	ενημερώνω
+freneza	τρελός
+plendi	παραπονιέμαι
+kontroli	ελέγχω
+junulo	νεαρός, νέος
+prezidanto	πρόεδρος
+ferio	διακοπές
+kontenta	ικανοποιημένος
+mensogo	ψέμα
+ie	κάπου
+neniom	καθόλου
+stacidomo	σιδηροδρομικός σταθμός
+ŝtono	πέτρα
+surmeti	βάζω (ρούχο), τοποθετώ πάνω
+gazeto	εφημερίδα, περιοδικό
+kruro	πόδι (σκέλος)
+medikamento	φάρμακο
+malgraŭ	παρά (π.χ. παρά τη βροχή)
+ĉarma	γοητευτικός
+maljunulo	γέρος, ηλικιωμένος
+bati	χτυπώ, δέρνω
+france	στα γαλλικά
+avino	γιαγιά
+jarcento	αιώνας
+levi	σηκώνω
+gasto	επισκέπτης, καλεσμένος
+meriti	αξίζω, μου αξίζει (κάτι)
+aliulo	κάποιος άλλος
+komenco	αρχή
+malfacili	είναι δύσκολο
+belega	πανέμορφος
+paĉjo	μπαμπάς
+posttagmeze	το απόγευμα
+edziniĝi	παντρεύομαι (για γυναίκα)
+tranĉilo	μαχαίρι
+dependi	εξαρτώμαι
+menso	νους, μυαλό
+botelo	μπουκάλι
+donaci	χαρίζω
+fojfoje	πότε πότε
+koramikino	κοπέλα (σύντροφος), φιλενάδα
+griza	γκρίζος, γκρι
+konscii	έχω επίγνωση
+ponto	γέφυρα
+rekoni	αναγνωρίζω
+batali	μάχομαι
+disponi	διαθέτω
+malsanulejo	νοσοκομείο
+formo	μορφή, σχήμα
+ene	μέσα
+drinki	πίνω αλκοόλ
+enhavi	περιέχω
+klopodi	προσπαθώ, καταβάλλω προσπάθεια
+veri	είναι αλήθεια
+ĝustatempe	στην ώρα, εγκαίρως
+eskapi	ξεφεύγω, δραπετεύω
+krii	φωνάζω, κραυγάζω
+kaŭzo	αιτία
+ordo	τάξη (τακτοποίηση), σειρά
+supo	σούπα
+okupita	κατειλημμένος, απασχολημένος
+enamiĝi	ερωτεύομαι
+forte	δυνατά, έντονα
+politiko	πολιτική
+bongusta	νόστιμος
+televido	τηλεόραση
+entrepreno	επιχείρηση, εγχείρημα
+peco	κομμάτι
+turni	γυρίζω (κάτι), στρέφω
+klare	ξεκάθαρα
+mirinda	θαυμάσιος
+marŝi	περπατώ, βαδίζω
+rideti	χαμογελώ
+ĉefa	κύριος (πιο σημαντικός), βασικός
+fermita	κλειστός
+observi	παρατηρώ (συστηματικά)
+papero	χαρτί
+ties	εκείνου, εκείνης (κτητικό)
+sonĝo	όνειρο (στον ύπνο)
+teksto	κείμενο
+demeti	βγάζω, αφήνω κάτω
+akompani	συνοδεύω
+antikva	αρχαίος
+aserti	ισχυρίζομαι
+ŝtato	κράτος
+elekto	επιλογή, εκλογή
+ĝojo	χαρά
+maltrafi	αστοχώ, χάνω (το λεωφορείο)
+ok	οκτώ
+traduko	μετάφραση
+rimedo	μέσο (για έναν σκοπό)
+ripozi	ξεκουράζομαι
+malriĉa	φτωχός
+rapida	γρήγορος
+regiono	περιοχή
+banko	τράπεζα
+lundo	Δευτέρα
+kutimo	έθιμο, συνήθεια
+malsati	πεινώ
+scienco	επιστήμη
+sekva	επόμενος, ακόλουθος
+subteni	στηρίζω
+preĝejo	εκκλησία
+sistemo	σύστημα
+superi	ξεπερνώ
+konvinki	πείθω
+malproksime	μακριά
+vintro	χειμώνας
+saluto	χαιρετισμός
+miliono	εκατομμύριο
+matematiko	μαθηματικά
+soldato	στρατιώτης
+firmao	εταιρεία
+frapi	χτυπώ (π.χ. την πόρτα), κρούω
+grandega	τεράστιος
+kompreneble	φυσικά, βεβαίως
+kulturo	πολιτισμός
+mendi	παραγγέλνω
+supre	πάνω, ψηλά
+kapablo	ικανότητα
+raporto	αναφορά, έκθεση
+veki	ξυπνώ (κάποιον)
+komuna	κοινός
+okulvitro	γυαλιά
+loĝejo	κατοικία
+kara	αγαπητός
+paŝo	βήμα
+sango	αίμα
+sorto	μοίρα, τύχη
+homaro	ανθρωπότητα
+malhelpi	εμποδίζω
+bileto	εισιτήριο
+kinejo	κινηματογράφος
+eksterlande	στο εξωτερικό
+sperti	βιώνω
+memoro	μνήμη
+nutri	τρέφω
+serioza	σοβαρός
+artikolo	άρθρο
+hararo	μαλλιά (του κεφαλιού)
+kolekti	συλλέγω
+libereco	ελευθερία
+trans	πέρα από
+mantelo	παλτό, μανδύας
+sukero	ζάχαρη
+samtempe	ταυτόχρονα
+nubo	σύννεφο
+internacia	διεθνής
+koncerne	όσον αφορά
+perfekta	τέλειος
+sidiĝi	κάθομαι (παίρνω θέση)
+utili	είμαι χρήσιμος
+parolado	ομιλία
+tagmanĝo	μεσημεριανό γεύμα
+malplena	άδειος
+rigardo	βλέμμα
+freŝa	φρέσκος
+premi	πιέζω
+devo	καθήκον, υποχρέωση
+haltigi	σταματώ (κάτι)
+malsukcesi	αποτυγχάνω
+krimo	έγκλημα
+manko	έλλειψη
+adreso	διεύθυνση
+socio	κοινωνία
+sesa	έκτος
+trompi	εξαπατώ
+ĵurnalo	εφημερίδα
+promeso	υπόσχεση
+malsani	είμαι άρρωστος
+nazo	μύτη
+utila	χρήσιμος
+itala	ιταλικός
+stacio	σταθμός
+fieri	είμαι περήφανος
+kurso	κύκλος μαθημάτων, μάθημα
+armilo	όπλο
+prizorgi	φροντίζω, περιποιούμαι
+advokato	δικηγόρος
+flughaveno	αεροδρόμιο
+numero	αριθμός (σε σειρά)
+dubi	αμφιβάλλω
+plenigi	γεμίζω
+verko	έργο
+eŭropa	ευρωπαϊκός
+tagmanĝi	τρώω μεσημεριανό, γευματίζω
+antaŭa	προηγούμενος
+maltrankviliĝi	αρχίζω να ανησυχώ
+protekti	προστατεύω
+redoni	επιστρέφω (δίνω πίσω)
+malfacilaĵo	δυσκολία
+natura	φυσικός
+necesa	απαραίτητος
+taŭga	κατάλληλος
+malbono	κακό
+fingro	δάχτυλο

@@ -1,5 +1,5 @@
 la	il, lo, la, i, gli, le
-mi	io
+mi	io, me
 esti	essere
 vi	tu, voi
 ne	non, no
@@ -44,7 +44,7 @@ kiam	quando
 tre	molto, assai
 el	da, fuori da
 se	se
-ŝati	apprezzare, gradire, amare
+ŝati	apprezzare, gradire
 ol	di, che (dopo un comparativo)
 lia	suo (di lui)
 paroli	parlare
@@ -75,7 +75,7 @@ si	sé, se stesso
 iu	qualcuno, qualche
 ĉio	tutto, ogni cosa
 ankoraŭ	ancora, tuttora
-tempo	tempo
+tempo	tempo (che passa)
 ĉiam	sempre
 pensi	pensare
 granda	grande
@@ -100,7 +100,7 @@ trovi	trovare
 du	due
 doni	dare
 post	dopo, dietro
-domo	casa
+domo	casa (edificio)
 ĉe	presso, da, a
 nenio	niente, nulla
 hodiaŭ	oggi
@@ -117,11 +117,11 @@ amiko	amico
 bela	bello
 nova	nuovo
 tute	del tutto, completamente
-peti	chiedere, richiedere
+peti	chiedere (una cosa), richiedere
 kompreni	capire, comprendere
 eĉ	perfino, persino
 tuta	tutto, intero
-bonvoli	compiacersi (bonvolu: per favore)
+bonvoli	avere la bontà di (bonvolu: per favore)
 laboro	lavoro
 labori	lavorare
 ĝis	fino a
@@ -129,7 +129,7 @@ jen	ecco
 vivi	vivere
 iom	un po’, una certa quantità
 atendi	aspettare, attendere
-laŭ	secondo, lungo
+laŭ	secondo (conforme a), lungo (una strada)
 patro	padre
 sen	senza
 rigardi	guardare
@@ -168,7 +168,7 @@ morgaŭ	domani
 hieraŭ	ieri
 preni	prendere
 opinii	ritenere, pensare
-iam	un giorno, una volta, mai
+iam	un giorno, una volta, mai (nelle domande)
 ludi	giocare, suonare (uno strumento)
 patrino	madre
 virino	donna
@@ -185,7 +185,7 @@ lernejo	scuola
 franca	francese
 sukcesi	riuscire, avere successo
 ja	davvero, infatti
-demandi	domandare, chiedere
+demandi	domandare, chiedere (fare una domanda)
 urbo	città
 foriri	andare via, partire
 forgesi	dimenticare
@@ -217,11 +217,11 @@ longe	a lungo
 pordo	porta
 knabo	ragazzo
 ĉesi	cessare, smettere
-plaĉi	piacere
+plaĉi	piacere (a qualcuno)
 frato	fratello
 esperi	sperare
 okulo	occhio
-komenci	cominciare, iniziare
+komenci	cominciare (qualcosa), iniziare
 mano	mano
 vero	verità
 tiam	allora, in quel momento
@@ -239,11 +239,11 @@ persono	persona
 serĉi	cercare
 studi	studiare
 gepatro	genitore
-vojo	via, strada, cammino
+vojo	strada, cammino, via
 meti	mettere
 montri	mostrare
 baldaŭ	fra poco, presto
-denove	di nuovo
+denove	di nuovo, un’altra volta
 juna	giovane
 lasta	ultimo
 memori	ricordare, ricordarsi
@@ -256,7 +256,7 @@ amo	amore
 tra	attraverso
 letero	lettera
 atingi	raggiungere, ottenere
-troviĝi	trovarsi, essere situato
+troviĝi	trovarsi, essere (in un luogo)
 aŭskulti	ascoltare
 fratino	sorella
 arbo	albero
@@ -279,7 +279,7 @@ vera	vero
 poste	poi, più tardi
 sub	sotto
 familio	famiglia
-fariĝi	diventare
+fariĝi	diventare, farsi
 frue	presto, di buon’ora
 esperanto	esperanto (la lingua)
 ĵus	appena, poco fa
@@ -288,7 +288,7 @@ sidi	sedere, stare seduto
 pagi	pagare
 eniri	entrare
 alta	alto
-ŝanĝi	cambiare
+ŝanĝi	cambiare (qualcosa)
 kafo	caffè
 kvin	cinque
 kuracisto	medico, dottore
@@ -317,7 +317,7 @@ sendi	inviare, mandare
 sinjoro	signore
 blanka	bianco
 malfermi	aprire
-manki	mancare
+manki	mancare (non esserci)
 naĝi	nuotare
 matene	la mattina
 opinio	opinione
@@ -329,22 +329,22 @@ morto	morte
 intenci	avere intenzione di, intendere
 stari	stare in piedi
 minuto	minuto
-strato	strada, via
+strato	via, strada (in città)
 verŝajne	probabilmente
 malfacile	con difficoltà
 floro	fiore
 teni	tenere
 kune	insieme
 instrui	insegnare
-fini	finire, terminare
+fini	finire (qualcosa), terminare
 konsideri	considerare
 gajni	guadagnare, vincere
 filino	figlia
 verda	verde
 monato	mese
 kapo	testa
-dua	secondo
-porti	portare
+dua	secondo (2º)
+porti	portare (con sé), trasportare
 plenumi	adempiere, realizzare
 bedaŭri	dispiacersi, rimpiangere
 ĉiutage	ogni giorno
@@ -383,7 +383,7 @@ surhavi	indossare, avere addosso
 suno	sole
 naskiĝi	nascere
 elekti	scegliere
-plia	ulteriore, altro
+plia	ulteriore, in più
 kapti	afferrare, catturare
 malfacila	difficile
 arbaro	foresta, bosco
@@ -424,7 +424,7 @@ kvankam	sebbene, benché
 pano	pane
 funkcii	funzionare
 fakte	in effetti, di fatto
-alporti	portare, recare
+alporti	portare (qui), recare
 pardoni	perdonare
 for	via, lontano
 ĝuste	esattamente, proprio
@@ -554,7 +554,7 @@ rezulto	risultato
 ŝipo	nave
 rakonto	racconto
 telefono	telefono
-ŝanco	fortuna, opportunità
+ŝanco	opportunità, fortuna
 rompi	rompere
 ŝteli	rubare
 aĝo	età
@@ -610,7 +610,7 @@ regulo	regola
 ses	sei
 estonteco	futuro
 farita	fatto, realizzato
-okupata	occupato, impegnato
+okupata	occupato (a fare qualcosa), impegnato
 ovo	uovo
 projekto	progetto
 starigi	erigere, fondare, mettere in piedi
@@ -667,7 +667,7 @@ klaso	classe
 facila	facile
 ĉina	cinese
 robo	abito, vestito (da donna)
-vesto	indumento
+vesto	vestiario, indumento
 stiri	guidare, pilotare (un veicolo)
 terura	terribile, spaventoso
 tuŝi	toccare
@@ -686,7 +686,7 @@ viando	carne
 kuirejo	cucina
 savi	salvare
 horloĝo	orologio
-malŝati	detestare, non apprezzare
+malŝati	non gradire, disprezzare
 proksimume	approssimativamente, circa
 relative	relativamente
 ekiri	mettersi in cammino, partire
@@ -709,7 +709,7 @@ vestaĵo	indumento, capo d’abbigliamento
 luno	luna
 leciono	lezione
 malmulte	poco
-situi	trovarsi, essere situato
+situi	essere situato, trovarsi
 aero	aria
 doloro	dolore
 forigi	rimuovere, eliminare
@@ -724,14 +724,14 @@ informo	informazione
 vespero	sera
 religio	religione
 kutimi	avere l’abitudine di, solere
-ree	di nuovo
+ree	nuovamente, di nuovo
 flava	giallo
 ago	azione, atto
 universitato	università
-plezuro	piacere
+plezuro	piacere (gioia)
 rusa	russo
 sako	sacco, sacchetto
-revo	fantasticheria, sogno (da svegli)
+revo	sogno (aspirazione), fantasticheria
 daŭrigi	continuare, proseguire
 manĝo	pasto
 biblioteko	biblioteca
@@ -773,7 +773,7 @@ scio	conoscenza, sapere
 konsili	consigliare
 multekosta	costoso, caro
 danĝero	pericolo
-pura	puro, pulito
+pura	pulito, puro
 bruo	rumore
 esprimi	esprimere
 timo	paura
@@ -809,10 +809,10 @@ kontroli	controllare, verificare
 junulo	giovane, ragazzo
 prezidanto	presidente
 ferio	vacanza, giorno festivo
-kontenta	contento, soddisfatto
+kontenta	soddisfatto, contento
 mensogo	bugia
 ie	da qualche parte
-neniom	per niente, affatto
+neniom	niente (nessuna quantità), per niente
 stacidomo	stazione ferroviaria
 ŝtono	pietra, sasso
 surmeti	mettersi addosso, indossare
@@ -821,7 +821,7 @@ kruro	gamba
 medikamento	medicina, farmaco
 malgraŭ	nonostante, malgrado
 ĉarma	incantevole, grazioso
-maljunulo	vecchio, anziano
+maljunulo	uomo anziano, vecchio
 bati	picchiare, battere
 france	in francese
 avino	nonna
@@ -860,9 +860,9 @@ veri	essere vero
 eskapi	scappare, fuggire
 krii	gridare
 kaŭzo	causa
-ordo	ordine
+ordo	ordine (buona disposizione)
 supo	zuppa, minestra
-okupita	occupato, impegnato
+okupita	occupato (non libero)
 enamiĝi	innamorarsi
 forte	forte, fortemente
 politiko	politica
@@ -880,16 +880,16 @@ fermita	chiuso
 observi	osservare
 papero	carta
 ties	di quello, di quella
-sonĝo	sogno
+sonĝo	sogno (nel sonno)
 teksto	testo
-demeti	togliere, deporre
+demeti	togliersi (un indumento), deporre
 akompani	accompagnare
 antikva	antico
 aserti	asserire, affermare
-ŝtato	stato
+ŝtato	Stato (paese)
 elekto	scelta, elezione
 ĝojo	gioia
-maltrafi	mancare, non colpire
+maltrafi	mancare (il bersaglio), perdere (il treno)
 ok	otto
 traduko	traduzione
 rimedo	rimedio, mezzo

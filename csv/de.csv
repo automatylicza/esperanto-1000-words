@@ -1,7 +1,7 @@
 rank,word,part_of_speech,german,per_million
 1,la,article,"der, die, das",60872.6
 2,mi,pronoun,"ich, mich",44461.8
-3,esti,verb,sein,40933.8
+3,esti,verb,sein (Verb),40933.8
 4,vi,pronoun,"du, ihr, Sie",25023.8
 5,ne,particle,"nein, nicht",24162.6
 6,li,pronoun,"er, ihn",16212.2
@@ -14,7 +14,7 @@ rank,word,part_of_speech,german,per_million
 13,ĉu,particle,ob; leitet eine Ja-Nein-Frage ein,10352.5
 14,ni,pronoun,"wir, uns",10077.2
 15,ŝi,pronoun,sie (Singular),8607.8
-16,tiu,correlative,"dieser, jener, der da",8421.1
+16,tiu,correlative,"jener, der da, dieser",8421.1
 17,mia,possessive,mein,7759.4
 18,por,preposition,"für, um … zu",7021.5
 19,povi,verb,können,6606.7
@@ -22,7 +22,7 @@ rank,word,part_of_speech,german,per_million
 21,havi,verb,haben,6342.6
 22,ili,pronoun,sie (Plural),5824.4
 23,ĉi,particle,"hier, dieser (wie in tiu ĉi)",5538.4
-24,ĝi,pronoun,es,5272.9
+24,ĝi,pronoun,"er, sie, es (Ding oder Tier)",5272.9
 25,sia,possessive,"sein eigener, ihr eigener",5229.9
 26,pri,preposition,über (ein Thema),5222.0
 27,fari,verb,"machen, tun",5113.3
@@ -41,7 +41,7 @@ rank,word,part_of_speech,german,per_million
 40,iri,verb,"gehen, fahren",3050.1
 41,tie,correlative,"dort, da",2985.3
 42,sed,conjunction,"aber, sondern",2967.6
-43,kiam,correlative,"wann, wenn",2860.3
+43,kiam,correlative,"wann, wenn, als (zeitlich)",2860.3
 44,tre,adverb,sehr,2826.6
 45,el,preposition,"aus, aus … heraus",2797.5
 46,se,conjunction,"wenn, falls",2632.5
@@ -54,7 +54,7 @@ rank,word,part_of_speech,german,per_million
 53,sur,preposition,auf,2309.1
 54,plej,adverb,am meisten (Superlativ),2189.4
 55,homo,noun,Mensch,2181.0
-56,per,preposition,"mit, mittels",2181.0
+56,per,preposition,"mithilfe von, mit",2181.0
 57,bona,adjective,gut,1958.4
 58,unu,numeral,"eins, ein",1926.9
 59,je,preposition,"um, an, zu (allgemeine Präposition)",1855.0
@@ -107,7 +107,7 @@ rank,word,part_of_speech,german,per_million
 106,hodiaŭ,adverb,heute,1124.7
 107,tro,adverb,"zu, zu viel",1119.9
 108,ankaŭ,adverb,auch,1112.4
-109,plu,adverb,"weiter, noch",1108.8
+109,plu,adverb,"weiter, noch (ne plu: nicht mehr)",1108.8
 110,helpi,verb,helfen,1100.0
 111,aĉeti,verb,kaufen,1090.3
 112,resti,verb,bleiben,1079.6
@@ -165,7 +165,7 @@ rank,word,part_of_speech,german,per_million
 164,hejme,adverb,zu Hause,716.1
 165,lando,noun,Land,698.8
 166,uzi,verb,"benutzen, verwenden",697.4
-167,morgaŭ,adverb,morgen,677.3
+167,morgaŭ,adverb,morgen (am nächsten Tag),677.3
 168,hieraŭ,adverb,gestern,674.6
 169,preni,verb,nehmen,672.9
 170,opinii,verb,meinen,672.7
@@ -208,7 +208,7 @@ rank,word,part_of_speech,german,per_million
 207,ricevi,verb,"bekommen, erhalten",520.1
 208,dio,noun,Gott,517.3
 209,reveni,verb,zurückkommen,516.8
-210,rapide,adverb,schnell,514.8
+210,rapide,adverb,schnell (Adverb),514.8
 211,preskaŭ,adverb,"fast, beinahe",512.0
 212,timi,verb,"fürchten, Angst haben",510.1
 213,ilia,possessive,ihr (von ihnen),510.0
@@ -227,7 +227,7 @@ rank,word,part_of_speech,german,per_million
 226,vero,noun,Wahrheit,472.8
 227,tiam,correlative,"dann, damals",470.2
 228,knabino,noun,Mädchen,469.7
-229,malbona,adjective,schlecht,468.3
+229,malbona,adjective,"schlecht, schlimm",468.3
 230,edzino,noun,Ehefrau,461.8
 231,renkonti,verb,"treffen, begegnen",461.1
 232,ideo,noun,Idee,459.0
@@ -263,7 +263,7 @@ rank,word,part_of_speech,german,per_million
 262,arbo,noun,Baum,387.2
 263,apud,preposition,"neben, bei",385.8
 264,scipovi,verb,"können, beherrschen",385.5
-265,nek,conjunction,"weder, noch",383.1
+265,nek,conjunction,"auch nicht, weder … noch",383.1
 266,antaŭe,adverb,"vorher, früher",382.6
 267,decidi,verb,"entscheiden, beschließen",381.9
 268,malgranda,adjective,klein,381.7
@@ -280,7 +280,7 @@ rank,word,part_of_speech,german,per_million
 279,poste,adverb,"danach, später",361.0
 280,sub,preposition,unter,355.3
 281,familio,noun,Familie,355.1
-282,fariĝi,verb,werden,354.3
+282,fariĝi,verb,"werden, entstehen",354.3
 283,frue,adverb,früh,350.7
 284,esperanto,noun,Esperanto (die Sprache),349.3
 285,ĵus,adverb,"gerade eben, soeben",349.3
@@ -293,7 +293,7 @@ rank,word,part_of_speech,german,per_million
 292,kafo,noun,Kaffee,330.4
 293,kvin,numeral,fünf,330.1
 294,kuracisto,noun,"Arzt, Ärztin",329.9
-295,facile,adverb,"leicht, einfach",328.4
+295,facile,adverb,"leicht (Adverb), mühelos",328.4
 296,ekde,preposition,"seit, ab",327.9
 297,malpli,adverb,weniger,325.8
 298,helpo,noun,Hilfe,325.3
@@ -304,7 +304,7 @@ rank,word,part_of_speech,german,per_million
 303,tamen,adverb,"dennoch, trotzdem",316.7
 304,ĉirkaŭ,preposition,"um, etwa",313.6
 305,filmo,noun,Film,312.9
-306,malnova,adjective,alt,309.7
+306,malnova,adjective,alt (bei Dingen),309.7
 307,trajno,noun,Zug,309.5
 308,rakonti,verb,erzählen,309.3
 309,forlasi,verb,verlassen,309.0
@@ -345,7 +345,7 @@ rank,word,part_of_speech,german,per_million
 344,monato,noun,Monat,278.8
 345,kapo,noun,Kopf,278.5
 346,dua,adjective,zweiter,277.6
-347,porti,verb,"tragen, bringen",277.3
+347,porti,verb,tragen (mit sich),277.3
 348,plenumi,verb,"erfüllen, ausführen",276.6
 349,bedaŭri,verb,bedauern,275.4
 350,ĉiutage,adverb,"täglich, jeden Tag",275.1
@@ -355,10 +355,10 @@ rank,word,part_of_speech,german,per_million
 354,besto,noun,Tier,265.4
 355,festo,noun,"Fest, Feier",265.3
 356,agi,verb,"handeln, tätig sein",264.8
-357,historio,noun,Geschichte,264.1
+357,historio,noun,Geschichte (Vergangenheit),264.1
 358,ĉielo,noun,Himmel,262.5
 359,zorgi,verb,"sich kümmern, sorgen",262.4
-360,finfine,adverb,"schließlich, endlich",262.0
+360,finfine,adverb,"endlich (nach langem Warten), schließlich",262.0
 361,signifi,verb,bedeuten,260.5
 362,iomete,adverb,"ein wenig, ein bisschen",260.0
 363,manĝaĵo,noun,"Essen, Speise",259.3
@@ -418,7 +418,7 @@ rank,word,part_of_speech,german,per_million
 417,vino,noun,Wein,220.7
 418,ekstere,adverb,"draußen, außerhalb",220.2
 419,novaĵo,noun,"Neuigkeit, Nachricht",219.5
-420,ĝia,possessive,sein (von es),218.5
+420,ĝia,possessive,"sein, ihr (Ding oder Tier)",218.5
 421,malfrue,adverb,spät,218.5
 422,temi,verb,"handeln von, es geht um",218.3
 423,kvankam,conjunction,"obwohl, obgleich",217.4
@@ -536,7 +536,7 @@ rank,word,part_of_speech,german,per_million
 535,sukceso,noun,Erfolg,173.4
 536,rifuzi,verb,"ablehnen, verweigern",173.2
 537,laca,adjective,müde,173.0
-538,glaso,noun,Glas,172.5
+538,glaso,noun,Glas (zum Trinken),172.5
 539,eta,adjective,"klein, winzig",171.8
 540,konstrui,verb,"bauen, errichten",171.8
 541,preta,adjective,"bereit, fertig",171.3
@@ -587,7 +587,7 @@ rank,word,part_of_speech,german,per_million
 586,decido,noun,"Entscheidung, Beschluss",155.5
 587,ĝeni,verb,stören,155.5
 588,rezigni,verb,"verzichten, aufgeben",155.4
-589,fine,adverb,"endlich, schließlich",155.2
+589,fine,adverb,"schließlich, am Ende",155.2
 590,frukto,noun,"Frucht, Obst",154.7
 591,panjo,noun,"Mama, Mutti",154.0
 592,danci,verb,tanzen,153.8
@@ -611,7 +611,7 @@ rank,word,part_of_speech,german,per_million
 610,ses,numeral,sechs,149.7
 611,estonteco,noun,Zukunft,149.5
 612,farita,adjective,"gemacht, getan",149.5
-613,okupata,adjective,"beschäftigt, besetzt",149.4
+613,okupata,adjective,beschäftigt (mit etwas),149.4
 614,ovo,noun,Ei,149.4
 615,projekto,noun,"Projekt, Plan",149.2
 616,starigi,verb,"aufstellen, errichten",148.8
@@ -619,7 +619,7 @@ rank,word,part_of_speech,german,per_million
 618,aldoni,verb,hinzufügen,148.5
 619,fama,adjective,berühmt,148.0
 620,prezenti,verb,"vorstellen, präsentieren",148.0
-621,aĝa,adjective,"alt, betagt",147.6
+621,aĝa,adjective,"… Jahre alt, betagt",147.6
 622,fajro,noun,Feuer,147.3
 623,bonega,adjective,"ausgezeichnet, großartig",147.1
 624,kristnasko,noun,Weihnachten,147.0
@@ -637,7 +637,7 @@ rank,word,part_of_speech,german,per_million
 636,najbaro,noun,Nachbar,142.8
 637,ŝanĝiĝi,verb,sich ändern,142.5
 638,flanko,noun,Seite,142.3
-639,malbone,adverb,schlecht,142.0
+639,malbone,adverb,schlecht (Adverb),142.0
 640,propono,noun,"Vorschlag, Angebot",142.0
 641,trakti,verb,behandeln,141.8
 642,neĝo,noun,Schnee,141.1
@@ -668,7 +668,7 @@ rank,word,part_of_speech,german,per_million
 667,facila,adjective,"leicht, einfach",135.0
 668,ĉina,adjective,chinesisch,134.6
 669,robo,noun,Kleid,134.6
-670,vesto,noun,Kleidungsstück,134.4
+670,vesto,noun,"Kleidung, Kleidungsstück",134.4
 671,stiri,verb,"steuern, lenken",134.3
 672,terura,adjective,"schrecklich, furchtbar",134.1
 673,tuŝi,verb,berühren,133.8
@@ -687,11 +687,11 @@ rank,word,part_of_speech,german,per_million
 686,kuirejo,noun,Küche,130.8
 687,savi,verb,retten,130.8
 688,horloĝo,noun,Uhr,130.7
-689,malŝati,verb,"nicht mögen, missbilligen",130.3
+689,malŝati,verb,"nicht mögen, gering schätzen",130.3
 690,proksimume,adverb,"ungefähr, etwa",130.3
 691,relative,adverb,"verhältnismäßig, relativ",130.3
 692,ekiri,verb,"aufbrechen, losgehen",129.8
-693,mateno,noun,Morgen,129.3
+693,mateno,noun,Morgen (Tageszeit),129.3
 694,paco,noun,Frieden,129.3
 695,vespermanĝo,noun,Abendessen,129.3
 696,ĉie,correlative,überall,129.1
@@ -706,7 +706,7 @@ rank,word,part_of_speech,german,per_million
 705,inteligenta,adjective,"intelligent, klug",127.6
 706,celi,verb,"zielen auf, abzielen",127.4
 707,dento,noun,Zahn,127.2
-708,vestaĵo,noun,Kleidungsstück,127.2
+708,vestaĵo,noun,Kleidungsstück (einzelnes Teil),127.2
 709,luno,noun,Mond,126.7
 710,leciono,noun,"Lektion, Unterrichtsstunde",126.2
 711,malmulte,adverb,wenig,126.0
@@ -714,7 +714,7 @@ rank,word,part_of_speech,german,per_million
 713,aero,noun,Luft,125.7
 714,doloro,noun,Schmerz,125.7
 715,forigi,verb,"entfernen, beseitigen",125.7
-716,brako,noun,Arm,125.5
+716,brako,noun,Arm (Körperteil),125.5
 717,arto,noun,Kunst,125.4
 718,neniel,correlative,auf keine Weise,125.2
 719,avo,noun,"Großvater, Opa",124.5
@@ -732,7 +732,7 @@ rank,word,part_of_speech,german,per_million
 731,plezuro,noun,"Vergnügen, Freude",122.6
 732,rusa,adjective,russisch,122.4
 733,sako,noun,"Sack, Beutel",122.4
-734,revo,noun,"Tagtraum, Traum",121.9
+734,revo,noun,"Traum (Wunsch), Tagtraum",121.9
 735,daŭrigi,verb,"fortsetzen, weiterführen",121.7
 736,manĝo,noun,"Mahlzeit, Essen",121.7
 737,biblioteko,noun,Bibliothek,121.6
@@ -758,7 +758,7 @@ rank,word,part_of_speech,german,per_million
 757,pardono,noun,"Verzeihung, Vergebung",117.6
 758,elteni,verb,"aushalten, ertragen",117.5
 759,diversa,adjective,"verschieden, vielfältig",117.3
-760,lago,noun,See,117.3
+760,lago,noun,See (Binnensee),117.3
 761,partopreni,verb,teilnehmen,117.1
 762,koleri,verb,"wütend sein, zornig sein",116.9
 763,saĝa,adjective,"weise, klug",116.8
@@ -863,7 +863,7 @@ rank,word,part_of_speech,german,per_million
 862,kaŭzo,noun,Ursache,103.1
 863,ordo,noun,Ordnung,103.1
 864,supo,noun,Suppe,103.1
-865,okupita,adjective,"beschäftigt, besetzt",102.9
+865,okupita,adjective,"besetzt, beschäftigt",102.9
 866,enamiĝi,verb,sich verlieben,102.7
 867,forte,adverb,"stark, kräftig",102.7
 868,politiko,noun,Politik,102.7
@@ -895,10 +895,10 @@ rank,word,part_of_speech,german,per_million
 894,traduko,noun,Übersetzung,99.6
 895,rimedo,noun,Mittel,99.1
 896,ripozi,verb,"sich ausruhen, ruhen",98.9
-897,malriĉa,adjective,arm,98.8
-898,rapida,adjective,schnell,98.8
+897,malriĉa,adjective,arm (nicht reich),98.8
+898,rapida,adjective,schnell (Adjektiv),98.8
 899,regiono,noun,"Region, Gegend",98.6
-900,banko,noun,Bank,97.9
+900,banko,noun,Bank (Geldinstitut),97.9
 901,lundo,noun,Montag,97.9
 902,kutimo,noun,"Gewohnheit, Brauch",97.6
 903,malsati,verb,"hungrig sein, Hunger haben",97.4

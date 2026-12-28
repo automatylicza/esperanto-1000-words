@@ -1,0 +1,1000 @@
+la	article definit (el, la, els, les)
+mi	jo, em, me
+esti	ser, estar
+vi	tu, vosaltres, vostè (el mateix mot per a tots)
+ne	no
+li	ell
+de	de, des de, per
+al	a, cap a
+en	en, dins de
+ke	que (conjunció)
+kaj	i
+tio	allò, això
+ĉu	si; introdueix una pregunta de sí o no
+ni	nosaltres, ens
+ŝi	ella
+tiu	aquell, aquest
+mia	meu, meva, meus, meves
+por	per a, per
+povi	poder
+kiu	qui, quin, que
+havi	tenir
+ili	ells, elles
+ĉi	aquí, aquest (com a tiu ĉi)
+ĝi	ell, ella (cosa o animal)
+sia	seu, seva (del subjecte mateix)
+pri	sobre, de (tema)
+fari	fer
+kio	què
+via	teu, teva, vostre
+diri	dir
+voli	voler
+pli	més
+kun	amb
+kiel	com
+scii	saber (un fet)
+oni	hom, es, la gent (en general)
+ĉiu	cada, tot, tothom
+da	de (després d’una quantitat)
+devi	haver de, deure
+iri	anar
+tie	allà
+sed	però
+kiam	quan
+tre	molt (no el nombre «tres»; és tri)
+el	de, fora de
+se	si (condicional)
+ŝati	agradar, apreciar (mi ŝatas = m’agrada)
+ol	que (en comparacions)
+lia	seu, seva (d’ell)
+paroli	parlar
+nur	només, solament
+vidi	veure
+sur	sobre, damunt
+plej	el més (superlatiu)
+homo	persona, ésser humà
+per	mitjançant, amb (un instrument)
+bona	bo, bona
+unu	u, un
+je	preposició general (je la tria: a les tres)
+nia	nostre, nostra
+veni	venir
+dum	durant, mentre
+alia	altre
+kial	per què
+io	alguna cosa
+nun	ara
+kredi	creure
+tiel	així, tan
+pro	a causa de, per
+jam	ja
+neniam	mai
+bone	bé
+kie	on
+si	es, si (reflexiu: ell mateix, ella mateixa; no «sí»)
+iu	algú, algun
+ĉio	tot
+ankoraŭ	encara
+tempo	temps (que passa)
+ĉiam	sempre
+pensi	pensar
+granda	gran
+multa	molt, molts
+manĝi	menjar
+bezoni	necessitar
+aŭ	o
+antaŭ	abans de, davant de
+neniu	ningú, cap
+libro	llibre
+infano	infant, nen
+jaro	any
+lingvo	llengua
+multe	molt (quantitat)
+kiom	quant, quants
+vere	de debò, realment
+vivo	vida
+tago	dia
+okazi	passar, tenir lloc
+ŝia	seu, seva (d’ella)
+trovi	trobar
+du	dos
+doni	donar
+post	després de, darrere de
+domo	casa
+ĉe	a, a casa de, al costat de
+nenio	res
+hodiaŭ	avui
+tro	massa
+ankaŭ	també
+plu	més, més temps (ne plu: ja no)
+helpi	ajudar
+aĉeti	comprar
+resti	quedar-se, restar
+mono	diners
+afero	cosa, assumpte
+ĉar	perquè
+amiko	amic
+bela	bonic, bell
+nova	nou
+tute	del tot, completament
+peti	demanar (una cosa), sol·licitar
+kompreni	entendre, comprendre
+eĉ	fins i tot
+tuta	tot, sencer
+bonvoli	dignar-se, tenir la bondat de (bonvolu: si us plau)
+laboro	feina, treball
+labori	treballar
+ĝis	fins a
+jen	heus aquí, vet aquí
+vivi	viure
+iom	una mica, una part
+atendi	esperar (algú o alguna cosa)
+laŭ	segons, al llarg de
+patro	pare
+sen	sense
+rigardi	mirar
+provi	provar, intentar
+lerni	aprendre
+aŭto	cotxe
+tiom	tant
+legi	llegir
+vorto	paraula
+tri	tres
+kelka	alguns, uns quants
+aŭdi	sentir (amb l’oïda), oir
+ami	estimar
+loĝi	viure (en un lloc), residir
+horo	hora
+deziri	desitjar
+ofte	sovint
+ajn	qualsevol, -sevulga (amb mots en ki- i i-)
+senti	sentir (sensació, emoció)
+sola	sol, únic
+mem	mateix (èmfasi)
+mondo	món
+problemo	problema
+viro	home
+hundo	gos
+kia	quin tipus de, com
+eble	potser, possiblement
+lasi	deixar
+koni	conèixer (una persona o lloc)
+tia	tal, d’aquella mena
+ŝajni	semblar
+hejme	a casa
+lando	país, terra
+uzi	usar, utilitzar
+morgaŭ	demà
+hieraŭ	ahir
+preni	prendre, agafar
+opinii	opinar, pensar (tenir una opinió)
+iam	algun dia, alguna vegada
+ludi	jugar, tocar (un instrument)
+patrino	mare
+virino	dona
+ĉambro	habitació
+inter	entre
+alveni	arribar
+kontraŭ	contra, davant per davant de
+ekzisti	existir
+unua	primer
+akvo	aigua
+morti	morir
+skribi	escriure
+lernejo	escola
+franca	francès
+sukcesi	reeixir, tenir èxit
+ja	ben cert, sí que (èmfasi)
+demandi	preguntar
+urbo	ciutat
+foriri	marxar, anar-se’n
+forgesi	oblidar
+trinki	beure
+angla	anglès
+rajti	tenir dret a, poder (permís)
+do	doncs, per tant
+frazo	frase
+dek	deu (el nombre 10)
+tuj	de seguida, immediatament
+nomo	nom
+aspekti	tenir aspecte de, semblar
+demando	pregunta
+kato	gat
+iĝi	esdevenir, tornar-se
+viziti	visitar
+kapabli	ser capaç de
+perdi	perdre
+ricevi	rebre
+dio	déu
+reveni	tornar, retornar
+rapide	de pressa, ràpidament
+preskaŭ	gairebé
+timi	témer, tenir por
+ilia	seu, seva (d’ells o d’elles)
+sufiĉe	prou, bastant
+dormi	dormir
+longe	molt de temps, llargament
+pordo	porta
+knabo	noi
+ĉesi	cessar, parar
+plaĉi	agradar
+frato	germà
+esperi	esperar (tenir esperança)
+okulo	ull
+komenci	començar (alguna cosa)
+mano	mà
+vero	veritat
+tiam	llavors, aleshores
+knabino	noia
+malbona	dolent, roí
+edzino	esposa, muller
+renkonti	trobar, trobar-se amb
+ideo	idea
+instruisto	mestre, professor
+loko	lloc
+simple	simplement
+necesi	ser necessari
+filo	fill
+persono	persona
+serĉi	buscar, cercar
+studi	estudiar
+gepatro	pare o mare (progenitor)
+vojo	camí, via
+meti	posar, col·locar
+montri	mostrar
+baldaŭ	aviat
+denove	de nou, una altra vegada
+juna	jove
+lasta	últim
+memori	recordar
+ebli	ser possible
+grava	important
+longa	llarg
+feliĉa	feliç
+eraro	error, equivocació
+amo	amor
+tra	a través de
+letero	carta
+atingi	assolir, arribar a
+troviĝi	trobar-se, ser (en un lloc)
+aŭskulti	escoltar
+fratino	germana
+arbo	arbre
+apud	al costat de
+scipovi	saber (fer alguna cosa)
+nek	ni
+antaŭe	abans
+decidi	decidir
+malgranda	petit
+nokto	nit
+eliri	sortir
+respondi	respondre
+vespere	al vespre
+semajno	setmana
+propra	propi
+certe	certament, segur
+fojo	vegada
+sama	mateix, igual
+vera	veritable, cert
+poste	després, més tard
+sub	sota
+familio	família
+fariĝi	esdevenir, fer-se
+frue	d’hora
+esperanto	esperanto (la llengua)
+ĵus	just ara, fa un moment
+ambaŭ	tots dos, ambdós
+sidi	seure, estar assegut
+pagi	pagar
+eniri	entrar
+alta	alt
+ŝanĝi	canviar (alguna cosa)
+kafo	cafè
+kvin	cinc
+kuracisto	metge
+facile	fàcilment
+ekde	des de (un moment)
+malpli	menys
+helpo	ajuda
+tablo	taula
+ruĝa	vermell
+fenestro	finestra
+gravi	importar, ser important
+tamen	tanmateix, però
+ĉirkaŭ	al voltant de, aproximadament
+filmo	pel·lícula
+malnova	vell (cosa)
+trajno	tren
+rakonti	explicar, contar (una història)
+forlasi	abandonar, deixar
+koro	cor
+akcepti	acceptar
+tero	terra, sòl
+kanti	cantar
+pasigi	passar (temps)
+jes	sí
+sendi	enviar
+sinjoro	senyor
+blanka	blanc
+malfermi	obrir
+manki	faltar
+naĝi	nedar
+matene	al matí
+opinio	opinió
+kvazaŭ	com si
+igi	fer (que algú o alguna cosa sigui o faci)
+mortigi	matar
+preferi	preferir
+morto	mort
+intenci	tenir la intenció de
+stari	estar dret
+minuto	minut
+strato	carrer
+verŝajne	probablement
+malfacile	amb dificultat, difícilment
+floro	flor
+teni	aguantar, tenir agafat
+kune	junts, plegats
+instrui	ensenyar
+fini	acabar (alguna cosa), finalitzar
+konsideri	considerar
+gajni	guanyar (diners, un premi)
+filino	filla
+verda	verd
+monato	mes
+kapo	cap (part del cos)
+dua	segon (2n)
+porti	portar, dur
+plenumi	complir, dur a terme
+bedaŭri	lamentar, sentir (pena)
+ĉiutage	cada dia, diàriament
+muziko	música
+ĝardeno	jardí
+kuri	córrer
+besto	animal
+festo	festa
+agi	actuar, obrar
+historio	història
+ĉielo	cel
+zorgi	preocupar-se, tenir cura
+finfine	per fi, finalment
+signifi	significar
+iomete	una miqueta
+manĝaĵo	menjar, aliment
+fali	caure
+sekvi	seguir
+ege	extremadament, molt
+rivero	riu
+respondo	resposta
+kutime	normalment, habitualment
+telefoni	telefonar
+maniero	manera
+nomi	anomenar, dir (donar un nom)
+klarigi	explicar, aclarir
+studento	estudiant
+forta	fort
+milito	guerra
+mil	mil
+birdo	ocell
+nigra	negre
+situacio	situació
+vetero	temps (meteorològic)
+surhavi	portar posat, dur (roba)
+suno	sol (astre)
+naskiĝi	néixer
+elekti	triar, escollir
+plia	addicional, de més
+kapti	atrapar
+malfacila	difícil
+arbaro	bosc
+veturi	anar (en vehicle), conduir
+momento	moment
+danko	gràcies, agraïment
+kosti	costar
+plena	ple, complet
+krom	a part de, excepte
+parto	part
+fidi	fiar-se de, confiar en
+plano	pla
+certi	estar segur, tenir la certesa
+germana	alemany
+pluvi	ploure
+edzo	espòs, marit
+maljuna	vell (persona)
+mensogi	mentir
+celo	objectiu, finalitat
+konsenti	estar d’acord
+permesi	permetre
+atenti	fer atenció, parar atenció
+same	igualment, de la mateixa manera
+japana	japonès
+vizaĝo	cara, rostre
+vendi	vendre
+kvar	quatre
+komputilo	ordinador
+certa	cert, segur
+plori	plorar
+vino	vi
+ekstere	a fora, a l’exterior
+novaĵo	notícia, novetat
+ĝia	seu, seva (d’una cosa o d’un animal)
+malfrue	tard
+temi	tractar-se de, anar de
+kvankam	encara que, tot i que
+pano	pa
+funkcii	funcionar
+fakte	de fet
+alporti	portar, dur (cap aquí)
+pardoni	perdonar
+for	fora, lluny (d’aquí)
+ĝuste	exactament, just
+kies	de qui
+kreski	créixer
+daŭri	durar, continuar
+konduki	conduir, guiar
+lumo	llum
+blua	blau
+akiri	aconseguir, obtenir
+vojaĝi	viatjar
+teo	te (infusió)
+akcidento	accident
+riĉa	ric
+kaŝi	amagar
+ho	oh
+pomo	poma
+malami	odiar
+lavi	rentar
+maro	mar
+donaco	regal
+ludo	joc
+lito	llit
+interesa	interessant
+ĉevalo	cavall
+stulta	ximple, tonto
+stranga	estrany, rar
+promesi	prometre
+tasko	tasca
+homa	humà
+pasi	passar, transcórrer
+skatolo	caixa
+fumi	fumar
+rimarki	adonar-se, notar
+traduki	traduir
+venki	vèncer, derrotar
+foto	foto, fotografia
+popolo	poble (nació)
+restoracio	restaurant
+finiĝi	acabar-se, finalitzar (intransitiu)
+parko	parc
+tial	per això
+buso	autobús
+fermi	tancar
+aparteni	pertànyer
+muro	paret, mur
+polico	policia
+spekti	mirar (un espectacle)
+vojaĝo	viatge
+regi	governar, regnar
+multo	gran quantitat, molt
+trafi	encertar, colpejar
+kaŭzi	causar
+ridi	riure
+unue	primer, en primer lloc
+venonta	vinent, pròxim
+ekzameno	examen
+farti	trobar-se (de salut), anar
+lakto	llet
+ĝui	gaudir
+nomiĝi	dir-se, anomenar-se
+aperi	aparèixer
+ĝusta	correcte, just
+super	sobre, per sobre de
+malfrui	arribar tard, endarrerir-se
+fiŝo	peix
+supozi	suposar
+haro	cabell, pèl
+leĝo	llei
+ĝoji	alegrar-se
+fakto	fet
+ĉeesti	assistir, ser present
+kuŝi	estar ajagut, jeure
+imagi	imaginar
+daŭre	contínuament, sense parar
+pravi	tenir raó
+kisi	besar
+oficejo	oficina, despatx
+ŝategi	agradar molt, adorar
+ulo	tipus, individu
+amikino	amiga
+bildo	imatge, quadre
+lernanto	alumne, aprenent
+tridek	trenta
+biciklo	bicicleta
+malsana	malalt
+korpo	cos
+nokte	de nit
+plura	diversos, uns quants
+ŝuo	sabata
+konsilo	consell
+kialo	motiu, raó
+reĝo	rei
+sento	sentiment, sensació
+monto	muntanya
+almenaŭ	almenys
+apenaŭ	a penes, amb prou feines
+pasinta	passat, darrer
+precize	precisament, amb exactitud
+nu	bé, doncs
+simili	assemblar-se
+voĉo	veu
+voki	cridar (algú), trucar
+suferi	patir
+fino	final, fi
+ŝlosilo	clau
+komenciĝi	començar (intransitiu)
+sukceso	èxit
+rifuzi	rebutjar, negar-se
+laca	cansat
+glaso	got
+eta	petit, xic
+konstrui	construir
+preta	a punt, preparat
+verki	escriure (una obra), compondre
+alvoki	convocar, apel·lar
+kuiri	cuinar
+dudek	vint
+temo	tema
+libera	lliure
+prepari	preparar
+solvi	resoldre
+flugi	volar
+pluvo	pluja
+hejmo	llar, casa
+rezulto	resultat
+ŝipo	vaixell
+rakonto	conte, relat
+telefono	telèfon
+ŝanco	oportunitat, sort
+rompi	trencar
+ŝteli	robar
+aĝo	edat
+malantaŭ	darrere de
+feliĉo	felicitat
+eviti	evitar
+konstruaĵo	edifici
+seĝo	cadira
+ekscii	assabentar-se, saber (de sobte)
+ĵeti	llançar, tirar
+biero	cervesa
+purigi	netejar
+subite	de sobte
+malamiko	enemic
+postuli	exigir
+preti	estar a punt, estar preparat
+vento	vent
+kanto	cançó
+prezo	preu
+dolaro	dòlar
+des	tant (a ju pli … des pli: com més … més)
+sano	salut
+ŝajne	aparentment
+sinjorino	senyora
+kuko	pastís, coca
+forto	força
+vortaro	diccionari
+hotelo	hotel
+decido	decisió
+ĝeni	molestar, incomodar
+rezigni	renunciar
+fine	finalment, al final
+frukto	fruita
+panjo	mama
+danci	ballar
+simpla	senzill, simple
+duono	meitat
+proponi	proposar
+scivoli	tenir curiositat
+koloro	color
+malsano	malaltia
+varma	calent, càlid
+reiri	tornar enrere, tornar-hi
+kelkfoje	de vegades, algunes vegades
+bebo	nadó
+pripensi	reflexionar, rumiar
+aĵo	cosa (objecte)
+piedo	peu
+nepre	sense falta, necessàriament
+bedaŭrinde	malauradament
+folio	fulla
+regulo	regla, norma
+ses	sis
+estonteco	futur
+farita	fet, fabricat
+okupata	ocupat (fent alguna cosa)
+ovo	ou
+projekto	projecte
+starigi	posar dret, establir
+ŝatata	apreciat, preferit
+aldoni	afegir
+fama	famós
+prezenti	presentar, interpretar
+aĝa	de … anys (d’edat), vell
+fajro	foc
+bonega	excel·lent, magnífic
+kristnasko	Nadal
+halti	aturar-se, fer una parada
+bruna	marró
+posedi	posseir
+diferenco	diferència
+ia	algun tipus de
+penso	pensament
+promeni	passejar
+krei	crear
+erari	equivocar-se
+animo	ànima, esperit
+danki	agrair, donar les gràcies
+najbaro	veí
+ŝanĝiĝi	canviar (intransitiu)
+flanko	costat
+malbone	malament
+propono	proposta
+trakti	tractar
+neĝo	neu
+malvarma	fred
+usona	estatunidenc
+ju	com (a ju pli … des pli: com més … més)
+vilaĝo	poble (localitat)
+enlitiĝi	ficar-se al llit
+edziĝi	casar-se (un home)
+ellitiĝi	llevar-se
+proksime	a prop
+registaro	govern
+insulo	illa
+rajto	dret
+prefere	preferentment, millor
+aviadilo	avió
+boni	ser bo
+ĉapelo	barret
+malmulta	pocs, poc
+emi	tendir a, ser propens a
+valori	valer
+inviti	convidar
+ĉemizo	camisa
+anstataŭ	en lloc de
+konfesi	confessar
+malaperi	desaparèixer
+klaso	classe
+facila	fàcil
+ĉina	xinès
+robo	vestit (de dona)
+vesto	roba, vestimenta
+stiri	guiar, dirigir
+terura	terrible, horrorós
+tuŝi	tocar
+diskuti	discutir, debatre
+afabla	amable, simpàtic
+sufiĉi	bastar, ser suficient
+interesi	interessar
+romano	novel·la
+nuntempe	actualment
+proksima	proper
+malsama	diferent
+okazo	ocasió, cas
+stelo	estrella
+danĝera	perillós
+viando	carn
+kuirejo	cuina
+savi	salvar, rescatar
+horloĝo	rellotge
+malŝati	no agradar, desagradar
+proksimume	aproximadament
+relative	relativament
+ekiri	posar-se en marxa, sortir
+mateno	matí
+paco	pau
+vespermanĝo	sopar
+ĉie	arreu, a tot arreu
+espero	esperança
+kastelo	castell
+naturo	natura
+nombro	nombre, quantitat
+sekreto	secret
+kampo	camp
+konsisti	consistir
+malfermita	obert
+inteligenta	intel·ligent
+celi	apuntar a, tenir per objectiu
+dento	dent
+vestaĵo	peça de roba
+luno	lluna
+leciono	lliçó
+malmulte	poc
+situi	estar situat
+aero	aire
+doloro	dolor
+forigi	eliminar, treure
+brako	braç
+arto	art
+neniel	de cap manera
+avo	avi
+mesaĝo	missatge
+plani	planejar
+aĝi	tenir (una edat)
+informo	informació, dada
+vespero	vespre
+religio	religió
+kutimi	tenir el costum de, soler
+ree	de nou
+flava	groc
+ago	acte, acció
+universitato	universitat
+plezuro	plaer
+rusa	rus
+sako	sac, bossa
+revo	somni (il·lusió)
+daŭrigi	continuar (alguna cosa), prosseguir
+manĝo	àpat, menjar
+biblioteko	biblioteca
+foje	una vegada, un cop
+interesiĝi	interessar-se
+onklo	oncle
+mallonga	curt
+nutraĵo	aliment, nutriment
+fremda	forà, estranger, estrany
+ripari	reparar, arreglar
+sperto	experiència
+taso	tassa
+ŝajnigi	fingir, fer veure
+konduti	comportar-se
+soni	sonar
+rapidi	afanyar-se, anar de pressa
+konservi	conservar, guardar
+tria	tercer
+rilato	relació
+malkovri	descobrir
+vekiĝi	despertar-se
+amuza	divertit, graciós
+pardono	perdó
+elteni	suportar, aguantar
+diversa	divers
+lago	llac
+partopreni	participar
+koleri	enfadar-se, estar enfadat
+saĝa	savi
+dika	gruixut, gras
+cent	cent
+teamo	equip
+kunveno	reunió
+agrabla	agradable
+butiko	botiga
+konduto	comportament
+eblo	possibilitat
+scio	coneixement
+konsili	aconsellar
+multekosta	car
+danĝero	perill
+pura	net, pur
+bruo	soroll
+esprimi	expressar
+timo	por, temor
+deziro	desig
+planedo	planeta
+ĉefurbo	capital
+kalkuli	calcular, comptar
+mortinta	mort, difunt
+malofte	rarament
+silenti	callar, estar en silenci
+taŭgi	ser adequat, servir
+buŝo	boca
+malrapide	a poc a poc, lentament
+dolori	fer mal, doldre
+hejmtasko	deures
+estro	cap, líder
+renkontiĝi	trobar-se (entre ells)
+rozo	rosa
+orelo	orella
+konata	conegut
+grupo	grup
+kioma	quin (ordinal: kioma horo = quina hora)
+solvo	solució
+somero	estiu
+ŝerco	broma, acudit
+hispana	espanyol
+sep	set
+posteno	càrrec, lloc de feina
+sciigi	informar, fer saber
+freneza	boig
+plendi	queixar-se
+kontroli	comprovar, controlar
+junulo	jove (noi), jovenet
+prezidanto	president
+ferio	vacances, festa
+kontenta	satisfet, content
+mensogo	mentida
+ie	en algun lloc
+neniom	gens, en absolut
+stacidomo	estació (de tren)
+ŝtono	pedra
+surmeti	posar-se (roba), posar damunt
+gazeto	diari, revista
+kruro	cama
+medikamento	medicament
+malgraŭ	malgrat
+ĉarma	encantador
+maljunulo	vell, ancià
+bati	pegar, copejar
+france	en francès
+avino	àvia
+jarcento	segle
+levi	alçar, aixecar
+gasto	convidat, hoste
+meriti	merèixer
+aliulo	algú altre
+komenco	començament, inici
+malfacili	ser difícil
+belega	preciós, magnífic
+paĉjo	papa
+posttagmeze	a la tarda
+edziniĝi	casar-se (una dona)
+tranĉilo	ganivet
+dependi	dependre
+menso	ment
+botelo	ampolla
+donaci	regalar
+fojfoje	de tant en tant
+koramikino	nòvia
+griza	gris
+konscii	ser conscient
+ponto	pont
+rekoni	reconèixer
+batali	lluitar
+disponi	disposar de
+malsanulejo	hospital
+formo	forma
+ene	a dins
+drinki	beure (alcohol), embriagar-se
+enhavi	contenir
+klopodi	esforçar-se
+veri	ser cert
+ĝustatempe	a temps
+eskapi	escapar
+krii	cridar
+kaŭzo	causa
+ordo	ordre (bona organització)
+supo	sopa
+okupita	ocupat (no lliure)
+enamiĝi	enamorar-se
+forte	fortament, amb força
+politiko	política
+bongusta	saborós, gustós
+televido	televisió
+entrepreno	empresa, iniciativa
+peco	tros, peça
+turni	girar
+klare	clarament
+mirinda	meravellós
+marŝi	caminar, marxar
+rideti	somriure
+ĉefa	principal
+fermita	tancat
+observi	observar
+papero	paper
+ties	d’aquell, d’aquella
+sonĝo	somni (dormint)
+teksto	text
+demeti	treure’s (roba), dipositar
+akompani	acompanyar
+antikva	antic (de l’antiguitat)
+aserti	afirmar, assegurar
+ŝtato	estat (país)
+elekto	elecció
+ĝojo	alegria
+maltrafi	fallar, perdre (un tren)
+ok	vuit
+traduko	traducció
+rimedo	mitjà, remei
+ripozi	descansar
+malriĉa	pobre
+rapida	ràpid
+regiono	regió
+banko	banc (entitat)
+lundo	dilluns
+kutimo	costum, hàbit
+malsati	tenir gana
+scienco	ciència
+sekva	següent
+subteni	donar suport, sostenir
+preĝejo	església
+sistemo	sistema
+superi	superar
+konvinki	convèncer
+malproksime	lluny
+vintro	hivern
+saluto	salutació
+miliono	milió
+matematiko	matemàtiques
+soldato	soldat
+firmao	empresa, firma
+frapi	picar, donar un cop
+grandega	enorme
+kompreneble	és clar, naturalment
+kulturo	cultura
+mendi	encarregar, demanar (un producte)
+supre	a dalt
+kapablo	capacitat, habilitat
+raporto	informe
+veki	despertar (algú)
+komuna	comú, compartit
+okulvitro	ulleres
+loĝejo	habitatge, llar
+kara	estimat, car
+paŝo	pas
+sango	sang
+sorto	sort, destí
+homaro	humanitat
+malhelpi	impedir, destorbar
+bileto	bitllet, entrada
+kinejo	cinema
+eksterlande	a l’estranger
+sperti	experimentar, viure (una experiència)
+memoro	memòria
+nutri	alimentar, nodrir
+serioza	seriós
+artikolo	article
+hararo	cabellera
+kolekti	recollir, col·leccionar
+libereco	llibertat
+trans	a l’altra banda de, més enllà de
+mantelo	abric, mantell
+sukero	sucre
+samtempe	alhora, al mateix temps
+nubo	núvol
+internacia	internacional
+koncerne	pel que fa a, respecte a
+perfekta	perfecte
+sidiĝi	asseure’s
+utili	ser útil
+parolado	discurs
+tagmanĝo	dinar (àpat)
+malplena	buit
+rigardo	mirada
+freŝa	fresc
+premi	prémer, pressionar
+devo	deure, obligació
+haltigi	aturar (alguna cosa)
+malsukcesi	fracassar
+krimo	crim
+manko	manca, escassetat
+adreso	adreça
+socio	societat
+sesa	sisè
+trompi	enganyar
+ĵurnalo	diari (periòdic)
+promeso	promesa
+malsani	estar malalt
+nazo	nas
+utila	útil
+itala	italià
+stacio	estació
+fieri	estar orgullós
+kurso	curs
+armilo	arma
+prizorgi	tenir cura de, ocupar-se de
+advokato	advocat
+flughaveno	aeroport
+numero	número
+dubi	dubtar
+plenigi	omplir
+verko	obra (artística o literària)
+eŭropa	europeu
+tagmanĝi	dinar (verb)
+antaŭa	anterior, previ
+maltrankviliĝi	neguitejar-se, preocupar-se
+protekti	protegir
+redoni	retornar, tornar (una cosa)
+malfacilaĵo	dificultat
+natura	natural
+necesa	necessari
+taŭga	adequat, apte
+malbono	mal, cosa dolenta
+fingro	dit

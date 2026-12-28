@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,slovenian,per_million
+1,la,article,določni člen (slovenščina ga nima),60872.6
+2,mi,pronoun,jaz,44461.8
+3,esti,verb,biti,40933.8
+4,vi,pronoun,"ti, vi",25023.8
+5,ne,particle,ne,24162.6
+6,li,pronoun,on,16212.2
+7,de,preposition,"od, iz (tudi namesto rodilnika)",15991.5
+8,al,preposition,"k, do (tudi namesto dajalnika)",14901.9
+9,en,preposition,v,14241.1
+10,ke,conjunction,da (veznik),11849.6
+11,kaj,conjunction,in,11331.8
+12,tio,correlative,to (stvar),10763.0
+13,ĉu,particle,ali (uvaja vprašanje z odgovorom da ali ne),10352.5
+14,ni,pronoun,mi,10077.2
+15,ŝi,pronoun,ona,8607.8
+16,tiu,correlative,"tisti, ta",8421.1
+17,mia,possessive,moj,7759.4
+18,por,preposition,"za, zato da",7021.5
+19,povi,verb,"moči, lahko (mi povas veni: lahko pridem)",6606.7
+20,kiu,correlative,"kdo, kateri, ki",6485.8
+21,havi,verb,imeti,6342.6
+22,ili,pronoun,"oni, one",5824.4
+23,ĉi,particle,"členek za bližino (tiu ĉi: ta, ĉi tie: tukaj)",5538.4
+24,ĝi,pronoun,"on, ona, ono (o stvareh in živalih)",5272.9
+25,sia,possessive,svoj,5229.9
+26,pri,preposition,"o, glede",5222.0
+27,fari,verb,"narediti, delati, storiti",5113.3
+28,kio,correlative,kaj,5080.7
+29,via,possessive,"tvoj, vaš",4979.4
+30,diri,verb,"reči, povedati",4600.4
+31,voli,verb,hoteti,4553.1
+32,pli,adverb,"bolj, več",4279.7
+33,kun,preposition,"z, s (skupaj s kom ali čim)",4041.4
+34,kiel,correlative,"kako, kot",4040.2
+35,scii,verb,vedeti,3648.9
+36,oni,pronoun,ljudje na splošno (oni diras: pravijo),3517.9
+37,ĉiu,correlative,"vsak, vsi",3377.8
+38,da,preposition,predlog za količino (kilogramo da pano: kilogram kruha),3185.5
+39,devi,verb,morati,3152.1
+40,iri,verb,iti,3050.1
+41,tie,correlative,tam,2985.3
+42,sed,conjunction,"ampak, toda",2967.6
+43,kiam,correlative,"kdaj, ko",2860.3
+44,tre,adverb,zelo,2826.6
+45,el,preposition,iz,2797.5
+46,se,conjunction,če,2632.5
+47,ŝati,verb,"imeti rad, ceniti",2560.2
+48,ol,conjunction,kot (pri primerjavi),2485.4
+49,lia,possessive,njegov,2398.3
+50,paroli,verb,govoriti,2367.4
+51,nur,adverb,"samo, le",2360.0
+52,vidi,verb,videti,2349.9
+53,sur,preposition,na,2309.1
+54,plej,adverb,najbolj,2189.4
+55,homo,noun,človek,2181.0
+56,per,preposition,"z, s (kot sredstvo)",2181.0
+57,bona,adjective,dober,1958.4
+58,unu,numeral,"ena, eden",1926.9
+59,je,preposition,predlog brez stalnega pomena (je la tria: ob treh),1855.0
+60,nia,possessive,naš,1837.9
+61,veni,verb,priti,1815.4
+62,dum,preposition,"med (v času česa), medtem ko",1759.7
+63,alia,adjective,"drug, drugačen",1727.1
+64,kial,correlative,zakaj,1704.3
+65,io,correlative,nekaj,1669.7
+66,nun,adverb,zdaj,1629.6
+67,kredi,verb,verjeti,1629.4
+68,tiel,correlative,tako,1620.8
+69,pro,preposition,zaradi,1616.5
+70,jam,adverb,že,1597.7
+71,neniam,correlative,nikoli,1591.3
+72,bone,adverb,dobro,1587.2
+73,kie,correlative,kje,1567.1
+74,si,pronoun,"se, sebe (povratni zaimek)",1565.4
+75,iu,correlative,"nekdo, neki",1564.6
+76,ĉio,correlative,vse,1541.9
+77,ankoraŭ,adverb,"še, še vedno",1528.0
+78,tempo,noun,čas,1523.1
+79,ĉiam,correlative,vedno,1495.1
+80,pensi,verb,misliti,1480.5
+81,granda,adjective,velik,1473.3
+82,multa,adjective,"mnog, številen",1448.0
+83,manĝi,verb,jesti,1443.3
+84,bezoni,verb,potrebovati,1431.7
+85,aŭ,conjunction,ali (to ali ono),1408.2
+86,antaŭ,preposition,pred,1401.0
+87,neniu,correlative,"nihče, noben",1310.1
+88,libro,noun,knjiga,1296.7
+89,infano,noun,otrok,1290.7
+90,jaro,noun,leto,1289.9
+91,lingvo,noun,jezik,1247.2
+92,multe,adverb,"veliko, mnogo",1222.8
+93,kiom,correlative,koliko,1217.3
+94,vere,adverb,"res, zares",1214.6
+95,vivo,noun,življenje,1210.8
+96,tago,noun,dan,1197.8
+97,okazi,verb,zgoditi se,1193.7
+98,ŝia,possessive,njen,1186.3
+99,trovi,verb,najti,1186.1
+100,du,numeral,dva,1185.9
+101,doni,verb,dati,1146.0
+102,post,preposition,"po, za",1135.5
+103,domo,noun,hiša,1132.8
+104,ĉe,preposition,"pri, ob",1130.7
+105,nenio,correlative,nič,1129.9
+106,hodiaŭ,adverb,danes,1124.7
+107,tro,adverb,preveč,1119.9
+108,ankaŭ,adverb,tudi,1112.4
+109,plu,adverb,"naprej, še (ne plu: ne več)",1108.8
+110,helpi,verb,pomagati,1100.0
+111,aĉeti,verb,kupiti,1090.3
+112,resti,verb,ostati,1079.6
+113,mono,noun,denar,1078.1
+114,afero,noun,"stvar, zadeva",1074.0
+115,ĉar,conjunction,ker,1073.6
+116,amiko,noun,prijatelj,1040.9
+117,bela,adjective,lep,1007.4
+118,nova,adjective,nov,1001.4
+119,tute,adverb,"popolnoma, povsem",999.5
+120,peti,verb,prositi,976.2
+121,kompreni,verb,razumeti,950.7
+122,eĉ,adverb,celo,940.6
+123,tuta,adjective,"ves, celoten",931.3
+124,bonvoli,verb,"biti tako prijazen, da (bonvolu: prosim)",917.2
+125,laboro,noun,"delo, služba",901.1
+126,labori,verb,delati,897.5
+127,ĝis,preposition,do (tudi pozdrav ob slovesu),893.4
+128,jen,particle,"tukaj je, glej",888.6
+129,vivi,verb,živeti,886.5
+130,iom,correlative,"malo, nekoliko",879.7
+131,atendi,verb,čakati,875.2
+132,laŭ,preposition,"glede na, po, vzdolž",873.0
+133,patro,noun,oče,860.1
+134,sen,preposition,brez,846.4
+135,rigardi,verb,gledati,845.7
+136,provi,verb,poskusiti,845.4
+137,lerni,verb,učiti se,842.3
+138,aŭto,noun,avto,836.6
+139,tiom,correlative,toliko,834.6
+140,legi,verb,brati,827.6
+141,vorto,noun,beseda,821.7
+142,tri,numeral,tri,819.5
+143,kelka,adjective,"nekaj, nekateri (kelkaj homoj: nekaj ljudi)",803.7
+144,aŭdi,verb,slišati,800.5
+145,ami,verb,ljubiti,792.9
+146,loĝi,verb,"stanovati, prebivati",789.0
+147,horo,noun,ura (enota časa),784.7
+148,deziri,verb,želeti,777.7
+149,ofte,adverb,pogosto,773.4
+150,ajn,particle,koli (kiu ajn: kdor koli),765.6
+151,senti,verb,čutiti,764.4
+152,sola,adjective,"sam, edini",758.4
+153,mem,particle,sam (za poudarek),756.7
+154,mondo,noun,svet,752.4
+155,problemo,noun,"težava, problem",751.6
+156,viro,noun,moški,746.3
+157,hundo,noun,pes,742.8
+158,kia,correlative,kakšen,740.1
+159,eble,adverb,"morda, mogoče",738.7
+160,lasi,verb,"pustiti, dopustiti",735.1
+161,koni,verb,poznati,726.9
+162,tia,correlative,"takšen, tak",725.5
+163,ŝajni,verb,zdeti se,724.7
+164,hejme,adverb,doma,716.1
+165,lando,noun,"država, dežela",698.8
+166,uzi,verb,uporabljati,697.4
+167,morgaŭ,adverb,jutri,677.3
+168,hieraŭ,adverb,včeraj,674.6
+169,preni,verb,vzeti,672.9
+170,opinii,verb,"meniti, imeti mnenje",672.7
+171,iam,correlative,"nekoč, kdaj",666.7
+172,ludi,verb,"igrati, igrati se",666.5
+173,patrino,noun,mati,663.3
+174,virino,noun,ženska,662.8
+175,ĉambro,noun,soba,653.8
+176,inter,preposition,med (dvema ali več),653.3
+177,alveni,verb,prispeti,640.0
+178,kontraŭ,preposition,"proti, nasproti",637.7
+179,ekzisti,verb,obstajati,635.2
+180,unua,adjective,prvi,634.1
+181,akvo,noun,voda,630.7
+182,morti,verb,umreti,628.0
+183,skribi,verb,pisati,628.0
+184,lernejo,noun,šola,626.1
+185,franca,adjective,francoski,625.9
+186,sukcesi,verb,uspeti,624.7
+187,ja,particle,"saj, res (za poudarek)",619.9
+188,demandi,verb,vprašati,617.3
+189,urbo,noun,mesto,613.2
+190,foriri,verb,oditi,611.7
+191,forgesi,verb,pozabiti,592.1
+192,trinki,verb,piti,588.7
+193,angla,adjective,angleški,582.5
+194,rajti,verb,"smeti, imeti pravico",579.1
+195,do,particle,torej,576.2
+196,frazo,noun,"poved, stavek",572.7
+197,dek,numeral,deset,568.1
+198,tuj,adverb,takoj,563.5
+199,nomo,noun,ime,556.6
+200,aspekti,verb,"biti videti (kakšen), imeti videz",553.7
+201,demando,noun,vprašanje,550.6
+202,kato,noun,mačka,550.6
+203,iĝi,verb,postati (prim. -iĝ-),543.6
+204,viziti,verb,obiskati,533.0
+205,kapabli,verb,"biti sposoben, biti zmožen",526.6
+206,perdi,verb,izgubiti,520.9
+207,ricevi,verb,"prejeti, dobiti",520.1
+208,dio,noun,"Bog, bog",517.3
+209,reveni,verb,vrniti se,516.8
+210,rapide,adverb,hitro,514.8
+211,preskaŭ,adverb,skoraj,512.0
+212,timi,verb,bati se,510.1
+213,ilia,possessive,njihov,510.0
+214,sufiĉe,adverb,dovolj,507.4
+215,dormi,verb,spati,505.5
+216,longe,adverb,dolgo,504.8
+217,pordo,noun,vrata,494.2
+218,knabo,noun,"deček, fant",491.5
+219,ĉesi,verb,"prenehati, nehati",483.2
+220,plaĉi,verb,"biti všeč, ugajati",482.5
+221,frato,noun,brat,480.8
+222,esperi,verb,upati,479.5
+223,okulo,noun,oko,478.9
+224,komenci,verb,začeti (kaj),476.9
+225,mano,noun,roka (od zapestja do prstov),475.5
+226,vero,noun,resnica,472.8
+227,tiam,correlative,"takrat, tedaj",470.2
+228,knabino,noun,"deklica, dekle",469.7
+229,malbona,adjective,slab,468.3
+230,edzino,noun,žena,461.8
+231,renkonti,verb,srečati,461.1
+232,ideo,noun,"ideja, zamisel",459.0
+233,instruisto,noun,učitelj,450.8
+234,loko,noun,"kraj, prostor",450.8
+235,simple,adverb,preprosto,449.6
+236,necesi,verb,biti potreben,444.6
+237,filo,noun,sin,444.3
+238,persono,noun,oseba,443.8
+239,serĉi,verb,iskati,435.4
+240,studi,verb,študirati,435.0
+241,gepatro,noun,starš,431.4
+242,vojo,noun,"pot, cesta",430.6
+243,meti,verb,"položiti, postaviti",429.2
+244,montri,verb,pokazati,428.9
+245,baldaŭ,adverb,kmalu,428.7
+246,denove,adverb,"spet, znova",424.9
+247,juna,adjective,mlad,423.9
+248,lasta,adjective,zadnji,420.6
+249,memori,verb,"spominjati se, pomniti",417.0
+250,ebli,verb,biti mogoče,414.8
+251,grava,adjective,pomemben,410.0
+252,longa,adjective,dolg,406.4
+253,feliĉa,adjective,srečen,405.7
+254,eraro,noun,napaka,398.2
+255,amo,noun,ljubezen,397.0
+256,tra,preposition,skozi,392.2
+257,letero,noun,pismo,391.3
+258,atingi,verb,doseči,388.9
+259,troviĝi,verb,"biti (kje), nahajati se",388.2
+260,aŭskulti,verb,poslušati,388.1
+261,fratino,noun,sestra,388.1
+262,arbo,noun,drevo,387.2
+263,apud,preposition,"poleg, zraven",385.8
+264,scipovi,verb,znati,385.5
+265,nek,conjunction,niti (nek … nek: ne … ne),383.1
+266,antaŭe,adverb,prej,382.6
+267,decidi,verb,odločiti se,381.9
+268,malgranda,adjective,majhen,381.7
+269,nokto,noun,noč,381.2
+270,eliri,verb,"iti ven, stopiti ven",380.9
+271,respondi,verb,odgovoriti,378.8
+272,vespere,adverb,zvečer,377.9
+273,semajno,noun,teden,376.7
+274,propra,adjective,lasten,369.7
+275,certe,adverb,"zagotovo, gotovo",368.2
+276,fojo,noun,"-krat (tri fojoj: trikrat), priložnost",366.8
+277,sama,adjective,"isti, enak",366.8
+278,vera,adjective,"resničen, pravi",362.0
+279,poste,adverb,"potem, pozneje",361.0
+280,sub,preposition,pod,355.3
+281,familio,noun,družina,355.1
+282,fariĝi,verb,"postati, nastati",354.3
+283,frue,adverb,zgodaj,350.7
+284,esperanto,noun,esperanto (jezik),349.3
+285,ĵus,adverb,pravkar,349.3
+286,ambaŭ,adjective,"oba, obe",348.1
+287,sidi,verb,sedeti,342.8
+288,pagi,verb,plačati,341.1
+289,eniri,verb,vstopiti,339.2
+290,alta,adjective,visok,337.0
+291,ŝanĝi,verb,"spremeniti, zamenjati",336.1
+292,kafo,noun,kava,330.4
+293,kvin,numeral,pet,330.1
+294,kuracisto,noun,zdravnik,329.9
+295,facile,adverb,"zlahka, lahko (brez težav)",328.4
+296,ekde,preposition,od (nekega časa naprej),327.9
+297,malpli,adverb,manj,325.8
+298,helpo,noun,pomoč,325.3
+299,tablo,noun,miza,324.8
+300,ruĝa,adjective,rdeč,322.2
+301,fenestro,noun,okno,321.2
+302,gravi,verb,biti pomemben,320.1
+303,tamen,adverb,"vendar, kljub temu",316.7
+304,ĉirkaŭ,preposition,"okoli, okrog, približno",313.6
+305,filmo,noun,film,312.9
+306,malnova,adjective,star (o stvareh),309.7
+307,trajno,noun,vlak,309.5
+308,rakonti,verb,pripovedovati,309.3
+309,forlasi,verb,zapustiti,309.0
+310,koro,noun,srce,308.0
+311,akcepti,verb,sprejeti,307.8
+312,tero,noun,"zemlja, tla",307.6
+313,kanti,verb,peti,307.3
+314,pasigi,verb,preživeti (čas),306.3
+315,jes,particle,da (pritrdilni odgovor),306.1
+316,sendi,verb,poslati,305.4
+317,sinjoro,noun,gospod,305.4
+318,blanka,adjective,bel,305.2
+319,malfermi,verb,odpreti,305.1
+320,manki,verb,manjkati,303.9
+321,naĝi,verb,plavati,303.7
+322,matene,adverb,zjutraj,300.9
+323,opinio,noun,mnenje,300.8
+324,kvazaŭ,conjunction,"kot da, kakor da",299.9
+325,igi,verb,"povzročiti, narediti (da …)",298.2
+326,mortigi,verb,ubiti,295.5
+327,preferi,verb,imeti raje,293.9
+328,morto,noun,smrt,293.1
+329,intenci,verb,nameravati,292.5
+330,stari,verb,stati (pokonci),292.2
+331,minuto,noun,minuta,291.7
+332,strato,noun,ulica,289.1
+333,verŝajne,adverb,verjetno,286.9
+334,malfacile,adverb,"težko, s težavo",286.2
+335,floro,noun,"roža, cvet",285.9
+336,teni,verb,držati,285.3
+337,kune,adverb,skupaj,285.0
+338,instrui,verb,"poučevati, učiti (koga)",283.5
+339,fini,verb,končati,283.1
+340,konsideri,verb,"pretehtati, upoštevati, imeti za (kaj)",282.8
+341,gajni,verb,"zaslužiti (denar), zmagati (v igri), dobiti",281.9
+342,filino,noun,hči,280.2
+343,verda,adjective,zelen,279.9
+344,monato,noun,mesec (v letu),278.8
+345,kapo,noun,glava,278.5
+346,dua,adjective,drugi (po vrsti),277.6
+347,porti,verb,"nositi, nesti",277.3
+348,plenumi,verb,izpolniti,276.6
+349,bedaŭri,verb,obžalovati,275.4
+350,ĉiutage,adverb,vsak dan,275.1
+351,muziko,noun,glasba,270.1
+352,ĝardeno,noun,vrt,267.8
+353,kuri,verb,teči,265.8
+354,besto,noun,žival,265.4
+355,festo,noun,"praznovanje, zabava",265.3
+356,agi,verb,"ravnati, delovati",264.8
+357,historio,noun,zgodovina,264.1
+358,ĉielo,noun,nebo,262.5
+359,zorgi,verb,"skrbeti, biti v skrbeh",262.4
+360,finfine,adverb,"končno, naposled",262.0
+361,signifi,verb,pomeniti,260.5
+362,iomete,adverb,"malce, čisto malo",260.0
+363,manĝaĵo,noun,"hrana, jed",259.3
+364,fali,verb,"pasti, padati",259.1
+365,sekvi,verb,slediti,258.9
+366,ege,adverb,"izredno, silno",257.9
+367,rivero,noun,reka,257.2
+368,respondo,noun,odgovor,256.2
+369,kutime,adverb,"navadno, običajno",255.7
+370,telefoni,verb,"telefonirati, poklicati po telefonu",251.6
+371,maniero,noun,način,250.5
+372,nomi,verb,"imenovati, poimenovati",249.8
+373,klarigi,verb,"pojasniti, razložiti",247.6
+374,studento,noun,študent,247.6
+375,forta,adjective,močan,246.6
+376,milito,noun,vojna,246.2
+377,mil,numeral,tisoč,245.9
+378,birdo,noun,ptica,244.5
+379,nigra,adjective,črn,244.5
+380,situacio,noun,"položaj, situacija",244.5
+381,vetero,noun,vreme,244.0
+382,surhavi,verb,"imeti na sebi, nositi (oblačilo)",243.3
+383,suno,noun,sonce,243.0
+384,naskiĝi,verb,roditi se,242.5
+385,elekti,verb,"izbrati, izvoliti",242.1
+386,plia,adjective,"dodaten, nadaljnji",241.3
+387,kapti,verb,"ujeti, zgrabiti",240.4
+388,malfacila,adjective,"težek (ne lahek), zahteven",240.4
+389,arbaro,noun,gozd,239.6
+390,veturi,verb,"peljati se, voziti se",239.6
+391,momento,noun,trenutek,238.5
+392,danko,noun,zahvala,237.5
+393,kosti,verb,stati (o ceni),237.3
+394,plena,adjective,poln,236.0
+395,krom,preposition,"razen, poleg",235.8
+396,parto,noun,del,235.6
+397,fidi,verb,zaupati,235.3
+398,plano,noun,načrt,234.2
+399,certi,verb,biti prepričan,234.1
+400,germana,adjective,nemški,234.1
+401,pluvi,verb,deževati,233.6
+402,edzo,noun,mož (soprog),232.5
+403,maljuna,adjective,star (o ljudeh),232.4
+404,mensogi,verb,lagati,232.4
+405,celo,noun,"cilj, namen",229.6
+406,konsenti,verb,"strinjati se, privoliti",227.6
+407,permesi,verb,dovoliti,226.5
+408,atenti,verb,"paziti, biti pozoren",225.5
+409,same,adverb,"enako, prav tako",225.5
+410,japana,adjective,japonski,224.6
+411,vizaĝo,noun,obraz,224.3
+412,vendi,verb,"prodati, prodajati",224.1
+413,kvar,numeral,štiri,223.8
+414,komputilo,noun,računalnik,223.4
+415,certa,adjective,"gotov, prepričan",222.9
+416,plori,verb,jokati,221.7
+417,vino,noun,vino,220.7
+418,ekstere,adverb,zunaj,220.2
+419,novaĵo,noun,"novica, novost",219.5
+420,ĝia,possessive,"njegov, njen (o stvareh in živalih)",218.5
+421,malfrue,adverb,pozno,218.5
+422,temi,verb,iti za (temas pri amo: gre za ljubezen),218.3
+423,kvankam,conjunction,čeprav,217.4
+424,pano,noun,kruh,217.1
+425,funkcii,verb,delovati (o napravi),216.2
+426,fakte,adverb,"dejansko, pravzaprav",215.9
+427,alporti,verb,prinesti,213.8
+428,pardoni,verb,"odpustiti, oprostiti",213.8
+429,for,adverb,"proč, stran",212.8
+430,ĝuste,adverb,"točno, prav",212.5
+431,kies,correlative,čigav,211.8
+432,kreski,verb,rasti,211.8
+433,daŭri,verb,trajati,210.7
+434,konduki,verb,"voditi, peljati (koga kam)",209.7
+435,lumo,noun,"svetloba, luč",209.4
+436,blua,adjective,moder (barva),209.0
+437,akiri,verb,pridobiti,208.7
+438,vojaĝi,verb,potovati,208.0
+439,teo,noun,čaj,207.8
+440,akcidento,noun,nesreča (nezgoda),207.7
+441,riĉa,adjective,bogat,206.6
+442,kaŝi,verb,"skriti, skrivati",206.5
+443,ho,interjection,"o, oh",206.3
+444,pomo,noun,jabolko,206.1
+445,malami,verb,sovražiti,205.6
+446,lavi,verb,"umivati, prati",205.4
+447,maro,noun,morje,205.3
+448,donaco,noun,darilo,204.9
+449,ludo,noun,igra,204.7
+450,lito,noun,postelja,204.4
+451,interesa,adjective,zanimiv,203.9
+452,ĉevalo,noun,konj,202.2
+453,stulta,adjective,neumen,202.2
+454,stranga,adjective,"čuden, nenavaden",202.0
+455,promesi,verb,obljubiti,201.1
+456,tasko,noun,naloga,199.9
+457,homa,adjective,človeški,199.8
+458,pasi,verb,"miniti, iti mimo",199.6
+459,skatolo,noun,škatla,199.6
+460,fumi,verb,kaditi,199.4
+461,rimarki,verb,opaziti,199.1
+462,traduki,verb,"prevesti, prevajati",198.4
+463,venki,verb,"premagati, zmagati",197.7
+464,foto,noun,fotografija,197.4
+465,popolo,noun,"ljudstvo, narod",195.5
+466,restoracio,noun,restavracija,195.5
+467,finiĝi,verb,končati se,195.1
+468,parko,noun,park,195.0
+469,tial,correlative,zato,194.8
+470,buso,noun,avtobus,194.5
+471,fermi,verb,zapreti,193.3
+472,aparteni,verb,pripadati,193.1
+473,muro,noun,"zid, stena",193.1
+474,polico,noun,policija,193.1
+475,spekti,verb,gledati (predstavo ali tekmo),192.6
+476,vojaĝo,noun,potovanje,191.7
+477,regi,verb,vladati,190.5
+478,multo,noun,"mnogo (česa), velika količina",190.3
+479,trafi,verb,zadeti,190.2
+480,kaŭzi,verb,povzročiti,189.8
+481,ridi,verb,smejati se,189.5
+482,unue,adverb,"najprej, prvič",189.5
+483,venonta,adjective,"prihodnji, naslednji",188.8
+484,ekzameno,noun,izpit,188.3
+485,farti,verb,počutiti se (kiel vi fartas: kako si),187.6
+486,lakto,noun,mleko,187.6
+487,ĝui,verb,uživati (v čem),187.4
+488,nomiĝi,verb,imenovati se (mi nomiĝas: ime mi je),187.3
+489,aperi,verb,pojaviti se,186.7
+490,ĝusta,adjective,"pravilen, pravi",186.7
+491,super,preposition,nad,186.4
+492,malfrui,verb,zamujati,185.5
+493,fiŝo,noun,riba,185.4
+494,supozi,verb,domnevati,184.7
+495,haro,noun,"las, dlaka",184.5
+496,leĝo,noun,zakon,184.3
+497,ĝoji,verb,veseliti se,184.0
+498,fakto,noun,dejstvo,183.7
+499,ĉeesti,verb,biti prisoten,183.0
+500,kuŝi,verb,ležati,182.6
+501,imagi,verb,predstavljati si,182.5
+502,daŭre,adverb,"nenehno, ves čas",181.3
+503,pravi,verb,imeti prav,181.1
+504,kisi,verb,poljubiti,180.7
+505,oficejo,noun,"pisarna, urad",180.2
+506,ŝategi,verb,"imeti zelo rad, oboževati",180.2
+507,ulo,noun,"tip, človek (pogovorno)",179.9
+508,amikino,noun,prijateljica,179.7
+509,bildo,noun,slika,179.5
+510,lernanto,noun,"učenec, učeči se",179.0
+511,tridek,numeral,trideset,179.0
+512,biciklo,noun,kolo (dvokolesnik),178.0
+513,malsana,adjective,bolan,177.8
+514,korpo,noun,telo,177.7
+515,nokte,adverb,ponoči,177.7
+516,plura,adjective,več kot eden (pluraj homoj: več ljudi),177.5
+517,ŝuo,noun,čevelj,176.6
+518,konsilo,noun,nasvet,176.5
+519,kialo,noun,razlog,176.3
+520,reĝo,noun,kralj,175.9
+521,sento,noun,"občutek, čustvo",175.9
+522,monto,noun,gora,175.6
+523,almenaŭ,adverb,vsaj,175.3
+524,apenaŭ,adverb,komaj,175.3
+525,pasinta,adjective,"pretekli, minuli",175.3
+526,precize,adverb,"natančno, točno",175.3
+527,nu,particle,no,175.1
+528,simili,verb,biti podoben,174.9
+529,voĉo,noun,glas,174.4
+530,voki,verb,"klicati, poklicati",174.2
+531,suferi,verb,trpeti,174.1
+532,fino,noun,konec,173.9
+533,ŝlosilo,noun,ključ,173.5
+534,komenciĝi,verb,začeti se,173.4
+535,sukceso,noun,uspeh,173.4
+536,rifuzi,verb,"zavrniti, odkloniti",173.2
+537,laca,adjective,utrujen,173.0
+538,glaso,noun,kozarec,172.5
+539,eta,adjective,"droben, majcen",171.8
+540,konstrui,verb,"graditi, zgraditi",171.8
+541,preta,adjective,pripravljen,171.3
+542,verki,verb,"pisati (knjigo), ustvarjati (delo)",170.8
+543,alvoki,verb,"priklicati, pozvati",170.4
+544,kuiri,verb,kuhati,170.3
+545,dudek,numeral,dvajset,170.1
+546,temo,noun,tema (pogovora ali besedila),169.2
+547,libera,adjective,"prost, svoboden",168.6
+548,prepari,verb,pripraviti,168.4
+549,solvi,verb,rešiti (nalogo ali težavo),167.5
+550,flugi,verb,leteti,167.4
+551,pluvo,noun,dež,167.2
+552,hejmo,noun,dom,166.3
+553,rezulto,noun,"rezultat, izid",166.2
+554,ŝipo,noun,ladja,166.0
+555,rakonto,noun,zgodba,165.8
+556,telefono,noun,telefon,165.3
+557,ŝanco,noun,možnost (za uspeh),164.3
+558,rompi,verb,"zlomiti, razbiti",163.4
+559,ŝteli,verb,"krasti, ukrasti",162.4
+560,aĝo,noun,starost (v letih),162.0
+561,malantaŭ,preposition,za (zadaj),161.5
+562,feliĉo,noun,sreča,161.4
+563,eviti,verb,"izogniti se, izogibati se",161.0
+564,konstruaĵo,noun,"stavba, zgradba",161.0
+565,seĝo,noun,stol,160.7
+566,ekscii,verb,izvedeti,160.3
+567,ĵeti,verb,"vreči, metati",160.2
+568,biero,noun,pivo,159.5
+569,purigi,verb,"očistiti, čistiti",159.5
+570,subite,adverb,nenadoma,159.0
+571,malamiko,noun,sovražnik,158.8
+572,postuli,verb,zahtevati,158.6
+573,preti,verb,biti pripravljen,158.4
+574,vento,noun,veter,158.3
+575,kanto,noun,pesem (za petje),157.8
+576,prezo,noun,cena,157.8
+577,dolaro,noun,dolar,157.1
+578,des,particle,tem (ju pli … des pli: čim bolj … tem bolj),156.9
+579,sano,noun,zdravje,156.9
+580,ŝajne,adverb,"kot kaže, navidezno",156.7
+581,sinjorino,noun,gospa,156.7
+582,kuko,noun,"kolač, torta",156.6
+583,forto,noun,"moč, sila",156.0
+584,vortaro,noun,slovar,156.0
+585,hotelo,noun,hotel,155.9
+586,decido,noun,odločitev,155.5
+587,ĝeni,verb,"motiti, nadlegovati",155.5
+588,rezigni,verb,odpovedati se (čemu),155.4
+589,fine,adverb,"na koncu, nazadnje",155.2
+590,frukto,noun,sadež (fruktoj: sadje),154.7
+591,panjo,noun,"mami, mama",154.0
+592,danci,verb,plesati,153.8
+593,simpla,adjective,"preprost, enostaven",153.8
+594,duono,noun,polovica,152.3
+595,proponi,verb,predlagati,152.3
+596,scivoli,verb,biti radoveden,151.9
+597,koloro,noun,barva,151.6
+598,malsano,noun,bolezen,151.6
+599,varma,adjective,"topel, vroč",151.6
+600,reiri,verb,iti nazaj,151.2
+601,kelkfoje,adverb,"včasih, nekajkrat",151.1
+602,bebo,noun,dojenček,150.9
+603,pripensi,verb,"razmisliti, premisliti",150.4
+604,aĵo,noun,"predmet, stvar",150.2
+605,piedo,noun,"stopalo, noga",150.2
+606,nepre,adverb,"vsekakor, obvezno",150.0
+607,bedaŭrinde,adverb,"žal, na žalost",149.9
+608,folio,noun,list (drevesa ali papirja),149.9
+609,regulo,noun,pravilo,149.7
+610,ses,numeral,šest,149.7
+611,estonteco,noun,prihodnost,149.5
+612,farita,adjective,"narejen, storjen",149.5
+613,okupata,adjective,"zaposlen, zaseden (s čim)",149.4
+614,ovo,noun,jajce,149.4
+615,projekto,noun,projekt,149.2
+616,starigi,verb,"postaviti (pokonci), ustanoviti",148.8
+617,ŝatata,adjective,"priljubljen, najljubši",148.7
+618,aldoni,verb,dodati,148.5
+619,fama,adjective,"slaven, znamenit",148.0
+620,prezenti,verb,"predstaviti, prikazati",148.0
+621,aĝa,adjective,star (dek jarojn aĝa: star deset let),147.6
+622,fajro,noun,ogenj,147.3
+623,bonega,adjective,"odličen, izvrsten",147.1
+624,kristnasko,noun,božič,147.0
+625,halti,verb,ustaviti se,146.6
+626,bruna,adjective,rjav,145.8
+627,posedi,verb,"imeti v lasti, posedovati",145.8
+628,diferenco,noun,razlika,145.4
+629,ia,correlative,nekakšen,145.2
+630,penso,noun,misel,144.7
+631,promeni,verb,sprehajati se,144.7
+632,krei,verb,"ustvariti, ustvarjati",144.4
+633,erari,verb,"motiti se, zmotiti se",144.2
+634,animo,noun,duša,143.9
+635,danki,verb,zahvaliti se,143.7
+636,najbaro,noun,sosed,142.8
+637,ŝanĝiĝi,verb,spremeniti se,142.5
+638,flanko,noun,"stran, bok",142.3
+639,malbone,adverb,slabo,142.0
+640,propono,noun,predlog (kar kdo predlaga),142.0
+641,trakti,verb,"obravnavati, ravnati (s kom)",141.8
+642,neĝo,noun,sneg,141.1
+643,malvarma,adjective,"hladen, mrzel",140.8
+644,usona,adjective,ameriški (iz ZDA),140.3
+645,ju,particle,čim (ju pli … des pli: čim bolj … tem bolj),139.2
+646,vilaĝo,noun,vas,139.1
+647,enlitiĝi,verb,"leči v posteljo, iti spat",138.9
+648,edziĝi,verb,"poročiti se (o moškem), oženiti se",138.7
+649,ellitiĝi,verb,vstati iz postelje,138.7
+650,proksime,adverb,blizu,138.6
+651,registaro,noun,vlada,138.6
+652,insulo,noun,otok,138.4
+653,rajto,noun,pravica,138.2
+654,prefere,adverb,raje,137.7
+655,aviadilo,noun,letalo,137.2
+656,boni,verb,biti dober,137.2
+657,ĉapelo,noun,klobuk,136.7
+658,malmulta,adjective,maloštevilen (malmultaj homoj: malo ljudi),136.3
+659,emi,verb,biti nagnjen (k čemu),136.2
+660,valori,verb,biti vreden,136.2
+661,inviti,verb,povabiti,136.0
+662,ĉemizo,noun,srajca,135.8
+663,anstataŭ,preposition,namesto,135.5
+664,konfesi,verb,"priznati, izpovedati",135.5
+665,malaperi,verb,izginiti,135.5
+666,klaso,noun,razred,135.1
+667,facila,adjective,"lahek (ne težaven), preprost",135.0
+668,ĉina,adjective,kitajski,134.6
+669,robo,noun,obleka (ženska),134.6
+670,vesto,noun,"oblačilo, obleka",134.4
+671,stiri,verb,"voziti (vozilo), krmiliti",134.3
+672,terura,adjective,"grozen, strašen",134.1
+673,tuŝi,verb,dotakniti se,133.8
+674,diskuti,verb,razpravljati,133.2
+675,afabla,adjective,prijazen,133.1
+676,sufiĉi,verb,"zadostovati, biti dovolj",132.9
+677,interesi,verb,zanimati,132.2
+678,romano,noun,roman,132.2
+679,nuntempe,adverb,"dandanes, v sedanjem času",132.0
+680,proksima,adjective,bližnji,132.0
+681,malsama,adjective,"drugačen, različen",131.7
+682,okazo,noun,"priložnost, primer",131.5
+683,stelo,noun,zvezda,131.4
+684,danĝera,adjective,nevaren,131.2
+685,viando,noun,meso,131.0
+686,kuirejo,noun,kuhinja,130.8
+687,savi,verb,rešiti (iz nevarnosti),130.8
+688,horloĝo,noun,ura (naprava),130.7
+689,malŝati,verb,"ne marati, ne ceniti",130.3
+690,proksimume,adverb,približno,130.3
+691,relative,adverb,"razmeroma, relativno",130.3
+692,ekiri,verb,odpraviti se (na pot),129.8
+693,mateno,noun,jutro,129.3
+694,paco,noun,mir,129.3
+695,vespermanĝo,noun,večerja,129.3
+696,ĉie,correlative,povsod,129.1
+697,espero,noun,upanje,128.8
+698,kastelo,noun,grad,128.8
+699,naturo,noun,narava,128.6
+700,nombro,noun,število,128.6
+701,sekreto,noun,skrivnost,128.1
+702,kampo,noun,polje,127.9
+703,konsisti,verb,biti sestavljen (iz česa),127.9
+704,malfermita,adjective,odprt,127.8
+705,inteligenta,adjective,inteligenten,127.6
+706,celi,verb,"meriti (na kaj), imeti za cilj",127.4
+707,dento,noun,zob,127.2
+708,vestaĵo,noun,kos oblačila,127.2
+709,luno,noun,luna,126.7
+710,leciono,noun,"lekcija, učna ura",126.2
+711,malmulte,adverb,malo,126.0
+712,situi,verb,ležati (o kraju ali stavbi),126.0
+713,aero,noun,zrak,125.7
+714,doloro,noun,bolečina,125.7
+715,forigi,verb,odstraniti,125.7
+716,brako,noun,roka (od rame do zapestja),125.5
+717,arto,noun,umetnost,125.4
+718,neniel,correlative,"nikakor, na noben način",125.2
+719,avo,noun,"dedek, stari oče",124.5
+720,mesaĝo,noun,sporočilo,124.5
+721,plani,verb,načrtovati,124.3
+722,aĝi,verb,biti star (li aĝas dek jarojn: star je deset let),124.1
+723,informo,noun,"informacija, podatek",124.1
+724,vespero,noun,večer,124.1
+725,religio,noun,"vera, religija",124.0
+726,kutimi,verb,"imeti navado, biti navajen",123.6
+727,ree,adverb,"znova, še enkrat (prim. re-)",123.6
+728,flava,adjective,rumen,123.3
+729,ago,noun,dejanje,123.1
+730,universitato,noun,univerza,122.9
+731,plezuro,noun,"užitek, zadovoljstvo",122.6
+732,rusa,adjective,ruski,122.4
+733,sako,noun,"vreča, torba",122.4
+734,revo,noun,"sanjarjenje, sanje (ne v spanju)",121.9
+735,daŭrigi,verb,nadaljevati,121.7
+736,manĝo,noun,obrok,121.7
+737,biblioteko,noun,knjižnica,121.6
+738,foje,adverb,"enkrat, nekoč",121.6
+739,interesiĝi,verb,zanimati se,121.6
+740,onklo,noun,stric,121.6
+741,mallonga,adjective,kratek,121.4
+742,nutraĵo,noun,"hrana, živila",121.4
+743,fremda,adjective,tuj,121.2
+744,ripari,verb,popraviti,120.9
+745,sperto,noun,izkušnja,120.5
+746,taso,noun,skodelica,120.2
+747,ŝajnigi,verb,"pretvarjati se, hliniti",120.0
+748,konduti,verb,"vesti se, obnašati se",119.7
+749,soni,verb,zveneti,119.7
+750,rapidi,verb,hiteti,119.5
+751,konservi,verb,"ohraniti, shraniti",119.2
+752,tria,adjective,tretji,119.2
+753,rilato,noun,"odnos, razmerje",119.0
+754,malkovri,verb,odkriti,118.8
+755,vekiĝi,verb,zbuditi se,118.7
+756,amuza,adjective,zabaven,118.1
+757,pardono,noun,odpuščanje,117.6
+758,elteni,verb,"prenesti, zdržati",117.5
+759,diversa,adjective,"raznovrsten, različen",117.3
+760,lago,noun,jezero,117.3
+761,partopreni,verb,"sodelovati, udeležiti se",117.1
+762,koleri,verb,"jeziti se, biti jezen",116.9
+763,saĝa,adjective,moder (pameten),116.8
+764,dika,adjective,debel,116.4
+765,cent,numeral,sto,116.3
+766,teamo,noun,"ekipa, moštvo",116.1
+767,kunveno,noun,"sestanek, srečanje",115.9
+768,agrabla,adjective,prijeten,115.7
+769,butiko,noun,trgovina,115.7
+770,konduto,noun,"vedenje, obnašanje",115.7
+771,eblo,noun,možnost,115.2
+772,scio,noun,"znanje, vednost",115.2
+773,konsili,verb,svetovati,115.1
+774,multekosta,adjective,drag (o ceni),115.1
+775,danĝero,noun,nevarnost,114.9
+776,pura,adjective,čist,114.7
+777,bruo,noun,hrup,114.5
+778,esprimi,verb,izraziti,114.5
+779,timo,noun,strah,114.5
+780,deziro,noun,želja,114.4
+781,planedo,noun,planet,114.4
+782,ĉefurbo,noun,"glavno mesto, prestolnica",114.2
+783,kalkuli,verb,"računati, izračunati",114.2
+784,mortinta,adjective,"mrtev, umrl",114.2
+785,malofte,adverb,redko,114.0
+786,silenti,verb,molčati,114.0
+787,taŭgi,verb,"biti primeren, ustrezati",113.9
+788,buŝo,noun,usta,113.5
+789,malrapide,adverb,počasi,113.5
+790,dolori,verb,boleti,113.3
+791,hejmtasko,noun,domača naloga,113.3
+792,estro,noun,"vodja, šef",113.0
+793,renkontiĝi,verb,srečati se,113.0
+794,rozo,noun,vrtnica,112.8
+795,orelo,noun,uho,112.7
+796,konata,adjective,znan,112.1
+797,grupo,noun,skupina,112.0
+798,kioma,adjective,kateri po vrsti (kioma horo: koliko je ura),112.0
+799,solvo,noun,rešitev,112.0
+800,somero,noun,poletje,112.0
+801,ŝerco,noun,šala,111.8
+802,hispana,adjective,španski,111.5
+803,sep,numeral,sedem,111.3
+804,posteno,noun,"delovno mesto, položaj",111.1
+805,sciigi,verb,"obvestiti, sporočiti",111.1
+806,freneza,adjective,nor,110.9
+807,plendi,verb,pritoževati se,110.9
+808,kontroli,verb,"preveriti, nadzorovati",110.4
+809,junulo,noun,"mladenič, mlad človek",110.1
+810,prezidanto,noun,predsednik,110.1
+811,ferio,noun,prost dan (ferioj: počitnice),109.7
+812,kontenta,adjective,zadovoljen,109.1
+813,mensogo,noun,laž,109.1
+814,ie,correlative,nekje,108.7
+815,neniom,correlative,nič (nobena količina),108.7
+816,stacidomo,noun,železniška postaja,108.7
+817,ŝtono,noun,kamen,108.7
+818,surmeti,verb,"obleči, nadeti",108.7
+819,gazeto,noun,"časopis, revija",108.5
+820,kruro,noun,noga (od kolka do stopala),108.5
+821,medikamento,noun,zdravilo,108.5
+822,malgraŭ,preposition,kljub,108.4
+823,ĉarma,adjective,očarljiv,107.9
+824,maljunulo,noun,"starec, star človek",107.9
+825,bati,verb,"tepsti, udariti",107.7
+826,france,adverb,"v francoščini, francosko",107.7
+827,avino,noun,"babica, stara mama",107.3
+828,jarcento,noun,stoletje,107.2
+829,levi,verb,dvigniti,107.2
+830,gasto,noun,gost,107.0
+831,meriti,verb,zaslužiti si,107.0
+832,aliulo,noun,nekdo drug,106.8
+833,komenco,noun,začetek,106.8
+834,malfacili,verb,biti težaven,106.8
+835,belega,adjective,"prelep, prekrasen",106.7
+836,paĉjo,noun,"ati, očka",106.7
+837,posttagmeze,adverb,popoldne,106.7
+838,edziniĝi,verb,"omožiti se, poročiti se (o ženski)",106.5
+839,tranĉilo,noun,nož,106.5
+840,dependi,verb,biti odvisen,106.3
+841,menso,noun,"um, razum",106.3
+842,botelo,noun,steklenica,106.0
+843,donaci,verb,podariti,106.0
+844,fojfoje,adverb,"kdaj pa kdaj, tu in tam",106.0
+845,koramikino,noun,"punca, dekle (partnerka)",106.0
+846,griza,adjective,siv,105.8
+847,konscii,verb,zavedati se,105.5
+848,ponto,noun,most,105.3
+849,rekoni,verb,prepoznati,105.3
+850,batali,verb,"boriti se, bojevati se",104.9
+851,disponi,verb,"imeti na voljo, razpolagati (s čim)",104.9
+852,malsanulejo,noun,bolnišnica,104.9
+853,formo,noun,oblika,104.8
+854,ene,adverb,"znotraj, notri",104.3
+855,drinki,verb,"piti (alkohol), popivati",103.9
+856,enhavi,verb,vsebovati,103.7
+857,klopodi,verb,"prizadevati si, truditi se",103.7
+858,veri,verb,biti res,103.7
+859,ĝustatempe,adverb,pravočasno,103.6
+860,eskapi,verb,"pobegniti, uiti",103.4
+861,krii,verb,"kričati, vpiti",103.4
+862,kaŭzo,noun,vzrok,103.1
+863,ordo,noun,red (urejenost),103.1
+864,supo,noun,juha,103.1
+865,okupita,adjective,"zaseden (o sedežu), zaposlen",102.9
+866,enamiĝi,verb,zaljubiti se,102.7
+867,forte,adverb,močno,102.7
+868,politiko,noun,politika,102.7
+869,bongusta,adjective,okusen,102.4
+870,televido,noun,televizija,102.4
+871,entrepreno,noun,"podjetje, večji projekt",102.0
+872,peco,noun,kos,102.0
+873,turni,verb,"obrniti, obračati",102.0
+874,klare,adverb,jasno,101.9
+875,mirinda,adjective,čudovit,101.7
+876,marŝi,verb,"korakati, hoditi",101.3
+877,rideti,verb,"smehljati se, nasmehniti se",101.3
+878,ĉefa,adjective,glavni,101.0
+879,fermita,adjective,zaprt,101.0
+880,observi,verb,opazovati,100.8
+881,papero,noun,papir,100.8
+882,ties,correlative,"tistega (pove, čigavo je kaj)",100.8
+883,sonĝo,noun,sanje (v spanju),100.5
+884,teksto,noun,besedilo,100.5
+885,demeti,verb,"sleči, sneti, odložiti",100.3
+886,akompani,verb,spremljati,100.1
+887,antikva,adjective,"starodaven, antičen",100.1
+888,aserti,verb,trditi,100.1
+889,ŝtato,noun,država (kot politična tvorba),99.8
+890,elekto,noun,"izbira, volitve",99.6
+891,ĝojo,noun,veselje,99.6
+892,maltrafi,verb,zgrešiti,99.6
+893,ok,numeral,osem,99.6
+894,traduko,noun,prevod,99.6
+895,rimedo,noun,"sredstvo, način",99.1
+896,ripozi,verb,počivati,98.9
+897,malriĉa,adjective,reven,98.8
+898,rapida,adjective,hiter,98.8
+899,regiono,noun,"območje, regija",98.6
+900,banko,noun,banka,97.9
+901,lundo,noun,ponedeljek,97.9
+902,kutimo,noun,"navada, običaj",97.6
+903,malsati,verb,biti lačen,97.4
+904,scienco,noun,znanost,97.2
+905,sekva,adjective,naslednji (po vrsti),96.5
+906,subteni,verb,"podpirati, podpreti",96.4
+907,preĝejo,noun,cerkev,95.7
+908,sistemo,noun,sistem,95.7
+909,superi,verb,"presegati, prekašati",95.7
+910,konvinki,verb,prepričati,95.5
+911,malproksime,adverb,daleč,95.5
+912,vintro,noun,zima,95.3
+913,saluto,noun,pozdrav,95.2
+914,miliono,noun,milijon,95.0
+915,matematiko,noun,matematika,94.8
+916,soldato,noun,vojak,94.8
+917,firmao,noun,"podjetje, firma",94.7
+918,frapi,verb,"udariti, potrkati",94.7
+919,grandega,adjective,ogromen,94.7
+920,kompreneble,adverb,seveda,94.7
+921,kulturo,noun,kultura,94.7
+922,mendi,verb,naročiti,94.7
+923,supre,adverb,zgoraj,94.7
+924,kapablo,noun,"sposobnost, zmožnost",94.5
+925,raporto,noun,poročilo,94.3
+926,veki,verb,zbuditi (koga),94.3
+927,komuna,adjective,skupen,94.1
+928,okulvitro,noun,očala (navadno v množini: okulvitroj),94.1
+929,loĝejo,noun,stanovanje,94.0
+930,kara,adjective,"drag, ljub",93.8
+931,paŝo,noun,korak,93.8
+932,sango,noun,kri,93.8
+933,sorto,noun,usoda,93.8
+934,homaro,noun,človeštvo,93.6
+935,malhelpi,verb,"ovirati, preprečevati",93.6
+936,bileto,noun,"vozovnica, vstopnica",93.1
+937,kinejo,noun,kino,92.8
+938,eksterlande,adverb,v tujini,92.6
+939,sperti,verb,"doživeti, izkusiti",92.6
+940,memoro,noun,spomin,92.4
+941,nutri,verb,hraniti (dajati hrano),92.4
+942,serioza,adjective,resen,92.4
+943,artikolo,noun,"članek, člen (v slovnici)",92.3
+944,hararo,noun,lasje,92.3
+945,kolekti,verb,"zbirati, zbrati",91.9
+946,libereco,noun,svoboda,91.9
+947,trans,preposition,"onkraj, čez (na drugo stran)",91.9
+948,mantelo,noun,plašč,91.7
+949,sukero,noun,sladkor,91.7
+950,samtempe,adverb,"hkrati, istočasno",91.6
+951,nubo,noun,oblak,91.2
+952,internacia,adjective,mednaroden,91.1
+953,koncerne,adverb,"kar zadeva, glede",91.1
+954,perfekta,adjective,"popoln, brezhiben",91.1
+955,sidiĝi,verb,usesti se,91.1
+956,utili,verb,"koristiti, biti koristen",91.1
+957,parolado,noun,govor (pred občinstvom),90.9
+958,tagmanĝo,noun,kosilo,90.9
+959,malplena,adjective,prazen,90.7
+960,rigardo,noun,pogled,90.7
+961,freŝa,adjective,svež,90.5
+962,premi,verb,"pritiskati, stiskati",90.5
+963,devo,noun,dolžnost,90.2
+964,haltigi,verb,ustaviti (koga ali kaj),90.2
+965,malsukcesi,verb,"ne uspeti, spodleteti",90.2
+966,krimo,noun,zločin,90.0
+967,manko,noun,pomanjkanje,90.0
+968,adreso,noun,naslov (kjer kdo stanuje),89.9
+969,socio,noun,družba,89.9
+970,sesa,adjective,šesti,89.7
+971,trompi,verb,"prevarati, goljufati",89.7
+972,ĵurnalo,noun,"časnik, dnevnik",89.5
+973,promeso,noun,obljuba,89.5
+974,malsani,verb,biti bolan,89.3
+975,nazo,noun,nos,89.3
+976,utila,adjective,"koristen, uporaben",89.3
+977,itala,adjective,italijanski,89.0
+978,stacio,noun,postaja,89.0
+979,fieri,verb,biti ponosen,88.7
+980,kurso,noun,tečaj,88.5
+981,armilo,noun,orožje,88.3
+982,prizorgi,verb,poskrbeti (za koga ali kaj),88.1
+983,advokato,noun,odvetnik,88.0
+984,flughaveno,noun,letališče,88.0
+985,numero,noun,številka,88.0
+986,dubi,verb,dvomiti,87.8
+987,plenigi,verb,napolniti,87.8
+988,verko,noun,delo (književno ali umetniško),87.8
+989,eŭropa,adjective,evropski,87.5
+990,tagmanĝi,verb,kositi (jesti kosilo),87.5
+991,antaŭa,adjective,"prejšnji, nekdanji",87.1
+992,maltrankviliĝi,verb,vznemiriti se,87.1
+993,protekti,verb,"varovati, ščititi",87.1
+994,redoni,verb,vrniti (kaj komu),87.1
+995,malfacilaĵo,noun,"težava, težavna stvar",86.8
+996,natura,adjective,naraven,86.8
+997,necesa,adjective,"potreben, nujen",86.8
+998,taŭga,adjective,"primeren, ustrezen",86.6
+999,malbono,noun,zlo,86.4
+1000,fingro,noun,prst,86.3

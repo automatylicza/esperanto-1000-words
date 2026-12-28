@@ -1,0 +1,1000 @@
+la	määräinen artikkeli (vastaa suomen puhekielen ”se”; suomessa ei artikkelia)
+mi	minä, minut
+esti	olla
+vi	sinä, te (ei ruotsin ”vi” eli ”me”)
+ne	ei, ei ole
+li	hän (mies), hänet
+de	-sta, -lta; (omistus) -n; tekijä
+al	-lle, -lle päin; kohti
+en	-ssa, sisään (-an)
+ke	että
+kaj	ja
+tio	se, tuo (asia)
+ĉu	-ko, -kö (kyllä/ei-kysymyksen merkki)
+ni	me, meidät
+ŝi	hän (nainen), hänet
+tiu	tuo, se
+mia	minun, minun oma
+por	varten, jotta, -n vuoksi
+povi	voida, pystyä
+kiu	kuka, mikä, joka
+havi	olla (jollakulla on), omistaa
+ili	he, ne, heidät
+ĉi	tämä, tässä (kuten tiu ĉi)
+ĝi	se (asia, eläin)
+sia	oma (subjektin oma: hänen, heidän)
+pri	-sta, -stä (aiheesta)
+fari	tehdä
+kio	mikä, mitä
+via	sinun, teidän
+diri	sanoa
+voli	haluta, tahtoa
+pli	enemmän, -mpi
+kun	kanssa
+kiel	kuinka, miten; kuten
+scii	tietää (asia)
+oni	ihmiset yleensä, passiivi (oni diras: sanotaan)
+ĉiu	jokainen, kukin, kaikki
+da	(määrän jälkeen) -a, -ä (taso da kafo: kupillinen kahvia)
+devi	täytyä, pitää, olla velvollinen
+iri	mennä, kulkea
+tie	siellä
+sed	mutta
+kiam	milloin; kun
+tre	erittäin, hyvin
+el	-sta, ulos jostakin
+se	jos
+ŝati	pitää (jostakin)
+ol	kuin (vertailussa)
+lia	hänen (miehen)
+paroli	puhua
+nur	vain, ainoastaan
+vidi	nähdä
+sur	päällä, päälle
+plej	kaikkein, eniten
+homo	ihminen
+per	avulla, -lla (väline)
+bona	hyvä
+unu	yksi
+je	yleinen prepositio (je la tria: kello kolme)
+nia	meidän
+veni	tulla
+dum	aikana, sillä välin kun
+alia	muu, toinen (eri)
+kial	miksi
+io	jokin, jotakin
+nun	nyt
+kredi	uskoa
+tiel	niin, siten
+pro	vuoksi, takia
+jam	jo
+neniam	ei koskaan
+bone	hyvin (hyvällä tavalla)
+kie	missä
+si	itse (refleksiivipronomini: itsensä)
+iu	joku, jokin
+ĉio	kaikki, jokainen asia
+ankoraŭ	vielä, yhä
+tempo	aika
+ĉiam	aina
+pensi	ajatella
+granda	suuri
+multa	moni, paljon (monta)
+manĝi	syödä
+bezoni	tarvita
+aŭ	tai, vai
+antaŭ	ennen, edessä
+neniu	ei kukaan, ei mikään
+libro	kirja
+infano	lapsi
+jaro	vuosi
+lingvo	kieli
+multe	paljon
+kiom	kuinka paljon, kuinka monta
+vere	todella, oikeasti
+vivo	elämä
+tago	päivä
+okazi	tapahtua
+ŝia	hänen (naisen)
+trovi	löytää
+du	kaksi
+doni	antaa
+post	jälkeen, takana
+domo	talo
+ĉe	luona, ääressä; -lla
+nenio	ei mitään
+hodiaŭ	tänään
+tro	liian, liikaa
+ankaŭ	myös
+plu	edelleen, enää (ne plu: ei enää)
+helpi	auttaa
+aĉeti	ostaa
+resti	jäädä, pysyä
+mono	raha
+afero	asia, seikka
+ĉar	koska
+amiko	ystävä
+bela	kaunis
+nova	uusi
+tute	täysin, kokonaan
+peti	pyytää
+kompreni	ymmärtää
+eĉ	jopa
+tuta	koko, kokonainen
+bonvoli	olla niin ystävällinen (bonvolu: ole hyvä)
+laboro	työ
+labori	tehdä työtä, työskennellä
+ĝis	asti, saakka
+jen	tässä on, katso
+vivi	elää
+iom	jonkin verran, vähän
+atendi	odottaa
+laŭ	mukaan, pitkin
+patro	isä
+sen	ilman
+rigardi	katsoa
+provi	yrittää, kokeilla
+lerni	oppia
+aŭto	auto
+tiom	niin paljon
+legi	lukea
+vorto	sana
+tri	kolme
+kelka	muutama, jotkin
+aŭdi	kuulla
+ami	rakastaa
+loĝi	asua
+horo	tunti
+deziri	toivoa (haluta), toivottaa
+ofte	usein
+ajn	tahansa (kiu ajn: kuka tahansa)
+senti	tuntea (tunne tai aistimus)
+sola	yksin oleva, ainoa
+mem	itse (painotus)
+mondo	maailma
+problemo	ongelma
+viro	mies
+hundo	koira
+kia	millainen
+eble	ehkä, mahdollisesti
+lasi	jättää, antaa (tehdä), sallia
+koni	tuntea (henkilö tai paikka)
+tia	sellainen
+ŝajni	näyttää siltä, tuntua
+hejme	kotona
+lando	maa (valtio)
+uzi	käyttää
+morgaŭ	huomenna
+hieraŭ	eilen
+preni	ottaa
+opinii	olla jotakin mieltä, luulla
+iam	joskus (kerran)
+ludi	leikkiä, pelata, soittaa
+patrino	äiti
+virino	nainen
+ĉambro	huone
+inter	välissä, välillä, joukossa
+alveni	saapua
+kontraŭ	vastaan, vastapäätä
+ekzisti	olla olemassa
+unua	ensimmäinen
+akvo	vesi
+morti	kuolla
+skribi	kirjoittaa
+lernejo	koulu
+franca	ranskalainen, ranskan
+sukcesi	onnistua
+ja	todellakin, toki (painotus; ”kyllä” on jes)
+demandi	kysyä
+urbo	kaupunki
+foriri	lähteä, mennä pois
+forgesi	unohtaa
+trinki	juoda
+angla	englantilainen, englannin
+rajti	olla oikeus, saada (tehdä)
+do	siis, joten
+frazo	lause
+dek	kymmenen
+tuj	heti
+nomo	nimi
+aspekti	näyttää (joltakin)
+demando	kysymys
+kato	kissa
+iĝi	tulla joksikin, muuttua joksikin
+viziti	vierailla
+kapabli	kyetä
+perdi	menettää, hävittää
+ricevi	saada, vastaanottaa
+dio	jumala
+reveni	palata, tulla takaisin
+rapide	nopeasti
+preskaŭ	melkein
+timi	pelätä
+ilia	heidän, niiden
+sufiĉe	riittävästi, melko
+dormi	nukkua
+longe	pitkään
+pordo	ovi
+knabo	poika
+ĉesi	lakata (tekemästä)
+plaĉi	miellyttää, olla mieleen
+frato	veli
+esperi	toivoa
+okulo	silmä
+komenci	aloittaa
+mano	käsi
+vero	totuus
+tiam	silloin
+knabino	tyttö
+malbona	huono
+edzino	vaimo
+renkonti	tavata
+ideo	idea
+instruisto	opettaja
+loko	paikka
+simple	yksinkertaisesti, vain
+necesi	olla tarpeen
+filo	poika (jonkun lapsi)
+persono	henkilö
+serĉi	etsiä
+studi	opiskella
+gepatro	vanhempi
+vojo	tie, reitti
+meti	panna, asettaa
+montri	näyttää (jotakin), osoittaa
+baldaŭ	pian
+denove	uudestaan
+juna	nuori
+lasta	viimeinen
+memori	muistaa
+ebli	olla mahdollista
+grava	tärkeä
+longa	pitkä
+feliĉa	onnellinen
+eraro	virhe
+amo	rakkaus
+tra	läpi
+letero	kirje
+atingi	saavuttaa, tavoittaa
+troviĝi	olla (jossakin), löytyä
+aŭskulti	kuunnella
+fratino	sisar
+arbo	puu
+apud	vieressä
+scipovi	osata
+nek	ei myöskään; ei … eikä
+antaŭe	aiemmin, ennen
+decidi	päättää
+malgranda	pieni
+nokto	yö
+eliri	mennä ulos
+respondi	vastata
+vespere	illalla
+semajno	viikko
+propra	oma
+certe	varmasti
+fojo	kerta
+sama	sama
+vera	tosi, todellinen
+poste	myöhemmin, sen jälkeen
+sub	alla, alle
+familio	perhe
+fariĝi	tulla joksikin, syntyä
+frue	aikaisin
+esperanto	esperanto (kieli); alun perin ”toivova”
+ĵus	juuri äsken
+ambaŭ	molemmat
+sidi	istua
+pagi	maksaa
+eniri	mennä sisään
+alta	korkea
+ŝanĝi	vaihtaa, muuttaa
+kafo	kahvi
+kvin	viisi
+kuracisto	lääkäri
+facile	helposti
+ekde	alkaen
+malpli	vähemmän
+helpo	apu
+tablo	pöytä
+ruĝa	punainen
+fenestro	ikkuna
+gravi	olla tärkeä, merkitä
+tamen	kuitenkin
+ĉirkaŭ	ympärillä, noin
+filmo	elokuva
+malnova	vanha (esine)
+trajno	juna
+rakonti	kertoa (tarina)
+forlasi	jättää, hylätä
+koro	sydän
+akcepti	hyväksyä, ottaa vastaan
+tero	maa, maaperä, maapallo
+kanti	laulaa
+pasigi	viettää (aikaa)
+jes	kyllä
+sendi	lähettää
+sinjoro	herra
+blanka	valkoinen
+malfermi	avata
+manki	puuttua
+naĝi	uida
+matene	aamulla
+opinio	mielipide
+kvazaŭ	ikään kuin
+igi	saada tekemään tai olemaan, tehdä joksikin
+mortigi	tappaa
+preferi	pitää parempana, haluta mieluummin
+morto	kuolema
+intenci	aikoa
+stari	seistä
+minuto	minuutti
+strato	katu
+verŝajne	todennäköisesti
+malfacile	vaikeasti
+floro	kukka
+teni	pitää (kädessä), säilyttää
+kune	yhdessä
+instrui	opettaa
+fini	lopettaa, saada valmiiksi
+konsideri	pitää jonakin, harkita
+gajni	ansaita (rahaa), voittaa
+filino	tytär
+verda	vihreä
+monato	kuukausi
+kapo	pää
+dua	toinen (järjestysluku)
+porti	kantaa
+plenumi	toteuttaa, täyttää (velvollisuus)
+bedaŭri	pahoitella, katua
+ĉiutage	joka päivä
+muziko	musiikki
+ĝardeno	puutarha
+kuri	juosta
+besto	eläin
+festo	juhla
+agi	toimia, tehdä jotakin
+historio	historia, tarina
+ĉielo	taivas
+zorgi	huolehtia, olla huolissaan
+finfine	vihdoin, lopulta
+signifi	tarkoittaa
+iomete	hieman
+manĝaĵo	ruoka
+fali	pudota, kaatua
+sekvi	seurata
+ege	äärimmäisen
+rivero	joki
+respondo	vastaus
+kutime	yleensä, tavallisesti
+telefoni	soittaa puhelimella
+maniero	tapa
+nomi	nimittää, antaa nimi
+klarigi	selittää
+studento	opiskelija
+forta	vahva
+milito	sota
+mil	tuhat
+birdo	lintu
+nigra	musta
+situacio	tilanne
+vetero	sää
+surhavi	olla yllään, pitää yllään
+suno	aurinko
+naskiĝi	syntyä
+elekti	valita
+plia	lisä-, ylimääräinen (plia informo: lisätieto)
+kapti	ottaa kiinni, pyydystää
+malfacila	vaikea
+arbaro	metsä
+veturi	ajaa, matkustaa kulkuneuvolla
+momento	hetki
+danko	kiitos
+kosti	maksaa (hinnaltaan)
+plena	täysi
+krom	paitsi, lisäksi
+parto	osa
+fidi	luottaa
+plano	suunnitelma
+certi	olla varma
+germana	saksalainen, saksan
+pluvi	sataa (vettä)
+edzo	aviomies
+maljuna	vanha (ihminen)
+mensogi	valehdella
+celo	tavoite, päämäärä
+konsenti	suostua, olla samaa mieltä
+permesi	sallia
+atenti	kiinnittää huomiota, olla tarkkana
+same	samoin
+japana	japanilainen, japanin
+vizaĝo	kasvot
+vendi	myydä
+kvar	neljä
+komputilo	tietokone
+certa	varma
+plori	itkeä
+vino	viini
+ekstere	ulkona
+novaĵo	uutinen, uutuus
+ĝia	sen
+malfrue	myöhään
+temi	koskea, olla kyse jostakin
+kvankam	vaikka
+pano	leipä
+funkcii	toimia (laite), olla käynnissä
+fakte	itse asiassa
+alporti	tuoda
+pardoni	antaa anteeksi
+for	pois
+ĝuste	täsmälleen, juuri
+kies	kenen
+kreski	kasvaa
+daŭri	kestää, jatkua
+konduki	johtaa, viedä
+lumo	valo
+blua	sininen
+akiri	hankkia, saada
+vojaĝi	matkustaa
+teo	tee
+akcidento	onnettomuus
+riĉa	rikas
+kaŝi	piilottaa
+ho	oi, voi
+pomo	omena
+malami	vihata
+lavi	pestä
+maro	meri
+donaco	lahja
+ludo	peli, leikki
+lito	sänky
+interesa	mielenkiintoinen
+ĉevalo	hevonen
+stulta	typerä
+stranga	outo
+promesi	luvata
+tasko	tehtävä
+homa	inhimillinen, ihmis-
+pasi	kulua, kulkea ohi
+skatolo	laatikko, rasia
+fumi	tupakoida, savuta
+rimarki	huomata
+traduki	kääntää (kielestä toiseen)
+venki	voittaa (vastustaja)
+foto	valokuva
+popolo	kansa
+restoracio	ravintola
+finiĝi	loppua
+parko	puisto
+tial	siksi
+buso	bussi
+fermi	sulkea
+aparteni	kuulua
+muro	muuri, seinä
+polico	poliisi
+spekti	katsoa (esitystä)
+vojaĝo	matka
+regi	hallita
+multo	suuri määrä, paljous
+trafi	osua
+kaŭzi	aiheuttaa
+ridi	nauraa
+unue	ensin
+venonta	tuleva, seuraava
+ekzameno	koe, tentti
+farti	voida (vointi: kiel vi fartas?)
+lakto	maito
+ĝui	nauttia
+nomiĝi	olla nimeltään
+aperi	ilmestyä
+ĝusta	oikea
+super	yläpuolella, yli
+malfrui	olla myöhässä
+fiŝo	kala
+supozi	olettaa
+haro	hius, karva
+leĝo	laki
+ĝoji	iloita
+fakto	tosiasia
+ĉeesti	olla läsnä
+kuŝi	maata
+imagi	kuvitella
+daŭre	jatkuvasti
+pravi	olla oikeassa
+kisi	suudella
+oficejo	toimisto
+ŝategi	pitää kovasti (jostakin)
+ulo	tyyppi, heppu
+amikino	naispuolinen ystävä
+bildo	kuva
+lernanto	oppilas, oppija
+tridek	kolmekymmentä
+biciklo	polkupyörä
+malsana	sairas
+korpo	keho, ruumis
+nokte	yöllä
+plura	usea, useampi
+ŝuo	kenkä
+konsilo	neuvo
+kialo	syy, peruste
+reĝo	kuningas
+sento	tunne
+monto	vuori
+almenaŭ	ainakin
+apenaŭ	tuskin
+pasinta	mennyt, viime
+precize	tarkasti
+nu	no, hyvä on
+simili	muistuttaa
+voĉo	ääni
+voki	kutsua, huutaa (jotakuta)
+suferi	kärsiä
+fino	loppu
+ŝlosilo	avain
+komenciĝi	alkaa
+sukceso	menestys
+rifuzi	kieltäytyä
+laca	väsynyt
+glaso	lasi
+eta	pieni, pikku
+konstrui	rakentaa
+preta	valmis
+verki	kirjoittaa (teos), säveltää
+alvoki	kutsua luokseen
+kuiri	laittaa ruokaa, keittää
+dudek	kaksikymmentä
+temo	aihe
+libera	vapaa
+prepari	valmistella, valmistaa
+solvi	ratkaista
+flugi	lentää
+pluvo	sade
+hejmo	koti
+rezulto	tulos
+ŝipo	laiva
+rakonto	tarina
+telefono	puhelin
+ŝanco	mahdollisuus (onnistua), tuuri
+rompi	rikkoa
+ŝteli	varastaa
+aĝo	ikä
+malantaŭ	takana
+feliĉo	onni
+eviti	välttää
+konstruaĵo	rakennus
+seĝo	tuoli
+ekscii	saada tietää
+ĵeti	heittää
+biero	olut
+purigi	puhdistaa, siivota
+subite	äkkiä
+malamiko	vihollinen
+postuli	vaatia
+preti	olla valmis
+vento	tuuli
+kanto	laulu
+prezo	hinta
+dolaro	dollari
+des	sitä (ju pli … des pli: mitä enemmän … sitä enemmän)
+sano	terveys
+ŝajne	ilmeisesti
+sinjorino	rouva
+kuko	kakku
+forto	voima
+vortaro	sanakirja
+hotelo	hotelli
+decido	päätös
+ĝeni	häiritä
+rezigni	luopua
+fine	lopuksi, lopulta
+frukto	hedelmä
+panjo	äiti (lapsen kieltä)
+danci	tanssia
+simpla	yksinkertainen
+duono	puolikas
+proponi	ehdottaa
+scivoli	olla utelias
+koloro	väri
+malsano	sairaus
+varma	lämmin, kuuma
+reiri	palata, mennä takaisin
+kelkfoje	joskus, toisinaan
+bebo	vauva
+pripensi	miettiä, pohtia
+aĵo	esine, tavara
+piedo	jalka (jalkaterä)
+nepre	ehdottomasti
+bedaŭrinde	valitettavasti
+folio	lehti
+regulo	sääntö
+ses	kuusi
+estonteco	tulevaisuus
+farita	tehty
+okupata	kiireinen
+ovo	muna
+projekto	hanke, projekti
+starigi	pystyttää
+ŝatata	pidetty, lempi-
+aldoni	lisätä
+fama	kuuluisa
+prezenti	esittää, esitellä
+aĝa	iäkäs, -ikäinen
+fajro	tuli
+bonega	erinomainen
+kristnasko	joulu
+halti	pysähtyä
+bruna	ruskea
+posedi	omistaa
+diferenco	ero
+ia	jonkinlainen
+penso	ajatus
+promeni	kävellä, olla kävelyllä
+krei	luoda
+erari	erehtyä
+animo	sielu, henki
+danki	kiittää
+najbaro	naapuri
+ŝanĝiĝi	muuttua
+flanko	puoli, sivu
+malbone	huonosti
+propono	ehdotus
+trakti	käsitellä, kohdella
+neĝo	lumi
+malvarma	kylmä
+usona	yhdysvaltalainen
+ju	mitä (ju pli … des pli: mitä enemmän … sitä enemmän)
+vilaĝo	kylä
+enlitiĝi	mennä nukkumaan
+edziĝi	mennä naimisiin (miehestä)
+ellitiĝi	nousta sängystä
+proksime	lähellä
+registaro	hallitus
+insulo	saari
+rajto	oikeus
+prefere	mieluummin
+aviadilo	lentokone
+boni	olla hyvä
+ĉapelo	hattu
+malmulta	vähäinen, vähän
+emi	olla taipuvainen
+valori	olla arvoinen
+inviti	kutsua (kylään, juhliin)
+ĉemizo	paita
+anstataŭ	sijasta
+konfesi	tunnustaa
+malaperi	kadota
+klaso	luokka
+facila	helppo
+ĉina	kiinalainen, kiinan
+robo	mekko
+vesto	vaate, vaatetus
+stiri	ohjata
+terura	kauhea
+tuŝi	koskettaa
+diskuti	keskustella
+afabla	ystävällinen
+sufiĉi	riittää
+interesi	kiinnostaa
+romano	romaani
+nuntempe	nykyään
+proksima	lähellä oleva
+malsama	erilainen
+okazo	tilaisuus, tapaus
+stelo	tähti
+danĝera	vaarallinen
+viando	liha
+kuirejo	keittiö
+savi	pelastaa
+horloĝo	kello
+malŝati	olla pitämättä, vierastaa
+proksimume	suunnilleen
+relative	suhteellisesti
+ekiri	lähteä liikkeelle
+mateno	aamu
+paco	rauha
+vespermanĝo	päivällinen, illallinen
+ĉie	kaikkialla
+espero	toivo
+kastelo	linna
+naturo	luonto
+nombro	lukumäärä, luku
+sekreto	salaisuus
+kampo	pelto, kenttä
+konsisti	koostua
+malfermita	avoin
+inteligenta	älykäs
+celi	tähdätä
+dento	hammas
+vestaĵo	vaatekappale
+luno	kuu
+leciono	oppitunti
+malmulte	vähän (ei paljon)
+situi	sijaita
+aero	ilma
+doloro	kipu
+forigi	poistaa
+brako	käsivarsi
+arto	taide
+neniel	ei millään tavoin
+avo	isoisä
+mesaĝo	viesti
+plani	suunnitella
+aĝi	olla (tietyn) ikäinen
+informo	tieto, tiedote
+vespero	ilta
+religio	uskonto
+kutimi	olla tapana
+ree	taas
+flava	keltainen
+ago	teko, toiminta
+universitato	yliopisto
+plezuro	mielihyvä, nautinto
+rusa	venäläinen, venäjän
+sako	säkki, pussi
+revo	unelma (haave)
+daŭrigi	jatkaa
+manĝo	ateria
+biblioteko	kirjasto
+foje	kerran, joskus
+interesiĝi	kiinnostua, olla kiinnostunut
+onklo	setä, eno
+mallonga	lyhyt
+nutraĵo	ravinto, ruoka
+fremda	vieras, ulkomainen
+ripari	korjata
+sperto	kokemus
+taso	kuppi
+ŝajnigi	teeskennellä
+konduti	käyttäytyä
+soni	kuulostaa, soida
+rapidi	kiirehtiä
+konservi	säilyttää
+tria	kolmas
+rilato	suhde
+malkovri	löytää (uutta), saada selville
+vekiĝi	herätä
+amuza	hauska
+pardono	anteeksianto
+elteni	kestää, sietää
+diversa	monenlainen
+lago	järvi
+partopreni	osallistua
+koleri	olla vihainen
+saĝa	viisas
+dika	paksu, lihava
+cent	sata
+teamo	tiimi, joukkue
+kunveno	kokous
+agrabla	miellyttävä
+butiko	kauppa
+konduto	käytös
+eblo	mahdollisuus
+scio	tieto, tietämys
+konsili	neuvoa
+multekosta	kallis
+danĝero	vaara
+pura	puhdas
+bruo	melu
+esprimi	ilmaista
+timo	pelko
+deziro	toive
+planedo	planeetta
+ĉefurbo	pääkaupunki
+kalkuli	laskea
+mortinta	kuollut
+malofte	harvoin
+silenti	olla hiljaa
+taŭgi	sopia
+buŝo	suu
+malrapide	hitaasti
+dolori	sattua, tehdä kipeää
+hejmtasko	kotitehtävä
+estro	johtaja, pomo
+renkontiĝi	tavata toisensa
+rozo	ruusu
+orelo	korva
+konata	tuttu
+grupo	ryhmä
+kioma	monesko (kioma horo: paljonko kello on)
+solvo	ratkaisu
+somero	kesä
+ŝerco	vitsi
+hispana	espanjalainen, espanjan
+sep	seitsemän
+posteno	virka, toimi
+sciigi	ilmoittaa, kertoa
+freneza	hullu
+plendi	valittaa
+kontroli	tarkistaa, valvoa
+junulo	nuori (henkilö), nuorukainen
+prezidanto	presidentti, puheenjohtaja
+ferio	loma
+kontenta	tyytyväinen
+mensogo	valhe
+ie	jossakin
+neniom	ei lainkaan
+stacidomo	rautatieasema
+ŝtono	kivi
+surmeti	panna päälle, pukea
+gazeto	sanomalehti, aikakauslehti
+kruro	jalka (säärestä lonkkaan)
+medikamento	lääke
+malgraŭ	huolimatta
+ĉarma	ihastuttava
+maljunulo	vanha mies
+bati	lyödä
+france	ranskaksi
+avino	isoäiti
+jarcento	vuosisata
+levi	nostaa
+gasto	vieras (kutsuttu)
+meriti	ansaita (olla jonkin arvoinen)
+aliulo	joku toinen
+komenco	alku
+malfacili	olla vaikea
+belega	upea
+paĉjo	isi
+posttagmeze	iltapäivällä
+edziniĝi	mennä naimisiin (naisesta)
+tranĉilo	veitsi
+dependi	riippua
+menso	mieli
+botelo	pullo
+donaci	antaa lahjaksi, lahjoittaa
+fojfoje	silloin tällöin
+koramikino	tyttöystävä
+griza	harmaa
+konscii	olla tietoinen
+ponto	silta
+rekoni	tunnistaa
+batali	taistella
+disponi	olla käytettävissään, pitää hallussaan
+malsanulejo	sairaala
+formo	muoto
+ene	sisällä
+drinki	juoda (alkoholia)
+enhavi	sisältää
+klopodi	pyrkiä, nähdä vaivaa
+veri	olla totta
+ĝustatempe	ajoissa
+eskapi	paeta
+krii	huutaa
+kaŭzo	syy, aiheuttaja
+ordo	järjestys
+supo	keitto
+okupita	varattu, kiireinen
+enamiĝi	rakastua
+forte	voimakkaasti
+politiko	politiikka
+bongusta	maukas
+televido	televisio
+entrepreno	yritys, hanke
+peco	pala, kappale
+turni	kääntää (suuntaa)
+klare	selvästi
+mirinda	ihmeellinen
+marŝi	kävellä, marssia
+rideti	hymyillä
+ĉefa	pää-, tärkein
+fermita	suljettu
+observi	havainnoida, tarkkailla
+papero	paperi
+ties	tuon, sen (omistaja: ties libro = tuon kirja)
+sonĝo	uni
+teksto	teksti
+demeti	ottaa pois, laskea alas
+akompani	saattaa, säestää
+antikva	antiikin, ikivanha
+aserti	väittää
+ŝtato	valtio
+elekto	valinta, vaali
+ĝojo	ilo
+maltrafi	olla osumatta, jäädä paitsi
+ok	kahdeksan
+traduko	käännös
+rimedo	keino
+ripozi	levätä
+malriĉa	köyhä
+rapida	nopea
+regiono	alue
+banko	pankki
+lundo	maanantai
+kutimo	tapa, tottumus
+malsati	olla nälkäinen
+scienco	tiede
+sekva	seuraava
+subteni	tukea
+preĝejo	kirkko
+sistemo	järjestelmä
+superi	ylittää, olla parempi kuin
+konvinki	vakuuttaa
+malproksime	kaukana
+vintro	talvi
+saluto	tervehdys
+miliono	miljoona
+matematiko	matematiikka
+soldato	sotilas
+firmao	yritys
+frapi	iskeä, kolkuttaa
+grandega	valtava
+kompreneble	tietysti
+kulturo	kulttuuri
+mendi	tilata
+supre	ylhäällä
+kapablo	kyky
+raporto	raportti
+veki	herättää
+komuna	yhteinen
+okulvitro	silmälasit
+loĝejo	asunto
+kara	rakas, kallis
+paŝo	askel
+sango	veri
+sorto	kohtalo
+homaro	ihmiskunta
+malhelpi	estää, haitata
+bileto	lippu
+kinejo	elokuvateatteri
+eksterlande	ulkomailla
+sperti	kokea
+memoro	muisti
+nutri	ruokkia
+serioza	vakava
+artikolo	artikkeli
+hararo	hiukset
+kolekti	kerätä
+libereco	vapaus
+trans	yli, toisella puolella
+mantelo	takki, viitta
+sukero	sokeri
+samtempe	samaan aikaan
+nubo	pilvi
+internacia	kansainvälinen
+koncerne	koskien, mitä tulee (johonkin)
+perfekta	täydellinen
+sidiĝi	istuutua
+utili	olla hyödyksi
+parolado	puhe
+tagmanĝo	lounas
+malplena	tyhjä
+rigardo	katse
+freŝa	tuore
+premi	painaa
+devo	velvollisuus
+haltigi	pysäyttää
+malsukcesi	epäonnistua
+krimo	rikos
+manko	puute
+adreso	osoite
+socio	yhteiskunta
+sesa	kuudes
+trompi	pettää
+ĵurnalo	sanomalehti
+promeso	lupaus
+malsani	olla sairas
+nazo	nenä
+utila	hyödyllinen
+itala	italialainen, italian
+stacio	asema
+fieri	olla ylpeä
+kurso	kurssi
+armilo	ase
+prizorgi	huolehtia, hoitaa
+advokato	asianajaja
+flughaveno	lentokenttä
+numero	numero
+dubi	epäillä
+plenigi	täyttää (täyteen)
+verko	teos
+eŭropa	eurooppalainen
+tagmanĝi	syödä lounasta
+antaŭa	edellinen
+maltrankviliĝi	tulla levottomaksi
+protekti	suojella
+redoni	antaa takaisin
+malfacilaĵo	vaikeus
+natura	luonnollinen
+necesa	tarpeellinen
+taŭga	sopiva
+malbono	paha
+fingro	sormi

@@ -1,0 +1,1000 @@
+la	určitý člen (slovenčina ho nemá)
+mi	ja, mňa, mne
+esti	byť
+vi	ty, vy (aj pri vykaní)
+ne	nie
+li	on
+de	od, z; nahrádza genitív
+al	k, do; komu, čomu
+en	v, vo; do (dovnútra)
+ke	že, aby
+kaj	a, aj
+tio	to (vec)
+ĉu	či (otázka áno/nie)
+ni	my
+ŝi	ona
+tiu	ten, tamten
+mia	môj
+por	pre, na, aby
+povi	môcť, mať možnosť
+kiu	kto, ktorý
+havi	mať
+ili	oni, ony, ona
+ĉi	častica blízkosti (tiu ĉi = tento)
+ĝi	on, ona, ono (o veciach a zvieratách)
+sia	svoj
+pri	o (čom), ohľadom (nie „pri“ = ĉe)
+fari	robiť, urobiť
+kio	čo
+via	tvoj, váš
+diri	vravieť, povedať
+voli	chcieť (nie „voliť“ = elekti)
+pli	viac
+kun	s, so
+kiel	ako
+scii	vedieť (fakt, informáciu)
+oni	neurčitý podmet (ľudia, človek, sa; nie „oni“ = ili)
+ĉiu	každý, všetci
+da	predložka množstva (kilo da… = kilo čoho)
+devi	musieť, mať povinnosť
+iri	ísť, chodiť
+tie	tam
+sed	ale, avšak
+kiam	kedy, keď
+tre	veľmi
+el	z, zo (zvnútra, zo skupiny)
+se	ak, keby
+ŝati	mať rád, obľubovať
+ol	než, ako (pri porovnaní)
+lia	jeho
+paroli	hovoriť, rozprávať
+nur	iba, len
+vidi	vidieť
+sur	na (povrchu)
+plej	najviac, naj-
+homo	človek
+per	pomocou, prostredníctvom; nahrádza inštrumentál
+bona	dobrý
+unu	jeden
+je	všeobecná predložka (je la tria: o tretej; nie sloveso „je“)
+nia	náš
+veni	prichádzať, prísť
+dum	počas, zatiaľ čo
+alia	iný, ďalší
+kial	prečo
+io	niečo
+nun	teraz
+kredi	veriť
+tiel	tak
+pro	kvôli, z dôvodu
+jam	už
+neniam	nikdy
+bone	dobre
+kie	kde
+si	sa, si, seba
+iu	niekto, nejaký
+ĉio	všetko
+ankoraŭ	ešte, stále
+tempo	čas (nie „tempo“ ako rýchlosť)
+ĉiam	vždy
+pensi	myslieť, rozmýšľať
+granda	veľký
+multa	mnohý, veľa
+manĝi	jesť
+bezoni	potrebovať
+aŭ	alebo, či
+antaŭ	pred
+neniu	nikto, žiaden
+libro	kniha
+infano	dieťa
+jaro	rok
+lingvo	jazyk, reč
+multe	veľa, mnoho
+kiom	koľko
+vere	naozaj, skutočne
+vivo	život
+tago	deň
+okazi	diať sa, stať sa, konať sa
+ŝia	jej
+trovi	nachádzať, nájsť
+du	dva, dve
+doni	dávať, dať
+post	po, za (časovo)
+domo	dom
+ĉe	pri, u
+nenio	nič
+hodiaŭ	dnes
+tro	príliš
+ankaŭ	aj, tiež
+plu	ďalej, naďalej (ne plu = už nie)
+helpi	pomáhať, pomôcť
+aĉeti	kupovať, kúpiť
+resti	zostávať, zostať
+mono	peniaze
+afero	vec, záležitosť
+ĉar	pretože, lebo
+amiko	priateľ, kamarát
+bela	krásny, pekný
+nova	nový
+tute	úplne, celkom
+peti	žiadať, prosiť
+kompreni	rozumieť, chápať
+eĉ	dokonca, aj
+tuta	celý
+bonvoli	byť taký láskavý (bonvolu = prosím)
+laboro	práca
+labori	pracovať
+ĝis	do, až do (aj pozdrav: dovidenia)
+jen	hľa, tu je (sú)
+vivi	žiť
+iom	trochu, nejaké množstvo
+atendi	čakať
+laŭ	podľa, pozdĺž
+patro	otec (nie „patro“ ako poschodie)
+sen	bez (nie „sen“ = sonĝo)
+rigardi	pozerať sa, pozrieť sa
+provi	skúšať, skúsiť
+lerni	učiť sa
+aŭto	auto
+tiom	toľko
+legi	čítať
+vorto	slovo
+tri	tri
+kelka	niekoľko, nejaký
+aŭdi	počuť
+ami	milovať
+loĝi	bývať
+horo	hodina (nie „hora“)
+deziri	priať si, túžiť
+ofte	často
+ajn	-koľvek (kiu ajn = ktokoľvek)
+senti	cítiť, pociťovať
+sola	sám, jediný
+mem	sám (zdôraznenie)
+mondo	svet
+problemo	problém
+viro	muž
+hundo	pes
+kia	aký
+eble	možno, azda
+lasi	nechávať, nechať
+koni	poznať (osobu, miesto)
+tia	taký
+ŝajni	zdať sa
+hejme	doma
+lando	krajina, štát
+uzi	používať, použiť
+morgaŭ	zajtra
+hieraŭ	včera
+preni	brať, vziať
+opinii	domnievať sa, myslieť si
+iam	niekedy, kedysi
+ludi	hrať, hrať sa
+patrino	matka
+virino	žena
+ĉambro	izba, miestnosť
+inter	medzi
+alveni	dôjsť, doraziť
+kontraŭ	proti, naproti
+ekzisti	existovať
+unua	prvý
+akvo	voda
+morti	umierať, zomrieť
+skribi	písať, napísať
+lernejo	škola
+franca	francúzsky
+sukcesi	uspieť, podariť sa
+ja	veď, však (zdôraznenie; nie „ja“)
+demandi	pýtať sa, opýtať sa
+urbo	mesto
+foriri	odchádzať, odísť
+forgesi	zabúdať, zabudnúť
+trinki	piť
+angla	anglický
+rajti	smieť, mať právo
+do	teda, takže (nie „do“)
+frazo	veta, fráza
+dek	desať
+tuj	hneď, ihneď
+nomo	meno, názov
+aspekti	vyzerať
+demando	otázka
+kato	mačka
+iĝi	stávať sa, stať sa
+viziti	navštevovať, navštíviť
+kapabli	byť schopný
+perdi	strácať, stratiť
+ricevi	dostávať, dostať
+dio	Boh, boh
+reveni	vracať sa, vrátiť sa
+rapide	rýchlo
+preskaŭ	takmer
+timi	báť sa
+ilia	ich
+sufiĉe	dosť, dostatočne
+dormi	spať
+longe	dlho
+pordo	dvere, brána
+knabo	chlapec
+ĉesi	prestávať, prestať
+plaĉi	páčiť sa
+frato	brat
+esperi	dúfať
+okulo	oko
+komenci	začínať, začať (niečo)
+mano	ruka (od zápästia po prsty)
+vero	pravda
+tiam	vtedy, v tom čase
+knabino	dievča, dievčatko
+malbona	zlý, nedobrý
+edzino	manželka
+renkonti	stretávať, stretnúť
+ideo	nápad, myšlienka
+instruisto	učiteľ
+loko	miesto
+simple	jednoducho, proste
+necesi	byť nutný, byť potrebný
+filo	syn
+persono	osoba
+serĉi	hľadať
+studi	študovať
+gepatro	rodič
+vojo	cesta (komunikácia)
+meti	klásť, položiť
+montri	ukazovať, ukázať
+baldaŭ	čoskoro
+denove	znova, opäť
+juna	mladý
+lasta	posledný
+memori	pamätať si
+ebli	byť možný
+grava	dôležitý, vážny
+longa	dlhý
+feliĉa	šťastný
+eraro	chyba, omyl
+amo	láska
+tra	cez, skrz
+letero	list (písomná správa)
+atingi	dosahovať, dosiahnuť
+troviĝi	nachádzať sa
+aŭskulti	počúvať
+fratino	sestra
+arbo	strom
+apud	vedľa, blízko
+scipovi	vedieť (niečo robiť), ovládať
+nek	ani
+antaŭe	predtým, skôr
+decidi	rozhodovať sa, rozhodnúť sa
+malgranda	malý
+nokto	noc
+eliri	vychádzať, vyjsť
+respondi	odpovedať
+vespere	večer, vo večerných hodinách
+semajno	týždeň
+propra	vlastný
+certe	iste, určite
+fojo	raz, krát (unu fojon = jeden raz)
+sama	rovnaký, ten istý (nie „sám“)
+vera	pravdivý, skutočný
+poste	potom, neskôr
+sub	pod
+familio	rodina
+fariĝi	stávať sa, stať sa (čím), vzniknúť
+frue	skoro, zavčasu
+esperanto	esperanto (jazyk)
+ĵus	práve, pred chvíľou
+ambaŭ	obaja, oba, obe
+sidi	sedieť
+pagi	platiť, zaplatiť
+eniri	vchádzať, vojsť
+alta	vysoký
+ŝanĝi	meniť, zmeniť
+kafo	káva
+kvin	päť
+kuracisto	lekár
+facile	ľahko
+ekde	od (určitého času)
+malpli	menej
+helpo	pomoc
+tablo	stôl
+ruĝa	červený
+fenestro	okno
+gravi	byť dôležitý, záležať
+tamen	však, napriek tomu
+ĉirkaŭ	okolo, vôkol; asi (pri čísle)
+filmo	film
+malnova	starý (o veci)
+trajno	vlak
+rakonti	rozprávať (príbeh), rozpovedať
+forlasi	opúšťať, opustiť
+koro	srdce
+akcepti	prijímať, prijať
+tero	zem, pôda; Zem (planéta)
+kanti	spievať
+pasigi	tráviť, stráviť (čas)
+jes	áno
+sendi	posielať, poslať
+sinjoro	pán
+blanka	biely
+malfermi	otvárať, otvoriť
+manki	chýbať
+naĝi	plávať
+matene	ráno, v ranných hodinách
+opinio	názor, mienka
+kvazaŭ	akoby, ako keby
+igi	robiť (nejakým), spôsobiť
+mortigi	zabíjať, zabiť
+preferi	uprednostňovať, dávať prednosť
+morto	smrť
+intenci	mať v úmysle, zamýšľať
+stari	stáť (na mieste)
+minuto	minúta
+strato	ulica (nie „strata“)
+verŝajne	pravdepodobne
+malfacile	ťažko, s námahou
+floro	kvet, kvetina
+teni	držať
+kune	spoločne, spolu
+instrui	učiť (niekoho), vyučovať
+fini	končiť, skončiť (niečo)
+konsideri	zvažovať, považovať za
+gajni	zarábať, vyhrať
+filino	dcéra
+verda	zelený
+monato	mesiac (kalendárny)
+kapo	hlava
+dua	druhý
+porti	nosiť, niesť
+plenumi	plniť, splniť
+bedaŭri	ľutovať
+ĉiutage	denne, každý deň
+muziko	hudba
+ĝardeno	záhrada
+kuri	bežať, behať
+besto	zviera (nie „beštia“)
+festo	oslava, slávnosť
+agi	konať, jednať
+historio	história, dejiny
+ĉielo	nebo, obloha
+zorgi	starať sa, dbať; robiť si starosti
+finfine	konečne, nakoniec
+signifi	znamenať
+iomete	trochu, trošku
+manĝaĵo	jedlo, pokrm
+fali	padať, spadnúť
+sekvi	nasledovať, ísť za
+ege	mimoriadne, nesmierne
+rivero	rieka
+respondo	odpoveď
+kutime	zvyčajne, obvykle
+telefoni	telefonovať, volať po telefóne
+maniero	spôsob
+nomi	nazývať, pomenovať
+klarigi	vysvetľovať, vysvetliť
+studento	študent
+forta	silný
+milito	vojna
+mil	tisíc
+birdo	vták
+nigra	čierny
+situacio	situácia
+vetero	počasie
+surhavi	mať na sebe, nosiť (oblečenie)
+suno	slnko
+naskiĝi	narodiť sa
+elekti	vyberať, vybrať; zvoliť
+plia	ďalší (navyše), dodatočný
+kapti	chytať, chytiť
+malfacila	ťažký, náročný
+arbaro	les
+veturi	ísť vozidlom, viezť sa
+momento	okamih, chvíľa
+danko	vďaka, poďakovanie
+kosti	stáť (o cene)
+plena	plný, úplný
+krom	okrem
+parto	časť, diel
+fidi	dôverovať, spoliehať sa
+plano	plán
+certi	byť si istý
+germana	nemecký
+pluvi	pršať
+edzo	manžel
+maljuna	starý (o ľuďoch)
+mensogi	luhať, klamať (vedome)
+celo	cieľ
+konsenti	súhlasiť
+permesi	dovoľovať, dovoliť
+atenti	dávať pozor
+same	rovnako, takisto
+japana	japonský
+vizaĝo	tvár
+vendi	predávať, predať
+kvar	štyri
+komputilo	počítač
+certa	istý, určitý
+plori	plakať
+vino	víno
+ekstere	vonku
+novaĵo	novinka, správa
+ĝia	jeho, jej (veci, zvieraťa)
+malfrue	neskoro
+temi	ísť o, týkať sa
+kvankam	hoci, aj keď
+pano	chlieb
+funkcii	fungovať
+fakte	vlastne, vo skutočnosti
+alporti	prinášať, priniesť
+pardoni	odpúšťať, odpustiť
+for	preč
+ĝuste	práve, presne
+kies	čí
+kreski	rásť
+daŭri	trvať
+konduki	viesť, vodiť
+lumo	svetlo
+blua	modrý
+akiri	získavať, získať
+vojaĝi	cestovať
+teo	čaj
+akcidento	nehoda
+riĉa	bohatý
+kaŝi	skrývať, skryť
+ho	ach, ó
+pomo	jablko
+malami	nenávidieť
+lavi	umývať, prať
+maro	more
+donaco	darček, dar
+ludo	hra
+lito	posteľ
+interesa	zaujímavý
+ĉevalo	kôň
+stulta	hlúpy
+stranga	divný, zvláštny
+promesi	sľubovať, sľúbiť
+tasko	úloha
+homa	ľudský
+pasi	prechádzať, míňať; plynúť (o čase)
+skatolo	škatuľa, krabica
+fumi	fajčiť, dymiť
+rimarki	všímať si, všimnúť si
+traduki	prekladať, preložiť
+venki	zvíťaziť, poraziť
+foto	fotografia, fotka
+popolo	ľud, národ
+restoracio	reštaurácia
+finiĝi	končiť sa, skončiť sa
+parko	park
+tial	preto
+buso	autobus
+fermi	zatvárať, zatvoriť
+aparteni	patriť
+muro	múr, stena
+polico	polícia
+spekti	sledovať (predstavenie, zápas)
+vojaĝo	cesta (cestovanie), výlet
+regi	vládnuť
+multo	množstvo, veľa
+trafi	trafiť, zasiahnuť
+kaŭzi	spôsobovať, spôsobiť
+ridi	smiať sa
+unue	najprv, po prvé
+venonta	nasledujúci, budúci
+ekzameno	skúška
+farti	mať sa (zdravotne)
+lakto	mlieko
+ĝui	užívať si, vychutnávať
+nomiĝi	volať sa
+aperi	objavovať sa, objaviť sa
+ĝusta	správny
+super	nad
+malfrui	meškať, oneskoriť sa
+fiŝo	ryba
+supozi	predpokladať
+haro	vlas, chlp
+leĝo	zákon
+ĝoji	radovať sa
+fakto	fakt, skutočnosť
+ĉeesti	byť prítomný
+kuŝi	ležať
+imagi	predstavovať si, predstaviť si
+daŭre	neustále, nepretržite
+pravi	mať pravdu
+kisi	bozkávať, pobozkať
+oficejo	kancelária, úrad
+ŝategi	mať veľmi rád, zbožňovať
+ulo	chlapík, človek (osoba)
+amikino	priateľka, kamarátka
+bildo	obraz, obrázok
+lernanto	žiak, učiaci sa
+tridek	tridsať
+biciklo	bicykel
+malsana	chorý
+korpo	telo
+nokte	v noci
+plura	viacerý, niekoľko
+ŝuo	topánka
+konsilo	rada
+kialo	dôvod, príčina
+reĝo	kráľ
+sento	pocit, cit
+monto	hora
+almenaŭ	aspoň
+apenaŭ	sotva, ledva
+pasinta	minulý
+precize	presne, precízne
+nu	no, nuž
+simili	podobať sa
+voĉo	hlas
+voki	volať, zavolať
+suferi	trpieť
+fino	koniec
+ŝlosilo	kľúč
+komenciĝi	začínať sa, začať sa
+sukceso	úspech
+rifuzi	odmietať, odmietnuť
+laca	unavený
+glaso	pohár, sklenica
+eta	maličký, drobný
+konstrui	stavať, postaviť
+preta	hotový, pripravený
+verki	tvoriť, písať (dielo)
+alvoki	privolať, vyzvať
+kuiri	variť
+dudek	dvadsať
+temo	téma
+libera	voľný, slobodný
+prepari	pripravovať, pripraviť
+solvi	riešiť, vyriešiť
+flugi	lietať, letieť
+pluvo	dážď
+hejmo	domov
+rezulto	výsledok
+ŝipo	loď
+rakonto	príbeh, poviedka
+telefono	telefón
+ŝanco	šanca (na úspech)
+rompi	rozbíjať, rozbiť; lámať, zlomiť
+ŝteli	kradnúť, ukradnúť
+aĝo	vek
+malantaŭ	za (miestne)
+feliĉo	šťastie
+eviti	vyhýbať sa, vyhnúť sa
+konstruaĵo	budova, stavba
+seĝo	stolička, sedadlo
+ekscii	zistiť, dozvedieť sa
+ĵeti	hádzať, hodiť
+biero	pivo
+purigi	čistiť, upratovať
+subite	zrazu, náhle
+malamiko	nepriateľ
+postuli	požadovať
+preti	byť pripravený
+vento	vietor
+kanto	pieseň, spev
+prezo	cena
+dolaro	dolár
+des	tým (ju pli… des pli = čím viac… tým viac)
+sano	zdravie
+ŝajne	zdanlivo, podľa všetkého
+sinjorino	pani
+kuko	koláč, torta
+forto	sila
+vortaro	slovník
+hotelo	hotel
+decido	rozhodnutie
+ĝeni	obťažovať, prekážať
+rezigni	vzdať sa, rezignovať
+fine	nakoniec, na záver
+frukto	ovocie, plod
+panjo	mama, mamička
+danci	tancovať
+simpla	jednoduchý, prostý
+duono	polovica
+proponi	navrhovať, navrhnúť
+scivoli	byť zvedavý
+koloro	farba
+malsano	choroba
+varma	teplý, horúci
+reiri	ísť späť, vrátiť sa
+kelkfoje	niekedy (občas), niekoľkokrát
+bebo	bábätko
+pripensi	premýšľať, premyslieť
+aĵo	vec, predmet
+piedo	noha (chodidlo)
+nepre	nutne, určite
+bedaŭrinde	bohužiaľ
+folio	list, hárok (papiera, rastliny)
+regulo	pravidlo
+ses	šesť
+estonteco	budúcnosť
+farita	urobený, vyrobený
+okupata	zaneprázdnený
+ovo	vajce
+projekto	projekt, plán
+starigi	postaviť, zriadiť
+ŝatata	obľúbený
+aldoni	pridávať, pridať
+fama	slávny, preslávený
+prezenti	predstaviť, prezentovať
+aĝa	starý, vo veku (naŭ jarojn aĝa = deväť rokov starý)
+fajro	oheň
+bonega	skvelý, výborný
+kristnasko	Vianoce
+halti	zastavovať sa, zastaviť sa
+bruna	hnedý
+posedi	vlastniť
+diferenco	rozdiel
+ia	nejaký, akýsi
+penso	myšlienka
+promeni	prechádzať sa
+krei	vytvárať, vytvoriť
+erari	mýliť sa
+animo	duša
+danki	ďakovať, poďakovať
+najbaro	sused
+ŝanĝiĝi	meniť sa, zmeniť sa
+flanko	strana, bok
+malbone	zle
+propono	návrh, ponuka
+trakti	pojednávať (o), zaobchádzať (s)
+neĝo	sneh
+malvarma	studený, chladný
+usona	americký (z USA)
+ju	čím (ju pli… des pli = čím viac… tým viac)
+vilaĝo	dedina
+enlitiĝi	ísť spať, ľahnúť si
+edziĝi	oženiť sa
+ellitiĝi	vstávať z postele, vstať
+proksime	blízko
+registaro	vláda
+insulo	ostrov
+rajto	právo, oprávnenie
+prefere	radšej, najradšej
+aviadilo	lietadlo
+boni	byť dobrý
+ĉapelo	klobúk
+malmulta	nemnohý, málo
+emi	mať sklon
+valori	mať cenu, stáť za
+inviti	pozývať, pozvať
+ĉemizo	košeľa
+anstataŭ	namiesto
+konfesi	priznávať sa, vyznávať
+malaperi	miznúť, zmiznúť
+klaso	trieda
+facila	ľahký, jednoduchý
+ĉina	čínsky
+robo	šaty (dámske), róba
+vesto	odev, oblečenie (nie „vesta“)
+stiri	riadiť, kormidlovať
+terura	hrozný, strašný
+tuŝi	dotýkať sa, dotknúť sa
+diskuti	diskutovať
+afabla	láskavý, prívetivý
+sufiĉi	stačiť
+interesi	zaujímať
+romano	román
+nuntempe	v súčasnosti, dnes
+proksima	blízky
+malsama	odlišný, rozdielny
+okazo	príležitosť, prípad
+stelo	hviezda
+danĝera	nebezpečný
+viando	mäso
+kuirejo	kuchyňa
+savi	zachraňovať, zachrániť
+horloĝo	hodiny, hodinky
+malŝati	nemať rád
+proksimume	približne, asi
+relative	relatívne, pomerne
+ekiri	vyraziť, vydať sa
+mateno	ráno
+paco	mier
+vespermanĝo	večera
+ĉie	všade
+espero	nádej
+kastelo	hrad, zámok
+naturo	príroda
+nombro	počet, číslo
+sekreto	tajomstvo
+kampo	pole
+konsisti	skladať sa (z)
+malfermita	otvorený
+inteligenta	inteligentný
+celi	mieriť (na), usilovať sa (o)
+dento	zub
+vestaĵo	kus oblečenia
+luno	mesiac (na oblohe)
+leciono	lekcia
+malmulte	málo
+situi	ležať, byť umiestnený
+aero	vzduch
+doloro	bolesť
+forigi	odstraňovať, odstrániť
+brako	ruka (celá horná končatina), paža
+arto	umenie
+neniel	nijako, žiadnym spôsobom
+avo	starý otec, dedko
+mesaĝo	správa, odkaz
+plani	plánovať
+aĝi	mať vek (Li aĝas dek jarojn = má desať rokov)
+informo	informácia
+vespero	večer
+religio	náboženstvo
+kutimi	mať vo zvyku
+ree	znova, zase
+flava	žltý
+ago	čin, skutok
+universitato	univerzita
+plezuro	potešenie, pôžitok
+rusa	ruský
+sako	vrece, taška (nie „sako“)
+revo	sen (túžba, snívanie)
+daŭrigi	pokračovať
+manĝo	jedlo (obed, večera a pod.), jedenie
+biblioteko	knižnica
+foje	raz, kedysi
+interesiĝi	zaujímať sa
+onklo	strýko, ujo
+mallonga	krátky
+nutraĵo	potrava
+fremda	cudzí
+ripari	opravovať, opraviť
+sperto	skúsenosť
+taso	šálka, hrnček
+ŝajnigi	predstierať
+konduti	správať sa
+soni	znieť
+rapidi	ponáhľať sa, náhliť sa
+konservi	uchovávať, konzervovať
+tria	tretí
+rilato	vzťah
+malkovri	objavovať, objaviť
+vekiĝi	prebúdzať sa, prebudiť sa
+amuza	zábavný, smiešny
+pardono	odpustenie, prepáčenie
+elteni	vydržať, zniesť
+diversa	rôzny, rozmanitý
+lago	jazero
+partopreni	zúčastniť sa
+koleri	hnevať sa, zlostiť sa
+saĝa	múdry
+dika	hrubý, tučný
+cent	sto
+teamo	tím, družstvo
+kunveno	schôdza, stretnutie
+agrabla	príjemný
+butiko	obchod
+konduto	správanie
+eblo	možnosť
+scio	vedomosť, znalosť
+konsili	radiť, poradiť
+multekosta	drahý, nákladný
+danĝero	nebezpečenstvo
+pura	čistý
+bruo	hluk
+esprimi	vyjadrovať, vyjadriť
+timo	strach
+deziro	želanie, túžba
+planedo	planéta
+ĉefurbo	hlavné mesto
+kalkuli	počítať, vypočítať
+mortinta	mŕtvy, zosnulý
+malofte	zriedka, málokedy
+silenti	mlčať
+taŭgi	hodiť sa, byť vhodný
+buŝo	ústa
+malrapide	pomaly
+dolori	bolieť
+hejmtasko	domáca úloha
+estro	vedúci, šéf
+renkontiĝi	stretávať sa, stretnúť sa
+rozo	ruža
+orelo	ucho
+konata	známy
+grupo	skupina
+kioma	koľký (v poradí)
+solvo	riešenie
+somero	leto
+ŝerco	žart, vtip
+hispana	španielsky
+sep	sedem
+posteno	pracovné miesto, funkcia
+sciigi	informovať, oznámiť
+freneza	šialený, bláznivý
+plendi	sťažovať sa
+kontroli	kontrolovať, overovať
+junulo	mladík, mladý človek
+prezidanto	predseda, prezident
+ferio	voľný deň, prázdniny
+kontenta	spokojný
+mensogo	lož
+ie	niekde
+neniom	ani trochu, žiadne množstvo
+stacidomo	železničná stanica
+ŝtono	kameň
+surmeti	obliecť si, nasadiť si
+gazeto	noviny, časopis
+kruro	noha (celá dolná končatina)
+medikamento	liek
+malgraŭ	napriek
+ĉarma	očarujúci, pôvabný
+maljunulo	starec, starý muž
+bati	biť, udierať
+france	po francúzsky
+avino	stará mama, babka
+jarcento	storočie
+levi	dvíhať, zdvihnúť
+gasto	hosť
+meriti	zaslúžiť si
+aliulo	niekto iný
+komenco	začiatok
+malfacili	byť obtiažny, byť náročný
+belega	nádherný, prekrásny
+paĉjo	ocko, tatko
+posttagmeze	popoludní
+edziniĝi	vydať sa
+tranĉilo	nôž
+dependi	závisieť
+menso	myseľ, rozum
+botelo	fľaša
+donaci	darovať
+fojfoje	občas, z času na čas
+koramikino	priateľka (partnerka)
+griza	sivý
+konscii	uvedomovať si, byť si vedomý
+ponto	most
+rekoni	rozpoznať, spoznať
+batali	bojovať
+disponi	disponovať (čím)
+malsanulejo	nemocnica
+formo	tvar, forma
+ene	vnútri
+drinki	piť alkohol, popíjať
+enhavi	obsahovať
+klopodi	usilovať sa, snažiť sa
+veri	byť pravda
+ĝustatempe	včas
+eskapi	uniknúť, utiecť
+krii	kričať
+kaŭzo	príčina
+ordo	poriadok, rád
+supo	polievka
+okupita	obsadený, zaneprázdnený
+enamiĝi	zamilovať sa
+forte	silno, intenzívne
+politiko	politika
+bongusta	chutný
+televido	televízia
+entrepreno	podujatie, podnik
+peco	kus, kúsok
+turni	otáčať, otočiť
+klare	jasne
+mirinda	úžasný, obdivuhodný
+marŝi	kráčať, ísť pešo
+rideti	usmievať sa
+ĉefa	hlavný
+fermita	zatvorený
+observi	pozorovať
+papero	papier
+ties	toho, tej, tých (vlastník)
+sonĝo	sen (počas spánku)
+teksto	text
+demeti	vyzliecť si, odložiť
+akompani	sprevádzať
+antikva	antický, staroveký
+aserti	tvrdiť
+ŝtato	štát
+elekto	výber, voľba
+ĝojo	radosť
+maltrafi	minúť (cieľ), netrafiť
+ok	osem
+traduko	preklad
+rimedo	prostriedok
+ripozi	odpočívať
+malriĉa	chudobný
+rapida	rýchly
+regiono	oblasť, región
+banko	banka
+lundo	pondelok
+kutimo	zvyk, návyk
+malsati	mať hlad
+scienco	veda
+sekva	nasledujúci, ďalší
+subteni	podporovať
+preĝejo	kostol
+sistemo	systém, sústava
+superi	prekonávať, prekonať
+konvinki	presviedčať, presvedčiť
+malproksime	ďaleko
+vintro	zima
+saluto	pozdrav
+miliono	milión
+matematiko	matematika
+soldato	vojak
+firmao	firma
+frapi	udierať, klopať
+grandega	obrovský
+kompreneble	samozrejme
+kulturo	kultúra
+mendi	objednávať, objednať
+supre	hore
+kapablo	schopnosť
+raporto	hlásenie, správa (úradná)
+veki	budiť, zobudiť
+komuna	spoločný
+okulvitro	okuliare
+loĝejo	obydlie, byt
+kara	drahý, milý
+paŝo	krok
+sango	krv
+sorto	osud
+homaro	ľudstvo
+malhelpi	brániť, prekážať
+bileto	lístok, vstupenka
+kinejo	kino
+eksterlande	v zahraničí
+sperti	zažívať, zažiť
+memoro	pamäť
+nutri	živiť, kŕmiť
+serioza	vážny
+artikolo	článok
+hararo	vlasy
+kolekti	zbierať, zhromažďovať
+libereco	sloboda
+trans	za (na druhej strane), cez
+mantelo	plášť, kabát
+sukero	cukor
+samtempe	súčasne, zároveň
+nubo	mrak, oblak
+internacia	medzinárodný
+koncerne	pokiaľ ide o, ohľadom
+perfekta	dokonalý
+sidiĝi	sadnúť si, usadiť sa
+utili	byť užitočný, osožiť
+parolado	prejav, príhovor
+tagmanĝo	obed
+malplena	prázdny
+rigardo	pohľad
+freŝa	čerstvý
+premi	tlačiť, stláčať
+devo	povinnosť
+haltigi	zastavovať, zastaviť
+malsukcesi	zlyhať, neuspieť
+krimo	zločin
+manko	nedostatok
+adreso	adresa
+socio	spoločnosť
+sesa	šiesty
+trompi	klamať (niekoho), oklamať
+ĵurnalo	noviny, denník
+promeso	sľub
+malsani	byť chorý
+nazo	nos
+utila	užitočný
+itala	taliansky
+stacio	stanica
+fieri	byť hrdý, pýšiť sa
+kurso	kurz
+armilo	zbraň
+prizorgi	starať sa (o), opatrovať
+advokato	právnik, advokát
+flughaveno	letisko
+numero	číslo (v rade)
+dubi	pochybovať
+plenigi	napĺňať, naplniť
+verko	dielo
+eŭropa	európsky
+tagmanĝi	obedovať
+antaŭa	predchádzajúci, bývalý
+maltrankviliĝi	znepokojovať sa, znepokojiť sa
+protekti	chrániť
+redoni	vracať, vrátiť
+malfacilaĵo	ťažkosť, problém
+natura	prírodný, prirodzený
+necesa	nutný, nevyhnutný
+taŭga	vhodný
+malbono	zlo
+fingro	prst

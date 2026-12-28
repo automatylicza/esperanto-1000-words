@@ -21,7 +21,7 @@ kiu	quién, cuál, que
 havi	tener
 ili	ellos, ellas
 ĉi	aquí, este (como en tiu ĉi)
-ĝi	ello (cosa o animal)
+ĝi	él, ella (cosa o animal)
 sia	su (propio)
 pri	sobre, acerca de
 fari	hacer
@@ -44,7 +44,7 @@ kiam	cuándo, cuando
 tre	muy
 el	de, de entre, fuera de
 se	si (condicional)
-ŝati	gustar, apreciar
+ŝati	gustar, apreciar (mi ŝatas = me gusta)
 ol	que (en comparaciones)
 lia	su (de él)
 paroli	hablar
@@ -53,7 +53,7 @@ vidi	ver
 sur	sobre, encima de
 plej	el más, lo más
 homo	persona, ser humano
-per	con, mediante
+per	mediante, con (un instrumento)
 bona	bueno
 unu	uno, un
 je	preposición general (je la tria: a las tres)
@@ -75,21 +75,21 @@ si	se, sí mismo
 iu	alguien, algún
 ĉio	todo
 ankoraŭ	aún, todavía
-tempo	tiempo
+tempo	tiempo (que pasa)
 ĉiam	siempre
 pensi	pensar
 granda	grande
-multa	mucho
+multa	mucho, muchos
 manĝi	comer
 bezoni	necesitar
 aŭ	o
 antaŭ	antes de, delante de
 neniu	nadie, ningún
 libro	libro
-infano	niño, niña
+infano	niño, niña (en general)
 jaro	año
 lingvo	lengua, idioma
-multe	mucho
+multe	mucho (adverbio)
 kiom	cuánto
 vere	de verdad, realmente
 vivo	vida
@@ -106,7 +106,7 @@ nenio	nada
 hodiaŭ	hoy
 tro	demasiado
 ankaŭ	también
-plu	más, además (ne plu: ya no)
+plu	más, más tiempo (ne plu: ya no)
 helpi	ayudar
 aĉeti	comprar
 resti	quedarse, permanecer
@@ -128,7 +128,7 @@ labori	trabajar
 jen	he aquí, aquí está
 vivi	vivir
 iom	algo, un poco
-atendi	esperar
+atendi	esperar (a alguien o algo)
 laŭ	según, a lo largo de
 patro	padre
 sen	sin
@@ -164,9 +164,9 @@ tia	tal, de esa clase
 hejme	en casa
 lando	país, tierra
 uzi	usar, utilizar
-morgaŭ	mañana
+morgaŭ	mañana (el día siguiente)
 hieraŭ	ayer
-preni	tomar, coger
+preni	tomar, agarrar
 opinii	opinar, ser de la opinión
 iam	alguna vez, algún día
 ludi	jugar, tocar (un instrumento)
@@ -221,10 +221,10 @@ plaĉi	agradar, gustar
 frato	hermano
 esperi	esperar, tener esperanza
 okulo	ojo
-komenci	comenzar, empezar
+komenci	comenzar (algo), empezar
 mano	mano
 vero	verdad
-tiam	entonces
+tiam	entonces, en ese momento
 knabino	niña, chica
 malbona	malo
 edzino	esposa
@@ -269,7 +269,7 @@ malgranda	pequeño
 nokto	noche
 eliri	salir
 respondi	responder, contestar
-vespere	por la tarde, al anochecer
+vespere	por la tarde (al caer el día), al anochecer
 semajno	semana
 propra	propio
 certe	seguro, por supuesto
@@ -288,7 +288,7 @@ sidi	estar sentado
 pagi	pagar
 eniri	entrar
 alta	alto
-ŝanĝi	cambiar
+ŝanĝi	cambiar (algo)
 kafo	café
 kvin	cinco
 kuracisto	médico
@@ -336,15 +336,15 @@ floro	flor
 teni	sostener, mantener
 kune	juntos, en compañía
 instrui	enseñar
-fini	terminar, acabar
+fini	terminar (algo), acabar
 konsideri	considerar
 gajni	ganar
 filino	hija
 verda	verde
 monato	mes
 kapo	cabeza
-dua	segundo
-porti	llevar, traer
+dua	segundo (2.º)
+porti	llevar, cargar
 plenumi	cumplir, realizar
 bedaŭri	lamentar, sentir
 ĉiutage	cada día, a diario
@@ -360,7 +360,7 @@ zorgi	cuidar, preocuparse
 finfine	por fin, finalmente
 signifi	significar
 iomete	un poco
-manĝaĵo	comida
+manĝaĵo	comida (lo que se come)
 fali	caer
 sekvi	seguir
 ege	sumamente, extremadamente
@@ -396,7 +396,7 @@ krom	excepto, además de
 parto	parte
 fidi	confiar
 plano	plan
-certi	estar seguro, ser cierto
+certi	estar seguro
 germana	alemán
 pluvi	llover
 edzo	esposo, marido
@@ -417,7 +417,7 @@ plori	llorar
 vino	vino
 ekstere	fuera, afuera
 novaĵo	noticia, novedad
-ĝia	su (de ello)
+ĝia	su (de una cosa o animal)
 malfrue	tarde
 temi	tratar de (un tema)
 kvankam	aunque
@@ -426,7 +426,7 @@ funkcii	funcionar
 fakte	de hecho, en realidad
 alporti	traer
 pardoni	perdonar
-for	lejos, fuera
+for	lejos (de aquí), fuera
 ĝuste	exactamente, justo
 kies	cuyo, de quién
 kreski	crecer
@@ -462,9 +462,9 @@ rimarki	notar, darse cuenta de
 traduki	traducir
 venki	vencer
 foto	foto, fotografía
-popolo	pueblo
+popolo	pueblo (nación)
 restoracio	restaurante
-finiĝi	terminar, acabarse
+finiĝi	acabarse, terminar (llegar a su fin)
 parko	parque
 tial	por eso, por esa razón
 buso	autobús
@@ -554,7 +554,7 @@ rezulto	resultado
 ŝipo	barco, buque
 rakonto	cuento, relato
 telefono	teléfono
-ŝanco	suerte, oportunidad
+ŝanco	oportunidad, suerte
 rompi	romper
 ŝteli	robar
 aĝo	edad
@@ -610,15 +610,15 @@ regulo	regla, norma
 ses	seis
 estonteco	futuro, porvenir
 farita	hecho, realizado
-okupata	ocupado
+okupata	ocupado (haciendo algo)
 ovo	huevo
 projekto	proyecto, plan
 starigi	erigir, establecer
-ŝatata	querido, favorito
+ŝatata	apreciado, favorito
 aldoni	añadir, agregar
 fama	famoso
 prezenti	presentar
-aĝa	mayor, de edad
+aĝa	de … años (de edad), mayor
 fajro	fuego
 bonega	excelente, estupendo
 kristnasko	Navidad
@@ -643,7 +643,7 @@ neĝo	nieve
 malvarma	frío
 usona	estadounidense
 ju	cuanto (ju pli… des pli: cuanto más… más)
-vilaĝo	pueblo, aldea
+vilaĝo	pueblo (localidad), aldea
 enlitiĝi	acostarse
 edziĝi	casarse (el hombre)
 ellitiĝi	levantarse (de la cama)
@@ -655,7 +655,7 @@ prefere	preferentemente, más bien
 aviadilo	avión
 boni	ser bueno
 ĉapelo	sombrero
-malmulta	poco
+malmulta	poco, pocos
 emi	tender a, ser propenso a
 valori	valer
 inviti	invitar
@@ -667,7 +667,7 @@ klaso	clase
 facila	fácil
 ĉina	chino
 robo	vestido (de mujer)
-vesto	prenda de vestir
+vesto	ropa, vestimenta
 stiri	dirigir, pilotar
 terura	terrible, espantoso
 tuŝi	tocar
@@ -679,7 +679,7 @@ romano	novela
 nuntempe	actualmente, hoy en día
 proksima	cercano, próximo
 malsama	diferente, distinto
-okazo	ocasión, oportunidad
+okazo	ocasión, caso
 stelo	estrella
 danĝera	peligroso
 viando	carne
@@ -690,7 +690,7 @@ malŝati	desagradar, no gustar
 proksimume	aproximadamente
 relative	relativamente
 ekiri	ponerse en marcha, partir
-mateno	mañana
+mateno	mañana (parte del día)
 paco	paz
 vespermanĝo	cena
 ĉie	en todas partes
@@ -705,10 +705,10 @@ malfermita	abierto
 inteligenta	inteligente
 celi	apuntar, tener como meta
 dento	diente
-vestaĵo	prenda de vestir
+vestaĵo	prenda de vestir, pieza de ropa
 luno	luna
 leciono	lección
-malmulte	poco
+malmulte	poco (adverbio)
 situi	estar situado
 aero	aire
 doloro	dolor
@@ -721,7 +721,7 @@ mesaĝo	mensaje
 plani	planear, planificar
 aĝi	tener cierta edad
 informo	información, dato
-vespero	tarde, atardecer
+vespero	tarde (al caer el día), atardecer
 religio	religión
 kutimi	soler, acostumbrar
 ree	de nuevo
@@ -731,9 +731,9 @@ universitato	universidad
 plezuro	placer, gusto
 rusa	ruso
 sako	saco, bolsa
-revo	ensueño, anhelo
+revo	sueño (deseo), ensueño
 daŭrigi	continuar, proseguir
-manĝo	comida
+manĝo	comida (desayuno, cena…)
 biblioteko	biblioteca
 foje	una vez, en una ocasión
 interesiĝi	interesarse
@@ -773,7 +773,7 @@ scio	conocimiento, saber
 konsili	aconsejar
 multekosta	caro, costoso
 danĝero	peligro
-pura	puro, limpio
+pura	limpio, puro
 bruo	ruido
 esprimi	expresar
 timo	miedo, temor
@@ -809,10 +809,10 @@ kontroli	comprobar, controlar
 junulo	joven, muchacho
 prezidanto	presidente
 ferio	vacaciones, día festivo
-kontenta	contento, satisfecho
+kontenta	satisfecho, contento
 mensogo	mentira
 ie	en alguna parte
-neniom	nada, en absoluto
+neniom	nada (ninguna cantidad), en absoluto
 stacidomo	estación (de tren)
 ŝtono	piedra
 surmeti	ponerse (ropa)
@@ -834,7 +834,7 @@ komenco	comienzo, principio
 malfacili	ser difícil
 belega	magnífico, precioso
 paĉjo	papá
-posttagmeze	por la tarde
+posttagmeze	por la tarde (después del mediodía)
 edziniĝi	casarse (la mujer)
 tranĉilo	cuchillo
 dependi	depender
@@ -860,9 +860,9 @@ veri	ser verdad
 eskapi	escapar
 krii	gritar
 kaŭzo	causa
-ordo	orden
+ordo	orden (buena organización)
 supo	sopa
-okupita	ocupado
+okupita	ocupado (no libre)
 enamiĝi	enamorarse
 forte	con fuerza, fuertemente
 politiko	política
@@ -882,14 +882,14 @@ papero	papel
 ties	de ese, de aquel
 sonĝo	sueño (al dormir)
 teksto	texto
-demeti	quitarse, dejar
+demeti	quitarse (ropa), depositar
 akompani	acompañar
 antikva	antiguo
 aserti	afirmar, sostener
-ŝtato	estado
+ŝtato	Estado (país)
 elekto	elección, opción
 ĝojo	alegría
-maltrafi	fallar, no acertar
+maltrafi	no acertar, perder (el tren)
 ok	ocho
 traduko	traducción
 rimedo	medio, remedio
@@ -897,7 +897,7 @@ ripozi	descansar
 malriĉa	pobre
 rapida	rápido
 regiono	región
-banko	banco
+banko	banco (entidad financiera)
 lundo	lunes
 kutimo	costumbre, hábito
 malsati	tener hambre
@@ -924,7 +924,7 @@ supre	arriba
 kapablo	capacidad
 raporto	informe
 veki	despertar (a alguien)
-komuna	común
+komuna	común, compartido
 okulvitro	gafas, lentes
 loĝejo	vivienda, domicilio
 kara	querido

@@ -22,7 +22,7 @@ rank,word,part_of_speech,polish,per_million
 21,havi,verb,mieć,6342.6
 22,ili,pronoun,"oni, one",5824.4
 23,ĉi,particle,"tu, ten (tiu ĉi = ten tu)",5538.4
-24,ĝi,pronoun,"ono; on, ona (o rzeczach)",5272.9
+24,ĝi,pronoun,"on, ona, ono (o rzeczach i zwierzętach)",5272.9
 25,sia,possessive,swój,5229.9
 26,pri,preposition,o (czymś),5222.0
 27,fari,verb,"robić, czynić",5113.3
@@ -54,7 +54,7 @@ rank,word,part_of_speech,polish,per_million
 53,sur,preposition,na,2309.1
 54,plej,adverb,"najbardziej, naj-",2189.4
 55,homo,noun,człowiek,2181.0
-56,per,preposition,"przez, za pomocą",2181.0
+56,per,preposition,"za pomocą, przez (np. telefon)",2181.0
 57,bona,adjective,dobry,1958.4
 58,unu,numeral,jeden,1926.9
 59,je,preposition,przyimek ogólny (je la tria: o trzeciej),1855.0
@@ -107,7 +107,7 @@ rank,word,part_of_speech,polish,per_million
 106,hodiaŭ,adverb,"dziś, dzisiaj",1124.7
 107,tro,adverb,"zbyt, za (dużo)",1119.9
 108,ankaŭ,adverb,"także, również",1112.4
-109,plu,adverb,"dalej, nadal",1108.8
+109,plu,adverb,"dalej, nadal (ne plu: już nie)",1108.8
 110,helpi,verb,pomagać,1100.0
 111,aĉeti,verb,kupować,1090.3
 112,resti,verb,"zostawać, pozostawać",1079.6
@@ -125,7 +125,7 @@ rank,word,part_of_speech,polish,per_million
 124,bonvoli,verb,raczyć (bonvolu: proszę),917.2
 125,laboro,noun,praca,901.1
 126,labori,verb,pracować,897.5
-127,ĝis,preposition,"do, aż do; (na) razie",893.4
+127,ĝis,preposition,"do, aż do; na razie! (pożegnanie)",893.4
 128,jen,particle,oto,888.6
 129,vivi,verb,żyć,886.5
 130,iom,correlative,"trochę, nieco",879.7
@@ -173,7 +173,7 @@ rank,word,part_of_speech,polish,per_million
 172,ludi,verb,"grać, bawić się",666.5
 173,patrino,noun,matka,663.3
 174,virino,noun,kobieta,662.8
-175,ĉambro,noun,pokój,653.8
+175,ĉambro,noun,pokój (pomieszczenie),653.8
 176,inter,preposition,"między, wśród",653.3
 177,alveni,verb,"przybyć, przybywać",640.0
 178,kontraŭ,preposition,"przeciw(ko), naprzeciw",637.7
@@ -201,7 +201,7 @@ rank,word,part_of_speech,polish,per_million
 200,aspekti,verb,wyglądać,553.7
 201,demando,noun,pytanie,550.6
 202,kato,noun,kot,550.6
-203,iĝi,verb,"stawać się, zostać",543.6
+203,iĝi,verb,"stawać się, zostać (por. -iĝ-)",543.6
 204,viziti,verb,"odwiedzać, zwiedzać",533.0
 205,kapabli,verb,"potrafić, móc",526.6
 206,perdi,verb,"tracić, gubić",520.9
@@ -234,7 +234,7 @@ rank,word,part_of_speech,polish,per_million
 233,instruisto,noun,nauczyciel,450.8
 234,loko,noun,miejsce,450.8
 235,simple,adverb,"po prostu, prosto",449.6
-236,necesi,verb,"być potrzebnym, być konieczne",444.6
+236,necesi,verb,"być potrzebnym, być koniecznym",444.6
 237,filo,noun,syn,444.3
 238,persono,noun,osoba,443.8
 239,serĉi,verb,szukać,435.4
@@ -254,7 +254,7 @@ rank,word,part_of_speech,polish,per_million
 253,feliĉa,adjective,szczęśliwy,405.7
 254,eraro,noun,"błąd, pomyłka",398.2
 255,amo,noun,miłość,397.0
-256,tra,preposition,przez,392.2
+256,tra,preposition,"przez, poprzez (np. las)",392.2
 257,letero,noun,list,391.3
 258,atingi,verb,"osiągać, dosięgać",388.9
 259,troviĝi,verb,znajdować się,388.2
@@ -280,7 +280,7 @@ rank,word,part_of_speech,polish,per_million
 279,poste,adverb,"potem, później",361.0
 280,sub,preposition,pod,355.3
 281,familio,noun,rodzina,355.1
-282,fariĝi,verb,"stawać się, zostać",354.3
+282,fariĝi,verb,"stawać się, zostać (kimś)",354.3
 283,frue,adverb,wcześnie,350.7
 284,esperanto,noun,esperanto (język),349.3
 285,ĵus,adverb,"właśnie, dopiero co",349.3
@@ -294,7 +294,7 @@ rank,word,part_of_speech,polish,per_million
 293,kvin,numeral,pięć,330.1
 294,kuracisto,noun,lekarz,329.9
 295,facile,adverb,łatwo,328.4
-296,ekde,preposition,"od (czasu), z (miejsca)",327.9
+296,ekde,preposition,"od (czasu, miejsca), począwszy od",327.9
 297,malpli,adverb,mniej,325.8
 298,helpo,noun,pomoc,325.3
 299,tablo,noun,stół,324.8
@@ -313,7 +313,7 @@ rank,word,part_of_speech,polish,per_million
 312,tero,noun,"ziemia, grunt",307.6
 313,kanti,verb,śpiewać,307.3
 314,pasigi,verb,spędzać (czas),306.3
-315,jes,particle,tak,306.1
+315,jes,particle,tak (potwierdzenie),306.1
 316,sendi,verb,wysyłać,305.4
 317,sinjoro,noun,pan,305.4
 318,blanka,adjective,biały,305.2
@@ -322,7 +322,7 @@ rank,word,part_of_speech,polish,per_million
 321,naĝi,verb,pływać,303.7
 322,matene,adverb,rano,300.9
 323,opinio,noun,"opinia, zdanie",300.8
-324,kvazaŭ,conjunction,"jakby, jakoby",299.9
+324,kvazaŭ,conjunction,"jakby, jak gdyby",299.9
 325,igi,verb,"sprawiać, że; czynić (jakimś)",298.2
 326,mortigi,verb,zabijać,295.5
 327,preferi,verb,"woleć, preferować",293.9
@@ -384,7 +384,7 @@ rank,word,part_of_speech,polish,per_million
 383,suno,noun,słońce,243.0
 384,naskiĝi,verb,"rodzić się, urodzić się",242.5
 385,elekti,verb,wybierać,242.1
-386,plia,adjective,"dalszy, dodatkowy",241.3
+386,plia,adjective,"dodatkowy, dalszy",241.3
 387,kapti,verb,"łapać, chwytać",240.4
 388,malfacila,adjective,trudny,240.4
 389,arbaro,noun,las,239.6
@@ -418,7 +418,7 @@ rank,word,part_of_speech,polish,per_million
 417,vino,noun,wino,220.7
 418,ekstere,adverb,na zewnątrz,220.2
 419,novaĵo,noun,"nowina, wiadomość",219.5
-420,ĝia,possessive,"jego, jej (o rzeczach)",218.5
+420,ĝia,possessive,"jego, jej (rzeczy, zwierzęcia)",218.5
 421,malfrue,adverb,późno,218.5
 422,temi,verb,"dotyczyć, chodzić o",218.3
 423,kvankam,conjunction,"chociaż, choć",217.4
@@ -427,7 +427,7 @@ rank,word,part_of_speech,polish,per_million
 426,fakte,adverb,"faktycznie, w rzeczywistości",215.9
 427,alporti,verb,przynosić,213.8
 428,pardoni,verb,"wybaczać, przebaczać",213.8
-429,for,adverb,"precz, daleko",212.8
+429,for,adverb,"precz, z dala",212.8
 430,ĝuste,adverb,"właśnie, dokładnie",212.5
 431,kies,correlative,czyj,211.8
 432,kreski,verb,rosnąć,211.8
@@ -494,10 +494,10 @@ rank,word,part_of_speech,polish,per_million
 493,fiŝo,noun,ryba,185.4
 494,supozi,verb,przypuszczać,184.7
 495,haro,noun,"włos, włosy",184.5
-496,leĝo,noun,"prawo, ustawa",184.3
+496,leĝo,noun,"ustawa, prawo",184.3
 497,ĝoji,verb,"cieszyć się, radować się",184.0
 498,fakto,noun,fakt,183.7
-499,ĉeesti,verb,"być obecnym, uczestniczyć",183.0
+499,ĉeesti,verb,być obecnym,183.0
 500,kuŝi,verb,leżeć,182.6
 501,imagi,verb,wyobrażać sobie,182.5
 502,daŭre,adverb,"wciąż, nieprzerwanie",181.3
@@ -514,10 +514,10 @@ rank,word,part_of_speech,polish,per_million
 513,malsana,adjective,chory,177.8
 514,korpo,noun,ciało,177.7
 515,nokte,adverb,"w nocy, nocą",177.7
-516,plura,adjective,"kilka, wiele",177.5
+516,plura,adjective,"kilka, więcej niż jeden",177.5
 517,ŝuo,noun,but,176.6
 518,konsilo,noun,"rada, porada",176.5
-519,kialo,noun,"powód, przyczyna",176.3
+519,kialo,noun,"powód (dlaczego), przyczyna",176.3
 520,reĝo,noun,król,175.9
 521,sento,noun,"uczucie, poczucie",175.9
 522,monto,noun,góra,175.6
@@ -537,7 +537,7 @@ rank,word,part_of_speech,polish,per_million
 536,rifuzi,verb,"odmawiać, odrzucać",173.2
 537,laca,adjective,zmęczony,173.0
 538,glaso,noun,"szklanka, kieliszek",172.5
-539,eta,adjective,"mały, drobny",171.8
+539,eta,adjective,"drobny, mały",171.8
 540,konstrui,verb,budować,171.8
 541,preta,adjective,gotowy,171.3
 542,verki,verb,"tworzyć, pisać (dzieło)",170.8
@@ -587,7 +587,7 @@ rank,word,part_of_speech,polish,per_million
 586,decido,noun,decyzja,155.5
 587,ĝeni,verb,"przeszkadzać, krępować",155.5
 588,rezigni,verb,rezygnować,155.4
-589,fine,adverb,"w końcu, nareszcie",155.2
+589,fine,adverb,"na koniec, w końcu",155.2
 590,frukto,noun,owoc,154.7
 591,panjo,noun,"mama, mamusia",154.0
 592,danci,verb,tańczyć,153.8
@@ -598,7 +598,7 @@ rank,word,part_of_speech,polish,per_million
 597,koloro,noun,kolor,151.6
 598,malsano,noun,choroba,151.6
 599,varma,adjective,"ciepły, gorący",151.6
-600,reiri,verb,"wracać, iść z powrotem",151.2
+600,reiri,verb,"iść z powrotem, wracać",151.2
 601,kelkfoje,adverb,"czasem, niekiedy",151.1
 602,bebo,noun,niemowlę,150.9
 603,pripensi,verb,"przemyśleć, zastanowić się",150.4
@@ -611,7 +611,7 @@ rank,word,part_of_speech,polish,per_million
 610,ses,numeral,sześć,149.7
 611,estonteco,noun,przyszłość,149.5
 612,farita,adjective,"zrobiony, wykonany",149.5
-613,okupata,adjective,zajęty,149.4
+613,okupata,adjective,zajęty (czymś),149.4
 614,ovo,noun,jajko,149.4
 615,projekto,noun,projekt,149.2
 616,starigi,verb,"postawić, ustawić",148.8
@@ -619,7 +619,7 @@ rank,word,part_of_speech,polish,per_million
 618,aldoni,verb,dodawać,148.5
 619,fama,adjective,"sławny, słynny",148.0
 620,prezenti,verb,"przedstawiać, prezentować",148.0
-621,aĝa,adjective,"w wieku…, mający lat",147.6
+621,aĝa,adjective,"w wieku…, mający … lat",147.6
 622,fajro,noun,ogień,147.3
 623,bonega,adjective,"wspaniały, znakomity",147.1
 624,kristnasko,noun,Boże Narodzenie,147.0
@@ -679,15 +679,15 @@ rank,word,part_of_speech,polish,per_million
 678,romano,noun,powieść,132.2
 679,nuntempe,adverb,"obecnie, dziś",132.0
 680,proksima,adjective,"bliski, najbliższy",132.0
-681,malsama,adjective,"inny, różny",131.7
-682,okazo,noun,"okazja, wypadek",131.5
+681,malsama,adjective,"różny, inny (niż coś)",131.7
+682,okazo,noun,"okazja, przypadek",131.5
 683,stelo,noun,gwiazda,131.4
 684,danĝera,adjective,niebezpieczny,131.2
 685,viando,noun,mięso,131.0
 686,kuirejo,noun,kuchnia,130.8
 687,savi,verb,ratować,130.8
 688,horloĝo,noun,"zegar, zegarek",130.7
-689,malŝati,verb,nie lubić,130.3
+689,malŝati,verb,"nie lubić, lekceważyć",130.3
 690,proksimume,adverb,"około, mniej więcej",130.3
 691,relative,adverb,"względnie, stosunkowo",130.3
 692,ekiri,verb,wyruszać,129.8
@@ -696,7 +696,7 @@ rank,word,part_of_speech,polish,per_million
 695,vespermanĝo,noun,kolacja,129.3
 696,ĉie,correlative,wszędzie,129.1
 697,espero,noun,nadzieja,128.8
-698,kastelo,noun,zamek,128.8
+698,kastelo,noun,zamek (budowla),128.8
 699,naturo,noun,"natura, przyroda",128.6
 700,nombro,noun,liczba,128.6
 701,sekreto,noun,"sekret, tajemnica",128.1
@@ -710,7 +710,7 @@ rank,word,part_of_speech,polish,per_million
 709,luno,noun,księżyc,126.7
 710,leciono,noun,lekcja,126.2
 711,malmulte,adverb,"mało, niewiele",126.0
-712,situi,verb,"znajdować się, leżeć",126.0
+712,situi,verb,"być położonym, znajdować się",126.0
 713,aero,noun,powietrze,125.7
 714,doloro,noun,ból,125.7
 715,forigi,verb,usuwać,125.7
@@ -720,19 +720,19 @@ rank,word,part_of_speech,polish,per_million
 719,avo,noun,dziadek,124.5
 720,mesaĝo,noun,wiadomość,124.5
 721,plani,verb,planować,124.3
-722,aĝi,verb,"mieć lat, być w wieku",124.1
+722,aĝi,verb,"mieć … lat, być w wieku",124.1
 723,informo,noun,informacja,124.1
 724,vespero,noun,wieczór,124.1
 725,religio,noun,religia,124.0
 726,kutimi,verb,"mieć zwyczaj, zwykle coś robić",123.6
-727,ree,adverb,"znowu, ponownie",123.6
+727,ree,adverb,"znowu, jeszcze raz (por. re-)",123.6
 728,flava,adjective,żółty,123.3
 729,ago,noun,"czyn, działanie",123.1
 730,universitato,noun,uniwersytet,122.9
 731,plezuro,noun,przyjemność,122.6
 732,rusa,adjective,rosyjski,122.4
 733,sako,noun,"worek, torba",122.4
-734,revo,noun,"sen, marzenie",121.9
+734,revo,noun,marzenie,121.9
 735,daŭrigi,verb,kontynuować,121.7
 736,manĝo,noun,"posiłek, jedzenie",121.7
 737,biblioteko,noun,biblioteka,121.6
@@ -757,7 +757,7 @@ rank,word,part_of_speech,polish,per_million
 756,amuza,adjective,zabawny,118.1
 757,pardono,noun,"wybaczenie, przebaczenie",117.6
 758,elteni,verb,"wytrzymać, znosić",117.5
-759,diversa,adjective,"różny, rozmaity",117.3
+759,diversa,adjective,"rozmaity, różny",117.3
 760,lago,noun,jezioro,117.3
 761,partopreni,verb,brać udział,117.1
 762,koleri,verb,"gniewać się, złościć się",116.9
@@ -860,10 +860,10 @@ rank,word,part_of_speech,polish,per_million
 859,ĝustatempe,adverb,"na czas, w porę",103.6
 860,eskapi,verb,uciekać,103.4
 861,krii,verb,krzyczeć,103.4
-862,kaŭzo,noun,"przyczyna, powód",103.1
+862,kaŭzo,noun,"przyczyna (skutku), powód",103.1
 863,ordo,noun,"porządek, ład",103.1
 864,supo,noun,zupa,103.1
-865,okupita,adjective,zajęty,102.9
+865,okupita,adjective,zajęty (np. o miejscu),102.9
 866,enamiĝi,verb,zakochać się,102.7
 867,forte,adverb,"mocno, silnie",102.7
 868,politiko,noun,polityka,102.7
@@ -887,7 +887,7 @@ rank,word,part_of_speech,polish,per_million
 886,akompani,verb,towarzyszyć,100.1
 887,antikva,adjective,starożytny,100.1
 888,aserti,verb,twierdzić,100.1
-889,ŝtato,noun,"państwo, stan",99.8
+889,ŝtato,noun,państwo; stan (np. w USA),99.8
 890,elekto,noun,wybór,99.6
 891,ĝojo,noun,radość,99.6
 892,maltrafi,verb,chybić,99.6
@@ -945,7 +945,7 @@ rank,word,part_of_speech,polish,per_million
 944,hararo,noun,włosy (na głowie),92.3
 945,kolekti,verb,"zbierać, kolekcjonować",91.9
 946,libereco,noun,wolność,91.9
-947,trans,preposition,"przez, za, po drugiej stronie",91.9
+947,trans,preposition,"po drugiej stronie, za; przez",91.9
 948,mantelo,noun,płaszcz,91.7
 949,sukero,noun,cukier,91.7
 950,samtempe,adverb,"jednocześnie, równocześnie",91.6

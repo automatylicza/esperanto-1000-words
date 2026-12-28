@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,romanian,per_million
+1,la,article,"articol hotărât (în română: -ul, -a)",60872.6
+2,mi,pronoun,eu,44461.8
+3,esti,verb,fi,40933.8
+4,vi,pronoun,"tu, voi (și dumneavoastră)",25023.8
+5,ne,particle,nu,24162.6
+6,li,pronoun,el,16212.2
+7,de,preposition,"de, din, de la",15991.5
+8,al,preposition,"la, către, spre",14901.9
+9,en,preposition,în,14241.1
+10,ke,conjunction,că (conjuncție),11849.6
+11,kaj,conjunction,și,11331.8
+12,tio,correlative,"aceea, acel lucru, asta",10763.0
+13,ĉu,particle,oare; dacă (introduce o întrebare cu da/nu),10352.5
+14,ni,pronoun,noi,10077.2
+15,ŝi,pronoun,ea,8607.8
+16,tiu,correlative,"acela, acea, acel",8421.1
+17,mia,possessive,"meu, a mea",7759.4
+18,por,preposition,pentru,7021.5
+19,povi,verb,putea,6606.7
+20,kiu,correlative,"care, cine",6485.8
+21,havi,verb,avea,6342.6
+22,ili,pronoun,"ei, ele",5824.4
+23,ĉi,particle,"aici, acesta (ca în tiu ĉi)",5538.4
+24,ĝi,pronoun,"el, ea (pentru lucruri și animale)",5272.9
+25,sia,possessive,său (al subiectului propoziției),5229.9
+26,pri,preposition,despre,5222.0
+27,fari,verb,face,5113.3
+28,kio,correlative,ce,5080.7
+29,via,possessive,"tău, vostru",4979.4
+30,diri,verb,"spune, zice",4600.4
+31,voli,verb,vrea,4553.1
+32,pli,adverb,"mai mult, mai (comparativ)",4279.7
+33,kun,preposition,cu,4041.4
+34,kiel,correlative,"cum, ca",4040.2
+35,scii,verb,ști,3648.9
+36,oni,pronoun,"se (impersonal), lumea, oamenii în general",3517.9
+37,ĉiu,correlative,"fiecare, toți",3377.8
+38,da,preposition,de (după o cantitate),3185.5
+39,devi,verb,"trebui, fi obligat să",3152.1
+40,iri,verb,"merge, se duce",3050.1
+41,tie,correlative,acolo,2985.3
+42,sed,conjunction,dar,2967.6
+43,kiam,correlative,când,2860.3
+44,tre,adverb,foarte,2826.6
+45,el,preposition,"din, dintre",2797.5
+46,se,conjunction,dacă,2632.5
+47,ŝati,verb,"agrea, aprecia (mi ŝatas: îmi place)",2560.2
+48,ol,conjunction,decât,2485.4
+49,lia,possessive,al lui,2398.3
+50,paroli,verb,vorbi,2367.4
+51,nur,adverb,"doar, numai",2360.0
+52,vidi,verb,vedea,2349.9
+53,sur,preposition,"pe, deasupra",2309.1
+54,plej,adverb,cel mai (superlativ),2189.4
+55,homo,noun,"om, ființă umană",2181.0
+56,per,preposition,"cu, prin (mijloc)",2181.0
+57,bona,adjective,bun,1958.4
+58,unu,numeral,unu,1926.9
+59,je,preposition,prepoziție generală (je la tria: la ora trei),1855.0
+60,nia,possessive,nostru,1837.9
+61,veni,verb,veni,1815.4
+62,dum,preposition,"în timp ce, în timpul, cât timp",1759.7
+63,alia,adjective,"alt, altul",1727.1
+64,kial,correlative,de ce,1704.3
+65,io,correlative,ceva,1669.7
+66,nun,adverb,acum,1629.6
+67,kredi,verb,crede,1629.4
+68,tiel,correlative,"așa, în acel fel",1620.8
+69,pro,preposition,"din cauza, pentru (cauză)",1616.5
+70,jam,adverb,deja,1597.7
+71,neniam,correlative,niciodată,1591.3
+72,bone,adverb,bine,1587.2
+73,kie,correlative,unde,1567.1
+74,si,pronoun,"se, pe sine (reflexiv)",1565.4
+75,iu,correlative,"cineva, vreun, un anumit",1564.6
+76,ĉio,correlative,"tot, toate",1541.9
+77,ankoraŭ,adverb,încă,1528.0
+78,tempo,noun,timp,1523.1
+79,ĉiam,correlative,"mereu, întotdeauna",1495.1
+80,pensi,verb,gândi,1480.5
+81,granda,adjective,mare (ca dimensiune),1473.3
+82,multa,adjective,"mult, numeros",1448.0
+83,manĝi,verb,mânca,1443.3
+84,bezoni,verb,avea nevoie de,1431.7
+85,aŭ,conjunction,sau,1408.2
+86,antaŭ,preposition,"înainte de, în fața",1401.0
+87,neniu,correlative,"nimeni, niciun",1310.1
+88,libro,noun,carte,1296.7
+89,infano,noun,copil,1290.7
+90,jaro,noun,an,1289.9
+91,lingvo,noun,limbă,1247.2
+92,multe,adverb,mult,1222.8
+93,kiom,correlative,"cât, câți",1217.3
+94,vere,adverb,"într-adevăr, cu adevărat",1214.6
+95,vivo,noun,viață,1210.8
+96,tago,noun,zi,1197.8
+97,okazi,verb,"se întâmpla, avea loc",1193.7
+98,ŝia,possessive,al ei,1186.3
+99,trovi,verb,găsi,1186.1
+100,du,numeral,doi,1185.9
+101,doni,verb,da (a oferi),1146.0
+102,post,preposition,"după, în spatele",1135.5
+103,domo,noun,casă,1132.8
+104,ĉe,preposition,"la, lângă",1130.7
+105,nenio,correlative,nimic,1129.9
+106,hodiaŭ,adverb,"astăzi, azi",1124.7
+107,tro,adverb,"prea, prea mult",1119.9
+108,ankaŭ,adverb,"și, de asemenea",1112.4
+109,plu,adverb,"mai departe, în continuare (ne plu: nu mai)",1108.8
+110,helpi,verb,ajuta,1100.0
+111,aĉeti,verb,cumpăra,1090.3
+112,resti,verb,rămâne,1079.6
+113,mono,noun,bani,1078.1
+114,afero,noun,"chestiune, lucru",1074.0
+115,ĉar,conjunction,"pentru că, deoarece",1073.6
+116,amiko,noun,prieten,1040.9
+117,bela,adjective,frumos,1007.4
+118,nova,adjective,nou,1001.4
+119,tute,adverb,"cu totul, complet",999.5
+120,peti,verb,"ruga, cere",976.2
+121,kompreni,verb,înțelege,950.7
+122,eĉ,adverb,"chiar, chiar și",940.6
+123,tuta,adjective,"întreg, tot",931.3
+124,bonvoli,verb,binevoi (bonvolu: te rog),917.2
+125,laboro,noun,"muncă, loc de muncă",901.1
+126,labori,verb,"munci, lucra",897.5
+127,ĝis,preposition,până la,893.4
+128,jen,particle,"iată, uite",888.6
+129,vivi,verb,trăi,886.5
+130,iom,correlative,"puțin, o parte",879.7
+131,atendi,verb,aștepta,875.2
+132,laŭ,preposition,"conform, potrivit, de-a lungul",873.0
+133,patro,noun,tată,860.1
+134,sen,preposition,fără,846.4
+135,rigardi,verb,"privi, se uita la",845.7
+136,provi,verb,încerca,845.4
+137,lerni,verb,învăța,842.3
+138,aŭto,noun,"mașină, automobil",836.6
+139,tiom,correlative,"atât, atât de mult",834.6
+140,legi,verb,citi,827.6
+141,vorto,noun,cuvânt,821.7
+142,tri,numeral,trei,819.5
+143,kelka,adjective,"câțiva, unii",803.7
+144,aŭdi,verb,auzi,800.5
+145,ami,verb,iubi,792.9
+146,loĝi,verb,locui,789.0
+147,horo,noun,oră,784.7
+148,deziri,verb,dori,777.7
+149,ofte,adverb,"des, adesea",773.4
+150,ajn,particle,"ori-, oricare (kiu ajn: oricine)",765.6
+151,senti,verb,simți,764.4
+152,sola,adjective,"singur, unic",758.4
+153,mem,particle,"însuși, singur (accentuare)",756.7
+154,mondo,noun,lume,752.4
+155,problemo,noun,problemă,751.6
+156,viro,noun,bărbat,746.3
+157,hundo,noun,câine,742.8
+158,kia,correlative,"ce fel de, cum",740.1
+159,eble,adverb,"poate, posibil",738.7
+160,lasi,verb,"lăsa, permite",735.1
+161,koni,verb,"cunoaște (o persoană, un loc)",726.9
+162,tia,correlative,"astfel de, de acel fel",725.5
+163,ŝajni,verb,părea,724.7
+164,hejme,adverb,acasă,716.1
+165,lando,noun,țară,698.8
+166,uzi,verb,"folosi, utiliza",697.4
+167,morgaŭ,adverb,mâine,677.3
+168,hieraŭ,adverb,ieri,674.6
+169,preni,verb,lua,672.9
+170,opinii,verb,"fi de părere, crede",672.7
+171,iam,correlative,"cândva, vreodată",666.7
+172,ludi,verb,"juca, cânta (la un instrument)",666.5
+173,patrino,noun,mamă,663.3
+174,virino,noun,femeie,662.8
+175,ĉambro,noun,cameră,653.8
+176,inter,preposition,între,653.3
+177,alveni,verb,"ajunge, sosi",640.0
+178,kontraŭ,preposition,"împotriva, în fața",637.7
+179,ekzisti,verb,exista,635.2
+180,unua,adjective,primul,634.1
+181,akvo,noun,apă,630.7
+182,morti,verb,muri,628.0
+183,skribi,verb,scrie,628.0
+184,lernejo,noun,școală,626.1
+185,franca,adjective,francez,625.9
+186,sukcesi,verb,reuși,624.7
+187,ja,particle,"într-adevăr, desigur (accentuare)",619.9
+188,demandi,verb,întreba,617.3
+189,urbo,noun,oraș,613.2
+190,foriri,verb,"pleca, se îndepărta",611.7
+191,forgesi,verb,uita,592.1
+192,trinki,verb,bea,588.7
+193,angla,adjective,englez,582.5
+194,rajti,verb,"avea dreptul, avea voie",579.1
+195,do,particle,"deci, așadar",576.2
+196,frazo,noun,"propoziție, frază",572.7
+197,dek,numeral,zece,568.1
+198,tuj,adverb,"imediat, îndată",563.5
+199,nomo,noun,nume,556.6
+200,aspekti,verb,"arăta, avea înfățișarea",553.7
+201,demando,noun,întrebare,550.6
+202,kato,noun,pisică,550.6
+203,iĝi,verb,deveni,543.6
+204,viziti,verb,vizita,533.0
+205,kapabli,verb,"fi capabil să, putea",526.6
+206,perdi,verb,pierde,520.9
+207,ricevi,verb,primi,520.1
+208,dio,noun,"Dumnezeu, zeu",517.3
+209,reveni,verb,"reveni, se întoarce",516.8
+210,rapide,adverb,repede,514.8
+211,preskaŭ,adverb,aproape (nu chiar),512.0
+212,timi,verb,se teme,510.1
+213,ilia,possessive,al lor,510.0
+214,sufiĉe,adverb,"destul, suficient",507.4
+215,dormi,verb,dormi,505.5
+216,longe,adverb,"mult timp, îndelung",504.8
+217,pordo,noun,"ușă, poartă",494.2
+218,knabo,noun,băiat,491.5
+219,ĉesi,verb,înceta,483.2
+220,plaĉi,verb,plăcea (subiectul este cel plăcut),482.5
+221,frato,noun,frate,480.8
+222,esperi,verb,spera,479.5
+223,okulo,noun,ochi,478.9
+224,komenci,verb,începe (ceva),476.9
+225,mano,noun,mână,475.5
+226,vero,noun,adevăr,472.8
+227,tiam,correlative,atunci,470.2
+228,knabino,noun,fată,469.7
+229,malbona,adjective,rău,468.3
+230,edzino,noun,soție,461.8
+231,renkonti,verb,întâlni,461.1
+232,ideo,noun,idee,459.0
+233,instruisto,noun,"profesor, învățător",450.8
+234,loko,noun,loc,450.8
+235,simple,adverb,"simplu, pur și simplu",449.6
+236,necesi,verb,fi necesar,444.6
+237,filo,noun,fiu,444.3
+238,persono,noun,persoană,443.8
+239,serĉi,verb,căuta,435.4
+240,studi,verb,studia,435.0
+241,gepatro,noun,părinte,431.4
+242,vojo,noun,"drum, cale",430.6
+243,meti,verb,pune,429.2
+244,montri,verb,arăta,428.9
+245,baldaŭ,adverb,în curând,428.7
+246,denove,adverb,"din nou, iar",424.9
+247,juna,adjective,tânăr,423.9
+248,lasta,adjective,ultimul,420.6
+249,memori,verb,"ține minte, își aminti",417.0
+250,ebli,verb,fi posibil,414.8
+251,grava,adjective,"important, grav",410.0
+252,longa,adjective,lung,406.4
+253,feliĉa,adjective,fericit,405.7
+254,eraro,noun,"greșeală, eroare",398.2
+255,amo,noun,"dragoste, iubire",397.0
+256,tra,preposition,"prin, de la un capăt la altul",392.2
+257,letero,noun,scrisoare,391.3
+258,atingi,verb,"atinge (un scop), ajunge la",388.9
+259,troviĝi,verb,"se afla, se găsi",388.2
+260,aŭskulti,verb,asculta,388.1
+261,fratino,noun,soră,388.1
+262,arbo,noun,copac,387.2
+263,apud,preposition,"lângă, alături de",385.8
+264,scipovi,verb,"ști să, fi în stare să",385.5
+265,nek,conjunction,nici,383.1
+266,antaŭe,adverb,"înainte, mai devreme",382.6
+267,decidi,verb,"hotărî, decide",381.9
+268,malgranda,adjective,mic,381.7
+269,nokto,noun,noapte,381.2
+270,eliri,verb,ieși,380.9
+271,respondi,verb,răspunde,378.8
+272,vespere,adverb,seara,377.9
+273,semajno,noun,săptămână,376.7
+274,propra,adjective,propriu,369.7
+275,certe,adverb,"desigur, cu siguranță",368.2
+276,fojo,noun,"dată, oară",366.8
+277,sama,adjective,același,366.8
+278,vera,adjective,adevărat,362.0
+279,poste,adverb,"apoi, mai târziu",361.0
+280,sub,preposition,sub,355.3
+281,familio,noun,familie,355.1
+282,fariĝi,verb,"deveni, se face",354.3
+283,frue,adverb,devreme,350.7
+284,esperanto,noun,esperanto (limba),349.3
+285,ĵus,adverb,"tocmai, adineauri",349.3
+286,ambaŭ,adjective,amândoi,348.1
+287,sidi,verb,sta (așezat),342.8
+288,pagi,verb,plăti,341.1
+289,eniri,verb,intra,339.2
+290,alta,adjective,înalt,337.0
+291,ŝanĝi,verb,schimba,336.1
+292,kafo,noun,cafea,330.4
+293,kvin,numeral,cinci,330.1
+294,kuracisto,noun,"medic, doctor",329.9
+295,facile,adverb,"ușor (adverb), cu ușurință",328.4
+296,ekde,preposition,"de la, începând din (moment)",327.9
+297,malpli,adverb,mai puțin,325.8
+298,helpo,noun,ajutor,325.3
+299,tablo,noun,masă (mobilă),324.8
+300,ruĝa,adjective,roșu,322.2
+301,fenestro,noun,fereastră,321.2
+302,gravi,verb,"conta, fi important",320.1
+303,tamen,adverb,"totuși, cu toate acestea",316.7
+304,ĉirkaŭ,preposition,"în jurul, în jur de, aproximativ",313.6
+305,filmo,noun,film,312.9
+306,malnova,adjective,vechi,309.7
+307,trajno,noun,tren,309.5
+308,rakonti,verb,povesti,309.3
+309,forlasi,verb,"părăsi, abandona",309.0
+310,koro,noun,inimă,308.0
+311,akcepti,verb,accepta,307.8
+312,tero,noun,"pământ, sol",307.6
+313,kanti,verb,cânta (cu vocea),307.3
+314,pasigi,verb,petrece (timpul),306.3
+315,jes,particle,da (răspuns),306.1
+316,sendi,verb,trimite,305.4
+317,sinjoro,noun,domn,305.4
+318,blanka,adjective,alb,305.2
+319,malfermi,verb,deschide,305.1
+320,manki,verb,lipsi,303.9
+321,naĝi,verb,înota,303.7
+322,matene,adverb,dimineața,300.9
+323,opinio,noun,"părere, opinie",300.8
+324,kvazaŭ,conjunction,ca și cum,299.9
+325,igi,verb,"face să, determina să",298.2
+326,mortigi,verb,"omorî, ucide",295.5
+327,preferi,verb,prefera,293.9
+328,morto,noun,moarte,293.1
+329,intenci,verb,intenționa,292.5
+330,stari,verb,sta în picioare,292.2
+331,minuto,noun,minut,291.7
+332,strato,noun,stradă,289.1
+333,verŝajne,adverb,probabil,286.9
+334,malfacile,adverb,"greu, cu dificultate",286.2
+335,floro,noun,floare,285.9
+336,teni,verb,ține,285.3
+337,kune,adverb,împreună,285.0
+338,instrui,verb,"învăța pe cineva, preda",283.5
+339,fini,verb,"termina, sfârși",283.1
+340,konsideri,verb,considera,282.8
+341,gajni,verb,câștiga,281.9
+342,filino,noun,fiică,280.2
+343,verda,adjective,verde,279.9
+344,monato,noun,lună (a anului),278.8
+345,kapo,noun,cap,278.5
+346,dua,adjective,al doilea,277.6
+347,porti,verb,"duce, căra, purta",277.3
+348,plenumi,verb,"îndeplini, realiza",276.6
+349,bedaŭri,verb,"regreta, părea rău",275.4
+350,ĉiutage,adverb,"zilnic, în fiecare zi",275.1
+351,muziko,noun,muzică,270.1
+352,ĝardeno,noun,grădină,267.8
+353,kuri,verb,alerga,265.8
+354,besto,noun,animal,265.4
+355,festo,noun,"sărbătoare, petrecere",265.3
+356,agi,verb,"acționa, face ceva",264.8
+357,historio,noun,istorie,264.1
+358,ĉielo,noun,cer,262.5
+359,zorgi,verb,"se îngriji, se îngrijora",262.4
+360,finfine,adverb,"în sfârșit, în cele din urmă",262.0
+361,signifi,verb,însemna,260.5
+362,iomete,adverb,"puțin, un pic",260.0
+363,manĝaĵo,noun,mâncare,259.3
+364,fali,verb,cădea,259.1
+365,sekvi,verb,urma,258.9
+366,ege,adverb,extrem de,257.9
+367,rivero,noun,râu,257.2
+368,respondo,noun,răspuns,256.2
+369,kutime,adverb,de obicei,255.7
+370,telefoni,verb,telefona,251.6
+371,maniero,noun,"mod, fel",250.5
+372,nomi,verb,numi,249.8
+373,klarigi,verb,explica,247.6
+374,studento,noun,student,247.6
+375,forta,adjective,"puternic, tare",246.6
+376,milito,noun,război,246.2
+377,mil,numeral,o mie,245.9
+378,birdo,noun,pasăre,244.5
+379,nigra,adjective,negru,244.5
+380,situacio,noun,situație,244.5
+381,vetero,noun,vreme,244.0
+382,surhavi,verb,purta pe sine (haine),243.3
+383,suno,noun,soare,243.0
+384,naskiĝi,verb,se naște,242.5
+385,elekti,verb,alege,242.1
+386,plia,adjective,"suplimentar, în plus",241.3
+387,kapti,verb,prinde,240.4
+388,malfacila,adjective,"greu, dificil",240.4
+389,arbaro,noun,pădure,239.6
+390,veturi,verb,merge cu un vehicul,239.6
+391,momento,noun,moment,238.5
+392,danko,noun,mulțumire (danko!: mulțumesc!),237.5
+393,kosti,verb,costa,237.3
+394,plena,adjective,plin,236.0
+395,krom,preposition,în afară de,235.8
+396,parto,noun,parte,235.6
+397,fidi,verb,avea încredere,235.3
+398,plano,noun,plan,234.2
+399,certi,verb,fi sigur,234.1
+400,germana,adjective,german,234.1
+401,pluvi,verb,ploua,233.6
+402,edzo,noun,soț,232.5
+403,maljuna,adjective,bătrân (despre oameni),232.4
+404,mensogi,verb,minți,232.4
+405,celo,noun,"scop, țel",229.6
+406,konsenti,verb,fi de acord,227.6
+407,permesi,verb,permite,226.5
+408,atenti,verb,"fi atent, băga de seamă",225.5
+409,same,adverb,"la fel, în același fel",225.5
+410,japana,adjective,japonez,224.6
+411,vizaĝo,noun,"față, chip",224.3
+412,vendi,verb,vinde,224.1
+413,kvar,numeral,patru,223.8
+414,komputilo,noun,calculator,223.4
+415,certa,adjective,sigur,222.9
+416,plori,verb,plânge,221.7
+417,vino,noun,vin,220.7
+418,ekstere,adverb,"afară, în exterior",220.2
+419,novaĵo,noun,"noutate, știre",219.5
+420,ĝia,possessive,"al lui, al ei (pentru lucruri și animale)",218.5
+421,malfrue,adverb,târziu,218.5
+422,temi,verb,fi vorba despre (temas pri: este vorba despre),218.3
+423,kvankam,conjunction,deși,217.4
+424,pano,noun,pâine,217.1
+425,funkcii,verb,funcționa,216.2
+426,fakte,adverb,de fapt,215.9
+427,alporti,verb,aduce,213.8
+428,pardoni,verb,ierta,213.8
+429,for,adverb,"departe, plecat",212.8
+430,ĝuste,adverb,"exact, tocmai",212.5
+431,kies,correlative,al cui,211.8
+432,kreski,verb,crește,211.8
+433,daŭri,verb,"dura, continua",210.7
+434,konduki,verb,"conduce, duce",209.7
+435,lumo,noun,lumină,209.4
+436,blua,adjective,albastru,209.0
+437,akiri,verb,"obține, dobândi",208.7
+438,vojaĝi,verb,călători,208.0
+439,teo,noun,ceai,207.8
+440,akcidento,noun,accident,207.7
+441,riĉa,adjective,bogat,206.6
+442,kaŝi,verb,ascunde,206.5
+443,ho,interjection,"o, oh",206.3
+444,pomo,noun,măr,206.1
+445,malami,verb,urî,205.6
+446,lavi,verb,spăla,205.4
+447,maro,noun,mare (apă),205.3
+448,donaco,noun,"cadou, dar",204.9
+449,ludo,noun,joc,204.7
+450,lito,noun,pat,204.4
+451,interesa,adjective,interesant,203.9
+452,ĉevalo,noun,cal,202.2
+453,stulta,adjective,prost,202.2
+454,stranga,adjective,"ciudat, straniu",202.0
+455,promesi,verb,promite,201.1
+456,tasko,noun,sarcină,199.9
+457,homa,adjective,"omenesc, uman",199.8
+458,pasi,verb,trece,199.6
+459,skatolo,noun,cutie,199.6
+460,fumi,verb,fuma,199.4
+461,rimarki,verb,"observa, băga de seamă",199.1
+462,traduki,verb,traduce,198.4
+463,venki,verb,învinge,197.7
+464,foto,noun,fotografie,197.4
+465,popolo,noun,popor,195.5
+466,restoracio,noun,restaurant,195.5
+467,finiĝi,verb,se termina,195.1
+468,parko,noun,parc,195.0
+469,tial,correlative,de aceea,194.8
+470,buso,noun,autobuz,194.5
+471,fermi,verb,închide,193.3
+472,aparteni,verb,aparține,193.1
+473,muro,noun,"zid, perete",193.1
+474,polico,noun,poliție,193.1
+475,spekti,verb,privi (un spectacol),192.6
+476,vojaĝo,noun,călătorie,191.7
+477,regi,verb,"domni, guverna",190.5
+478,multo,noun,"o mulțime, mult",190.3
+479,trafi,verb,"nimeri, lovi ținta",190.2
+480,kaŭzi,verb,cauza,189.8
+481,ridi,verb,râde,189.5
+482,unue,adverb,"mai întâi, în primul rând",189.5
+483,venonta,adjective,"viitor, următor",188.8
+484,ekzameno,noun,examen,188.3
+485,farti,verb,se simți (despre sănătate),187.6
+486,lakto,noun,lapte,187.6
+487,ĝui,verb,"se bucura de, savura",187.4
+488,nomiĝi,verb,se numi,187.3
+489,aperi,verb,apărea,186.7
+490,ĝusta,adjective,"corect, potrivit",186.7
+491,super,preposition,"deasupra, peste",186.4
+492,malfrui,verb,întârzia,185.5
+493,fiŝo,noun,pește,185.4
+494,supozi,verb,presupune,184.7
+495,haro,noun,"fir de păr, păr",184.5
+496,leĝo,noun,lege,184.3
+497,ĝoji,verb,se bucura,184.0
+498,fakto,noun,fapt,183.7
+499,ĉeesti,verb,"fi prezent, asista",183.0
+500,kuŝi,verb,"sta culcat, zăcea",182.6
+501,imagi,verb,imagina,182.5
+502,daŭre,adverb,"continuu, neîntrerupt",181.3
+503,pravi,verb,avea dreptate,181.1
+504,kisi,verb,săruta,180.7
+505,oficejo,noun,"birou, oficiu",180.2
+506,ŝategi,verb,"aprecia foarte mult, adora",180.2
+507,ulo,noun,"tip, individ",179.9
+508,amikino,noun,prietenă,179.7
+509,bildo,noun,"imagine, tablou",179.5
+510,lernanto,noun,elev,179.0
+511,tridek,numeral,treizeci,179.0
+512,biciklo,noun,bicicletă,178.0
+513,malsana,adjective,bolnav,177.8
+514,korpo,noun,corp,177.7
+515,nokte,adverb,noaptea,177.7
+516,plura,adjective,"mai mulți, câțiva",177.5
+517,ŝuo,noun,pantof,176.6
+518,konsilo,noun,sfat,176.5
+519,kialo,noun,"motiv, cauză",176.3
+520,reĝo,noun,rege,175.9
+521,sento,noun,"sentiment, senzație",175.9
+522,monto,noun,munte,175.6
+523,almenaŭ,adverb,cel puțin,175.3
+524,apenaŭ,adverb,abia,175.3
+525,pasinta,adjective,trecut,175.3
+526,precize,adverb,precis,175.3
+527,nu,particle,"ei bine, hai",175.1
+528,simili,verb,semăna,174.9
+529,voĉo,noun,voce,174.4
+530,voki,verb,chema,174.2
+531,suferi,verb,suferi,174.1
+532,fino,noun,sfârșit,173.9
+533,ŝlosilo,noun,cheie,173.5
+534,komenciĝi,verb,începe (fără complement direct),173.4
+535,sukceso,noun,succes,173.4
+536,rifuzi,verb,refuza,173.2
+537,laca,adjective,obosit,173.0
+538,glaso,noun,pahar,172.5
+539,eta,adjective,"mic, mărunt",171.8
+540,konstrui,verb,construi,171.8
+541,preta,adjective,gata,171.3
+542,verki,verb,"scrie (o operă), compune",170.8
+543,alvoki,verb,"chema, invoca",170.4
+544,kuiri,verb,găti,170.3
+545,dudek,numeral,douăzeci,170.1
+546,temo,noun,"temă, subiect",169.2
+547,libera,adjective,liber,168.6
+548,prepari,verb,pregăti,168.4
+549,solvi,verb,rezolva,167.5
+550,flugi,verb,zbura,167.4
+551,pluvo,noun,ploaie,167.2
+552,hejmo,noun,"cămin, casă (unde locuiești)",166.3
+553,rezulto,noun,rezultat,166.2
+554,ŝipo,noun,"navă, corabie",166.0
+555,rakonto,noun,"poveste, povestire",165.8
+556,telefono,noun,telefon,165.3
+557,ŝanco,noun,"șansă, noroc",164.3
+558,rompi,verb,"sparge, rupe",163.4
+559,ŝteli,verb,fura,162.4
+560,aĝo,noun,vârstă,162.0
+561,malantaŭ,preposition,în spatele,161.5
+562,feliĉo,noun,fericire,161.4
+563,eviti,verb,evita,161.0
+564,konstruaĵo,noun,clădire,161.0
+565,seĝo,noun,scaun,160.7
+566,ekscii,verb,afla,160.3
+567,ĵeti,verb,arunca,160.2
+568,biero,noun,bere,159.5
+569,purigi,verb,curăța,159.5
+570,subite,adverb,"deodată, brusc",159.0
+571,malamiko,noun,dușman,158.8
+572,postuli,verb,"cere, pretinde, solicita",158.6
+573,preti,verb,fi gata,158.4
+574,vento,noun,vânt,158.3
+575,kanto,noun,cântec,157.8
+576,prezo,noun,preț,157.8
+577,dolaro,noun,dolar,157.1
+578,des,particle,cu atât (ju pli … des pli: cu cât mai … cu atât mai),156.9
+579,sano,noun,sănătate,156.9
+580,ŝajne,adverb,"se pare, aparent",156.7
+581,sinjorino,noun,doamnă,156.7
+582,kuko,noun,"prăjitură, tort",156.6
+583,forto,noun,"forță, putere",156.0
+584,vortaro,noun,dicționar,156.0
+585,hotelo,noun,hotel,155.9
+586,decido,noun,"decizie, hotărâre",155.5
+587,ĝeni,verb,"deranja, stânjeni",155.5
+588,rezigni,verb,renunța,155.4
+589,fine,adverb,"la sfârșit, în sfârșit",155.2
+590,frukto,noun,fruct,154.7
+591,panjo,noun,"mămică, mami (alintat)",154.0
+592,danci,verb,dansa,153.8
+593,simpla,adjective,simplu,153.8
+594,duono,noun,jumătate,152.3
+595,proponi,verb,propune,152.3
+596,scivoli,verb,"fi curios să afle, se întreba",151.9
+597,koloro,noun,culoare,151.6
+598,malsano,noun,boală,151.6
+599,varma,adjective,cald,151.6
+600,reiri,verb,"se întoarce, merge înapoi",151.2
+601,kelkfoje,adverb,"uneori, câteodată",151.1
+602,bebo,noun,bebeluș,150.9
+603,pripensi,verb,"se gândi la, chibzui asupra",150.4
+604,aĵo,noun,"lucru, obiect",150.2
+605,piedo,noun,picior (laba piciorului),150.2
+606,nepre,adverb,neapărat,150.0
+607,bedaŭrinde,adverb,din păcate,149.9
+608,folio,noun,"frunză, foaie",149.9
+609,regulo,noun,regulă,149.7
+610,ses,numeral,șase,149.7
+611,estonteco,noun,viitor (timpul care vine),149.5
+612,farita,adjective,"făcut, realizat",149.5
+613,okupata,adjective,ocupat (cu ceva),149.4
+614,ovo,noun,ou,149.4
+615,projekto,noun,proiect,149.2
+616,starigi,verb,"ridica, înființa, pune în picioare",148.8
+617,ŝatata,adjective,"îndrăgit, preferat",148.7
+618,aldoni,verb,adăuga,148.5
+619,fama,adjective,"faimos, celebru",148.0
+620,prezenti,verb,"prezenta, interpreta",148.0
+621,aĝa,adjective,în vârstă (de … ani),147.6
+622,fajro,noun,foc,147.3
+623,bonega,adjective,"excelent, grozav",147.1
+624,kristnasko,noun,Crăciun,147.0
+625,halti,verb,"se opri, face o oprire",146.6
+626,bruna,adjective,maro,145.8
+627,posedi,verb,"deține, poseda",145.8
+628,diferenco,noun,diferență,145.4
+629,ia,correlative,"un fel de, vreun fel de",145.2
+630,penso,noun,gând,144.7
+631,promeni,verb,se plimba,144.7
+632,krei,verb,crea,144.4
+633,erari,verb,greși,144.2
+634,animo,noun,"suflet, spirit",143.9
+635,danki,verb,mulțumi,143.7
+636,najbaro,noun,vecin,142.8
+637,ŝanĝiĝi,verb,se schimba,142.5
+638,flanko,noun,"parte, latură",142.3
+639,malbone,adverb,"rău, prost",142.0
+640,propono,noun,propunere,142.0
+641,trakti,verb,"trata, aborda",141.8
+642,neĝo,noun,zăpadă,141.1
+643,malvarma,adjective,rece,140.8
+644,usona,adjective,american (din SUA),140.3
+645,ju,particle,cu cât (ju pli … des pli: cu cât mai … cu atât mai),139.2
+646,vilaĝo,noun,sat,139.1
+647,enlitiĝi,verb,se culca,138.9
+648,edziĝi,verb,se căsători (despre un bărbat),138.7
+649,ellitiĝi,verb,"se da jos din pat, se scula",138.7
+650,proksime,adverb,aproape (în apropiere),138.6
+651,registaro,noun,guvern,138.6
+652,insulo,noun,insulă,138.4
+653,rajto,noun,drept,138.2
+654,prefere,adverb,"de preferință, mai degrabă",137.7
+655,aviadilo,noun,avion,137.2
+656,boni,verb,fi bun,137.2
+657,ĉapelo,noun,pălărie,136.7
+658,malmulta,adjective,"puțin, puțini",136.3
+659,emi,verb,"fi înclinat să, avea tendința să",136.2
+660,valori,verb,valora,136.2
+661,inviti,verb,invita,136.0
+662,ĉemizo,noun,cămașă,135.8
+663,anstataŭ,preposition,în loc de,135.5
+664,konfesi,verb,"mărturisi, recunoaște",135.5
+665,malaperi,verb,dispărea,135.5
+666,klaso,noun,clasă,135.1
+667,facila,adjective,"ușor, simplu",135.0
+668,ĉina,adjective,chinez,134.6
+669,robo,noun,rochie,134.6
+670,vesto,noun,"haină, veșmânt",134.4
+671,stiri,verb,"conduce (un vehicul), cârmui",134.3
+672,terura,adjective,"groaznic, înfiorător",134.1
+673,tuŝi,verb,atinge (cu mâna),133.8
+674,diskuti,verb,discuta,133.2
+675,afabla,adjective,amabil,133.1
+676,sufiĉi,verb,"ajunge, fi de ajuns",132.9
+677,interesi,verb,interesa,132.2
+678,romano,noun,roman (operă literară),132.2
+679,nuntempe,adverb,"în zilele noastre, astăzi",132.0
+680,proksima,adjective,"apropiat, din apropiere",132.0
+681,malsama,adjective,diferit,131.7
+682,okazo,noun,"ocazie, caz",131.5
+683,stelo,noun,stea,131.4
+684,danĝera,adjective,periculos,131.2
+685,viando,noun,carne,131.0
+686,kuirejo,noun,bucătărie,130.8
+687,savi,verb,salva,130.8
+688,horloĝo,noun,ceas,130.7
+689,malŝati,verb,"nu agrea, disprețui",130.3
+690,proksimume,adverb,aproximativ,130.3
+691,relative,adverb,relativ,130.3
+692,ekiri,verb,"porni, pleca",129.8
+693,mateno,noun,dimineață,129.3
+694,paco,noun,pace,129.3
+695,vespermanĝo,noun,cină,129.3
+696,ĉie,correlative,"peste tot, pretutindeni",129.1
+697,espero,noun,speranță,128.8
+698,kastelo,noun,castel,128.8
+699,naturo,noun,natură,128.6
+700,nombro,noun,număr (cantitate),128.6
+701,sekreto,noun,secret,128.1
+702,kampo,noun,câmp,127.9
+703,konsisti,verb,consta,127.9
+704,malfermita,adjective,deschis,127.8
+705,inteligenta,adjective,inteligent,127.6
+706,celi,verb,"ținti, avea ca țel",127.4
+707,dento,noun,dinte,127.2
+708,vestaĵo,noun,piesă de îmbrăcăminte,127.2
+709,luno,noun,lună (astrul),126.7
+710,leciono,noun,lecție,126.2
+711,malmulte,adverb,puțin,126.0
+712,situi,verb,fi situat,126.0
+713,aero,noun,aer,125.7
+714,doloro,noun,durere,125.7
+715,forigi,verb,"îndepărta, elimina",125.7
+716,brako,noun,braț,125.5
+717,arto,noun,artă,125.4
+718,neniel,correlative,în niciun fel,125.2
+719,avo,noun,bunic,124.5
+720,mesaĝo,noun,mesaj,124.5
+721,plani,verb,plănui,124.3
+722,aĝi,verb,avea o anumită vârstă,124.1
+723,informo,noun,informație,124.1
+724,vespero,noun,seară,124.1
+725,religio,noun,religie,124.0
+726,kutimi,verb,avea obiceiul să,123.6
+727,ree,adverb,"iarăși, din nou",123.6
+728,flava,adjective,galben,123.3
+729,ago,noun,"faptă, acțiune",123.1
+730,universitato,noun,universitate,122.9
+731,plezuro,noun,plăcere,122.6
+732,rusa,adjective,rus,122.4
+733,sako,noun,"sac, pungă",122.4
+734,revo,noun,"vis (dorință), reverie",121.9
+735,daŭrigi,verb,continua (ceva),121.7
+736,manĝo,noun,"masă (prânz, cină)",121.7
+737,biblioteko,noun,bibliotecă,121.6
+738,foje,adverb,o dată (într-o ocazie),121.6
+739,interesiĝi,verb,se interesa,121.6
+740,onklo,noun,unchi,121.6
+741,mallonga,adjective,scurt,121.4
+742,nutraĵo,noun,"hrană, aliment",121.4
+743,fremda,adjective,străin,121.2
+744,ripari,verb,repara,120.9
+745,sperto,noun,experiență,120.5
+746,taso,noun,ceașcă,120.2
+747,ŝajnigi,verb,"se preface, simula",120.0
+748,konduti,verb,se comporta,119.7
+749,soni,verb,suna,119.7
+750,rapidi,verb,se grăbi,119.5
+751,konservi,verb,"păstra, conserva",119.2
+752,tria,adjective,al treilea,119.2
+753,rilato,noun,"legătură, relație",119.0
+754,malkovri,verb,descoperi,118.8
+755,vekiĝi,verb,se trezi,118.7
+756,amuza,adjective,"amuzant, distractiv",118.1
+757,pardono,noun,iertare,117.6
+758,elteni,verb,"îndura, suporta",117.5
+759,diversa,adjective,"divers, felurit",117.3
+760,lago,noun,lac,117.3
+761,partopreni,verb,participa,117.1
+762,koleri,verb,"fi furios, se mânia",116.9
+763,saĝa,adjective,înțelept,116.8
+764,dika,adjective,"gros, gras",116.4
+765,cent,numeral,o sută,116.3
+766,teamo,noun,echipă,116.1
+767,kunveno,noun,"ședință, întâlnire",115.9
+768,agrabla,adjective,plăcut,115.7
+769,butiko,noun,magazin,115.7
+770,konduto,noun,comportament,115.7
+771,eblo,noun,posibilitate,115.2
+772,scio,noun,"cunoaștere, cunoștințe",115.2
+773,konsili,verb,sfătui,115.1
+774,multekosta,adjective,scump,115.1
+775,danĝero,noun,pericol,114.9
+776,pura,adjective,"curat, pur",114.7
+777,bruo,noun,zgomot,114.5
+778,esprimi,verb,exprima,114.5
+779,timo,noun,frică,114.5
+780,deziro,noun,dorință,114.4
+781,planedo,noun,planetă,114.4
+782,ĉefurbo,noun,capitală,114.2
+783,kalkuli,verb,"calcula, număra",114.2
+784,mortinta,adjective,"mort, decedat",114.2
+785,malofte,adverb,rar,114.0
+786,silenti,verb,tăcea,114.0
+787,taŭgi,verb,"fi potrivit, fi bun pentru",113.9
+788,buŝo,noun,gură,113.5
+789,malrapide,adverb,încet,113.5
+790,dolori,verb,durea,113.3
+791,hejmtasko,noun,temă pentru acasă,113.3
+792,estro,noun,"conducător, șef",113.0
+793,renkontiĝi,verb,se întâlni,113.0
+794,rozo,noun,trandafir,112.8
+795,orelo,noun,ureche,112.7
+796,konata,adjective,cunoscut,112.1
+797,grupo,noun,grup,112.0
+798,kioma,adjective,al câtelea (kioma horo: ce oră),112.0
+799,solvo,noun,soluție,112.0
+800,somero,noun,vară,112.0
+801,ŝerco,noun,glumă,111.8
+802,hispana,adjective,spaniol,111.5
+803,sep,numeral,șapte,111.3
+804,posteno,noun,"post, funcție",111.1
+805,sciigi,verb,"anunța, informa",111.1
+806,freneza,adjective,"nebun, smintit",110.9
+807,plendi,verb,se plânge,110.9
+808,kontroli,verb,"verifica, controla",110.4
+809,junulo,noun,"tânăr, june",110.1
+810,prezidanto,noun,președinte,110.1
+811,ferio,noun,"vacanță, zi liberă",109.7
+812,kontenta,adjective,mulțumit,109.1
+813,mensogo,noun,minciună,109.1
+814,ie,correlative,undeva,108.7
+815,neniom,correlative,"deloc, nicio cantitate",108.7
+816,stacidomo,noun,gară,108.7
+817,ŝtono,noun,piatră,108.7
+818,surmeti,verb,"îmbrăca, pune pe sine",108.7
+819,gazeto,noun,"ziar, revistă",108.5
+820,kruro,noun,picior (de la șold în jos),108.5
+821,medikamento,noun,medicament,108.5
+822,malgraŭ,preposition,în ciuda,108.4
+823,ĉarma,adjective,fermecător,107.9
+824,maljunulo,noun,"bărbat bătrân, bătrân",107.9
+825,bati,verb,"lovi, bate",107.7
+826,france,adverb,în franceză,107.7
+827,avino,noun,bunică,107.3
+828,jarcento,noun,secol,107.2
+829,levi,verb,ridica,107.2
+830,gasto,noun,oaspete,107.0
+831,meriti,verb,merita,107.0
+832,aliulo,noun,altcineva,106.8
+833,komenco,noun,început,106.8
+834,malfacili,verb,fi greu,106.8
+835,belega,adjective,"minunat, foarte frumos",106.7
+836,paĉjo,noun,"tati, tăticul",106.7
+837,posttagmeze,adverb,după-amiaza,106.7
+838,edziniĝi,verb,se căsători (despre o femeie),106.5
+839,tranĉilo,noun,cuțit,106.5
+840,dependi,verb,depinde,106.3
+841,menso,noun,minte,106.3
+842,botelo,noun,sticlă,106.0
+843,donaci,verb,"dărui, face cadou",106.0
+844,fojfoje,adverb,din când în când,106.0
+845,koramikino,noun,iubită,106.0
+846,griza,adjective,gri,105.8
+847,konscii,verb,fi conștient,105.5
+848,ponto,noun,pod,105.3
+849,rekoni,verb,recunoaște,105.3
+850,batali,verb,lupta,104.9
+851,disponi,verb,"dispune de, avea la dispoziție",104.9
+852,malsanulejo,noun,spital,104.9
+853,formo,noun,formă,104.8
+854,ene,adverb,înăuntru,104.3
+855,drinki,verb,"bea alcool, bea mult",103.9
+856,enhavi,verb,conține,103.7
+857,klopodi,verb,"se strădui, face eforturi",103.7
+858,veri,verb,fi adevărat,103.7
+859,ĝustatempe,adverb,la timp,103.6
+860,eskapi,verb,"scăpa, fugi",103.4
+861,krii,verb,striga,103.4
+862,kaŭzo,noun,cauză,103.1
+863,ordo,noun,ordine,103.1
+864,supo,noun,supă,103.1
+865,okupita,adjective,ocupat (nu e liber),102.9
+866,enamiĝi,verb,se îndrăgosti,102.7
+867,forte,adverb,"tare, puternic",102.7
+868,politiko,noun,politică,102.7
+869,bongusta,adjective,gustos,102.4
+870,televido,noun,televiziune,102.4
+871,entrepreno,noun,"întreprindere, inițiativă",102.0
+872,peco,noun,bucată,102.0
+873,turni,verb,"întoarce, răsuci",102.0
+874,klare,adverb,clar,101.9
+875,mirinda,adjective,"minunat, uimitor",101.7
+876,marŝi,verb,"merge (pe jos), mărșălui",101.3
+877,rideti,verb,zâmbi,101.3
+878,ĉefa,adjective,principal,101.0
+879,fermita,adjective,închis,101.0
+880,observi,verb,observa,100.8
+881,papero,noun,hârtie,100.8
+882,ties,correlative,"al aceluia, al aceleia",100.8
+883,sonĝo,noun,vis (din timpul somnului),100.5
+884,teksto,noun,text,100.5
+885,demeti,verb,"da jos, lăsa jos, scoate (haina)",100.3
+886,akompani,verb,însoți,100.1
+887,antikva,adjective,antic,100.1
+888,aserti,verb,"afirma, susține",100.1
+889,ŝtato,noun,stat,99.8
+890,elekto,noun,alegere,99.6
+891,ĝojo,noun,bucurie,99.6
+892,maltrafi,verb,"rata, nu nimeri",99.6
+893,ok,numeral,opt,99.6
+894,traduko,noun,traducere,99.6
+895,rimedo,noun,"mijloc, remediu",99.1
+896,ripozi,verb,se odihni,98.9
+897,malriĉa,adjective,sărac,98.8
+898,rapida,adjective,"rapid, iute",98.8
+899,regiono,noun,regiune,98.6
+900,banko,noun,bancă,97.9
+901,lundo,noun,luni,97.9
+902,kutimo,noun,obicei,97.6
+903,malsati,verb,fi flămând,97.4
+904,scienco,noun,știință,97.2
+905,sekva,adjective,următor,96.5
+906,subteni,verb,"susține, sprijini",96.4
+907,preĝejo,noun,biserică,95.7
+908,sistemo,noun,sistem,95.7
+909,superi,verb,"depăși, întrece",95.7
+910,konvinki,verb,convinge,95.5
+911,malproksime,adverb,departe,95.5
+912,vintro,noun,iarnă,95.3
+913,saluto,noun,salut,95.2
+914,miliono,noun,milion,95.0
+915,matematiko,noun,matematică,94.8
+916,soldato,noun,soldat,94.8
+917,firmao,noun,"firmă, companie",94.7
+918,frapi,verb,"lovi, bate (la ușă)",94.7
+919,grandega,adjective,uriaș,94.7
+920,kompreneble,adverb,"desigur, firește",94.7
+921,kulturo,noun,cultură,94.7
+922,mendi,verb,comanda,94.7
+923,supre,adverb,"sus, deasupra",94.7
+924,kapablo,noun,"capacitate, abilitate",94.5
+925,raporto,noun,raport,94.3
+926,veki,verb,trezi (pe cineva),94.3
+927,komuna,adjective,comun,94.1
+928,okulvitro,noun,ochelari,94.1
+929,loĝejo,noun,locuință,94.0
+930,kara,adjective,"drag, scump",93.8
+931,paŝo,noun,pas,93.8
+932,sango,noun,sânge,93.8
+933,sorto,noun,soartă,93.8
+934,homaro,noun,omenire,93.6
+935,malhelpi,verb,împiedica,93.6
+936,bileto,noun,bilet,93.1
+937,kinejo,noun,cinematograf,92.8
+938,eksterlande,adverb,în străinătate,92.6
+939,sperti,verb,"experimenta, trăi",92.6
+940,memoro,noun,memorie,92.4
+941,nutri,verb,hrăni,92.4
+942,serioza,adjective,serios,92.4
+943,artikolo,noun,articol,92.3
+944,hararo,noun,păr (de pe cap),92.3
+945,kolekti,verb,"aduna, colecționa",91.9
+946,libereco,noun,libertate,91.9
+947,trans,preposition,"dincolo de, peste",91.9
+948,mantelo,noun,"mantă, palton",91.7
+949,sukero,noun,zahăr,91.7
+950,samtempe,adverb,în același timp,91.6
+951,nubo,noun,nor,91.2
+952,internacia,adjective,internațional,91.1
+953,koncerne,adverb,"cu privire la, referitor la",91.1
+954,perfekta,adjective,perfect,91.1
+955,sidiĝi,verb,se așeza,91.1
+956,utili,verb,fi de folos,91.1
+957,parolado,noun,discurs,90.9
+958,tagmanĝo,noun,prânz,90.9
+959,malplena,adjective,gol,90.7
+960,rigardo,noun,privire,90.7
+961,freŝa,adjective,proaspăt,90.5
+962,premi,verb,apăsa,90.5
+963,devo,noun,"datorie, obligație",90.2
+964,haltigi,verb,opri (ceva),90.2
+965,malsukcesi,verb,eșua,90.2
+966,krimo,noun,"infracțiune, crimă",90.0
+967,manko,noun,lipsă,90.0
+968,adreso,noun,adresă,89.9
+969,socio,noun,societate,89.9
+970,sesa,adjective,al șaselea,89.7
+971,trompi,verb,înșela,89.7
+972,ĵurnalo,noun,"ziar, jurnal (publicație)",89.5
+973,promeso,noun,promisiune,89.5
+974,malsani,verb,fi bolnav,89.3
+975,nazo,noun,nas,89.3
+976,utila,adjective,util,89.3
+977,itala,adjective,italian,89.0
+978,stacio,noun,stație,89.0
+979,fieri,verb,fi mândru,88.7
+980,kurso,noun,curs,88.5
+981,armilo,noun,armă,88.3
+982,prizorgi,verb,"îngriji, se ocupa de",88.1
+983,advokato,noun,avocat,88.0
+984,flughaveno,noun,aeroport,88.0
+985,numero,noun,număr (de ordine),88.0
+986,dubi,verb,se îndoi,87.8
+987,plenigi,verb,umple,87.8
+988,verko,noun,"operă, lucrare",87.8
+989,eŭropa,adjective,european,87.5
+990,tagmanĝi,verb,lua prânzul,87.5
+991,antaŭa,adjective,"precedent, anterior",87.1
+992,maltrankviliĝi,verb,"se neliniști, se îngrijora",87.1
+993,protekti,verb,proteja,87.1
+994,redoni,verb,"da înapoi, returna",87.1
+995,malfacilaĵo,noun,dificultate,86.8
+996,natura,adjective,natural,86.8
+997,necesa,adjective,necesar,86.8
+998,taŭga,adjective,"potrivit, adecvat",86.6
+999,malbono,noun,"rău, lucru rău",86.4
+1000,fingro,noun,deget,86.3

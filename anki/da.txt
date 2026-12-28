@@ -1,0 +1,1000 @@
+la	bestemt kendeord (-en, -et, -ene; den, det, de)
+mi	jeg, mig
+esti	være
+vi	du, dig, I, jer (ikke det danske »vi«)
+ne	nej, ikke
+li	han, ham
+de	af, fra
+al	til, mod
+en	i, ind i
+ke	at (bindeord)
+kaj	og
+tio	det (den ting)
+ĉu	om; markerer et ja/nej-spørgsmål
+ni	vi, os (ikke tallet »ni«)
+ŝi	hun, hende
+tiu	den dér, det dér
+mia	min, mit, mine
+por	for, til, for at
+povi	kunne
+kiu	hvem, hvilken, som
+havi	have (eje)
+ili	de, dem
+ĉi	denne, her (som i tiu ĉi)
+ĝi	den, det
+sia	sin, sit, sine, deres (egen)
+pri	om, angående
+fari	gøre, lave
+kio	hvad
+via	din, dit, dine; jeres
+diri	sige
+voli	ville
+pli	mere
+kun	med
+kiel	hvordan, som
+scii	vide (en kendsgerning)
+oni	man
+ĉiu	hver, enhver, alle
+da	af (efter en mængde)
+devi	skulle, være nødt til
+iri	gå, tage (til)
+tie	der
+sed	men
+kiam	hvornår, når, da
+tre	meget (ikke tallet »tre«; det hedder tri)
+el	ud af, af, fra
+se	hvis (betingelse)
+ŝati	kunne lide, holde af
+ol	end
+lia	hans
+paroli	tale, snakke
+nur	kun, bare
+vidi	se
+sur	på
+plej	mest
+homo	menneske
+per	ved hjælp af, med
+bona	god
+unu	én
+je	forholdsord uden fast betydning (je la tria: klokken tre)
+nia	vores
+veni	komme
+dum	under, mens
+alia	anden, andet, andre
+kial	hvorfor
+io	noget
+nun	nu
+kredi	tro
+tiel	så, sådan, således
+pro	på grund af
+jam	allerede
+neniam	aldrig
+bone	godt
+kie	hvor
+si	sig, sig selv
+iu	nogen, en eller anden
+ĉio	alt
+ankoraŭ	stadig, endnu
+tempo	tid
+ĉiam	altid
+pensi	tænke
+granda	stor
+multa	meget, mange
+manĝi	spise
+bezoni	have brug for
+aŭ	eller
+antaŭ	før, foran
+neniu	ingen
+libro	bog
+infano	barn
+jaro	år
+lingvo	sprog
+multe	meget (i mængde)
+kiom	hvor meget, hvor mange
+vere	virkelig
+vivo	liv
+tago	dag
+okazi	ske
+ŝia	hendes
+trovi	finde
+du	to
+doni	give
+post	efter, bag
+domo	hus
+ĉe	ved, hos
+nenio	ingenting
+hodiaŭ	i dag
+tro	for, for meget
+ankaŭ	også
+plu	videre, længere (ne plu: ikke mere)
+helpi	hjælpe
+aĉeti	købe
+resti	blive, forblive
+mono	penge
+afero	ting, sag
+ĉar	fordi
+amiko	ven
+bela	smuk, køn
+nova	ny
+tute	helt, aldeles
+peti	bede om
+kompreni	forstå
+eĉ	endda
+tuta	hel
+bonvoli	være så venlig at (bonvolu: vær så venlig)
+laboro	arbejde, job
+labori	arbejde
+ĝis	indtil, til
+jen	se her, her er
+vivi	leve
+iom	noget, lidt
+atendi	vente
+laŭ	ifølge, langs
+patro	far
+sen	uden
+rigardi	se på, kigge på
+provi	prøve
+lerni	lære (selv)
+aŭto	bil
+tiom	så meget, så mange
+legi	læse
+vorto	ord
+tri	tre
+kelka	nogle, et par
+aŭdi	høre
+ami	elske
+loĝi	bo
+horo	time
+deziri	ønske (udsagnsord)
+ofte	ofte
+ajn	som helst (med ki- og i-ord)
+senti	føle
+sola	alene, eneste
+mem	selv (fremhævelse)
+mondo	verden
+problemo	problem
+viro	mand
+hundo	hund
+kia	hvilken slags
+eble	måske, muligvis
+lasi	lade, efterlade
+koni	kende (en person eller et sted)
+tia	sådan, af den slags
+ŝajni	synes, se ud til
+hejme	hjemme
+lando	land
+uzi	bruge
+morgaŭ	i morgen
+hieraŭ	i går
+preni	tage
+opinii	mene
+iam	engang, nogensinde
+ludi	lege, spille
+patrino	mor
+virino	kvinde
+ĉambro	værelse
+inter	mellem, blandt
+alveni	ankomme
+kontraŭ	mod, over for
+ekzisti	eksistere
+unua	første
+akvo	vand
+morti	dø
+skribi	skrive
+lernejo	skole
+franca	fransk
+sukcesi	lykkes
+ja	jo, bestemt (fremhævelse; ikke »ja«, det hedder jes)
+demandi	spørge
+urbo	by
+foriri	gå væk, gå sin vej
+forgesi	glemme
+trinki	drikke
+angla	engelsk
+rajti	have ret til, måtte
+do	altså, så
+frazo	sætning
+dek	ti
+tuj	straks, med det samme
+nomo	navn
+aspekti	se ud
+demando	spørgsmål
+kato	kat
+iĝi	blive
+viziti	besøge
+kapabli	være i stand til
+perdi	miste, tabe
+ricevi	modtage, få
+dio	Gud, gud
+reveni	komme tilbage, vende tilbage
+rapide	hurtigt
+preskaŭ	næsten
+timi	frygte, være bange for
+ilia	deres
+sufiĉe	nok, tilstrækkeligt
+dormi	sove
+longe	længe
+pordo	dør, port
+knabo	dreng
+ĉesi	holde op, ophøre
+plaĉi	falde i smag, behage
+frato	bror
+esperi	håbe
+okulo	øje
+komenci	begynde, starte
+mano	hånd
+vero	sandhed
+tiam	da, dengang
+knabino	pige
+malbona	dårlig
+edzino	kone, hustru
+renkonti	møde (nogen)
+ideo	idé
+instruisto	lærer
+loko	sted
+simple	simpelthen, enkelt
+necesi	være nødvendig
+filo	søn
+persono	person
+serĉi	lede efter, søge
+studi	studere
+gepatro	forælder
+vojo	vej
+meti	lægge, sætte, stille
+montri	vise
+baldaŭ	snart
+denove	igen, på ny
+juna	ung
+lasta	sidste
+memori	huske
+ebli	være muligt
+grava	vigtig
+longa	lang
+feliĉa	lykkelig, glad
+eraro	fejl
+amo	kærlighed
+tra	gennem
+letero	brev
+atingi	nå, opnå
+troviĝi	findes, befinde sig
+aŭskulti	lytte
+fratino	søster
+arbo	træ
+apud	ved siden af
+scipovi	kunne, vide hvordan
+nek	hverken … eller, heller ikke
+antaŭe	før, tidligere
+decidi	beslutte
+malgranda	lille
+nokto	nat
+eliri	gå ud
+respondi	svare
+vespere	om aftenen
+semajno	uge
+propra	egen
+certe	helt sikkert, bestemt
+fojo	gang
+sama	samme
+vera	sand
+poste	bagefter, senere
+sub	under
+familio	familie
+fariĝi	blive, opstå
+frue	tidligt
+esperanto	esperanto (sproget)
+ĵus	lige, for lidt siden
+ambaŭ	begge
+sidi	sidde
+pagi	betale
+eniri	gå ind
+alta	høj
+ŝanĝi	ændre, skifte
+kafo	kaffe
+kvin	fem
+kuracisto	læge
+facile	let, nemt
+ekde	siden, fra (et tidspunkt)
+malpli	mindre
+helpo	hjælp
+tablo	bord
+ruĝa	rød
+fenestro	vindue
+gravi	have betydning, være vigtig
+tamen	dog, alligevel
+ĉirkaŭ	omkring, cirka
+filmo	film
+malnova	gammel (om ting)
+trajno	tog
+rakonti	fortælle
+forlasi	forlade
+koro	hjerte
+akcepti	acceptere, tage imod
+tero	jord
+kanti	synge
+pasigi	tilbringe (tid)
+jes	ja
+sendi	sende
+sinjoro	hr., herre
+blanka	hvid
+malfermi	åbne
+manki	mangle
+naĝi	svømme
+matene	om morgenen
+opinio	mening
+kvazaŭ	som om
+igi	få til, gøre til
+mortigi	dræbe
+preferi	foretrække
+morto	død (navneord)
+intenci	have til hensigt
+stari	stå
+minuto	minut
+strato	gade
+verŝajne	sandsynligvis
+malfacile	med besvær, svært
+floro	blomst
+teni	holde, beholde
+kune	sammen
+instrui	undervise
+fini	afslutte, gøre færdig
+konsideri	overveje, betragte
+gajni	tjene, vinde
+filino	datter
+verda	grøn
+monato	måned
+kapo	hoved
+dua	anden
+porti	bære
+plenumi	opfylde, udføre
+bedaŭri	beklage, fortryde
+ĉiutage	hver dag, dagligt
+muziko	musik
+ĝardeno	have (ved huset)
+kuri	løbe
+besto	dyr (levende væsen)
+festo	fest
+agi	handle, gøre noget
+historio	historie (fortiden)
+ĉielo	himmel
+zorgi	bekymre sig, sørge for
+finfine	endelig (efter lang tid), langt om længe
+signifi	betyde
+iomete	en smule
+manĝaĵo	mad
+fali	falde
+sekvi	følge
+ege	overordentligt, ekstremt
+rivero	flod
+respondo	svar
+kutime	som regel, sædvanligvis
+telefoni	ringe, telefonere
+maniero	måde
+nomi	kalde, give navn
+klarigi	forklare
+studento	studerende
+forta	stærk
+milito	krig
+mil	tusind
+birdo	fugl
+nigra	sort
+situacio	situation
+vetero	vejr
+surhavi	have på
+suno	sol
+naskiĝi	blive født
+elekti	vælge
+plia	yderligere, endnu en
+kapti	fange
+malfacila	svær, vanskelig
+arbaro	skov
+veturi	køre, rejse (med køretøj)
+momento	øjeblik
+danko	tak
+kosti	koste
+plena	fuld, fuldstændig
+krom	undtagen, ud over
+parto	del
+fidi	stole på, have tillid til
+plano	plan
+certi	være sikker
+germana	tysk
+pluvi	regne
+edzo	mand, ægtemand
+maljuna	gammel (om mennesker)
+mensogi	lyve
+celo	mål, formål
+konsenti	være enig, give sit samtykke
+permesi	tillade
+atenti	være opmærksom
+same	ligeledes, på samme måde
+japana	japansk
+vizaĝo	ansigt
+vendi	sælge
+kvar	fire
+komputilo	computer
+certa	sikker, vis
+plori	græde
+vino	vin
+ekstere	udenfor
+novaĵo	nyhed
+ĝia	dens, dets
+malfrue	sent
+temi	handle om
+kvankam	selvom
+pano	brød
+funkcii	fungere
+fakte	faktisk
+alporti	bringe, hente
+pardoni	tilgive
+for	væk
+ĝuste	præcis, netop
+kies	hvis (spørgende eller relativt)
+kreski	vokse
+daŭri	vare, fortsætte
+konduki	føre, lede
+lumo	lys
+blua	blå
+akiri	erhverve, få fat i
+vojaĝi	rejse
+teo	te
+akcidento	ulykke
+riĉa	rig
+kaŝi	skjule
+ho	åh
+pomo	æble
+malami	hade
+lavi	vaske
+maro	hav
+donaco	gave
+ludo	spil, leg
+lito	seng
+interesa	interessant
+ĉevalo	hest
+stulta	dum
+stranga	mærkelig, underlig
+promesi	love
+tasko	opgave
+homa	menneskelig
+pasi	passere, gå forbi
+skatolo	æske, kasse
+fumi	ryge
+rimarki	bemærke
+traduki	oversætte
+venki	sejre, besejre
+foto	foto
+popolo	folk
+restoracio	restaurant
+finiĝi	slutte, ende
+parko	park
+tial	derfor
+buso	bus
+fermi	lukke
+aparteni	tilhøre
+muro	mur, væg
+polico	politi
+spekti	se (en forestilling)
+vojaĝo	rejse, tur
+regi	herske, regere
+multo	en stor mængde, mange
+trafi	ramme
+kaŭzi	forårsage
+ridi	le
+unue	først
+venonta	næste, kommende
+ekzameno	eksamen, prøve
+farti	have det (om helbred)
+lakto	mælk
+ĝui	nyde
+nomiĝi	hedde
+aperi	dukke op, vise sig
+ĝusta	rigtig, korrekt
+super	over
+malfrui	komme for sent
+fiŝo	fisk
+supozi	formode, antage
+haro	hår, hårstrå
+leĝo	lov
+ĝoji	glæde sig, være glad
+fakto	kendsgerning, faktum
+ĉeesti	være til stede ved, overvære
+kuŝi	ligge
+imagi	forestille sig
+daŭre	vedvarende, uafbrudt
+pravi	have ret
+kisi	kysse
+oficejo	kontor
+ŝategi	holde meget af
+ulo	fyr, type
+amikino	veninde
+bildo	billede
+lernanto	elev, lærende
+tridek	tredive
+biciklo	cykel
+malsana	syg
+korpo	krop
+nokte	om natten
+plura	flere
+ŝuo	sko
+konsilo	råd
+kialo	grund, årsag
+reĝo	konge
+sento	følelse
+monto	bjerg
+almenaŭ	i det mindste
+apenaŭ	næsten ikke, knap
+pasinta	forbigangen, sidste
+precize	præcist
+nu	nå, nå men
+simili	ligne
+voĉo	stemme
+voki	kalde på, ringe efter
+suferi	lide
+fino	slutning, ende
+ŝlosilo	nøgle
+komenciĝi	begynde, starte (uden genstandsled)
+sukceso	succes
+rifuzi	afvise, nægte
+laca	træt
+glaso	glas (til at drikke af)
+eta	lillebitte, ganske lille
+konstrui	bygge
+preta	klar
+verki	skrive (et værk), forfatte
+alvoki	tilkalde, henvende sig til
+kuiri	lave mad, koge
+dudek	tyve
+temo	emne, tema
+libera	fri
+prepari	forberede
+solvi	løse
+flugi	flyve
+pluvo	regn
+hejmo	hjem
+rezulto	resultat
+ŝipo	skib
+rakonto	fortælling, historie
+telefono	telefon
+ŝanco	chance, held
+rompi	bryde, knække
+ŝteli	stjæle
+aĝo	alder
+malantaŭ	bag
+feliĉo	lykke
+eviti	undgå
+konstruaĵo	bygning
+seĝo	stol
+ekscii	få at vide, finde ud af
+ĵeti	kaste
+biero	øl
+purigi	rense, gøre rent
+subite	pludselig
+malamiko	fjende
+postuli	kræve
+preti	være klar
+vento	vind
+kanto	sang
+prezo	pris
+dolaro	dollar
+des	desto (ju pli … des pli: jo mere … desto mere)
+sano	sundhed
+ŝajne	tilsyneladende
+sinjorino	fru, dame
+kuko	kage
+forto	styrke, kraft
+vortaro	ordbog
+hotelo	hotel
+decido	beslutning
+ĝeni	genere, forstyrre
+rezigni	give op, opgive
+fine	til sidst, endelig
+frukto	frugt
+panjo	mama, mor (kærligt)
+danci	danse
+simpla	enkel
+duono	halvdel
+proponi	foreslå
+scivoli	være nysgerrig, gerne ville vide
+koloro	farve
+malsano	sygdom
+varma	varm
+reiri	gå tilbage
+kelkfoje	nogle gange
+bebo	baby
+pripensi	overveje, tænke over
+aĵo	ting (genstand)
+piedo	fod
+nepre	absolut, under alle omstændigheder
+bedaŭrinde	desværre
+folio	blad, ark
+regulo	regel
+ses	seks
+estonteco	fremtid
+farita	gjort, lavet
+okupata	optaget (af noget)
+ovo	æg
+projekto	projekt, plan
+starigi	stille op, rejse
+ŝatata	afholdt, yndlings-
+aldoni	tilføje
+fama	berømt
+prezenti	præsentere, opføre
+aĝa	gammel (af alder)
+fajro	ild
+bonega	fremragende, vældig god
+kristnasko	jul
+halti	standse, stoppe
+bruna	brun
+posedi	eje, besidde
+diferenco	forskel
+ia	en slags, en eller anden
+penso	tanke
+promeni	gå en tur
+krei	skabe
+erari	tage fejl
+animo	sjæl, ånd
+danki	takke
+najbaro	nabo
+ŝanĝiĝi	ændre sig
+flanko	side
+malbone	dårligt
+propono	forslag
+trakti	behandle
+neĝo	sne
+malvarma	kold
+usona	amerikansk (om USA)
+ju	jo (ju pli … des pli: jo mere … desto mere)
+vilaĝo	landsby
+enlitiĝi	gå i seng
+edziĝi	gifte sig (om en mand)
+ellitiĝi	stå op
+proksime	nær, i nærheden
+registaro	regering
+insulo	ø
+rajto	ret, beføjelse
+prefere	helst, hellere
+aviadilo	fly
+boni	være god
+ĉapelo	hat
+malmulta	få (ikke mange), lidt
+emi	have tilbøjelighed til
+valori	være værd
+inviti	invitere
+ĉemizo	skjorte
+anstataŭ	i stedet for
+konfesi	tilstå, bekende
+malaperi	forsvinde
+klaso	klasse
+facila	let, nem
+ĉina	kinesisk
+robo	kjole
+vesto	tøj, beklædning
+stiri	styre
+terura	forfærdelig
+tuŝi	røre, berøre
+diskuti	diskutere
+afabla	venlig, flink
+sufiĉi	række, være nok
+interesi	interessere
+romano	roman
+nuntempe	nu om dage
+proksima	nær, nærliggende
+malsama	forskellig
+okazo	lejlighed, anledning
+stelo	stjerne
+danĝera	farlig
+viando	kød
+kuirejo	køkken
+savi	redde
+horloĝo	ur, vægur
+malŝati	ikke bryde sig om
+proksimume	omtrent
+relative	forholdsvis
+ekiri	tage af sted
+mateno	morgen
+paco	fred
+vespermanĝo	aftensmad
+ĉie	overalt
+espero	håb
+kastelo	slot
+naturo	natur
+nombro	tal, antal
+sekreto	hemmelighed
+kampo	mark
+konsisti	bestå af
+malfermita	åben, åbnet
+inteligenta	intelligent
+celi	sigte mod
+dento	tand
+vestaĵo	klædningsstykke, stykke tøj
+luno	måne
+leciono	lektion
+malmulte	lidt, ikke meget
+situi	ligge, være placeret
+aero	luft
+doloro	smerte
+forigi	fjerne
+brako	arm
+arto	kunst
+neniel	på ingen måde
+avo	bedstefar
+mesaĝo	besked
+plani	planlægge
+aĝi	være (en bestemt) alder
+informo	oplysning, information
+vespero	aften
+religio	religion
+kutimi	have for vane, pleje
+ree	igen, atter
+flava	gul
+ago	handling
+universitato	universitet
+plezuro	fornøjelse
+rusa	russisk
+sako	sæk, pose
+revo	drøm (ønske), dagdrøm
+daŭrigi	fortsætte (noget)
+manĝo	måltid
+biblioteko	bibliotek
+foje	engang, ved en lejlighed
+interesiĝi	være interesseret
+onklo	onkel
+mallonga	kort
+nutraĵo	næring, føde
+fremda	fremmed, udenlandsk
+ripari	reparere
+sperto	erfaring
+taso	kop
+ŝajnigi	lade som om
+konduti	opføre sig
+soni	lyde
+rapidi	skynde sig
+konservi	bevare, gemme
+tria	tredje
+rilato	forhold, relation
+malkovri	opdage
+vekiĝi	vågne
+amuza	sjov, morsom
+pardono	tilgivelse, benådning
+elteni	udholde
+diversa	forskellig, varieret
+lago	sø
+partopreni	deltage
+koleri	være vred
+saĝa	klog, vis
+dika	tyk
+cent	hundrede
+teamo	team, hold
+kunveno	møde (sammenkomst)
+agrabla	behagelig
+butiko	butik
+konduto	opførsel
+eblo	mulighed
+scio	viden
+konsili	råde, give råd
+multekosta	dyr (koster meget)
+danĝero	fare
+pura	ren
+bruo	støj
+esprimi	udtrykke
+timo	frygt
+deziro	ønske (navneord)
+planedo	planet
+ĉefurbo	hovedstad
+kalkuli	beregne, regne (med tal)
+mortinta	død, afdød
+malofte	sjældent
+silenti	tie, være stille
+taŭgi	egne sig, være egnet
+buŝo	mund
+malrapide	langsomt
+dolori	gøre ondt
+hejmtasko	lektier
+estro	leder, chef
+renkontiĝi	mødes
+rozo	rose
+orelo	øre
+konata	kendt
+grupo	gruppe
+kioma	hvilken i rækkefølgen (kioma horo: hvad er klokken)
+solvo	løsning
+somero	sommer
+ŝerco	spøg, vittighed
+hispana	spansk
+sep	syv
+posteno	stilling, post
+sciigi	meddele, give besked
+freneza	gal, skør
+plendi	klage
+kontroli	kontrollere, tjekke
+junulo	ung mand, ungt menneske
+prezidanto	præsident, formand
+ferio	ferie
+kontenta	tilfreds
+mensogo	løgn
+ie	et eller andet sted
+neniom	slet ikke, intet af det
+stacidomo	banegård
+ŝtono	sten
+surmeti	tage på
+gazeto	avis, blad
+kruro	ben
+medikamento	medicin
+malgraŭ	trods
+ĉarma	charmerende
+maljunulo	gammel mand
+bati	slå
+france	på fransk
+avino	bedstemor
+jarcento	århundrede
+levi	løfte (op)
+gasto	gæst
+meriti	fortjene
+aliulo	en anden (person)
+komenco	begyndelse
+malfacili	være svær
+belega	pragtfuld, meget smuk
+paĉjo	papa, far (kærligt)
+posttagmeze	om eftermiddagen
+edziniĝi	gifte sig (om en kvinde)
+tranĉilo	kniv
+dependi	afhænge (af)
+menso	sind
+botelo	flaske
+donaci	give i gave
+fojfoje	af og til
+koramikino	kæreste (pige)
+griza	grå
+konscii	være bevidst (om)
+ponto	bro
+rekoni	genkende
+batali	kæmpe, slås
+disponi	have til rådighed
+malsanulejo	hospital, sygehus
+formo	form
+ene	indeni
+drinki	drikke alkohol, svire
+enhavi	indeholde
+klopodi	bestræbe sig
+veri	være sandt
+ĝustatempe	til tiden
+eskapi	undslippe, flygte
+krii	råbe
+kaŭzo	årsag
+ordo	orden
+supo	suppe
+okupita	optaget (ikke ledig)
+enamiĝi	forelske sig
+forte	kraftigt, stærkt
+politiko	politik
+bongusta	velsmagende
+televido	fjernsyn
+entrepreno	foretagende
+peco	stykke
+turni	dreje, vende
+klare	tydeligt, klart
+mirinda	vidunderlig
+marŝi	gå, marchere
+rideti	smile
+ĉefa	vigtigste, hoved-
+fermita	lukket
+observi	iagttage
+papero	papir
+ties	den persons, den tings (ejefald af tiu)
+sonĝo	drøm (i søvne)
+teksto	tekst
+demeti	tage af, lægge fra sig
+akompani	ledsage
+antikva	antik, oldtids-
+aserti	hævde
+ŝtato	stat
+elekto	valg
+ĝojo	glæde
+maltrafi	misse
+ok	otte
+traduko	oversættelse
+rimedo	middel
+ripozi	hvile
+malriĉa	fattig
+rapida	hurtig
+regiono	region
+banko	bank
+lundo	mandag
+kutimo	vane, skik
+malsati	være sulten
+scienco	videnskab
+sekva	følgende, næste
+subteni	støtte
+preĝejo	kirke
+sistemo	system
+superi	overgå
+konvinki	overbevise
+malproksime	langt væk
+vintro	vinter
+saluto	hilsen
+miliono	million
+matematiko	matematik
+soldato	soldat
+firmao	firma, virksomhed
+frapi	slå, banke
+grandega	kæmpe-, enorm
+kompreneble	selvfølgelig
+kulturo	kultur
+mendi	bestille
+supre	oppe, ovenover
+kapablo	evne
+raporto	rapport
+veki	vække
+komuna	fælles
+okulvitro	briller
+loĝejo	bolig
+kara	kær, dyr
+paŝo	skridt
+sango	blod
+sorto	skæbne, held
+homaro	menneskeheden
+malhelpi	forhindre, hindre
+bileto	billet
+kinejo	biograf
+eksterlande	i udlandet
+sperti	opleve
+memoro	hukommelse, minde
+nutri	give mad, nære
+serioza	alvorlig
+artikolo	artikel
+hararo	hår (på hovedet)
+kolekti	samle
+libereco	frihed
+trans	på den anden side af, hen over
+mantelo	frakke, kappe
+sukero	sukker
+samtempe	samtidig
+nubo	sky
+internacia	international
+koncerne	vedrørende, angående
+perfekta	perfekt, fejlfri
+sidiĝi	sætte sig
+utili	være til nytte
+parolado	tale
+tagmanĝo	frokost
+malplena	tom
+rigardo	blik
+freŝa	frisk
+premi	trykke
+devo	pligt
+haltigi	standse (noget)
+malsukcesi	mislykkes
+krimo	forbrydelse
+manko	mangel
+adreso	adresse
+socio	samfund
+sesa	sjette
+trompi	snyde, bedrage
+ĵurnalo	avis
+promeso	løfte (noget man lover)
+malsani	være syg
+nazo	næse
+utila	nyttig
+itala	italiensk
+stacio	station
+fieri	være stolt
+kurso	kursus
+armilo	våben
+prizorgi	tage sig af
+advokato	advokat
+flughaveno	lufthavn
+numero	nummer
+dubi	tvivle
+plenigi	fylde
+verko	værk
+eŭropa	europæisk
+tagmanĝi	spise frokost
+antaŭa	forrige, tidligere
+maltrankviliĝi	blive urolig
+protekti	beskytte
+redoni	give tilbage
+malfacilaĵo	vanskelighed
+natura	naturlig
+necesa	nødvendig
+taŭga	egnet
+malbono	det onde, noget dårligt
+fingro	finger

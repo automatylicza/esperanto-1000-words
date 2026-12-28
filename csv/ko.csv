@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,korean,per_million
+1,la,article,(정관사) 그,60872.6
+2,mi,pronoun,"나, 저",44461.8
+3,esti,verb,"~이다, 있다, 되어 있다",40933.8
+4,vi,pronoun,"너, 당신, 여러분",25023.8
+5,ne,particle,"아니, ~지 않다",24162.6
+6,li,pronoun,"그, 그 사람(남성)",16212.2
+7,de,preposition,"~의, ~로부터, ~에 의한",15991.5
+8,al,preposition,"~에게, ~(으)로, ~을 향해",14901.9
+9,en,preposition,"~안에, ~안으로",14241.1
+10,ke,conjunction,"~라는 것, ~라고(종속절을 이끄는 접속사)",11849.6
+11,kaj,conjunction,"그리고, ~와",11331.8
+12,tio,correlative,"그것, 그 일",10763.0
+13,ĉu,particle,"~인가요?(예/아니요 의문), ~인지 아닌지",10352.5
+14,ni,pronoun,우리,10077.2
+15,ŝi,pronoun,그녀,8607.8
+16,tiu,correlative,"그, 그것, 그 사람",8421.1
+17,mia,possessive,"나의, 내",7759.4
+18,por,preposition,"~을 위해, ~하기 위해",7021.5
+19,povi,verb,~할 수 있다,6606.7
+20,kiu,correlative,"누구, 어느, ~하는(사람·것)",6485.8
+21,havi,verb,"가지다, 있다",6342.6
+22,ili,pronoun,"그들, 그것들",5824.4
+23,ĉi,particle,"이, 여기(tiu ĉi: 이것)",5538.4
+24,ĝi,pronoun,"그것, 그(사물·동물)",5272.9
+25,sia,possessive,"자기 자신의, 제 (주어 자신의 것)",5229.9
+26,pri,preposition,"~에 대해, ~에 관해",5222.0
+27,fari,verb,"하다, 만들다",5113.3
+28,kio,correlative,무엇,5080.7
+29,via,possessive,"너의, 당신의, 여러분의",4979.4
+30,diri,verb,"말하다, ~라고 하다",4600.4
+31,voli,verb,"원하다, ~하고 싶다",4553.1
+32,pli,adverb,"더, 더욱",4279.7
+33,kun,preposition,~와 함께,4041.4
+34,kiel,correlative,"어떻게, ~처럼, ~로서",4040.2
+35,scii,verb,알다(사실을),3648.9
+36,oni,pronoun,(일반적인) 사람들,3517.9
+37,ĉiu,correlative,"모든, 각각의, 누구나",3377.8
+38,da,preposition,~의(수량 뒤에 쓰임: 물 한 잔),3185.5
+39,devi,verb,~해야 한다,3152.1
+40,iri,verb,가다,3050.1
+41,tie,correlative,"거기, 그곳에",2985.3
+42,sed,conjunction,"그러나, 하지만",2967.6
+43,kiam,correlative,"언제, ~할 때",2860.3
+44,tre,adverb,"매우, 아주",2826.6
+45,el,preposition,"~에서(밖으로), ~로 이루어진",2797.5
+46,se,conjunction,만약 ~라면,2632.5
+47,ŝati,verb,좋아하다,2560.2
+48,ol,conjunction,~보다(비교),2485.4
+49,lia,possessive,그의,2398.3
+50,paroli,verb,"말하다, 이야기하다",2367.4
+51,nur,adverb,"오직, 단지, ~뿐",2360.0
+52,vidi,verb,"보다, 보이다",2349.9
+53,sur,preposition,~위에,2309.1
+54,plej,adverb,"가장, 제일",2189.4
+55,homo,noun,"사람, 인간",2181.0
+56,per,preposition,~으로(수단·도구),2181.0
+57,bona,adjective,좋은,1958.4
+58,unu,numeral,"하나, 1",1926.9
+59,je,preposition,(일반 전치사: je la tria 3시에),1855.0
+60,nia,possessive,우리의,1837.9
+61,veni,verb,오다,1815.4
+62,dum,preposition,"~하는 동안, ~중에",1759.7
+63,alia,adjective,"다른, 또 다른",1727.1
+64,kial,correlative,왜,1704.3
+65,io,correlative,"무언가, 어떤 것",1669.7
+66,nun,adverb,"지금, 이제",1629.6
+67,kredi,verb,믿다,1629.4
+68,tiel,correlative,"그렇게, 그처럼",1620.8
+69,pro,preposition,~때문에(명사 뒤),1616.5
+70,jam,adverb,"이미, 벌써",1597.7
+71,neniam,correlative,"결코 ~않다, 한 번도 ~않다",1591.3
+72,bone,adverb,"잘, 좋게",1587.2
+73,kie,correlative,"어디에, 어디서",1567.1
+74,si,pronoun,"자기 자신(을), 자신",1565.4
+75,iu,correlative,"누군가, 어떤 사람·것",1564.6
+76,ĉio,correlative,"모든 것, 전부",1541.9
+77,ankoraŭ,adverb,"아직, 여전히",1528.0
+78,tempo,noun,"시간, 때",1523.1
+79,ĉiam,correlative,"항상, 언제나",1495.1
+80,pensi,verb,생각하다,1480.5
+81,granda,adjective,큰,1473.3
+82,multa,adjective,많은,1448.0
+83,manĝi,verb,먹다,1443.3
+84,bezoni,verb,필요로 하다,1431.7
+85,aŭ,conjunction,"또는, 혹은",1408.2
+86,antaŭ,preposition,"~앞에, ~전에",1401.0
+87,neniu,correlative,"아무도 ~않다, 어느 누구도",1310.1
+88,libro,noun,책,1296.7
+89,infano,noun,"아이, 어린이",1290.7
+90,jaro,noun,"해, 년",1289.9
+91,lingvo,noun,언어,1247.2
+92,multe,adverb,많이,1222.8
+93,kiom,correlative,"얼마나, 몇",1217.3
+94,vere,adverb,"정말로, 참으로",1214.6
+95,vivo,noun,"삶, 생명",1210.8
+96,tago,noun,"날, 하루, 낮",1197.8
+97,okazi,verb,"일어나다, 발생하다",1193.7
+98,ŝia,possessive,그녀의,1186.3
+99,trovi,verb,"찾아내다, 발견하다",1186.1
+100,du,numeral,"둘, 2",1185.9
+101,doni,verb,주다,1146.0
+102,post,preposition,"~후에, ~뒤에",1135.5
+103,domo,noun,집,1132.8
+104,ĉe,preposition,"~에(서), ~곁에",1130.7
+105,nenio,correlative,아무것도 ~않다,1129.9
+106,hodiaŭ,adverb,오늘,1124.7
+107,tro,adverb,"너무, 지나치게",1119.9
+108,ankaŭ,adverb,"또한, ~도",1112.4
+109,plu,adverb,"계속해서, 더 이상(ne plu: 더 이상 ~않다)",1108.8
+110,helpi,verb,돕다,1100.0
+111,aĉeti,verb,"사다, 구입하다",1090.3
+112,resti,verb,"남다, 머무르다",1079.6
+113,mono,noun,돈,1078.1
+114,afero,noun,"일, 사안, 용건",1074.0
+115,ĉar,conjunction,"왜냐하면, ~(이)기 때문에",1073.6
+116,amiko,noun,친구,1040.9
+117,bela,adjective,"아름다운, 예쁜",1007.4
+118,nova,adjective,새로운,1001.4
+119,tute,adverb,"완전히, 전혀",999.5
+120,peti,verb,"부탁하다, 요청하다",976.2
+121,kompreni,verb,이해하다,950.7
+122,eĉ,adverb,"~조차, 심지어",940.6
+123,tuta,adjective,"전체의, 온",931.3
+124,bonvoli,verb,친절하게 ~해 주다(bonvolu: ~해 주세요),917.2
+125,laboro,noun,"일, 직업, 노동",901.1
+126,labori,verb,일하다,897.5
+127,ĝis,preposition,~까지,893.4
+128,jen,particle,"여기 ~이(가) 있다, 보라",888.6
+129,vivi,verb,"살다, 살아 있다",886.5
+130,iom,correlative,"조금, 약간",879.7
+131,atendi,verb,기다리다,875.2
+132,laŭ,preposition,"~에 따라, ~을 따라",873.0
+133,patro,noun,아버지,860.1
+134,sen,preposition,~없이,846.4
+135,rigardi,verb,"바라보다, 지켜보다",845.7
+136,provi,verb,"시도하다, 해 보다",845.4
+137,lerni,verb,배우다,842.3
+138,aŭto,noun,자동차,836.6
+139,tiom,correlative,"그만큼, 그렇게 많이",834.6
+140,legi,verb,읽다,827.6
+141,vorto,noun,단어,821.7
+142,tri,numeral,"셋, 3",819.5
+143,kelka,adjective,"몇몇의, 약간의",803.7
+144,aŭdi,verb,"듣다, 들리다",800.5
+145,ami,verb,사랑하다,792.9
+146,loĝi,verb,"살다, 거주하다",789.0
+147,horo,noun,"시간(60분), ~시",784.7
+148,deziri,verb,"바라다, 원하다",777.7
+149,ofte,adverb,자주,773.4
+150,ajn,particle,"~든지, 아무~라도(ki-, i- 형태의 단어와 함께)",765.6
+151,senti,verb,느끼다,764.4
+152,sola,adjective,"혼자의, 유일한",758.4
+153,mem,particle,"스스로, 자신이(강조)",756.7
+154,mondo,noun,"세계, 세상",752.4
+155,problemo,noun,문제,751.6
+156,viro,noun,"남자, 남성",746.3
+157,hundo,noun,개,742.8
+158,kia,correlative,"어떤 종류의, 어떠한",740.1
+159,eble,adverb,"어쩌면, 혹시",738.7
+160,lasi,verb,"내버려 두다, 허락하다, 남기다",735.1
+161,koni,verb,"알다, 안면이 있다(사람·장소를)",726.9
+162,tia,correlative,"그런, 그러한",725.5
+163,ŝajni,verb,"~처럼 보이다, ~인 듯하다",724.7
+164,hejme,adverb,집에(서),716.1
+165,lando,noun,"나라, 땅",698.8
+166,uzi,verb,사용하다,697.4
+167,morgaŭ,adverb,내일,677.3
+168,hieraŭ,adverb,어제,674.6
+169,preni,verb,"집다, 가져가다, 취하다",672.9
+170,opinii,verb,생각하다(의견을 가지다),672.7
+171,iam,correlative,"언젠가, 한때",666.7
+172,ludi,verb,"놀다, 연주하다, (경기를) 하다",666.5
+173,patrino,noun,어머니,663.3
+174,virino,noun,"여자, 여성",662.8
+175,ĉambro,noun,방,653.8
+176,inter,preposition,"~사이에, ~중에",653.3
+177,alveni,verb,도착하다,640.0
+178,kontraŭ,preposition,"~에 맞서, ~반대편에",637.7
+179,ekzisti,verb,존재하다,635.2
+180,unua,adjective,첫 번째의,634.1
+181,akvo,noun,물,630.7
+182,morti,verb,죽다,628.0
+183,skribi,verb,쓰다,628.0
+184,lernejo,noun,학교,626.1
+185,franca,adjective,"프랑스의, 프랑스어의",625.9
+186,sukcesi,verb,성공하다,624.7
+187,ja,particle,"참으로, 분명히(강조)",619.9
+188,demandi,verb,"묻다, 질문하다",617.3
+189,urbo,noun,도시,613.2
+190,foriri,verb,"떠나가다, 가 버리다",611.7
+191,forgesi,verb,잊다,592.1
+192,trinki,verb,마시다,588.7
+193,angla,adjective,"영국의, 영어의",582.5
+194,rajti,verb,"~할 권리가 있다, ~해도 된다",579.1
+195,do,particle,"그러므로, 그렇다면, 그래서",576.2
+196,frazo,noun,문장,572.7
+197,dek,numeral,"열, 10",568.1
+198,tuj,adverb,"곧바로, 즉시",563.5
+199,nomo,noun,이름,556.6
+200,aspekti,verb,"~해 보이다, ~한 모습이다",553.7
+201,demando,noun,질문,550.6
+202,kato,noun,고양이,550.6
+203,iĝi,verb,"~이(가) 되다, ~해지다",543.6
+204,viziti,verb,방문하다,533.0
+205,kapabli,verb,~할 능력이 있다,526.6
+206,perdi,verb,"잃다, (경기에) 지다",520.9
+207,ricevi,verb,받다,520.1
+208,dio,noun,"신, 하느님",517.3
+209,reveni,verb,돌아오다,516.8
+210,rapide,adverb,"빨리, 빠르게",514.8
+211,preskaŭ,adverb,거의,512.0
+212,timi,verb,"두려워하다, 무서워하다",510.1
+213,ilia,possessive,그들의,510.0
+214,sufiĉe,adverb,"충분히, 꽤",507.4
+215,dormi,verb,자다,505.5
+216,longe,adverb,"오래, 길게",504.8
+217,pordo,noun,문,494.2
+218,knabo,noun,"소년, 남자아이",491.5
+219,ĉesi,verb,"그치다, 그만두다",483.2
+220,plaĉi,verb,"마음에 들다, 좋게 느껴지다",482.5
+221,frato,noun,"형제(형, 오빠, 남동생)",480.8
+222,esperi,verb,"희망하다, 바라다",479.5
+223,okulo,noun,눈(신체),478.9
+224,komenci,verb,시작하다,476.9
+225,mano,noun,손,475.5
+226,vero,noun,"진실, 진리",472.8
+227,tiam,correlative,"그때, 그 경우에",470.2
+228,knabino,noun,"소녀, 여자아이",469.7
+229,malbona,adjective,나쁜,468.3
+230,edzino,noun,아내,461.8
+231,renkonti,verb,"만나다, 마주치다",461.1
+232,ideo,noun,"아이디어, 착상",459.0
+233,instruisto,noun,"선생님, 교사",450.8
+234,loko,noun,"장소, 곳",450.8
+235,simple,adverb,"간단히, 그저",449.6
+236,necesi,verb,필요하다,444.6
+237,filo,noun,아들,444.3
+238,persono,noun,"사람, 인물",443.8
+239,serĉi,verb,"찾다, 구하다",435.4
+240,studi,verb,"공부하다, 연구하다",435.0
+241,gepatro,noun,부모(아버지 또는 어머니),431.4
+242,vojo,noun,"길, 도로",430.6
+243,meti,verb,"놓다, 두다",429.2
+244,montri,verb,보여 주다,428.9
+245,baldaŭ,adverb,"곧, 머지않아",428.7
+246,denove,adverb,"다시, 또",424.9
+247,juna,adjective,젊은,423.9
+248,lasta,adjective,"마지막의, 최근의",420.6
+249,memori,verb,기억하다,417.0
+250,ebli,verb,가능하다,414.8
+251,grava,adjective,중요한,410.0
+252,longa,adjective,긴,406.4
+253,feliĉa,adjective,행복한,405.7
+254,eraro,noun,"실수, 오류",398.2
+255,amo,noun,사랑,397.0
+256,tra,preposition,"~을 통해, ~을 가로질러",392.2
+257,letero,noun,편지,391.3
+258,atingi,verb,"도달하다, 이르다",388.9
+259,troviĝi,verb,"있다, 발견되다",388.2
+260,aŭskulti,verb,귀 기울여 듣다,388.1
+261,fratino,noun,"자매(누나, 언니, 여동생)",388.1
+262,arbo,noun,나무,387.2
+263,apud,preposition,~옆에,385.8
+264,scipovi,verb,~할 줄 알다,385.5
+265,nek,conjunction,"~도 아니고, ~도 아니다",383.1
+266,antaŭe,adverb,"전에, 앞서",382.6
+267,decidi,verb,결정하다,381.9
+268,malgranda,adjective,작은,381.7
+269,nokto,noun,밤,381.2
+270,eliri,verb,나가다,380.9
+271,respondi,verb,대답하다,378.8
+272,vespere,adverb,저녁에,377.9
+273,semajno,noun,"주, 일주일",376.7
+274,propra,adjective,"자기 자신의, 고유한",369.7
+275,certe,adverb,"분명히, 틀림없이",368.2
+276,fojo,noun,"번, 횟수",366.8
+277,sama,adjective,"같은, 동일한",366.8
+278,vera,adjective,"참된, 진짜의",362.0
+279,poste,adverb,"나중에, 그 후에",361.0
+280,sub,preposition,~아래에,355.3
+281,familio,noun,가족,355.1
+282,fariĝi,verb,"~이(가) 되다, 생기다",354.3
+283,frue,adverb,일찍,350.7
+284,esperanto,noun,에스페란토(언어),349.3
+285,ĵus,adverb,"방금, 막",349.3
+286,ambaŭ,adjective,둘 다,348.1
+287,sidi,verb,앉아 있다,342.8
+288,pagi,verb,지불하다,341.1
+289,eniri,verb,들어가다,339.2
+290,alta,adjective,"높은, 키가 큰",337.0
+291,ŝanĝi,verb,바꾸다,336.1
+292,kafo,noun,커피,330.4
+293,kvin,numeral,"다섯, 5",330.1
+294,kuracisto,noun,의사,329.9
+295,facile,adverb,쉽게,328.4
+296,ekde,preposition,~부터(시점),327.9
+297,malpli,adverb,덜,325.8
+298,helpo,noun,도움,325.3
+299,tablo,noun,"탁자, 테이블",324.8
+300,ruĝa,adjective,빨간,322.2
+301,fenestro,noun,창문,321.2
+302,gravi,verb,중요하다,320.1
+303,tamen,adverb,"그래도, 그럼에도",316.7
+304,ĉirkaŭ,preposition,"~주위에, 약",313.6
+305,filmo,noun,영화,312.9
+306,malnova,adjective,"오래된, 낡은",309.7
+307,trajno,noun,기차,309.5
+308,rakonti,verb,"이야기하다, 들려주다",309.3
+309,forlasi,verb,"(~을) 떠나다, 버리다",309.0
+310,koro,noun,"심장, 마음",308.0
+311,akcepti,verb,받아들이다,307.8
+312,tero,noun,"땅, 지구, 흙",307.6
+313,kanti,verb,노래하다,307.3
+314,pasigi,verb,보내다(시간을),306.3
+315,jes,particle,"네, 예",306.1
+316,sendi,verb,보내다,305.4
+317,sinjoro,noun,"~씨(남성), 신사",305.4
+318,blanka,adjective,하얀,305.2
+319,malfermi,verb,열다,305.1
+320,manki,verb,"부족하다, 없다",303.9
+321,naĝi,verb,수영하다,303.7
+322,matene,adverb,아침에,300.9
+323,opinio,noun,의견,300.8
+324,kvazaŭ,conjunction,마치 ~처럼,299.9
+325,igi,verb,"~하게 하다, 만들다",298.2
+326,mortigi,verb,죽이다,295.5
+327,preferi,verb,"더 좋아하다, 선호하다",293.9
+328,morto,noun,죽음,293.1
+329,intenci,verb,"의도하다, ~할 작정이다",292.5
+330,stari,verb,"서다, 서 있다",292.2
+331,minuto,noun,분,291.7
+332,strato,noun,"거리, 길",289.1
+333,verŝajne,adverb,"아마도, 십중팔구",286.9
+334,malfacile,adverb,어렵게,286.2
+335,floro,noun,꽃,285.9
+336,teni,verb,"들고 있다, 유지하다",285.3
+337,kune,adverb,함께,285.0
+338,instrui,verb,가르치다,283.5
+339,fini,verb,끝내다,283.1
+340,konsideri,verb,"여기다, 고려하다",282.8
+341,gajni,verb,"(돈을) 벌다, (경기·상을) 따내다",281.9
+342,filino,noun,딸,280.2
+343,verda,adjective,초록의,279.9
+344,monato,noun,"달(기간), 개월",278.8
+345,kapo,noun,머리,278.5
+346,dua,adjective,두 번째의,277.6
+347,porti,verb,"나르다, 가지고 가다, 입고 있다",277.3
+348,plenumi,verb,"이행하다, 완수하다",276.6
+349,bedaŭri,verb,"유감이다, 안타깝게 생각하다",275.4
+350,ĉiutage,adverb,"날마다, 매일",275.1
+351,muziko,noun,음악,270.1
+352,ĝardeno,noun,정원,267.8
+353,kuri,verb,달리다,265.8
+354,besto,noun,동물,265.4
+355,festo,noun,"축제, 파티",265.3
+356,agi,verb,"행동하다, 행하다",264.8
+357,historio,noun,역사,264.1
+358,ĉielo,noun,하늘,262.5
+359,zorgi,verb,"걱정하다, 돌보다",262.4
+360,finfine,adverb,"마침내, 결국",262.0
+361,signifi,verb,의미하다,260.5
+362,iomete,adverb,"아주 조금, 살짝",260.0
+363,manĝaĵo,noun,음식,259.3
+364,fali,verb,"떨어지다, 넘어지다",259.1
+365,sekvi,verb,"따르다, 뒤따르다",258.9
+366,ege,adverb,"몹시, 극도로",257.9
+367,rivero,noun,강,257.2
+368,respondo,noun,대답,256.2
+369,kutime,adverb,"보통, 대개",255.7
+370,telefoni,verb,전화하다,251.6
+371,maniero,noun,"방식, 방법",250.5
+372,nomi,verb,"이름 짓다, ~라고 부르다",249.8
+373,klarigi,verb,설명하다,247.6
+374,studento,noun,대학생,247.6
+375,forta,adjective,강한,246.6
+376,milito,noun,전쟁,246.2
+377,mil,numeral,"천, 1000",245.9
+378,birdo,noun,새,244.5
+379,nigra,adjective,검은,244.5
+380,situacio,noun,상황,244.5
+381,vetero,noun,날씨,244.0
+382,surhavi,verb,"입고 있다, 걸치고 있다",243.3
+383,suno,noun,"해, 태양",243.0
+384,naskiĝi,verb,태어나다,242.5
+385,elekti,verb,"고르다, 선택하다",242.1
+386,plia,adjective,"추가의, 그 이상의",241.3
+387,kapti,verb,"붙잡다, 잡다",240.4
+388,malfacila,adjective,어려운,240.4
+389,arbaro,noun,숲,239.6
+390,veturi,verb,"(탈것으로) 가다, 타고 가다",239.6
+391,momento,noun,순간,238.5
+392,danko,noun,감사,237.5
+393,kosti,verb,"값이 ~이다, 비용이 들다",237.3
+394,plena,adjective,"가득한, 완전한",236.0
+395,krom,preposition,"~을 제외하고, ~외에",235.8
+396,parto,noun,부분,235.6
+397,fidi,verb,신뢰하다,235.3
+398,plano,noun,계획,234.2
+399,certi,verb,확신하다,234.1
+400,germana,adjective,"독일의, 독일어의",234.1
+401,pluvi,verb,비가 오다,233.6
+402,edzo,noun,남편,232.5
+403,maljuna,adjective,나이 든,232.4
+404,mensogi,verb,거짓말하다,232.4
+405,celo,noun,"목표, 목적",229.6
+406,konsenti,verb,동의하다,227.6
+407,permesi,verb,허락하다,226.5
+408,atenti,verb,"주의하다, 조심하다",225.5
+409,same,adverb,"똑같이, 마찬가지로",225.5
+410,japana,adjective,"일본의, 일본어의",224.6
+411,vizaĝo,noun,얼굴,224.3
+412,vendi,verb,팔다,224.1
+413,kvar,numeral,"넷, 4",223.8
+414,komputilo,noun,컴퓨터,223.4
+415,certa,adjective,확실한,222.9
+416,plori,verb,울다,221.7
+417,vino,noun,"포도주, 와인",220.7
+418,ekstere,adverb,"밖에, 바깥에",220.2
+419,novaĵo,noun,"새 소식, 새로운 것",219.5
+420,ĝia,possessive,그것의,218.5
+421,malfrue,adverb,늦게,218.5
+422,temi,verb,"~에 관한 것이다, 다루다",218.3
+423,kvankam,conjunction,비록 ~이지만,217.4
+424,pano,noun,빵,217.1
+425,funkcii,verb,작동하다,216.2
+426,fakte,adverb,"실제로, 사실은",215.9
+427,alporti,verb,가져오다,213.8
+428,pardoni,verb,용서하다,213.8
+429,for,adverb,"떠나서, 저 멀리로",212.8
+430,ĝuste,adverb,"바로, 꼭 맞게",212.5
+431,kies,correlative,누구의,211.8
+432,kreski,verb,"자라다, 성장하다",211.8
+433,daŭri,verb,"계속되다, 지속되다",210.7
+434,konduki,verb,"이끌다, 데려가다",209.7
+435,lumo,noun,빛,209.4
+436,blua,adjective,파란,209.0
+437,akiri,verb,"얻다, 획득하다",208.7
+438,vojaĝi,verb,여행하다,208.0
+439,teo,noun,차(茶),207.8
+440,akcidento,noun,사고,207.7
+441,riĉa,adjective,부유한,206.6
+442,kaŝi,verb,숨기다,206.5
+443,ho,interjection,"아, 오(감탄사)",206.3
+444,pomo,noun,사과,206.1
+445,malami,verb,"미워하다, 증오하다",205.6
+446,lavi,verb,씻다,205.4
+447,maro,noun,바다,205.3
+448,donaco,noun,선물,204.9
+449,ludo,noun,"놀이, 게임",204.7
+450,lito,noun,침대,204.4
+451,interesa,adjective,흥미로운,203.9
+452,ĉevalo,noun,말(馬),202.2
+453,stulta,adjective,어리석은,202.2
+454,stranga,adjective,이상한,202.0
+455,promesi,verb,약속하다,201.1
+456,tasko,noun,"과제, 임무",199.9
+457,homa,adjective,"인간의, 사람의",199.8
+458,pasi,verb,지나가다,199.6
+459,skatolo,noun,상자,199.6
+460,fumi,verb,"담배를 피우다, 연기를 내다",199.4
+461,rimarki,verb,알아차리다,199.1
+462,traduki,verb,번역하다,198.4
+463,venki,verb,"(상대를) 이기다, 무찌르다",197.7
+464,foto,noun,사진,197.4
+465,popolo,noun,"민족, 국민",195.5
+466,restoracio,noun,"식당, 레스토랑",195.5
+467,finiĝi,verb,끝나다,195.1
+468,parko,noun,공원,195.0
+469,tial,correlative,"그 때문에, 그래서",194.8
+470,buso,noun,버스,194.5
+471,fermi,verb,닫다,193.3
+472,aparteni,verb,"속하다, ~의 것이다",193.1
+473,muro,noun,벽,193.1
+474,polico,noun,경찰,193.1
+475,spekti,verb,"구경하다, 관람하다",192.6
+476,vojaĝo,noun,여행,191.7
+477,regi,verb,"다스리다, 지배하다",190.5
+478,multo,noun,"많음, 다수",190.3
+479,trafi,verb,"맞히다, 적중하다",190.2
+480,kaŭzi,verb,"일으키다, 초래하다",189.8
+481,ridi,verb,웃다,189.5
+482,unue,adverb,"먼저, 첫째로",189.5
+483,venonta,adjective,"다가오는, 다음의",188.8
+484,ekzameno,noun,시험,188.3
+485,farti,verb,지내다(건강 상태가 ~하다),187.6
+486,lakto,noun,우유,187.6
+487,ĝui,verb,"즐기다, 누리다",187.4
+488,nomiĝi,verb,"이름이 ~이다, ~라고 불리다",187.3
+489,aperi,verb,나타나다,186.7
+490,ĝusta,adjective,"옳은, 올바른",186.7
+491,super,preposition,"~위쪽에(떨어져서), ~을 넘어",186.4
+492,malfrui,verb,"늦다, 지각하다",185.5
+493,fiŝo,noun,"물고기, 생선",185.4
+494,supozi,verb,"추측하다, 가정하다",184.7
+495,haro,noun,"머리카락, 털",184.5
+496,leĝo,noun,법,184.3
+497,ĝoji,verb,기뻐하다,184.0
+498,fakto,noun,사실,183.7
+499,ĉeesti,verb,"참석하다, 출석하다",183.0
+500,kuŝi,verb,누워 있다,182.6
+501,imagi,verb,상상하다,182.5
+502,daŭre,adverb,"계속해서, 끊임없이",181.3
+503,pravi,verb,옳다,181.1
+504,kisi,verb,"입맞춤하다, 키스하다",180.7
+505,oficejo,noun,사무실,180.2
+506,ŝategi,verb,아주 좋아하다,180.2
+507,ulo,noun,"녀석, 사람",179.9
+508,amikino,noun,여성 친구,179.7
+509,bildo,noun,"그림, 이미지",179.5
+510,lernanto,noun,"학생, 배우는 사람",179.0
+511,tridek,numeral,"서른, 30",179.0
+512,biciklo,noun,자전거,178.0
+513,malsana,adjective,아픈,177.8
+514,korpo,noun,몸,177.7
+515,nokte,adverb,밤에,177.7
+516,plura,adjective,"여러, 여럿의",177.5
+517,ŝuo,noun,신발,176.6
+518,konsilo,noun,조언,176.5
+519,kialo,noun,이유,176.3
+520,reĝo,noun,왕,175.9
+521,sento,noun,"느낌, 감정",175.9
+522,monto,noun,산,175.6
+523,almenaŭ,adverb,적어도,175.3
+524,apenaŭ,adverb,"거의 ~않다, 간신히",175.3
+525,pasinta,adjective,"지난, 과거의",175.3
+526,precize,adverb,정확히,175.3
+527,nu,particle,"자, 글쎄, 그래(감탄사)",175.1
+528,simili,verb,닮다,174.9
+529,voĉo,noun,목소리,174.4
+530,voki,verb,부르다,174.2
+531,suferi,verb,고통받다,174.1
+532,fino,noun,끝,173.9
+533,ŝlosilo,noun,열쇠,173.5
+534,komenciĝi,verb,시작되다,173.4
+535,sukceso,noun,성공,173.4
+536,rifuzi,verb,거절하다,173.2
+537,laca,adjective,피곤한,173.0
+538,glaso,noun,"유리잔, 컵",172.5
+539,eta,adjective,"작은, 조그만",171.8
+540,konstrui,verb,"짓다, 건설하다",171.8
+541,preta,adjective,준비된,171.3
+542,verki,verb,"저술하다, 창작하다",170.8
+543,alvoki,verb,"호소하다, 불러 모으다",170.4
+544,kuiri,verb,"요리하다, 끓이다",170.3
+545,dudek,numeral,"스물, 20",170.1
+546,temo,noun,주제,169.2
+547,libera,adjective,자유로운,168.6
+548,prepari,verb,준비하다,168.4
+549,solvi,verb,"풀다, 해결하다",167.5
+550,flugi,verb,날다,167.4
+551,pluvo,noun,비,167.2
+552,hejmo,noun,"가정, 집(사는 곳)",166.3
+553,rezulto,noun,결과,166.2
+554,ŝipo,noun,배(선박),166.0
+555,rakonto,noun,이야기,165.8
+556,telefono,noun,전화,165.3
+557,ŝanco,noun,"기회, 운",164.3
+558,rompi,verb,"부수다, 깨다",163.4
+559,ŝteli,verb,훔치다,162.4
+560,aĝo,noun,나이,162.0
+561,malantaŭ,preposition,~뒤에(위치),161.5
+562,feliĉo,noun,"행복, 행운",161.4
+563,eviti,verb,피하다,161.0
+564,konstruaĵo,noun,건물,161.0
+565,seĝo,noun,의자,160.7
+566,ekscii,verb,알게 되다,160.3
+567,ĵeti,verb,던지다,160.2
+568,biero,noun,맥주,159.5
+569,purigi,verb,"깨끗이 하다, 청소하다",159.5
+570,subite,adverb,갑자기,159.0
+571,malamiko,noun,적,158.8
+572,postuli,verb,요구하다,158.6
+573,preti,verb,준비되어 있다,158.4
+574,vento,noun,바람,158.3
+575,kanto,noun,노래,157.8
+576,prezo,noun,가격,157.8
+577,dolaro,noun,달러,157.1
+578,des,particle,그만큼 더(ju pli … des pli: ~할수록 더 ~),156.9
+579,sano,noun,건강,156.9
+580,ŝajne,adverb,"보아하니, 겉보기에",156.7
+581,sinjorino,noun,"부인, ~씨(여성)",156.7
+582,kuko,noun,케이크,156.6
+583,forto,noun,힘,156.0
+584,vortaro,noun,사전,156.0
+585,hotelo,noun,호텔,155.9
+586,decido,noun,결정,155.5
+587,ĝeni,verb,"불편하게 하다, 성가시게 하다",155.5
+588,rezigni,verb,포기하다,155.4
+589,fine,adverb,"끝으로, 마지막에",155.2
+590,frukto,noun,과일,154.7
+591,panjo,noun,엄마,154.0
+592,danci,verb,춤추다,153.8
+593,simpla,adjective,"단순한, 간단한",153.8
+594,duono,noun,절반,152.3
+595,proponi,verb,제안하다,152.3
+596,scivoli,verb,궁금해하다,151.9
+597,koloro,noun,"색, 색깔",151.6
+598,malsano,noun,"병, 질병",151.6
+599,varma,adjective,"따뜻한, 더운",151.6
+600,reiri,verb,되돌아가다,151.2
+601,kelkfoje,adverb,"가끔, 몇 번",151.1
+602,bebo,noun,아기,150.9
+603,pripensi,verb,곰곰이 생각하다,150.4
+604,aĵo,noun,"물건, 것",150.2
+605,piedo,noun,발,150.2
+606,nepre,adverb,"꼭, 반드시",150.0
+607,bedaŭrinde,adverb,"안타깝게도, 유감스럽게도",149.9
+608,folio,noun,"잎, 낱장",149.9
+609,regulo,noun,규칙,149.7
+610,ses,numeral,"여섯, 6",149.7
+611,estonteco,noun,미래,149.5
+612,farita,adjective,"행해진, 만들어진",149.5
+613,okupata,adjective,바쁜,149.4
+614,ovo,noun,"알, 달걀",149.4
+615,projekto,noun,"프로젝트, 계획",149.2
+616,starigi,verb,"세우다, 설립하다",148.8
+617,ŝatata,adjective,"좋아하는, 마음에 드는",148.7
+618,aldoni,verb,"더하다, 덧붙이다",148.5
+619,fama,adjective,유명한,148.0
+620,prezenti,verb,"소개하다, 보여 주다, 공연하다",148.0
+621,aĝa,adjective,"나이가 ~인, ~살의",147.6
+622,fajro,noun,불,147.3
+623,bonega,adjective,"훌륭한, 아주 좋은",147.1
+624,kristnasko,noun,"크리스마스, 성탄절",147.0
+625,halti,verb,"멈추다, 정지하다",146.6
+626,bruna,adjective,갈색의,145.8
+627,posedi,verb,소유하다,145.8
+628,diferenco,noun,차이,145.4
+629,ia,correlative,"일종의, 어떤",145.2
+630,penso,noun,생각,144.7
+631,promeni,verb,산책하다,144.7
+632,krei,verb,"창조하다, 만들어 내다",144.4
+633,erari,verb,"잘못 알다, 틀리다",144.2
+634,animo,noun,"영혼, 마음",143.9
+635,danki,verb,감사하다,143.7
+636,najbaro,noun,이웃,142.8
+637,ŝanĝiĝi,verb,변하다,142.5
+638,flanko,noun,"옆, 쪽, 측면",142.3
+639,malbone,adverb,"나쁘게, 잘못",142.0
+640,propono,noun,제안,142.0
+641,trakti,verb,"다루다, 취급하다",141.8
+642,neĝo,noun,눈(雪),141.1
+643,malvarma,adjective,"차가운, 추운",140.8
+644,usona,adjective,미국의,140.3
+645,ju,particle,~할수록(ju pli … des pli: ~할수록 더 ~),139.2
+646,vilaĝo,noun,마을,139.1
+647,enlitiĝi,verb,잠자리에 들다,138.9
+648,edziĝi,verb,결혼하다(남자가),138.7
+649,ellitiĝi,verb,잠자리에서 일어나다,138.7
+650,proksime,adverb,가까이,138.6
+651,registaro,noun,정부,138.6
+652,insulo,noun,섬,138.4
+653,rajto,noun,권리,138.2
+654,prefere,adverb,"오히려, 차라리",137.7
+655,aviadilo,noun,비행기,137.2
+656,boni,verb,좋다,137.2
+657,ĉapelo,noun,모자,136.7
+658,malmulta,adjective,적은,136.3
+659,emi,verb,~하는 경향이 있다,136.2
+660,valori,verb,가치가 있다,136.2
+661,inviti,verb,초대하다,136.0
+662,ĉemizo,noun,셔츠,135.8
+663,anstataŭ,preposition,~대신에,135.5
+664,konfesi,verb,"고백하다, 인정하다",135.5
+665,malaperi,verb,사라지다,135.5
+666,klaso,noun,"반, 학급",135.1
+667,facila,adjective,쉬운,135.0
+668,ĉina,adjective,"중국의, 중국어의",134.6
+669,robo,noun,"원피스, 드레스",134.6
+670,vesto,noun,옷,134.4
+671,stiri,verb,"조종하다, 운전하다",134.3
+672,terura,adjective,끔찍한,134.1
+673,tuŝi,verb,"만지다, 건드리다",133.8
+674,diskuti,verb,"토론하다, 논의하다",133.2
+675,afabla,adjective,"친절한, 상냥한",133.1
+676,sufiĉi,verb,충분하다,132.9
+677,interesi,verb,흥미를 끌다,132.2
+678,romano,noun,소설,132.2
+679,nuntempe,adverb,"요즘, 오늘날",132.0
+680,proksima,adjective,가까운,132.0
+681,malsama,adjective,"같지 않은, 서로 다른",131.7
+682,okazo,noun,"경우, 계기",131.5
+683,stelo,noun,별,131.4
+684,danĝera,adjective,위험한,131.2
+685,viando,noun,고기,131.0
+686,kuirejo,noun,부엌,130.8
+687,savi,verb,"구조하다, 구해 내다",130.8
+688,horloĝo,noun,시계,130.7
+689,malŝati,verb,싫어하다,130.3
+690,proksimume,adverb,"대략, 약",130.3
+691,relative,adverb,비교적,130.3
+692,ekiri,verb,출발하다,129.8
+693,mateno,noun,아침,129.3
+694,paco,noun,평화,129.3
+695,vespermanĝo,noun,저녁 식사,129.3
+696,ĉie,correlative,"어디에나, 곳곳에",129.1
+697,espero,noun,희망,128.8
+698,kastelo,noun,성,128.8
+699,naturo,noun,자연,128.6
+700,nombro,noun,"수, 수량",128.6
+701,sekreto,noun,비밀,128.1
+702,kampo,noun,"들판, 밭",127.9
+703,konsisti,verb,~로 이루어지다,127.9
+704,malfermita,adjective,열린,127.8
+705,inteligenta,adjective,"똑똑한, 지적인",127.6
+706,celi,verb,"겨냥하다, 목표로 하다",127.4
+707,dento,noun,"이, 치아",127.2
+708,vestaĵo,noun,"의복, 옷가지",127.2
+709,luno,noun,달(하늘의),126.7
+710,leciono,noun,"수업, 과(課)",126.2
+711,malmulte,adverb,"적게, 거의 없이",126.0
+712,situi,verb,위치하다,126.0
+713,aero,noun,공기,125.7
+714,doloro,noun,"통증, 아픔",125.7
+715,forigi,verb,"없애다, 치우다",125.7
+716,brako,noun,팔,125.5
+717,arto,noun,예술,125.4
+718,neniel,correlative,"결코 ~않게, 전혀 ~않게",125.2
+719,avo,noun,할아버지,124.5
+720,mesaĝo,noun,메시지,124.5
+721,plani,verb,계획하다,124.3
+722,aĝi,verb,~살이다,124.1
+723,informo,noun,정보,124.1
+724,vespero,noun,저녁,124.1
+725,religio,noun,종교,124.0
+726,kutimi,verb,"~하는 습관이 있다, 늘 ~하다",123.6
+727,ree,adverb,다시,123.6
+728,flava,adjective,노란,123.3
+729,ago,noun,"행동, 행위",123.1
+730,universitato,noun,대학교,122.9
+731,plezuro,noun,즐거움,122.6
+732,rusa,adjective,"러시아의, 러시아어의",122.4
+733,sako,noun,"자루, 가방",122.4
+734,revo,noun,"꿈(바라는 것), 몽상",121.9
+735,daŭrigi,verb,계속하다,121.7
+736,manĝo,noun,식사,121.7
+737,biblioteko,noun,도서관,121.6
+738,foje,adverb,"한 번, 언젠가",121.6
+739,interesiĝi,verb,관심을 가지다,121.6
+740,onklo,noun,"삼촌, 아저씨",121.6
+741,mallonga,adjective,짧은,121.4
+742,nutraĵo,noun,"먹을거리, 식품",121.4
+743,fremda,adjective,"낯선, 외국의",121.2
+744,ripari,verb,"수리하다, 고치다",120.9
+745,sperto,noun,경험,120.5
+746,taso,noun,"찻잔, 컵",120.2
+747,ŝajnigi,verb,~인 척하다,120.0
+748,konduti,verb,"행동하다, 처신하다",119.7
+749,soni,verb,소리 나다,119.7
+750,rapidi,verb,서두르다,119.5
+751,konservi,verb,"보존하다, 간직하다",119.2
+752,tria,adjective,세 번째의,119.2
+753,rilato,noun,관계,119.0
+754,malkovri,verb,"새로 발견하다, 밝혀내다",118.8
+755,vekiĝi,verb,잠에서 깨다,118.7
+756,amuza,adjective,재미있는,118.1
+757,pardono,noun,용서,117.6
+758,elteni,verb,견디다,117.5
+759,diversa,adjective,"여러 가지의, 다양한",117.3
+760,lago,noun,호수,117.3
+761,partopreni,verb,참가하다,117.1
+762,koleri,verb,화내다,116.9
+763,saĝa,adjective,현명한,116.8
+764,dika,adjective,"굵은, 뚱뚱한, 두꺼운",116.4
+765,cent,numeral,"백, 100",116.3
+766,teamo,noun,팀,116.1
+767,kunveno,noun,"모임, 회의",115.9
+768,agrabla,adjective,"유쾌한, 기분 좋은",115.7
+769,butiko,noun,가게,115.7
+770,konduto,noun,"행동, 태도",115.7
+771,eblo,noun,가능성,115.2
+772,scio,noun,지식,115.2
+773,konsili,verb,조언하다,115.1
+774,multekosta,adjective,비싼,115.1
+775,danĝero,noun,위험,114.9
+776,pura,adjective,"깨끗한, 순수한",114.7
+777,bruo,noun,소음,114.5
+778,esprimi,verb,표현하다,114.5
+779,timo,noun,두려움,114.5
+780,deziro,noun,"소망, 소원",114.4
+781,planedo,noun,행성,114.4
+782,ĉefurbo,noun,수도,114.2
+783,kalkuli,verb,"계산하다, 세다",114.2
+784,mortinta,adjective,죽은,114.2
+785,malofte,adverb,드물게,114.0
+786,silenti,verb,"침묵하다, 조용히 하다",114.0
+787,taŭgi,verb,"알맞다, 적합하다",113.9
+788,buŝo,noun,입,113.5
+789,malrapide,adverb,천천히,113.5
+790,dolori,verb,아프다(통증),113.3
+791,hejmtasko,noun,숙제,113.3
+792,estro,noun,"우두머리, 상사",113.0
+793,renkontiĝi,verb,서로 만나다,113.0
+794,rozo,noun,장미,112.8
+795,orelo,noun,귀,112.7
+796,konata,adjective,"알려진, 아는",112.1
+797,grupo,noun,"그룹, 집단",112.0
+798,kioma,adjective,"몇 번째의, 몇 ~",112.0
+799,solvo,noun,해결(책),112.0
+800,somero,noun,여름,112.0
+801,ŝerco,noun,농담,111.8
+802,hispana,adjective,"스페인의, 스페인어의",111.5
+803,sep,numeral,"일곱, 7",111.3
+804,posteno,noun,"직위, 자리",111.1
+805,sciigi,verb,알리다,111.1
+806,freneza,adjective,"미친, 정신 나간",110.9
+807,plendi,verb,불평하다,110.9
+808,kontroli,verb,"확인하다, 검사하다, 통제하다",110.4
+809,junulo,noun,청년,110.1
+810,prezidanto,noun,"대통령, 회장",110.1
+811,ferio,noun,"휴가, 휴일",109.7
+812,kontenta,adjective,만족한,109.1
+813,mensogo,noun,거짓말,109.1
+814,ie,correlative,어딘가에,108.7
+815,neniom,correlative,조금도 ~않다,108.7
+816,stacidomo,noun,(기차)역,108.7
+817,ŝtono,noun,돌,108.7
+818,surmeti,verb,"입다, 위에 놓다",108.7
+819,gazeto,noun,"신문, 잡지",108.5
+820,kruro,noun,다리(신체),108.5
+821,medikamento,noun,"약, 의약품",108.5
+822,malgraŭ,preposition,~에도 불구하고,108.4
+823,ĉarma,adjective,매력적인,107.9
+824,maljunulo,noun,노인,107.9
+825,bati,verb,때리다,107.7
+826,france,adverb,프랑스어로,107.7
+827,avino,noun,할머니,107.3
+828,jarcento,noun,"세기, 100년",107.2
+829,levi,verb,들어 올리다,107.2
+830,gasto,noun,손님,107.0
+831,meriti,verb,"~할 만하다, 받을 자격이 있다",107.0
+832,aliulo,noun,다른 사람,106.8
+833,komenco,noun,시작,106.8
+834,malfacili,verb,어렵다,106.8
+835,belega,adjective,아주 아름다운,106.7
+836,paĉjo,noun,아빠,106.7
+837,posttagmeze,adverb,오후에,106.7
+838,edziniĝi,verb,결혼하다(여자가),106.5
+839,tranĉilo,noun,칼,106.5
+840,dependi,verb,"~에 달려 있다, 의존하다",106.3
+841,menso,noun,"정신, 마음",106.3
+842,botelo,noun,"병(유리병, 물병)",106.0
+843,donaci,verb,선물하다,106.0
+844,fojfoje,adverb,이따금,106.0
+845,koramikino,noun,여자 친구(연인),106.0
+846,griza,adjective,회색의,105.8
+847,konscii,verb,"의식하다, 알고 있다",105.5
+848,ponto,noun,다리(橋),105.3
+849,rekoni,verb,"알아보다, 인정하다",105.3
+850,batali,verb,싸우다,104.9
+851,disponi,verb,자유로이 쓸 수 있다,104.9
+852,malsanulejo,noun,병원,104.9
+853,formo,noun,"모양, 형태",104.8
+854,ene,adverb,안에,104.3
+855,drinki,verb,술을 마시다,103.9
+856,enhavi,verb,"담고 있다, 포함하다",103.7
+857,klopodi,verb,애쓰다,103.7
+858,veri,verb,"참이다, 사실이다",103.7
+859,ĝustatempe,adverb,제시간에,103.6
+860,eskapi,verb,달아나다,103.4
+861,krii,verb,"소리치다, 외치다",103.4
+862,kaŭzo,noun,원인,103.1
+863,ordo,noun,"질서, 순서",103.1
+864,supo,noun,수프,103.1
+865,okupita,adjective,"사용 중인, 차 있는, 바쁜",102.9
+866,enamiĝi,verb,사랑에 빠지다,102.7
+867,forte,adverb,"세게, 강하게",102.7
+868,politiko,noun,정치,102.7
+869,bongusta,adjective,맛있는,102.4
+870,televido,noun,텔레비전,102.4
+871,entrepreno,noun,"사업, 기업",102.0
+872,peco,noun,조각,102.0
+873,turni,verb,돌리다,102.0
+874,klare,adverb,"분명히, 또렷하게",101.9
+875,mirinda,adjective,"놀라운, 멋진",101.7
+876,marŝi,verb,"걷다, 행진하다",101.3
+877,rideti,verb,미소 짓다,101.3
+878,ĉefa,adjective,"주된, 주요한",101.0
+879,fermita,adjective,닫힌,101.0
+880,observi,verb,"관찰하다, 지키다",100.8
+881,papero,noun,종이,100.8
+882,ties,correlative,"그것의, 그 사람의(소유)",100.8
+883,sonĝo,noun,꿈(잠잘 때),100.5
+884,teksto,noun,"글, 본문",100.5
+885,demeti,verb,"벗다, 내려놓다",100.3
+886,akompani,verb,"동행하다, 반주하다",100.1
+887,antikva,adjective,고대의,100.1
+888,aserti,verb,주장하다,100.1
+889,ŝtato,noun,"국가, 주(州)",99.8
+890,elekto,noun,"선택, 선거",99.6
+891,ĝojo,noun,기쁨,99.6
+892,maltrafi,verb,"놓치다, 빗나가다",99.6
+893,ok,numeral,"여덟, 8",99.6
+894,traduko,noun,번역,99.6
+895,rimedo,noun,"수단, 방법",99.1
+896,ripozi,verb,쉬다,98.9
+897,malriĉa,adjective,가난한,98.8
+898,rapida,adjective,빠른,98.8
+899,regiono,noun,지역,98.6
+900,banko,noun,은행,97.9
+901,lundo,noun,월요일,97.9
+902,kutimo,noun,"습관, 관습",97.6
+903,malsati,verb,배고프다,97.4
+904,scienco,noun,과학,97.2
+905,sekva,adjective,"다음의, 뒤따르는",96.5
+906,subteni,verb,"지지하다, 떠받치다",96.4
+907,preĝejo,noun,교회,95.7
+908,sistemo,noun,"체계, 시스템",95.7
+909,superi,verb,"능가하다, 넘어서다",95.7
+910,konvinki,verb,"납득시키다, 설득하다",95.5
+911,malproksime,adverb,멀리,95.5
+912,vintro,noun,겨울,95.3
+913,saluto,noun,인사,95.2
+914,miliono,noun,백만,95.0
+915,matematiko,noun,수학,94.8
+916,soldato,noun,군인,94.8
+917,firmao,noun,회사,94.7
+918,frapi,verb,"치다, 두드리다",94.7
+919,grandega,adjective,거대한,94.7
+920,kompreneble,adverb,물론,94.7
+921,kulturo,noun,문화,94.7
+922,mendi,verb,주문하다,94.7
+923,supre,adverb,"위에, 위쪽에",94.7
+924,kapablo,noun,능력,94.5
+925,raporto,noun,"보고, 보고서",94.3
+926,veki,verb,깨우다,94.3
+927,komuna,adjective,"공통의, 공동의",94.1
+928,okulvitro,noun,안경,94.1
+929,loĝejo,noun,"거처, 주거",94.0
+930,kara,adjective,"사랑하는, 소중한, 비싼",93.8
+931,paŝo,noun,걸음,93.8
+932,sango,noun,피,93.8
+933,sorto,noun,"운명, 운",93.8
+934,homaro,noun,인류,93.6
+935,malhelpi,verb,"방해하다, 막다",93.6
+936,bileto,noun,"표, 티켓",93.1
+937,kinejo,noun,영화관,92.8
+938,eksterlande,adverb,"외국에서, 해외에",92.6
+939,sperti,verb,"겪다, 경험하다",92.6
+940,memoro,noun,"기억, 기억력",92.4
+941,nutri,verb,"먹여 키우다, 영양을 주다",92.4
+942,serioza,adjective,"진지한, 심각한",92.4
+943,artikolo,noun,"기사, 글",92.3
+944,hararo,noun,머리털(전체),92.3
+945,kolekti,verb,모으다,91.9
+946,libereco,noun,자유,91.9
+947,trans,preposition,"~건너편에, ~너머로",91.9
+948,mantelo,noun,"외투, 코트",91.7
+949,sukero,noun,설탕,91.7
+950,samtempe,adverb,동시에,91.6
+951,nubo,noun,구름,91.2
+952,internacia,adjective,국제적인,91.1
+953,koncerne,adverb,~에 관해서,91.1
+954,perfekta,adjective,완벽한,91.1
+955,sidiĝi,verb,앉다,91.1
+956,utili,verb,"쓸모 있다, 도움이 되다",91.1
+957,parolado,noun,연설,90.9
+958,tagmanĝo,noun,점심 식사,90.9
+959,malplena,adjective,빈,90.7
+960,rigardo,noun,"눈길, 시선",90.7
+961,freŝa,adjective,신선한,90.5
+962,premi,verb,누르다,90.5
+963,devo,noun,의무,90.2
+964,haltigi,verb,멈추게 하다,90.2
+965,malsukcesi,verb,실패하다,90.2
+966,krimo,noun,범죄,90.0
+967,manko,noun,부족,90.0
+968,adreso,noun,주소,89.9
+969,socio,noun,사회,89.9
+970,sesa,adjective,여섯 번째의,89.7
+971,trompi,verb,속이다,89.7
+972,ĵurnalo,noun,신문,89.5
+973,promeso,noun,약속,89.5
+974,malsani,verb,"병을 앓다, 아프다",89.3
+975,nazo,noun,코,89.3
+976,utila,adjective,"쓸모 있는, 유용한",89.3
+977,itala,adjective,"이탈리아의, 이탈리아어의",89.0
+978,stacio,noun,"역, 정거장",89.0
+979,fieri,verb,자랑스러워하다,88.7
+980,kurso,noun,"강좌, 과정",88.5
+981,armilo,noun,무기,88.3
+982,prizorgi,verb,"돌보다, 챙기다",88.1
+983,advokato,noun,변호사,88.0
+984,flughaveno,noun,공항,88.0
+985,numero,noun,번호,88.0
+986,dubi,verb,의심하다,87.8
+987,plenigi,verb,채우다,87.8
+988,verko,noun,작품,87.8
+989,eŭropa,adjective,유럽의,87.5
+990,tagmanĝi,verb,점심을 먹다,87.5
+991,antaŭa,adjective,이전의,87.1
+992,maltrankviliĝi,verb,불안해지다,87.1
+993,protekti,verb,보호하다,87.1
+994,redoni,verb,돌려주다,87.1
+995,malfacilaĵo,noun,"어려움, 어려운 일",86.8
+996,natura,adjective,"자연의, 자연스러운",86.8
+997,necesa,adjective,필요한,86.8
+998,taŭga,adjective,"알맞은, 적합한",86.6
+999,malbono,noun,"악, 나쁜 것",86.4
+1000,fingro,noun,손가락,86.3

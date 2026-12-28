@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,finnish,per_million
+1,la,article,määräinen artikkeli (vastaa suomen puhekielen ”se”; suomessa ei artikkelia),60872.6
+2,mi,pronoun,"minä, minut",44461.8
+3,esti,verb,olla,40933.8
+4,vi,pronoun,"sinä, te (ei ruotsin ”vi” eli ”me”)",25023.8
+5,ne,particle,"ei, ei ole",24162.6
+6,li,pronoun,"hän (mies), hänet",16212.2
+7,de,preposition,"-sta, -lta; (omistus) -n; tekijä",15991.5
+8,al,preposition,"-lle, -lle päin; kohti",14901.9
+9,en,preposition,"-ssa, sisään (-an)",14241.1
+10,ke,conjunction,että,11849.6
+11,kaj,conjunction,ja,11331.8
+12,tio,correlative,"se, tuo (asia)",10763.0
+13,ĉu,particle,"-ko, -kö (kyllä/ei-kysymyksen merkki)",10352.5
+14,ni,pronoun,"me, meidät",10077.2
+15,ŝi,pronoun,"hän (nainen), hänet",8607.8
+16,tiu,correlative,"tuo, se",8421.1
+17,mia,possessive,"minun, minun oma",7759.4
+18,por,preposition,"varten, jotta, -n vuoksi",7021.5
+19,povi,verb,"voida, pystyä",6606.7
+20,kiu,correlative,"kuka, mikä, joka",6485.8
+21,havi,verb,"olla (jollakulla on), omistaa",6342.6
+22,ili,pronoun,"he, ne, heidät",5824.4
+23,ĉi,particle,"tämä, tässä (kuten tiu ĉi)",5538.4
+24,ĝi,pronoun,"se (asia, eläin)",5272.9
+25,sia,possessive,"oma (subjektin oma: hänen, heidän)",5229.9
+26,pri,preposition,"-sta, -stä (aiheesta)",5222.0
+27,fari,verb,tehdä,5113.3
+28,kio,correlative,"mikä, mitä",5080.7
+29,via,possessive,"sinun, teidän",4979.4
+30,diri,verb,sanoa,4600.4
+31,voli,verb,"haluta, tahtoa",4553.1
+32,pli,adverb,"enemmän, -mpi",4279.7
+33,kun,preposition,kanssa,4041.4
+34,kiel,correlative,"kuinka, miten; kuten",4040.2
+35,scii,verb,tietää (asia),3648.9
+36,oni,pronoun,"ihmiset yleensä, passiivi (oni diras: sanotaan)",3517.9
+37,ĉiu,correlative,"jokainen, kukin, kaikki",3377.8
+38,da,preposition,"(määrän jälkeen) -a, -ä (taso da kafo: kupillinen kahvia)",3185.5
+39,devi,verb,"täytyä, pitää, olla velvollinen",3152.1
+40,iri,verb,"mennä, kulkea",3050.1
+41,tie,correlative,siellä,2985.3
+42,sed,conjunction,mutta,2967.6
+43,kiam,correlative,milloin; kun,2860.3
+44,tre,adverb,"erittäin, hyvin",2826.6
+45,el,preposition,"-sta, ulos jostakin",2797.5
+46,se,conjunction,jos,2632.5
+47,ŝati,verb,pitää (jostakin),2560.2
+48,ol,conjunction,kuin (vertailussa),2485.4
+49,lia,possessive,hänen (miehen),2398.3
+50,paroli,verb,puhua,2367.4
+51,nur,adverb,"vain, ainoastaan",2360.0
+52,vidi,verb,nähdä,2349.9
+53,sur,preposition,"päällä, päälle",2309.1
+54,plej,adverb,"kaikkein, eniten",2189.4
+55,homo,noun,ihminen,2181.0
+56,per,preposition,"avulla, -lla (väline)",2181.0
+57,bona,adjective,hyvä,1958.4
+58,unu,numeral,yksi,1926.9
+59,je,preposition,yleinen prepositio (je la tria: kello kolme),1855.0
+60,nia,possessive,meidän,1837.9
+61,veni,verb,tulla,1815.4
+62,dum,preposition,"aikana, sillä välin kun",1759.7
+63,alia,adjective,"muu, toinen (eri)",1727.1
+64,kial,correlative,miksi,1704.3
+65,io,correlative,"jokin, jotakin",1669.7
+66,nun,adverb,nyt,1629.6
+67,kredi,verb,uskoa,1629.4
+68,tiel,correlative,"niin, siten",1620.8
+69,pro,preposition,"vuoksi, takia",1616.5
+70,jam,adverb,jo,1597.7
+71,neniam,correlative,ei koskaan,1591.3
+72,bone,adverb,hyvin (hyvällä tavalla),1587.2
+73,kie,correlative,missä,1567.1
+74,si,pronoun,itse (refleksiivipronomini: itsensä),1565.4
+75,iu,correlative,"joku, jokin",1564.6
+76,ĉio,correlative,"kaikki, jokainen asia",1541.9
+77,ankoraŭ,adverb,"vielä, yhä",1528.0
+78,tempo,noun,aika,1523.1
+79,ĉiam,correlative,aina,1495.1
+80,pensi,verb,ajatella,1480.5
+81,granda,adjective,suuri,1473.3
+82,multa,adjective,"moni, paljon (monta)",1448.0
+83,manĝi,verb,syödä,1443.3
+84,bezoni,verb,tarvita,1431.7
+85,aŭ,conjunction,"tai, vai",1408.2
+86,antaŭ,preposition,"ennen, edessä",1401.0
+87,neniu,correlative,"ei kukaan, ei mikään",1310.1
+88,libro,noun,kirja,1296.7
+89,infano,noun,lapsi,1290.7
+90,jaro,noun,vuosi,1289.9
+91,lingvo,noun,kieli,1247.2
+92,multe,adverb,paljon,1222.8
+93,kiom,correlative,"kuinka paljon, kuinka monta",1217.3
+94,vere,adverb,"todella, oikeasti",1214.6
+95,vivo,noun,elämä,1210.8
+96,tago,noun,päivä,1197.8
+97,okazi,verb,tapahtua,1193.7
+98,ŝia,possessive,hänen (naisen),1186.3
+99,trovi,verb,löytää,1186.1
+100,du,numeral,kaksi,1185.9
+101,doni,verb,antaa,1146.0
+102,post,preposition,"jälkeen, takana",1135.5
+103,domo,noun,talo,1132.8
+104,ĉe,preposition,"luona, ääressä; -lla",1130.7
+105,nenio,correlative,ei mitään,1129.9
+106,hodiaŭ,adverb,tänään,1124.7
+107,tro,adverb,"liian, liikaa",1119.9
+108,ankaŭ,adverb,myös,1112.4
+109,plu,adverb,"edelleen, enää (ne plu: ei enää)",1108.8
+110,helpi,verb,auttaa,1100.0
+111,aĉeti,verb,ostaa,1090.3
+112,resti,verb,"jäädä, pysyä",1079.6
+113,mono,noun,raha,1078.1
+114,afero,noun,"asia, seikka",1074.0
+115,ĉar,conjunction,koska,1073.6
+116,amiko,noun,ystävä,1040.9
+117,bela,adjective,kaunis,1007.4
+118,nova,adjective,uusi,1001.4
+119,tute,adverb,"täysin, kokonaan",999.5
+120,peti,verb,pyytää,976.2
+121,kompreni,verb,ymmärtää,950.7
+122,eĉ,adverb,jopa,940.6
+123,tuta,adjective,"koko, kokonainen",931.3
+124,bonvoli,verb,olla niin ystävällinen (bonvolu: ole hyvä),917.2
+125,laboro,noun,työ,901.1
+126,labori,verb,"tehdä työtä, työskennellä",897.5
+127,ĝis,preposition,"asti, saakka",893.4
+128,jen,particle,"tässä on, katso",888.6
+129,vivi,verb,elää,886.5
+130,iom,correlative,"jonkin verran, vähän",879.7
+131,atendi,verb,odottaa,875.2
+132,laŭ,preposition,"mukaan, pitkin",873.0
+133,patro,noun,isä,860.1
+134,sen,preposition,ilman,846.4
+135,rigardi,verb,katsoa,845.7
+136,provi,verb,"yrittää, kokeilla",845.4
+137,lerni,verb,oppia,842.3
+138,aŭto,noun,auto,836.6
+139,tiom,correlative,niin paljon,834.6
+140,legi,verb,lukea,827.6
+141,vorto,noun,sana,821.7
+142,tri,numeral,kolme,819.5
+143,kelka,adjective,"muutama, jotkin",803.7
+144,aŭdi,verb,kuulla,800.5
+145,ami,verb,rakastaa,792.9
+146,loĝi,verb,asua,789.0
+147,horo,noun,tunti,784.7
+148,deziri,verb,"toivoa (haluta), toivottaa",777.7
+149,ofte,adverb,usein,773.4
+150,ajn,particle,tahansa (kiu ajn: kuka tahansa),765.6
+151,senti,verb,tuntea (tunne tai aistimus),764.4
+152,sola,adjective,"yksin oleva, ainoa",758.4
+153,mem,particle,itse (painotus),756.7
+154,mondo,noun,maailma,752.4
+155,problemo,noun,ongelma,751.6
+156,viro,noun,mies,746.3
+157,hundo,noun,koira,742.8
+158,kia,correlative,millainen,740.1
+159,eble,adverb,"ehkä, mahdollisesti",738.7
+160,lasi,verb,"jättää, antaa (tehdä), sallia",735.1
+161,koni,verb,tuntea (henkilö tai paikka),726.9
+162,tia,correlative,sellainen,725.5
+163,ŝajni,verb,"näyttää siltä, tuntua",724.7
+164,hejme,adverb,kotona,716.1
+165,lando,noun,maa (valtio),698.8
+166,uzi,verb,käyttää,697.4
+167,morgaŭ,adverb,huomenna,677.3
+168,hieraŭ,adverb,eilen,674.6
+169,preni,verb,ottaa,672.9
+170,opinii,verb,"olla jotakin mieltä, luulla",672.7
+171,iam,correlative,joskus (kerran),666.7
+172,ludi,verb,"leikkiä, pelata, soittaa",666.5
+173,patrino,noun,äiti,663.3
+174,virino,noun,nainen,662.8
+175,ĉambro,noun,huone,653.8
+176,inter,preposition,"välissä, välillä, joukossa",653.3
+177,alveni,verb,saapua,640.0
+178,kontraŭ,preposition,"vastaan, vastapäätä",637.7
+179,ekzisti,verb,olla olemassa,635.2
+180,unua,adjective,ensimmäinen,634.1
+181,akvo,noun,vesi,630.7
+182,morti,verb,kuolla,628.0
+183,skribi,verb,kirjoittaa,628.0
+184,lernejo,noun,koulu,626.1
+185,franca,adjective,"ranskalainen, ranskan",625.9
+186,sukcesi,verb,onnistua,624.7
+187,ja,particle,"todellakin, toki (painotus; ”kyllä” on jes)",619.9
+188,demandi,verb,kysyä,617.3
+189,urbo,noun,kaupunki,613.2
+190,foriri,verb,"lähteä, mennä pois",611.7
+191,forgesi,verb,unohtaa,592.1
+192,trinki,verb,juoda,588.7
+193,angla,adjective,"englantilainen, englannin",582.5
+194,rajti,verb,"olla oikeus, saada (tehdä)",579.1
+195,do,particle,"siis, joten",576.2
+196,frazo,noun,lause,572.7
+197,dek,numeral,kymmenen,568.1
+198,tuj,adverb,heti,563.5
+199,nomo,noun,nimi,556.6
+200,aspekti,verb,näyttää (joltakin),553.7
+201,demando,noun,kysymys,550.6
+202,kato,noun,kissa,550.6
+203,iĝi,verb,"tulla joksikin, muuttua joksikin",543.6
+204,viziti,verb,vierailla,533.0
+205,kapabli,verb,kyetä,526.6
+206,perdi,verb,"menettää, hävittää",520.9
+207,ricevi,verb,"saada, vastaanottaa",520.1
+208,dio,noun,jumala,517.3
+209,reveni,verb,"palata, tulla takaisin",516.8
+210,rapide,adverb,nopeasti,514.8
+211,preskaŭ,adverb,melkein,512.0
+212,timi,verb,pelätä,510.1
+213,ilia,possessive,"heidän, niiden",510.0
+214,sufiĉe,adverb,"riittävästi, melko",507.4
+215,dormi,verb,nukkua,505.5
+216,longe,adverb,pitkään,504.8
+217,pordo,noun,ovi,494.2
+218,knabo,noun,poika,491.5
+219,ĉesi,verb,lakata (tekemästä),483.2
+220,plaĉi,verb,"miellyttää, olla mieleen",482.5
+221,frato,noun,veli,480.8
+222,esperi,verb,toivoa,479.5
+223,okulo,noun,silmä,478.9
+224,komenci,verb,aloittaa,476.9
+225,mano,noun,käsi,475.5
+226,vero,noun,totuus,472.8
+227,tiam,correlative,silloin,470.2
+228,knabino,noun,tyttö,469.7
+229,malbona,adjective,huono,468.3
+230,edzino,noun,vaimo,461.8
+231,renkonti,verb,tavata,461.1
+232,ideo,noun,idea,459.0
+233,instruisto,noun,opettaja,450.8
+234,loko,noun,paikka,450.8
+235,simple,adverb,"yksinkertaisesti, vain",449.6
+236,necesi,verb,olla tarpeen,444.6
+237,filo,noun,poika (jonkun lapsi),444.3
+238,persono,noun,henkilö,443.8
+239,serĉi,verb,etsiä,435.4
+240,studi,verb,opiskella,435.0
+241,gepatro,noun,vanhempi,431.4
+242,vojo,noun,"tie, reitti",430.6
+243,meti,verb,"panna, asettaa",429.2
+244,montri,verb,"näyttää (jotakin), osoittaa",428.9
+245,baldaŭ,adverb,pian,428.7
+246,denove,adverb,uudestaan,424.9
+247,juna,adjective,nuori,423.9
+248,lasta,adjective,viimeinen,420.6
+249,memori,verb,muistaa,417.0
+250,ebli,verb,olla mahdollista,414.8
+251,grava,adjective,tärkeä,410.0
+252,longa,adjective,pitkä,406.4
+253,feliĉa,adjective,onnellinen,405.7
+254,eraro,noun,virhe,398.2
+255,amo,noun,rakkaus,397.0
+256,tra,preposition,läpi,392.2
+257,letero,noun,kirje,391.3
+258,atingi,verb,"saavuttaa, tavoittaa",388.9
+259,troviĝi,verb,"olla (jossakin), löytyä",388.2
+260,aŭskulti,verb,kuunnella,388.1
+261,fratino,noun,sisar,388.1
+262,arbo,noun,puu,387.2
+263,apud,preposition,vieressä,385.8
+264,scipovi,verb,osata,385.5
+265,nek,conjunction,ei myöskään; ei … eikä,383.1
+266,antaŭe,adverb,"aiemmin, ennen",382.6
+267,decidi,verb,päättää,381.9
+268,malgranda,adjective,pieni,381.7
+269,nokto,noun,yö,381.2
+270,eliri,verb,mennä ulos,380.9
+271,respondi,verb,vastata,378.8
+272,vespere,adverb,illalla,377.9
+273,semajno,noun,viikko,376.7
+274,propra,adjective,oma,369.7
+275,certe,adverb,varmasti,368.2
+276,fojo,noun,kerta,366.8
+277,sama,adjective,sama,366.8
+278,vera,adjective,"tosi, todellinen",362.0
+279,poste,adverb,"myöhemmin, sen jälkeen",361.0
+280,sub,preposition,"alla, alle",355.3
+281,familio,noun,perhe,355.1
+282,fariĝi,verb,"tulla joksikin, syntyä",354.3
+283,frue,adverb,aikaisin,350.7
+284,esperanto,noun,esperanto (kieli); alun perin ”toivova”,349.3
+285,ĵus,adverb,juuri äsken,349.3
+286,ambaŭ,adjective,molemmat,348.1
+287,sidi,verb,istua,342.8
+288,pagi,verb,maksaa,341.1
+289,eniri,verb,mennä sisään,339.2
+290,alta,adjective,korkea,337.0
+291,ŝanĝi,verb,"vaihtaa, muuttaa",336.1
+292,kafo,noun,kahvi,330.4
+293,kvin,numeral,viisi,330.1
+294,kuracisto,noun,lääkäri,329.9
+295,facile,adverb,helposti,328.4
+296,ekde,preposition,alkaen,327.9
+297,malpli,adverb,vähemmän,325.8
+298,helpo,noun,apu,325.3
+299,tablo,noun,pöytä,324.8
+300,ruĝa,adjective,punainen,322.2
+301,fenestro,noun,ikkuna,321.2
+302,gravi,verb,"olla tärkeä, merkitä",320.1
+303,tamen,adverb,kuitenkin,316.7
+304,ĉirkaŭ,preposition,"ympärillä, noin",313.6
+305,filmo,noun,elokuva,312.9
+306,malnova,adjective,vanha (esine),309.7
+307,trajno,noun,juna,309.5
+308,rakonti,verb,kertoa (tarina),309.3
+309,forlasi,verb,"jättää, hylätä",309.0
+310,koro,noun,sydän,308.0
+311,akcepti,verb,"hyväksyä, ottaa vastaan",307.8
+312,tero,noun,"maa, maaperä, maapallo",307.6
+313,kanti,verb,laulaa,307.3
+314,pasigi,verb,viettää (aikaa),306.3
+315,jes,particle,kyllä,306.1
+316,sendi,verb,lähettää,305.4
+317,sinjoro,noun,herra,305.4
+318,blanka,adjective,valkoinen,305.2
+319,malfermi,verb,avata,305.1
+320,manki,verb,puuttua,303.9
+321,naĝi,verb,uida,303.7
+322,matene,adverb,aamulla,300.9
+323,opinio,noun,mielipide,300.8
+324,kvazaŭ,conjunction,ikään kuin,299.9
+325,igi,verb,"saada tekemään tai olemaan, tehdä joksikin",298.2
+326,mortigi,verb,tappaa,295.5
+327,preferi,verb,"pitää parempana, haluta mieluummin",293.9
+328,morto,noun,kuolema,293.1
+329,intenci,verb,aikoa,292.5
+330,stari,verb,seistä,292.2
+331,minuto,noun,minuutti,291.7
+332,strato,noun,katu,289.1
+333,verŝajne,adverb,todennäköisesti,286.9
+334,malfacile,adverb,vaikeasti,286.2
+335,floro,noun,kukka,285.9
+336,teni,verb,"pitää (kädessä), säilyttää",285.3
+337,kune,adverb,yhdessä,285.0
+338,instrui,verb,opettaa,283.5
+339,fini,verb,"lopettaa, saada valmiiksi",283.1
+340,konsideri,verb,"pitää jonakin, harkita",282.8
+341,gajni,verb,"ansaita (rahaa), voittaa",281.9
+342,filino,noun,tytär,280.2
+343,verda,adjective,vihreä,279.9
+344,monato,noun,kuukausi,278.8
+345,kapo,noun,pää,278.5
+346,dua,adjective,toinen (järjestysluku),277.6
+347,porti,verb,kantaa,277.3
+348,plenumi,verb,"toteuttaa, täyttää (velvollisuus)",276.6
+349,bedaŭri,verb,"pahoitella, katua",275.4
+350,ĉiutage,adverb,joka päivä,275.1
+351,muziko,noun,musiikki,270.1
+352,ĝardeno,noun,puutarha,267.8
+353,kuri,verb,juosta,265.8
+354,besto,noun,eläin,265.4
+355,festo,noun,juhla,265.3
+356,agi,verb,"toimia, tehdä jotakin",264.8
+357,historio,noun,"historia, tarina",264.1
+358,ĉielo,noun,taivas,262.5
+359,zorgi,verb,"huolehtia, olla huolissaan",262.4
+360,finfine,adverb,"vihdoin, lopulta",262.0
+361,signifi,verb,tarkoittaa,260.5
+362,iomete,adverb,hieman,260.0
+363,manĝaĵo,noun,ruoka,259.3
+364,fali,verb,"pudota, kaatua",259.1
+365,sekvi,verb,seurata,258.9
+366,ege,adverb,äärimmäisen,257.9
+367,rivero,noun,joki,257.2
+368,respondo,noun,vastaus,256.2
+369,kutime,adverb,"yleensä, tavallisesti",255.7
+370,telefoni,verb,soittaa puhelimella,251.6
+371,maniero,noun,tapa,250.5
+372,nomi,verb,"nimittää, antaa nimi",249.8
+373,klarigi,verb,selittää,247.6
+374,studento,noun,opiskelija,247.6
+375,forta,adjective,vahva,246.6
+376,milito,noun,sota,246.2
+377,mil,numeral,tuhat,245.9
+378,birdo,noun,lintu,244.5
+379,nigra,adjective,musta,244.5
+380,situacio,noun,tilanne,244.5
+381,vetero,noun,sää,244.0
+382,surhavi,verb,"olla yllään, pitää yllään",243.3
+383,suno,noun,aurinko,243.0
+384,naskiĝi,verb,syntyä,242.5
+385,elekti,verb,valita,242.1
+386,plia,adjective,"lisä-, ylimääräinen (plia informo: lisätieto)",241.3
+387,kapti,verb,"ottaa kiinni, pyydystää",240.4
+388,malfacila,adjective,vaikea,240.4
+389,arbaro,noun,metsä,239.6
+390,veturi,verb,"ajaa, matkustaa kulkuneuvolla",239.6
+391,momento,noun,hetki,238.5
+392,danko,noun,kiitos,237.5
+393,kosti,verb,maksaa (hinnaltaan),237.3
+394,plena,adjective,täysi,236.0
+395,krom,preposition,"paitsi, lisäksi",235.8
+396,parto,noun,osa,235.6
+397,fidi,verb,luottaa,235.3
+398,plano,noun,suunnitelma,234.2
+399,certi,verb,olla varma,234.1
+400,germana,adjective,"saksalainen, saksan",234.1
+401,pluvi,verb,sataa (vettä),233.6
+402,edzo,noun,aviomies,232.5
+403,maljuna,adjective,vanha (ihminen),232.4
+404,mensogi,verb,valehdella,232.4
+405,celo,noun,"tavoite, päämäärä",229.6
+406,konsenti,verb,"suostua, olla samaa mieltä",227.6
+407,permesi,verb,sallia,226.5
+408,atenti,verb,"kiinnittää huomiota, olla tarkkana",225.5
+409,same,adverb,samoin,225.5
+410,japana,adjective,"japanilainen, japanin",224.6
+411,vizaĝo,noun,kasvot,224.3
+412,vendi,verb,myydä,224.1
+413,kvar,numeral,neljä,223.8
+414,komputilo,noun,tietokone,223.4
+415,certa,adjective,varma,222.9
+416,plori,verb,itkeä,221.7
+417,vino,noun,viini,220.7
+418,ekstere,adverb,ulkona,220.2
+419,novaĵo,noun,"uutinen, uutuus",219.5
+420,ĝia,possessive,sen,218.5
+421,malfrue,adverb,myöhään,218.5
+422,temi,verb,"koskea, olla kyse jostakin",218.3
+423,kvankam,conjunction,vaikka,217.4
+424,pano,noun,leipä,217.1
+425,funkcii,verb,"toimia (laite), olla käynnissä",216.2
+426,fakte,adverb,itse asiassa,215.9
+427,alporti,verb,tuoda,213.8
+428,pardoni,verb,antaa anteeksi,213.8
+429,for,adverb,pois,212.8
+430,ĝuste,adverb,"täsmälleen, juuri",212.5
+431,kies,correlative,kenen,211.8
+432,kreski,verb,kasvaa,211.8
+433,daŭri,verb,"kestää, jatkua",210.7
+434,konduki,verb,"johtaa, viedä",209.7
+435,lumo,noun,valo,209.4
+436,blua,adjective,sininen,209.0
+437,akiri,verb,"hankkia, saada",208.7
+438,vojaĝi,verb,matkustaa,208.0
+439,teo,noun,tee,207.8
+440,akcidento,noun,onnettomuus,207.7
+441,riĉa,adjective,rikas,206.6
+442,kaŝi,verb,piilottaa,206.5
+443,ho,interjection,"oi, voi",206.3
+444,pomo,noun,omena,206.1
+445,malami,verb,vihata,205.6
+446,lavi,verb,pestä,205.4
+447,maro,noun,meri,205.3
+448,donaco,noun,lahja,204.9
+449,ludo,noun,"peli, leikki",204.7
+450,lito,noun,sänky,204.4
+451,interesa,adjective,mielenkiintoinen,203.9
+452,ĉevalo,noun,hevonen,202.2
+453,stulta,adjective,typerä,202.2
+454,stranga,adjective,outo,202.0
+455,promesi,verb,luvata,201.1
+456,tasko,noun,tehtävä,199.9
+457,homa,adjective,"inhimillinen, ihmis-",199.8
+458,pasi,verb,"kulua, kulkea ohi",199.6
+459,skatolo,noun,"laatikko, rasia",199.6
+460,fumi,verb,"tupakoida, savuta",199.4
+461,rimarki,verb,huomata,199.1
+462,traduki,verb,kääntää (kielestä toiseen),198.4
+463,venki,verb,voittaa (vastustaja),197.7
+464,foto,noun,valokuva,197.4
+465,popolo,noun,kansa,195.5
+466,restoracio,noun,ravintola,195.5
+467,finiĝi,verb,loppua,195.1
+468,parko,noun,puisto,195.0
+469,tial,correlative,siksi,194.8
+470,buso,noun,bussi,194.5
+471,fermi,verb,sulkea,193.3
+472,aparteni,verb,kuulua,193.1
+473,muro,noun,"muuri, seinä",193.1
+474,polico,noun,poliisi,193.1
+475,spekti,verb,katsoa (esitystä),192.6
+476,vojaĝo,noun,matka,191.7
+477,regi,verb,hallita,190.5
+478,multo,noun,"suuri määrä, paljous",190.3
+479,trafi,verb,osua,190.2
+480,kaŭzi,verb,aiheuttaa,189.8
+481,ridi,verb,nauraa,189.5
+482,unue,adverb,ensin,189.5
+483,venonta,adjective,"tuleva, seuraava",188.8
+484,ekzameno,noun,"koe, tentti",188.3
+485,farti,verb,voida (vointi: kiel vi fartas?),187.6
+486,lakto,noun,maito,187.6
+487,ĝui,verb,nauttia,187.4
+488,nomiĝi,verb,olla nimeltään,187.3
+489,aperi,verb,ilmestyä,186.7
+490,ĝusta,adjective,oikea,186.7
+491,super,preposition,"yläpuolella, yli",186.4
+492,malfrui,verb,olla myöhässä,185.5
+493,fiŝo,noun,kala,185.4
+494,supozi,verb,olettaa,184.7
+495,haro,noun,"hius, karva",184.5
+496,leĝo,noun,laki,184.3
+497,ĝoji,verb,iloita,184.0
+498,fakto,noun,tosiasia,183.7
+499,ĉeesti,verb,olla läsnä,183.0
+500,kuŝi,verb,maata,182.6
+501,imagi,verb,kuvitella,182.5
+502,daŭre,adverb,jatkuvasti,181.3
+503,pravi,verb,olla oikeassa,181.1
+504,kisi,verb,suudella,180.7
+505,oficejo,noun,toimisto,180.2
+506,ŝategi,verb,pitää kovasti (jostakin),180.2
+507,ulo,noun,"tyyppi, heppu",179.9
+508,amikino,noun,naispuolinen ystävä,179.7
+509,bildo,noun,kuva,179.5
+510,lernanto,noun,"oppilas, oppija",179.0
+511,tridek,numeral,kolmekymmentä,179.0
+512,biciklo,noun,polkupyörä,178.0
+513,malsana,adjective,sairas,177.8
+514,korpo,noun,"keho, ruumis",177.7
+515,nokte,adverb,yöllä,177.7
+516,plura,adjective,"usea, useampi",177.5
+517,ŝuo,noun,kenkä,176.6
+518,konsilo,noun,neuvo,176.5
+519,kialo,noun,"syy, peruste",176.3
+520,reĝo,noun,kuningas,175.9
+521,sento,noun,tunne,175.9
+522,monto,noun,vuori,175.6
+523,almenaŭ,adverb,ainakin,175.3
+524,apenaŭ,adverb,tuskin,175.3
+525,pasinta,adjective,"mennyt, viime",175.3
+526,precize,adverb,tarkasti,175.3
+527,nu,particle,"no, hyvä on",175.1
+528,simili,verb,muistuttaa,174.9
+529,voĉo,noun,ääni,174.4
+530,voki,verb,"kutsua, huutaa (jotakuta)",174.2
+531,suferi,verb,kärsiä,174.1
+532,fino,noun,loppu,173.9
+533,ŝlosilo,noun,avain,173.5
+534,komenciĝi,verb,alkaa,173.4
+535,sukceso,noun,menestys,173.4
+536,rifuzi,verb,kieltäytyä,173.2
+537,laca,adjective,väsynyt,173.0
+538,glaso,noun,lasi,172.5
+539,eta,adjective,"pieni, pikku",171.8
+540,konstrui,verb,rakentaa,171.8
+541,preta,adjective,valmis,171.3
+542,verki,verb,"kirjoittaa (teos), säveltää",170.8
+543,alvoki,verb,kutsua luokseen,170.4
+544,kuiri,verb,"laittaa ruokaa, keittää",170.3
+545,dudek,numeral,kaksikymmentä,170.1
+546,temo,noun,aihe,169.2
+547,libera,adjective,vapaa,168.6
+548,prepari,verb,"valmistella, valmistaa",168.4
+549,solvi,verb,ratkaista,167.5
+550,flugi,verb,lentää,167.4
+551,pluvo,noun,sade,167.2
+552,hejmo,noun,koti,166.3
+553,rezulto,noun,tulos,166.2
+554,ŝipo,noun,laiva,166.0
+555,rakonto,noun,tarina,165.8
+556,telefono,noun,puhelin,165.3
+557,ŝanco,noun,"mahdollisuus (onnistua), tuuri",164.3
+558,rompi,verb,rikkoa,163.4
+559,ŝteli,verb,varastaa,162.4
+560,aĝo,noun,ikä,162.0
+561,malantaŭ,preposition,takana,161.5
+562,feliĉo,noun,onni,161.4
+563,eviti,verb,välttää,161.0
+564,konstruaĵo,noun,rakennus,161.0
+565,seĝo,noun,tuoli,160.7
+566,ekscii,verb,saada tietää,160.3
+567,ĵeti,verb,heittää,160.2
+568,biero,noun,olut,159.5
+569,purigi,verb,"puhdistaa, siivota",159.5
+570,subite,adverb,äkkiä,159.0
+571,malamiko,noun,vihollinen,158.8
+572,postuli,verb,vaatia,158.6
+573,preti,verb,olla valmis,158.4
+574,vento,noun,tuuli,158.3
+575,kanto,noun,laulu,157.8
+576,prezo,noun,hinta,157.8
+577,dolaro,noun,dollari,157.1
+578,des,particle,sitä (ju pli … des pli: mitä enemmän … sitä enemmän),156.9
+579,sano,noun,terveys,156.9
+580,ŝajne,adverb,ilmeisesti,156.7
+581,sinjorino,noun,rouva,156.7
+582,kuko,noun,kakku,156.6
+583,forto,noun,voima,156.0
+584,vortaro,noun,sanakirja,156.0
+585,hotelo,noun,hotelli,155.9
+586,decido,noun,päätös,155.5
+587,ĝeni,verb,häiritä,155.5
+588,rezigni,verb,luopua,155.4
+589,fine,adverb,"lopuksi, lopulta",155.2
+590,frukto,noun,hedelmä,154.7
+591,panjo,noun,äiti (lapsen kieltä),154.0
+592,danci,verb,tanssia,153.8
+593,simpla,adjective,yksinkertainen,153.8
+594,duono,noun,puolikas,152.3
+595,proponi,verb,ehdottaa,152.3
+596,scivoli,verb,olla utelias,151.9
+597,koloro,noun,väri,151.6
+598,malsano,noun,sairaus,151.6
+599,varma,adjective,"lämmin, kuuma",151.6
+600,reiri,verb,"palata, mennä takaisin",151.2
+601,kelkfoje,adverb,"joskus, toisinaan",151.1
+602,bebo,noun,vauva,150.9
+603,pripensi,verb,"miettiä, pohtia",150.4
+604,aĵo,noun,"esine, tavara",150.2
+605,piedo,noun,jalka (jalkaterä),150.2
+606,nepre,adverb,ehdottomasti,150.0
+607,bedaŭrinde,adverb,valitettavasti,149.9
+608,folio,noun,lehti,149.9
+609,regulo,noun,sääntö,149.7
+610,ses,numeral,kuusi,149.7
+611,estonteco,noun,tulevaisuus,149.5
+612,farita,adjective,tehty,149.5
+613,okupata,adjective,kiireinen,149.4
+614,ovo,noun,muna,149.4
+615,projekto,noun,"hanke, projekti",149.2
+616,starigi,verb,pystyttää,148.8
+617,ŝatata,adjective,"pidetty, lempi-",148.7
+618,aldoni,verb,lisätä,148.5
+619,fama,adjective,kuuluisa,148.0
+620,prezenti,verb,"esittää, esitellä",148.0
+621,aĝa,adjective,"iäkäs, -ikäinen",147.6
+622,fajro,noun,tuli,147.3
+623,bonega,adjective,erinomainen,147.1
+624,kristnasko,noun,joulu,147.0
+625,halti,verb,pysähtyä,146.6
+626,bruna,adjective,ruskea,145.8
+627,posedi,verb,omistaa,145.8
+628,diferenco,noun,ero,145.4
+629,ia,correlative,jonkinlainen,145.2
+630,penso,noun,ajatus,144.7
+631,promeni,verb,"kävellä, olla kävelyllä",144.7
+632,krei,verb,luoda,144.4
+633,erari,verb,erehtyä,144.2
+634,animo,noun,"sielu, henki",143.9
+635,danki,verb,kiittää,143.7
+636,najbaro,noun,naapuri,142.8
+637,ŝanĝiĝi,verb,muuttua,142.5
+638,flanko,noun,"puoli, sivu",142.3
+639,malbone,adverb,huonosti,142.0
+640,propono,noun,ehdotus,142.0
+641,trakti,verb,"käsitellä, kohdella",141.8
+642,neĝo,noun,lumi,141.1
+643,malvarma,adjective,kylmä,140.8
+644,usona,adjective,yhdysvaltalainen,140.3
+645,ju,particle,mitä (ju pli … des pli: mitä enemmän … sitä enemmän),139.2
+646,vilaĝo,noun,kylä,139.1
+647,enlitiĝi,verb,mennä nukkumaan,138.9
+648,edziĝi,verb,mennä naimisiin (miehestä),138.7
+649,ellitiĝi,verb,nousta sängystä,138.7
+650,proksime,adverb,lähellä,138.6
+651,registaro,noun,hallitus,138.6
+652,insulo,noun,saari,138.4
+653,rajto,noun,oikeus,138.2
+654,prefere,adverb,mieluummin,137.7
+655,aviadilo,noun,lentokone,137.2
+656,boni,verb,olla hyvä,137.2
+657,ĉapelo,noun,hattu,136.7
+658,malmulta,adjective,"vähäinen, vähän",136.3
+659,emi,verb,olla taipuvainen,136.2
+660,valori,verb,olla arvoinen,136.2
+661,inviti,verb,"kutsua (kylään, juhliin)",136.0
+662,ĉemizo,noun,paita,135.8
+663,anstataŭ,preposition,sijasta,135.5
+664,konfesi,verb,tunnustaa,135.5
+665,malaperi,verb,kadota,135.5
+666,klaso,noun,luokka,135.1
+667,facila,adjective,helppo,135.0
+668,ĉina,adjective,"kiinalainen, kiinan",134.6
+669,robo,noun,mekko,134.6
+670,vesto,noun,"vaate, vaatetus",134.4
+671,stiri,verb,ohjata,134.3
+672,terura,adjective,kauhea,134.1
+673,tuŝi,verb,koskettaa,133.8
+674,diskuti,verb,keskustella,133.2
+675,afabla,adjective,ystävällinen,133.1
+676,sufiĉi,verb,riittää,132.9
+677,interesi,verb,kiinnostaa,132.2
+678,romano,noun,romaani,132.2
+679,nuntempe,adverb,nykyään,132.0
+680,proksima,adjective,lähellä oleva,132.0
+681,malsama,adjective,erilainen,131.7
+682,okazo,noun,"tilaisuus, tapaus",131.5
+683,stelo,noun,tähti,131.4
+684,danĝera,adjective,vaarallinen,131.2
+685,viando,noun,liha,131.0
+686,kuirejo,noun,keittiö,130.8
+687,savi,verb,pelastaa,130.8
+688,horloĝo,noun,kello,130.7
+689,malŝati,verb,"olla pitämättä, vierastaa",130.3
+690,proksimume,adverb,suunnilleen,130.3
+691,relative,adverb,suhteellisesti,130.3
+692,ekiri,verb,lähteä liikkeelle,129.8
+693,mateno,noun,aamu,129.3
+694,paco,noun,rauha,129.3
+695,vespermanĝo,noun,"päivällinen, illallinen",129.3
+696,ĉie,correlative,kaikkialla,129.1
+697,espero,noun,toivo,128.8
+698,kastelo,noun,linna,128.8
+699,naturo,noun,luonto,128.6
+700,nombro,noun,"lukumäärä, luku",128.6
+701,sekreto,noun,salaisuus,128.1
+702,kampo,noun,"pelto, kenttä",127.9
+703,konsisti,verb,koostua,127.9
+704,malfermita,adjective,avoin,127.8
+705,inteligenta,adjective,älykäs,127.6
+706,celi,verb,tähdätä,127.4
+707,dento,noun,hammas,127.2
+708,vestaĵo,noun,vaatekappale,127.2
+709,luno,noun,kuu,126.7
+710,leciono,noun,oppitunti,126.2
+711,malmulte,adverb,vähän (ei paljon),126.0
+712,situi,verb,sijaita,126.0
+713,aero,noun,ilma,125.7
+714,doloro,noun,kipu,125.7
+715,forigi,verb,poistaa,125.7
+716,brako,noun,käsivarsi,125.5
+717,arto,noun,taide,125.4
+718,neniel,correlative,ei millään tavoin,125.2
+719,avo,noun,isoisä,124.5
+720,mesaĝo,noun,viesti,124.5
+721,plani,verb,suunnitella,124.3
+722,aĝi,verb,olla (tietyn) ikäinen,124.1
+723,informo,noun,"tieto, tiedote",124.1
+724,vespero,noun,ilta,124.1
+725,religio,noun,uskonto,124.0
+726,kutimi,verb,olla tapana,123.6
+727,ree,adverb,taas,123.6
+728,flava,adjective,keltainen,123.3
+729,ago,noun,"teko, toiminta",123.1
+730,universitato,noun,yliopisto,122.9
+731,plezuro,noun,"mielihyvä, nautinto",122.6
+732,rusa,adjective,"venäläinen, venäjän",122.4
+733,sako,noun,"säkki, pussi",122.4
+734,revo,noun,unelma (haave),121.9
+735,daŭrigi,verb,jatkaa,121.7
+736,manĝo,noun,ateria,121.7
+737,biblioteko,noun,kirjasto,121.6
+738,foje,adverb,"kerran, joskus",121.6
+739,interesiĝi,verb,"kiinnostua, olla kiinnostunut",121.6
+740,onklo,noun,"setä, eno",121.6
+741,mallonga,adjective,lyhyt,121.4
+742,nutraĵo,noun,"ravinto, ruoka",121.4
+743,fremda,adjective,"vieras, ulkomainen",121.2
+744,ripari,verb,korjata,120.9
+745,sperto,noun,kokemus,120.5
+746,taso,noun,kuppi,120.2
+747,ŝajnigi,verb,teeskennellä,120.0
+748,konduti,verb,käyttäytyä,119.7
+749,soni,verb,"kuulostaa, soida",119.7
+750,rapidi,verb,kiirehtiä,119.5
+751,konservi,verb,säilyttää,119.2
+752,tria,adjective,kolmas,119.2
+753,rilato,noun,suhde,119.0
+754,malkovri,verb,"löytää (uutta), saada selville",118.8
+755,vekiĝi,verb,herätä,118.7
+756,amuza,adjective,hauska,118.1
+757,pardono,noun,anteeksianto,117.6
+758,elteni,verb,"kestää, sietää",117.5
+759,diversa,adjective,monenlainen,117.3
+760,lago,noun,järvi,117.3
+761,partopreni,verb,osallistua,117.1
+762,koleri,verb,olla vihainen,116.9
+763,saĝa,adjective,viisas,116.8
+764,dika,adjective,"paksu, lihava",116.4
+765,cent,numeral,sata,116.3
+766,teamo,noun,"tiimi, joukkue",116.1
+767,kunveno,noun,kokous,115.9
+768,agrabla,adjective,miellyttävä,115.7
+769,butiko,noun,kauppa,115.7
+770,konduto,noun,käytös,115.7
+771,eblo,noun,mahdollisuus,115.2
+772,scio,noun,"tieto, tietämys",115.2
+773,konsili,verb,neuvoa,115.1
+774,multekosta,adjective,kallis,115.1
+775,danĝero,noun,vaara,114.9
+776,pura,adjective,puhdas,114.7
+777,bruo,noun,melu,114.5
+778,esprimi,verb,ilmaista,114.5
+779,timo,noun,pelko,114.5
+780,deziro,noun,toive,114.4
+781,planedo,noun,planeetta,114.4
+782,ĉefurbo,noun,pääkaupunki,114.2
+783,kalkuli,verb,laskea,114.2
+784,mortinta,adjective,kuollut,114.2
+785,malofte,adverb,harvoin,114.0
+786,silenti,verb,olla hiljaa,114.0
+787,taŭgi,verb,sopia,113.9
+788,buŝo,noun,suu,113.5
+789,malrapide,adverb,hitaasti,113.5
+790,dolori,verb,"sattua, tehdä kipeää",113.3
+791,hejmtasko,noun,kotitehtävä,113.3
+792,estro,noun,"johtaja, pomo",113.0
+793,renkontiĝi,verb,tavata toisensa,113.0
+794,rozo,noun,ruusu,112.8
+795,orelo,noun,korva,112.7
+796,konata,adjective,tuttu,112.1
+797,grupo,noun,ryhmä,112.0
+798,kioma,adjective,monesko (kioma horo: paljonko kello on),112.0
+799,solvo,noun,ratkaisu,112.0
+800,somero,noun,kesä,112.0
+801,ŝerco,noun,vitsi,111.8
+802,hispana,adjective,"espanjalainen, espanjan",111.5
+803,sep,numeral,seitsemän,111.3
+804,posteno,noun,"virka, toimi",111.1
+805,sciigi,verb,"ilmoittaa, kertoa",111.1
+806,freneza,adjective,hullu,110.9
+807,plendi,verb,valittaa,110.9
+808,kontroli,verb,"tarkistaa, valvoa",110.4
+809,junulo,noun,"nuori (henkilö), nuorukainen",110.1
+810,prezidanto,noun,"presidentti, puheenjohtaja",110.1
+811,ferio,noun,loma,109.7
+812,kontenta,adjective,tyytyväinen,109.1
+813,mensogo,noun,valhe,109.1
+814,ie,correlative,jossakin,108.7
+815,neniom,correlative,ei lainkaan,108.7
+816,stacidomo,noun,rautatieasema,108.7
+817,ŝtono,noun,kivi,108.7
+818,surmeti,verb,"panna päälle, pukea",108.7
+819,gazeto,noun,"sanomalehti, aikakauslehti",108.5
+820,kruro,noun,jalka (säärestä lonkkaan),108.5
+821,medikamento,noun,lääke,108.5
+822,malgraŭ,preposition,huolimatta,108.4
+823,ĉarma,adjective,ihastuttava,107.9
+824,maljunulo,noun,vanha mies,107.9
+825,bati,verb,lyödä,107.7
+826,france,adverb,ranskaksi,107.7
+827,avino,noun,isoäiti,107.3
+828,jarcento,noun,vuosisata,107.2
+829,levi,verb,nostaa,107.2
+830,gasto,noun,vieras (kutsuttu),107.0
+831,meriti,verb,ansaita (olla jonkin arvoinen),107.0
+832,aliulo,noun,joku toinen,106.8
+833,komenco,noun,alku,106.8
+834,malfacili,verb,olla vaikea,106.8
+835,belega,adjective,upea,106.7
+836,paĉjo,noun,isi,106.7
+837,posttagmeze,adverb,iltapäivällä,106.7
+838,edziniĝi,verb,mennä naimisiin (naisesta),106.5
+839,tranĉilo,noun,veitsi,106.5
+840,dependi,verb,riippua,106.3
+841,menso,noun,mieli,106.3
+842,botelo,noun,pullo,106.0
+843,donaci,verb,"antaa lahjaksi, lahjoittaa",106.0
+844,fojfoje,adverb,silloin tällöin,106.0
+845,koramikino,noun,tyttöystävä,106.0
+846,griza,adjective,harmaa,105.8
+847,konscii,verb,olla tietoinen,105.5
+848,ponto,noun,silta,105.3
+849,rekoni,verb,tunnistaa,105.3
+850,batali,verb,taistella,104.9
+851,disponi,verb,"olla käytettävissään, pitää hallussaan",104.9
+852,malsanulejo,noun,sairaala,104.9
+853,formo,noun,muoto,104.8
+854,ene,adverb,sisällä,104.3
+855,drinki,verb,juoda (alkoholia),103.9
+856,enhavi,verb,sisältää,103.7
+857,klopodi,verb,"pyrkiä, nähdä vaivaa",103.7
+858,veri,verb,olla totta,103.7
+859,ĝustatempe,adverb,ajoissa,103.6
+860,eskapi,verb,paeta,103.4
+861,krii,verb,huutaa,103.4
+862,kaŭzo,noun,"syy, aiheuttaja",103.1
+863,ordo,noun,järjestys,103.1
+864,supo,noun,keitto,103.1
+865,okupita,adjective,"varattu, kiireinen",102.9
+866,enamiĝi,verb,rakastua,102.7
+867,forte,adverb,voimakkaasti,102.7
+868,politiko,noun,politiikka,102.7
+869,bongusta,adjective,maukas,102.4
+870,televido,noun,televisio,102.4
+871,entrepreno,noun,"yritys, hanke",102.0
+872,peco,noun,"pala, kappale",102.0
+873,turni,verb,kääntää (suuntaa),102.0
+874,klare,adverb,selvästi,101.9
+875,mirinda,adjective,ihmeellinen,101.7
+876,marŝi,verb,"kävellä, marssia",101.3
+877,rideti,verb,hymyillä,101.3
+878,ĉefa,adjective,"pää-, tärkein",101.0
+879,fermita,adjective,suljettu,101.0
+880,observi,verb,"havainnoida, tarkkailla",100.8
+881,papero,noun,paperi,100.8
+882,ties,correlative,"tuon, sen (omistaja: ties libro = tuon kirja)",100.8
+883,sonĝo,noun,uni,100.5
+884,teksto,noun,teksti,100.5
+885,demeti,verb,"ottaa pois, laskea alas",100.3
+886,akompani,verb,"saattaa, säestää",100.1
+887,antikva,adjective,"antiikin, ikivanha",100.1
+888,aserti,verb,väittää,100.1
+889,ŝtato,noun,valtio,99.8
+890,elekto,noun,"valinta, vaali",99.6
+891,ĝojo,noun,ilo,99.6
+892,maltrafi,verb,"olla osumatta, jäädä paitsi",99.6
+893,ok,numeral,kahdeksan,99.6
+894,traduko,noun,käännös,99.6
+895,rimedo,noun,keino,99.1
+896,ripozi,verb,levätä,98.9
+897,malriĉa,adjective,köyhä,98.8
+898,rapida,adjective,nopea,98.8
+899,regiono,noun,alue,98.6
+900,banko,noun,pankki,97.9
+901,lundo,noun,maanantai,97.9
+902,kutimo,noun,"tapa, tottumus",97.6
+903,malsati,verb,olla nälkäinen,97.4
+904,scienco,noun,tiede,97.2
+905,sekva,adjective,seuraava,96.5
+906,subteni,verb,tukea,96.4
+907,preĝejo,noun,kirkko,95.7
+908,sistemo,noun,järjestelmä,95.7
+909,superi,verb,"ylittää, olla parempi kuin",95.7
+910,konvinki,verb,vakuuttaa,95.5
+911,malproksime,adverb,kaukana,95.5
+912,vintro,noun,talvi,95.3
+913,saluto,noun,tervehdys,95.2
+914,miliono,noun,miljoona,95.0
+915,matematiko,noun,matematiikka,94.8
+916,soldato,noun,sotilas,94.8
+917,firmao,noun,yritys,94.7
+918,frapi,verb,"iskeä, kolkuttaa",94.7
+919,grandega,adjective,valtava,94.7
+920,kompreneble,adverb,tietysti,94.7
+921,kulturo,noun,kulttuuri,94.7
+922,mendi,verb,tilata,94.7
+923,supre,adverb,ylhäällä,94.7
+924,kapablo,noun,kyky,94.5
+925,raporto,noun,raportti,94.3
+926,veki,verb,herättää,94.3
+927,komuna,adjective,yhteinen,94.1
+928,okulvitro,noun,silmälasit,94.1
+929,loĝejo,noun,asunto,94.0
+930,kara,adjective,"rakas, kallis",93.8
+931,paŝo,noun,askel,93.8
+932,sango,noun,veri,93.8
+933,sorto,noun,kohtalo,93.8
+934,homaro,noun,ihmiskunta,93.6
+935,malhelpi,verb,"estää, haitata",93.6
+936,bileto,noun,lippu,93.1
+937,kinejo,noun,elokuvateatteri,92.8
+938,eksterlande,adverb,ulkomailla,92.6
+939,sperti,verb,kokea,92.6
+940,memoro,noun,muisti,92.4
+941,nutri,verb,ruokkia,92.4
+942,serioza,adjective,vakava,92.4
+943,artikolo,noun,artikkeli,92.3
+944,hararo,noun,hiukset,92.3
+945,kolekti,verb,kerätä,91.9
+946,libereco,noun,vapaus,91.9
+947,trans,preposition,"yli, toisella puolella",91.9
+948,mantelo,noun,"takki, viitta",91.7
+949,sukero,noun,sokeri,91.7
+950,samtempe,adverb,samaan aikaan,91.6
+951,nubo,noun,pilvi,91.2
+952,internacia,adjective,kansainvälinen,91.1
+953,koncerne,adverb,"koskien, mitä tulee (johonkin)",91.1
+954,perfekta,adjective,täydellinen,91.1
+955,sidiĝi,verb,istuutua,91.1
+956,utili,verb,olla hyödyksi,91.1
+957,parolado,noun,puhe,90.9
+958,tagmanĝo,noun,lounas,90.9
+959,malplena,adjective,tyhjä,90.7
+960,rigardo,noun,katse,90.7
+961,freŝa,adjective,tuore,90.5
+962,premi,verb,painaa,90.5
+963,devo,noun,velvollisuus,90.2
+964,haltigi,verb,pysäyttää,90.2
+965,malsukcesi,verb,epäonnistua,90.2
+966,krimo,noun,rikos,90.0
+967,manko,noun,puute,90.0
+968,adreso,noun,osoite,89.9
+969,socio,noun,yhteiskunta,89.9
+970,sesa,adjective,kuudes,89.7
+971,trompi,verb,pettää,89.7
+972,ĵurnalo,noun,sanomalehti,89.5
+973,promeso,noun,lupaus,89.5
+974,malsani,verb,olla sairas,89.3
+975,nazo,noun,nenä,89.3
+976,utila,adjective,hyödyllinen,89.3
+977,itala,adjective,"italialainen, italian",89.0
+978,stacio,noun,asema,89.0
+979,fieri,verb,olla ylpeä,88.7
+980,kurso,noun,kurssi,88.5
+981,armilo,noun,ase,88.3
+982,prizorgi,verb,"huolehtia, hoitaa",88.1
+983,advokato,noun,asianajaja,88.0
+984,flughaveno,noun,lentokenttä,88.0
+985,numero,noun,numero,88.0
+986,dubi,verb,epäillä,87.8
+987,plenigi,verb,täyttää (täyteen),87.8
+988,verko,noun,teos,87.8
+989,eŭropa,adjective,eurooppalainen,87.5
+990,tagmanĝi,verb,syödä lounasta,87.5
+991,antaŭa,adjective,edellinen,87.1
+992,maltrankviliĝi,verb,tulla levottomaksi,87.1
+993,protekti,verb,suojella,87.1
+994,redoni,verb,antaa takaisin,87.1
+995,malfacilaĵo,noun,vaikeus,86.8
+996,natura,adjective,luonnollinen,86.8
+997,necesa,adjective,tarpeellinen,86.8
+998,taŭga,adjective,sopiva,86.6
+999,malbono,noun,paha,86.4
+1000,fingro,noun,sormi,86.3

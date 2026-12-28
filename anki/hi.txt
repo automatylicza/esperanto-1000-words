@@ -1,0 +1,1000 @@
+la	निश्चयवाचक उपपद (अंग्रेज़ी “the” जैसा)
+mi	मैं, मुझे
+esti	होना
+vi	तुम, आप
+ne	नहीं, न
+li	वह (पुरुष), उसे
+de	का, से, द्वारा
+al	को, की ओर
+en	में
+ke	कि
+kaj	और
+tio	वह (चीज़)
+ĉu	क्या (हाँ/नहीं वाले सवाल की शुरुआत में); कि … या नहीं
+ni	हम, हमें
+ŝi	वह (स्त्री), उसे
+tiu	वह, वह वाला
+mia	मेरा
+por	के लिए
+povi	सकना, समर्थ होना
+kiu	कौन, जो
+havi	के पास होना, रखना
+ili	वे, उन्हें
+ĉi	यह, यहाँ (tiu ĉi जैसे रूपों में)
+ĝi	यह, वह (वस्तु या जानवर)
+sia	अपना (केवल अन्य पुरुष के कर्ता का)
+pri	के बारे में
+fari	करना, बनाना
+kio	क्या, जो (चीज़)
+via	तुम्हारा, आपका
+diri	कहना, बताना
+voli	चाहना
+pli	ज़्यादा, और अधिक
+kun	के साथ
+kiel	कैसे, जैसे
+scii	जानना (कोई तथ्य)
+oni	लोग (सामान्य रूप से)
+ĉiu	हर एक, हर कोई
+da	का (मात्रा के बाद)
+devi	करना पड़ना, करना चाहिए
+iri	जाना
+tie	वहाँ
+sed	लेकिन, पर
+kiam	कब, जब
+tre	बहुत (विशेषण या क्रियाविशेषण से पहले)
+el	में से, से बाहर
+se	अगर, यदि
+ŝati	पसंद करना
+ol	से (तुलना में)
+lia	उसका (पुरुष का)
+paroli	बोलना, बात करना
+nur	केवल, सिर्फ़
+vidi	देखना
+sur	पर, के ऊपर (सटकर)
+plej	सबसे
+homo	इंसान, मनुष्य
+per	से, के ज़रिए
+bona	अच्छा
+unu	एक
+je	सामान्य पूर्वसर्ग (je la tria: तीन बजे)
+nia	हमारा
+veni	आना
+dum	के दौरान, जब तक
+alia	अन्य, दूसरा (अलग)
+kial	क्यों
+io	कुछ, कोई चीज़
+nun	अब
+kredi	मानना, विश्वास करना
+tiel	इस तरह, ऐसे
+pro	के कारण
+jam	पहले ही, पहले से
+neniam	कभी नहीं
+bone	अच्छी तरह, ठीक से
+kie	कहाँ, जहाँ
+si	खुद, अपने आप (केवल अन्य पुरुष के कर्ता के लिए)
+iu	कोई
+ĉio	सब कुछ
+ankoraŭ	अभी भी, अब तक
+tempo	समय
+ĉiam	हमेशा
+pensi	सोचना
+granda	बड़ा
+multa	बहुत सारा, अनेक
+manĝi	खाना
+bezoni	की ज़रूरत होना
+aŭ	या
+antaŭ	से पहले, के सामने
+neniu	कोई नहीं
+libro	किताब
+infano	बच्चा
+jaro	साल, वर्ष
+lingvo	भाषा
+multe	बहुत (मात्रा में)
+kiom	कितना, जितना
+vere	सच में, वाकई
+vivo	जीवन, ज़िंदगी
+tago	दिन
+okazi	घटित होना, (घटना) होना
+ŝia	उसका (स्त्री का)
+trovi	ढूँढ लेना, पाना
+du	दो
+doni	देना
+post	के बाद, के पीछे
+domo	घर, मकान
+ĉe	के यहाँ, के पास, पर
+nenio	कुछ नहीं
+hodiaŭ	आज
+tro	बहुत ज़्यादा, अत्यधिक
+ankaŭ	भी
+plu	आगे, और (ne plu: अब और नहीं)
+helpi	मदद करना
+aĉeti	खरीदना
+resti	बने रहना, रह जाना
+mono	पैसा, धन
+afero	बात, मामला
+ĉar	क्योंकि
+amiko	दोस्त
+bela	सुंदर
+nova	नया
+tute	बिल्कुल, पूरी तरह से
+peti	माँगना, अनुरोध करना
+kompreni	समझना
+eĉ	यहाँ तक कि
+tuta	पूरा, समूचा
+bonvoli	कृपा करना (bonvolu: कृपया)
+laboro	काम, नौकरी
+labori	काम करना
+ĝis	तक
+jen	यह रहा, देखिए
+vivi	जीना, जीवित रहना
+iom	कुछ, थोड़ा
+atendi	इंतज़ार करना
+laŭ	के अनुसार, के किनारे-किनारे
+patro	पिता
+sen	के बिना
+rigardi	(ध्यान से) देखना
+provi	कोशिश करना, आज़माना
+lerni	सीखना
+aŭto	कार, गाड़ी
+tiom	उतना
+legi	पढ़ना
+vorto	शब्द
+tri	तीन
+kelka	कुछ (गिनती में)
+aŭdi	सुनना
+ami	प्यार करना
+loĝi	रहना, निवास करना
+horo	घंटा
+deziri	इच्छा करना, कामना करना
+ofte	अक्सर, बार-बार
+ajn	कोई भी, चाहे जो (ki- और i- वाले शब्दों के साथ)
+senti	महसूस करना
+sola	अकेला, एकमात्र
+mem	खुद, स्वयं
+mondo	दुनिया, संसार
+problemo	समस्या
+viro	पुरुष, आदमी
+hundo	कुत्ता
+kia	कैसा, जैसा
+eble	शायद, हो सकता है
+lasi	छोड़ना, करने देना
+koni	जानना (व्यक्ति या जगह को), परिचित होना
+tia	ऐसा
+ŝajni	लगना, प्रतीत होना
+hejme	घर पर
+lando	देश
+uzi	इस्तेमाल करना
+morgaŭ	कल (आने वाला)
+hieraŭ	कल (बीता हुआ)
+preni	लेना
+opinii	राय रखना, मानना
+iam	कभी (किसी समय)
+ludi	खेलना, बजाना (वाद्य)
+patrino	माँ
+virino	महिला, औरत
+ĉambro	कमरा
+inter	के बीच
+alveni	पहुँचना
+kontraŭ	के खिलाफ़, के विरुद्ध, के सामने
+ekzisti	मौजूद होना, अस्तित्व में होना
+unua	पहला
+akvo	पानी, जल
+morti	मरना
+skribi	लिखना
+lernejo	स्कूल, पाठशाला
+franca	फ़्रांसीसी, फ़्रेंच
+sukcesi	सफल होना
+ja	सचमुच, बेशक (ज़ोर देने के लिए)
+demandi	पूछना
+urbo	शहर
+foriri	चला जाना
+forgesi	भूलना
+trinki	पीना
+angla	अंग्रेज़ी
+rajti	अधिकार होना, इजाज़त होना
+do	तो, इसलिए
+frazo	वाक्य
+dek	दस
+tuj	तुरंत, अभी
+nomo	नाम
+aspekti	(किसी रूप में) दिखना, नज़र आना
+demando	सवाल, प्रश्न
+kato	बिल्ली
+iĝi	बनना, होना
+viziti	मिलने जाना, देखने जाना
+kapabli	सक्षम होना, समर्थ होना
+perdi	खोना, गँवाना
+ricevi	पाना, प्राप्त करना
+dio	ईश्वर, भगवान
+reveni	लौटना, वापस आना
+rapide	तेज़ी से
+preskaŭ	लगभग, करीब-करीब
+timi	डरना
+ilia	उनका
+sufiĉe	काफ़ी, पर्याप्त
+dormi	सोना
+longe	देर तक, लंबे समय तक
+pordo	दरवाज़ा
+knabo	लड़का
+ĉesi	बंद होना, थमना
+plaĉi	पसंद आना
+frato	भाई
+esperi	उम्मीद करना
+okulo	आँख
+komenci	शुरू करना
+mano	हाथ
+vero	सच, सत्य
+tiam	तब
+knabino	लड़की
+malbona	बुरा
+edzino	पत्नी
+renkonti	मिलना
+ideo	विचार, आइडिया
+instruisto	शिक्षक
+loko	जगह, स्थान
+simple	सरलता से, बस
+necesi	ज़रूरी होना
+filo	बेटा
+persono	व्यक्ति
+serĉi	ढूँढना
+studi	पढ़ाई करना, अध्ययन करना
+gepatro	माता या पिता
+vojo	रास्ता, सड़क
+meti	रखना
+montri	दिखाना
+baldaŭ	जल्दी ही, शीघ्र
+denove	फिर से, एक बार फिर
+juna	युवा, जवान
+lasta	आखिरी, अंतिम
+memori	याद होना, याद रखना
+ebli	संभव होना
+grava	महत्वपूर्ण, अहम
+longa	लंबा
+feliĉa	खुश, सुखी
+eraro	गलती, भूल
+amo	प्यार, प्रेम
+tra	से होकर, के आर-पार
+letero	पत्र, चिट्ठी
+atingi	(तक) पहुँचना, हासिल करना
+troviĝi	पाया जाना, (कहीं) होना
+aŭskulti	ध्यान से सुनना
+fratino	बहन
+arbo	पेड़
+apud	के बगल में, के पास
+scipovi	आना, जानना (कोई काम करना)
+nek	न, और न ही
+antaŭe	पहले
+decidi	तय करना, फ़ैसला करना
+malgranda	छोटा
+nokto	रात
+eliri	बाहर जाना, निकलना
+respondi	जवाब देना
+vespere	शाम को
+semajno	हफ़्ता, सप्ताह
+propra	अपना (निजी)
+certe	निश्चित रूप से, पक्के तौर पर
+fojo	बार
+sama	वही, समान
+vera	सच्चा, असली
+poste	बाद में
+sub	के नीचे
+familio	परिवार
+fariĝi	बनना, हो जाना
+frue	जल्दी (समय से पहले), सवेरे
+esperanto	एस्पेरांतो (भाषा)
+ĵus	अभी-अभी
+ambaŭ	दोनों
+sidi	बैठे होना
+pagi	भुगतान करना, पैसे देना
+eniri	अंदर जाना, प्रवेश करना
+alta	ऊँचा, लंबा (कद में)
+ŝanĝi	बदलना (किसी चीज़ को)
+kafo	कॉफ़ी
+kvin	पाँच
+kuracisto	डॉक्टर, चिकित्सक
+facile	आसानी से
+ekde	से (समय की शुरुआत)
+malpli	कम (तुलना में)
+helpo	मदद, सहायता
+tablo	मेज़
+ruĝa	लाल
+fenestro	खिड़की
+gravi	मायने रखना, महत्व होना
+tamen	फिर भी, तथापि
+ĉirkaŭ	के चारों ओर, लगभग
+filmo	फ़िल्म
+malnova	पुराना
+trajno	रेलगाड़ी
+rakonti	सुनाना, कहानी सुनाना
+forlasi	छोड़ देना
+koro	दिल, हृदय
+akcepti	स्वीकार करना
+tero	धरती, ज़मीन
+kanti	गीत गाना
+pasigi	बिताना
+jes	हाँ
+sendi	भेजना
+sinjoro	श्रीमान, सज्जन
+blanka	सफ़ेद
+malfermi	खोलना
+manki	कम पड़ना, कमी होना
+naĝi	तैरना
+matene	सुबह को
+opinio	राय, मत
+kvazaŭ	मानो, जैसे कि
+igi	कराना, बनाना (कारण बनना)
+mortigi	मार डालना
+preferi	ज़्यादा पसंद करना
+morto	मृत्यु, मौत
+intenci	इरादा रखना
+stari	खड़ा होना
+minuto	मिनट
+strato	सड़क, गली
+verŝajne	संभवतः
+malfacile	मुश्किल से
+floro	फूल
+teni	थामे रखना, पकड़े रहना
+kune	साथ में
+instrui	पढ़ाना, सिखाना
+fini	खत्म करना
+konsideri	मानना, विचार करना
+gajni	कमाना, जीतना
+filino	बेटी
+verda	हरा
+monato	महीना
+kapo	सिर
+dua	दूसरा (क्रम में)
+porti	उठाकर ले जाना, पहनना
+plenumi	पूरा करना
+bedaŭri	खेद होना, अफ़सोस होना
+ĉiutage	हर दिन, रोज़
+muziko	संगीत
+ĝardeno	बगीचा
+kuri	दौड़ना
+besto	जानवर, पशु
+festo	उत्सव, पार्टी
+agi	कदम उठाना, कार्रवाई करना
+historio	इतिहास
+ĉielo	आकाश, आसमान
+zorgi	चिंता करना, ध्यान रखना
+finfine	आखिरकार
+signifi	मतलब होना
+iomete	थोड़ा-सा
+manĝaĵo	खाने की चीज़
+fali	गिरना
+sekvi	पीछे चलना, अनुसरण करना
+ege	बेहद, अत्यंत
+rivero	नदी
+respondo	जवाब, उत्तर
+kutime	आम तौर पर
+telefoni	फ़ोन करना
+maniero	तरीका, ढंग
+nomi	नाम रखना, पुकारना
+klarigi	समझाना
+studento	कॉलेज या विश्वविद्यालय का छात्र
+forta	मज़बूत, ताकतवर
+milito	युद्ध, जंग
+mil	हज़ार
+birdo	पक्षी, चिड़िया
+nigra	काला
+situacio	हालत, स्थिति
+vetero	मौसम
+surhavi	पहने होना
+suno	सूरज, सूर्य
+naskiĝi	जन्म लेना, पैदा होना
+elekti	चुनना
+plia	अतिरिक्त, एक और
+kapti	पकड़ना
+malfacila	मुश्किल, कठिन
+arbaro	जंगल
+veturi	सवारी करना, गाड़ी से जाना
+momento	पल, क्षण
+danko	धन्यवाद
+kosti	कीमत होना, दाम होना
+plena	भरा हुआ, पूरा
+krom	के अलावा, को छोड़कर
+parto	हिस्सा, भाग
+fidi	भरोसा करना
+plano	योजना
+certi	यकीन होना, पक्का होना
+germana	जर्मन
+pluvi	बारिश होना
+edzo	पति
+maljuna	बूढ़ा
+mensogi	झूठ बोलना
+celo	लक्ष्य, उद्देश्य
+konsenti	सहमत होना
+permesi	इजाज़त देना
+atenti	ध्यान देना
+same	उसी तरह, वैसे ही
+japana	जापानी
+vizaĝo	चेहरा
+vendi	बेचना
+kvar	चार
+komputilo	कंप्यूटर
+certa	पक्का, निश्चित
+plori	रोना
+vino	वाइन, अंगूर की शराब
+ekstere	बाहर
+novaĵo	खबर, नई बात
+ĝia	इसका, उसका (वस्तु या जानवर का)
+malfrue	देर से
+temi	के बारे में होना
+kvankam	हालाँकि
+pano	डबलरोटी, ब्रेड, रोटी
+funkcii	चलना, काम करना (मशीन आदि का)
+fakte	असल में, दरअसल
+alporti	लाना
+pardoni	माफ़ करना
+for	दूर, परे
+ĝuste	ठीक, बिल्कुल
+kies	किसका, जिसका
+kreski	बढ़ना, उगना
+daŭri	जारी रहना, चलते रहना
+konduki	ले जाना, राह दिखाना
+lumo	रोशनी, प्रकाश
+blua	नीला
+akiri	हासिल करना, पाना
+vojaĝi	यात्रा करना
+teo	चाय
+akcidento	दुर्घटना
+riĉa	अमीर
+kaŝi	छिपाना
+ho	ओह
+pomo	सेब
+malami	नफ़रत करना
+lavi	धोना
+maro	समुद्र, सागर
+donaco	उपहार, तोहफ़ा
+ludo	खेल
+lito	बिस्तर, पलंग
+interesa	दिलचस्प
+ĉevalo	घोड़ा
+stulta	बेवकूफ़, मूर्ख
+stranga	अजीब, विचित्र
+promesi	वादा करना
+tasko	कार्य, सौंपा गया काम
+homa	मानवीय, इंसानी
+pasi	गुज़रना
+skatolo	डिब्बा, बक्सा
+fumi	धूम्रपान करना, धुआँ छोड़ना
+rimarki	गौर करना, ध्यान में आना
+traduki	अनुवाद करना
+venki	हराना, विजय पाना
+foto	तस्वीर, फ़ोटो
+popolo	जनता, (किसी राष्ट्र के) लोग
+restoracio	रेस्तराँ
+finiĝi	खत्म होना
+parko	पार्क, उद्यान
+tial	इसलिए
+buso	बस
+fermi	बंद करना
+aparteni	का होना, (किसी समूह का) हिस्सा होना
+muro	दीवार
+polico	पुलिस
+spekti	देखना (कोई प्रदर्शन)
+vojaĝo	यात्रा
+regi	शासन करना
+multo	बहुत सारा, बड़ी मात्रा
+trafi	निशाने पर लगना, जा लगना
+kaŭzi	कारण बनना
+ridi	हँसना
+unue	सबसे पहले
+venonta	आने वाला, आगामी
+ekzameno	परीक्षा
+farti	हाल होना, तबीयत होना
+lakto	दूध
+ĝui	आनंद लेना
+nomiĝi	नाम होना, कहलाना
+aperi	दिखाई देना, प्रकट होना
+ĝusta	सही
+super	के ऊपर (बिना छुए)
+malfrui	देर होना
+fiŝo	मछली
+supozi	मान लेना, अनुमान लगाना
+haro	बाल (एक बाल)
+leĝo	कानून
+ĝoji	खुश होना
+fakto	तथ्य
+ĉeesti	उपस्थित होना, हाज़िर होना
+kuŝi	लेटा होना, पड़ा होना
+imagi	कल्पना करना
+daŭre	लगातार
+pravi	सही होना
+kisi	चूमना
+oficejo	दफ़्तर
+ŝategi	बहुत पसंद करना
+ulo	आदमी, शख्स
+amikino	सहेली, महिला दोस्त
+bildo	चित्र, तस्वीर
+lernanto	विद्यार्थी, सीखने वाला
+tridek	तीस
+biciklo	साइकिल
+malsana	बीमार
+korpo	शरीर
+nokte	रात को
+plura	कई
+ŝuo	जूता
+konsilo	सलाह
+kialo	वजह, तर्क
+reĝo	राजा
+sento	एहसास, भावना
+monto	पहाड़, पर्वत
+almenaŭ	कम से कम
+apenaŭ	बमुश्किल, मुश्किल से ही
+pasinta	बीता हुआ, पिछला
+precize	ठीक-ठीक, सटीक रूप से
+nu	अच्छा, तो (बातचीत में)
+simili	जैसा दिखना, मिलना-जुलना
+voĉo	आवाज़
+voki	बुलाना, पुकारना
+suferi	कष्ट सहना, पीड़ित होना
+fino	अंत, समाप्ति
+ŝlosilo	चाबी
+komenciĝi	शुरू होना
+sukceso	सफलता
+rifuzi	मना करना, इनकार करना
+laca	थका हुआ
+glaso	गिलास
+eta	नन्हा, छोटा-सा
+konstrui	निर्माण करना, (इमारत आदि) बनाना
+preta	तैयार
+verki	रचना करना, लिखना (रचना)
+alvoki	पुकारना, आह्वान करना
+kuiri	पकाना, खाना बनाना
+dudek	बीस
+temo	विषय
+libera	आज़ाद, स्वतंत्र, खाली
+prepari	तैयार करना
+solvi	हल करना
+flugi	उड़ना
+pluvo	बारिश
+hejmo	घर, निवास
+rezulto	नतीजा, परिणाम
+ŝipo	जहाज़
+rakonto	कहानी
+telefono	फ़ोन
+ŝanco	मौका, चांस
+rompi	तोड़ना
+ŝteli	चुराना
+aĝo	उम्र, आयु
+malantaŭ	के पीछे
+feliĉo	सुख, खुशी
+eviti	बचना, टालना
+konstruaĵo	इमारत
+seĝo	कुर्सी
+ekscii	पता चलना, जान लेना
+ĵeti	फेंकना
+biero	बीयर
+purigi	साफ़ करना
+subite	अचानक
+malamiko	दुश्मन
+postuli	माँग करना, अपेक्षा रखना
+preti	तैयार होना
+vento	बहती हवा, पवन
+kanto	गीत, गाना
+prezo	कीमत, दाम
+dolaro	डॉलर
+des	उतना (ju pli … des pli: जितना ज़्यादा … उतना ज़्यादा)
+sano	स्वास्थ्य, सेहत
+ŝajne	लगता है, प्रतीत होता है
+sinjorino	श्रीमती, महोदया
+kuko	केक
+forto	ताकत, शक्ति
+vortaro	शब्दकोश
+hotelo	होटल
+decido	फ़ैसला, निर्णय
+ĝeni	परेशान करना, तंग करना
+rezigni	हार मान लेना, त्याग देना
+fine	अंत में, आखिर में
+frukto	फल
+panjo	माँ, मम्मी
+danci	नाचना
+simpla	सरल, साधारण
+duono	आधा, आधा हिस्सा
+proponi	प्रस्ताव रखना, सुझाना
+scivoli	जिज्ञासा होना, जानने की इच्छा होना
+koloro	रंग
+malsano	बीमारी
+varma	गर्म
+reiri	वापस जाना
+kelkfoje	कभी-कभी
+bebo	शिशु, नन्हा बच्चा
+pripensi	सोच-विचार करना
+aĵo	चीज़, वस्तु
+piedo	पैर
+nepre	ज़रूर, हर हाल में
+bedaŭrinde	दुर्भाग्य से, अफ़सोस की बात है कि
+folio	पत्ता, पन्ना
+regulo	नियम
+ses	छह
+estonteco	भविष्य
+farita	किया हुआ, बना हुआ
+okupata	व्यस्त
+ovo	अंडा
+projekto	परियोजना, योजना
+starigi	खड़ा करना, स्थापित करना
+ŝatata	पसंदीदा
+aldoni	जोड़ना
+fama	मशहूर, प्रसिद्ध
+prezenti	प्रस्तुत करना, पेश करना
+aĝa	(इतनी) उम्र का, उम्रदराज़
+fajro	आग
+bonega	बहुत बढ़िया, उत्कृष्ट
+kristnasko	क्रिसमस
+halti	रुकना, ठहर जाना
+bruna	भूरा
+posedi	मालिक होना, रखना
+diferenco	फ़र्क, अंतर
+ia	किसी तरह का
+penso	सोच, विचार
+promeni	टहलना
+krei	सृजन करना, बनाना
+erari	गलती करना, भूल करना
+animo	आत्मा, मन
+danki	धन्यवाद देना
+najbaro	पड़ोसी
+ŝanĝiĝi	बदलना (अपने आप)
+flanko	तरफ़, ओर
+malbone	बुरी तरह, खराब ढंग से
+propono	प्रस्ताव, सुझाव
+trakti	(किसी से) बर्ताव करना, निपटना
+neĝo	बर्फ़
+malvarma	ठंडा
+usona	अमेरिकी
+ju	जितना (ju pli … des pli: जितना ज़्यादा … उतना ज़्यादा)
+vilaĝo	गाँव
+enlitiĝi	सोने जाना, बिस्तर पर जाना
+edziĝi	शादी करना (पुरुष का)
+ellitiĝi	बिस्तर से उठना
+proksime	पास में
+registaro	सरकार
+insulo	द्वीप
+rajto	अधिकार
+prefere	बेहतर होगा कि
+aviadilo	हवाई जहाज़
+boni	अच्छा होना
+ĉapelo	टोपी
+malmulta	थोड़ा, कम (संज्ञा के साथ)
+emi	झुकाव होना, प्रवृत्ति होना
+valori	मूल्य रखना, के लायक होना
+inviti	आमंत्रित करना, न्योता देना
+ĉemizo	कमीज़
+anstataŭ	की जगह, के बजाय
+konfesi	कबूल करना, (गलती) मान लेना
+malaperi	गायब होना
+klaso	कक्षा
+facila	आसान
+ĉina	चीनी (चीन का)
+robo	पोशाक, गाउन
+vesto	कपड़ा, परिधान
+stiri	चलाना, दिशा देना
+terura	भयानक, डरावना
+tuŝi	छूना
+diskuti	चर्चा करना, बहस करना
+afabla	मिलनसार, दयालु
+sufiĉi	काफ़ी होना
+interesi	दिलचस्पी जगाना
+romano	उपन्यास
+nuntempe	आजकल
+proksima	नज़दीकी, पास का
+malsama	अलग, भिन्न
+okazo	अवसर, प्रसंग
+stelo	तारा, सितारा
+danĝera	खतरनाक
+viando	मांस, गोश्त
+kuirejo	रसोईघर
+savi	बचाना
+horloĝo	घड़ी
+malŝati	नापसंद करना
+proksimume	लगभग, तकरीबन
+relative	अपेक्षाकृत
+ekiri	रवाना होना, निकल पड़ना
+mateno	सुबह
+paco	शांति
+vespermanĝo	रात का खाना
+ĉie	हर जगह
+espero	उम्मीद, आशा
+kastelo	किला, महल
+naturo	प्रकृति
+nombro	संख्या
+sekreto	राज़, रहस्य
+kampo	खेत, मैदान
+konsisti	से बना होना
+malfermita	खुला हुआ
+inteligenta	बुद्धिमान
+celi	निशाना लगाना, लक्ष्य रखना
+dento	दाँत
+vestaĵo	वस्त्र, पहनने का कपड़ा
+luno	चाँद, चंद्रमा
+leciono	पाठ
+malmulte	थोड़ा, कम (क्रिया के साथ)
+situi	स्थित होना
+aero	हवा (साँस लेने की), वायु
+doloro	दर्द
+forigi	हटाना, दूर करना
+brako	बाँह
+arto	कला
+neniel	किसी तरह नहीं
+avo	दादा / नाना
+mesaĝo	संदेश
+plani	योजना बनाना
+aĝi	उम्र होना
+informo	जानकारी, सूचना
+vespero	शाम
+religio	धर्म
+kutimi	आदत होना, आम तौर पर करना
+ree	फिर, दोबारा
+flava	पीला
+ago	कृत्य, कार्रवाई
+universitato	विश्वविद्यालय
+plezuro	आनंद, मज़ा
+rusa	रूसी
+sako	थैला, बोरा
+revo	सपना (मन की चाह)
+daŭrigi	जारी रखना
+manĝo	भोजन
+biblioteko	पुस्तकालय, लाइब्रेरी
+foje	एक बार, कभी
+interesiĝi	दिलचस्पी रखना
+onklo	चाचा / मामा
+mallonga	छोटा, संक्षिप्त
+nutraĵo	आहार, खाद्य पदार्थ
+fremda	विदेशी, पराया, अजनबी
+ripari	मरम्मत करना
+sperto	अनुभव
+taso	प्याला, कप
+ŝajnigi	दिखावा करना, बहाना करना
+konduti	व्यवहार करना
+soni	आवाज़ आना, सुनाई देना
+rapidi	जल्दी करना
+konservi	सँभालकर रखना, संरक्षित करना
+tria	तीसरा
+rilato	रिश्ता, संबंध
+malkovri	खोज निकालना, पता लगाना
+vekiĝi	जागना, नींद से उठना
+amuza	मज़ेदार
+pardono	माफ़ी, क्षमा
+elteni	सहना, बर्दाश्त करना
+diversa	अलग-अलग, तरह-तरह का
+lago	झील
+partopreni	हिस्सा लेना
+koleri	गुस्सा होना
+saĝa	समझदार, बुद्धिमान
+dika	मोटा
+cent	सौ
+teamo	टीम, दल
+kunveno	बैठक, सभा
+agrabla	सुखद, मनभावन
+butiko	दुकान
+konduto	व्यवहार, आचरण
+eblo	संभावना
+scio	ज्ञान, जानकारी
+konsili	सलाह देना
+multekosta	महँगा
+danĝero	खतरा
+pura	साफ़, शुद्ध
+bruo	शोर
+esprimi	व्यक्त करना, ज़ाहिर करना
+timo	डर
+deziro	इच्छा, चाह
+planedo	ग्रह
+ĉefurbo	राजधानी
+kalkuli	गिनना, गणना करना
+mortinta	मरा हुआ, दिवंगत
+malofte	बहुत कम, शायद ही कभी
+silenti	चुप रहना
+taŭgi	उपयुक्त होना, ठीक बैठना
+buŝo	मुँह
+malrapide	धीरे-धीरे
+dolori	दर्द होना
+hejmtasko	गृहकार्य, होमवर्क
+estro	नेता, मुखिया
+renkontiĝi	एक-दूसरे से मिलना
+rozo	गुलाब
+orelo	कान
+konata	जाना-पहचाना
+grupo	समूह, दल
+kioma	कौन-सा (क्रम में)
+solvo	हल, समाधान
+somero	गर्मी का मौसम
+ŝerco	मज़ाक, चुटकुला
+hispana	स्पेनी, स्पेनिश
+sep	सात
+posteno	पद, नौकरी
+sciigi	सूचित करना, खबर देना
+freneza	पागल
+plendi	शिकायत करना
+kontroli	जाँचना, नियंत्रण करना
+junulo	युवक, नौजवान
+prezidanto	अध्यक्ष, राष्ट्रपति
+ferio	छुट्टी
+kontenta	संतुष्ट, खुश
+mensogo	झूठ
+ie	कहीं
+neniom	बिल्कुल नहीं, ज़रा भी नहीं
+stacidomo	रेलवे स्टेशन
+ŝtono	पत्थर
+surmeti	पहनना, ऊपर रखना
+gazeto	अखबार, पत्रिका
+kruro	टाँग
+medikamento	दवा
+malgraŭ	के बावजूद
+ĉarma	आकर्षक, मनमोहक
+maljunulo	बूढ़ा आदमी
+bati	पीटना, मारना
+france	फ़्रेंच में
+avino	दादी / नानी
+jarcento	सदी
+levi	उठाना
+gasto	मेहमान, अतिथि
+meriti	के योग्य होना
+aliulo	कोई और
+komenco	शुरुआत
+malfacili	मुश्किल होना
+belega	बेहद सुंदर
+paĉjo	पापा, पिताजी
+posttagmeze	दोपहर बाद
+edziniĝi	शादी करना (स्त्री का)
+tranĉilo	चाकू
+dependi	निर्भर होना
+menso	मन, दिमाग
+botelo	बोतल
+donaci	उपहार देना
+fojfoje	बीच-बीच में, यदा-कदा
+koramikino	प्रेमिका, गर्लफ़्रेंड
+griza	धूसर, स्लेटी
+konscii	अवगत होना, पता होना
+ponto	पुल
+rekoni	पहचानना
+batali	लड़ना, संघर्ष करना
+disponi	अपने पास होना, उपलब्ध होना
+malsanulejo	अस्पताल
+formo	रूप, आकार
+ene	अंदर
+drinki	शराब पीना
+enhavi	शामिल होना, समाए होना
+klopodi	प्रयास करना, मेहनत करना
+veri	सच होना
+ĝustatempe	समय पर
+eskapi	भाग निकलना
+krii	चिल्लाना
+kaŭzo	कारण
+ordo	क्रम, व्यवस्था
+supo	सूप
+okupita	व्यस्त, (जगह) खाली नहीं
+enamiĝi	प्यार हो जाना
+forte	मज़बूती से, ज़ोर से
+politiko	राजनीति
+bongusta	स्वादिष्ट
+televido	टेलीविज़न
+entrepreno	उद्यम, कारोबार
+peco	टुकड़ा
+turni	मोड़ना, घुमाना
+klare	साफ़-साफ़
+mirinda	अद्भुत, अचरज भरा
+marŝi	चलना, पैदल चलना
+rideti	मुस्कुराना
+ĉefa	मुख्य, प्रधान
+fermita	बंद
+observi	निरीक्षण करना, गौर से देखना
+papero	कागज़
+ties	उसका (उस व्यक्ति या चीज़ का)
+sonĝo	सपना (नींद में)
+teksto	टेक्स्ट, लिखित सामग्री
+demeti	उतारना, नीचे रखना
+akompani	साथ जाना
+antikva	प्राचीन
+aserti	दावा करना
+ŝtato	राज्य
+elekto	चुनाव, पसंद
+ĝojo	हर्ष, खुशी
+maltrafi	चूकना
+ok	आठ
+traduko	अनुवाद
+rimedo	उपाय, साधन
+ripozi	आराम करना
+malriĉa	गरीब
+rapida	तेज़
+regiono	क्षेत्र
+banko	बैंक
+lundo	सोमवार
+kutimo	आदत, रिवाज
+malsati	भूख लगना
+scienco	विज्ञान
+sekva	अगला, इसके बाद का
+subteni	समर्थन करना, सहारा देना
+preĝejo	गिरजाघर, चर्च
+sistemo	व्यवस्था, प्रणाली
+superi	से आगे निकलना, पार करना
+konvinki	कायल करना, राज़ी करना
+malproksime	दूर
+vintro	सर्दी का मौसम
+saluto	अभिवादन
+miliono	दस लाख
+matematiko	गणित
+soldato	सैनिक
+firmao	कंपनी, फ़र्म
+frapi	खटखटाना, चोट करना
+grandega	विशाल
+kompreneble	बेशक, ज़ाहिर है
+kulturo	संस्कृति
+mendi	ऑर्डर करना, मँगवाना
+supre	ऊपर
+kapablo	क्षमता, योग्यता
+raporto	रिपोर्ट, विवरण
+veki	जगाना
+komuna	साझा, सामान्य
+okulvitro	चश्मा
+loĝejo	निवास, रहने की जगह
+kara	प्रिय
+paŝo	कदम
+sango	खून, रक्त
+sorto	किस्मत, भाग्य
+homaro	मानव-जाति, मानवता
+malhelpi	बाधा डालना, रोकना
+bileto	टिकट
+kinejo	सिनेमाघर
+eksterlande	विदेश में
+sperti	अनुभव करना
+memoro	याददाश्त, स्मृति
+nutri	खिलाना, पोषण देना
+serioza	गंभीर
+artikolo	लेख
+hararo	बाल, केश (सिर के)
+kolekti	इकट्ठा करना
+libereco	आज़ादी, स्वतंत्रता
+trans	के पार
+mantelo	कोट, लबादा
+sukero	चीनी, शक्कर
+samtempe	एक ही समय में
+nubo	बादल
+internacia	अंतरराष्ट्रीय
+koncerne	के संबंध में, को लेकर
+perfekta	परिपूर्ण, बेहतरीन
+sidiĝi	बैठ जाना
+utili	काम का होना, उपयोगी होना
+parolado	भाषण
+tagmanĝo	दोपहर का खाना
+malplena	खाली
+rigardo	नज़र, निगाह
+freŝa	ताज़ा
+premi	दबाना
+devo	कर्तव्य, फ़र्ज़
+haltigi	रोकना
+malsukcesi	असफल होना
+krimo	अपराध
+manko	कमी
+adreso	पता
+socio	समाज
+sesa	छठा
+trompi	धोखा देना
+ĵurnalo	अखबार, समाचार-पत्र
+promeso	वादा
+malsani	बीमार होना
+nazo	नाक
+utila	उपयोगी, काम का
+itala	इतालवी
+stacio	स्टेशन
+fieri	गर्व करना
+kurso	कोर्स
+armilo	हथियार
+prizorgi	देखभाल करना
+advokato	वकील
+flughaveno	हवाई अड्डा
+numero	नंबर, क्रमांक
+dubi	शक करना, संदेह करना
+plenigi	भरना
+verko	रचना, कृति
+eŭropa	यूरोपीय
+tagmanĝi	दोपहर का खाना खाना
+antaŭa	पिछला, पहले का
+maltrankviliĝi	बेचैन होना, घबराना
+protekti	रक्षा करना, सुरक्षा करना
+redoni	लौटाना, वापस देना
+malfacilaĵo	कठिनाई, मुश्किल बात
+natura	प्राकृतिक, स्वाभाविक
+necesa	ज़रूरी
+taŭga	उपयुक्त
+malbono	बुराई, बुरी बात
+fingro	उँगली

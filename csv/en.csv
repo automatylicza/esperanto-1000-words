@@ -25,7 +25,7 @@ rank,word,part_of_speech,english,per_million
 24,ĝi,pronoun,it,5272.9
 25,sia,possessive,his/her/its/their own,5229.9
 26,pri,preposition,"about, concerning",5222.0
-27,fari,verb,to do,5113.3
+27,fari,verb,"to do, to make",5113.3
 28,kio,correlative,what,5080.7
 29,via,possessive,"your, yours",4979.4
 30,diri,verb,"to say, to tell",4600.4
@@ -107,7 +107,7 @@ rank,word,part_of_speech,english,per_million
 106,hodiaŭ,adverb,today,1124.7
 107,tro,adverb,"too, too much",1119.9
 108,ankaŭ,adverb,"also, too",1112.4
-109,plu,adverb,"further, any more",1108.8
+109,plu,adverb,"further, any more (ne plu: no longer)",1108.8
 110,helpi,verb,to help,1100.0
 111,aĉeti,verb,to buy,1090.3
 112,resti,verb,"to remain, stay",1079.6
@@ -157,7 +157,7 @@ rank,word,part_of_speech,english,per_million
 156,viro,noun,man,746.3
 157,hundo,noun,dog,742.8
 158,kia,correlative,what kind of,740.1
-159,eble,adverb,possibly,738.7
+159,eble,adverb,"maybe, possibly",738.7
 160,lasi,verb,"to let, to leave",735.1
 161,koni,verb,to know (a person or place),726.9
 162,tia,correlative,"such, that kind of",725.5
@@ -201,7 +201,7 @@ rank,word,part_of_speech,english,per_million
 200,aspekti,verb,"to look, to appear",553.7
 201,demando,noun,question,550.6
 202,kato,noun,cat,550.6
-203,iĝi,verb,to become,543.6
+203,iĝi,verb,to become (cf. -iĝ-),543.6
 204,viziti,verb,to visit,533.0
 205,kapabli,verb,"to be capable of, to be able to",526.6
 206,perdi,verb,to lose,520.9
@@ -217,12 +217,12 @@ rank,word,part_of_speech,english,per_million
 216,longe,adverb,"for a long time, long",504.8
 217,pordo,noun,"door, gate",494.2
 218,knabo,noun,boy,491.5
-219,ĉesi,verb,"to stop, to cease",483.2
+219,ĉesi,verb,"to cease, to stop (doing something)",483.2
 220,plaĉi,verb,"to please, to be liked by",482.5
 221,frato,noun,brother,480.8
 222,esperi,verb,to hope,479.5
 223,okulo,noun,eye,478.9
-224,komenci,verb,"to begin, to start",476.9
+224,komenci,verb,"to begin, to start (something)",476.9
 225,mano,noun,hand,475.5
 226,vero,noun,truth,472.8
 227,tiam,correlative,"then, at that time",470.2
@@ -244,7 +244,7 @@ rank,word,part_of_speech,english,per_million
 243,meti,verb,to put,429.2
 244,montri,verb,to show,428.9
 245,baldaŭ,adverb,soon,428.7
-246,denove,adverb,again,424.9
+246,denove,adverb,"again, once more",424.9
 247,juna,adjective,young,423.9
 248,lasta,adjective,last,420.6
 249,memori,verb,to remember,417.0
@@ -255,7 +255,7 @@ rank,word,part_of_speech,english,per_million
 254,eraro,noun,"mistake, error",398.2
 255,amo,noun,love,397.0
 256,tra,preposition,through,392.2
-257,letero,noun,letter,391.3
+257,letero,noun,letter (mail),391.3
 258,atingi,verb,"to reach, to attain",388.9
 259,troviĝi,verb,to be found,388.2
 260,aŭskulti,verb,to listen,388.1
@@ -274,13 +274,13 @@ rank,word,part_of_speech,english,per_million
 273,semajno,noun,week,376.7
 274,propra,adjective,own,369.7
 275,certe,adverb,"certainly, surely",368.2
-276,fojo,noun,"time, occasion",366.8
+276,fojo,noun,"time (as in three times), occasion",366.8
 277,sama,adjective,same,366.8
 278,vera,adjective,true,362.0
 279,poste,adverb,"afterwards, later",361.0
 280,sub,preposition,"under, below",355.3
 281,familio,noun,family,355.1
-282,fariĝi,verb,to become,354.3
+282,fariĝi,verb,"to become, to turn into",354.3
 283,frue,adverb,early,350.7
 284,esperanto,noun,Esperanto (the language),349.3
 285,ĵus,adverb,just now,349.3
@@ -289,7 +289,7 @@ rank,word,part_of_speech,english,per_million
 288,pagi,verb,to pay,341.1
 289,eniri,verb,to enter,339.2
 290,alta,adjective,"high, tall",337.0
-291,ŝanĝi,verb,to change,336.1
+291,ŝanĝi,verb,to change (something),336.1
 292,kafo,noun,coffee,330.4
 293,kvin,numeral,five,330.1
 294,kuracisto,noun,doctor,329.9
@@ -304,10 +304,10 @@ rank,word,part_of_speech,english,per_million
 303,tamen,adverb,"however, nevertheless",316.7
 304,ĉirkaŭ,preposition,"around, about",313.6
 305,filmo,noun,"film, movie",312.9
-306,malnova,adjective,old,309.7
+306,malnova,adjective,old (of things),309.7
 307,trajno,noun,train,309.5
 308,rakonti,verb,to tell (a story),309.3
-309,forlasi,verb,"to leave, to abandon",309.0
+309,forlasi,verb,"to leave (someone, something), to abandon",309.0
 310,koro,noun,heart,308.0
 311,akcepti,verb,to accept,307.8
 312,tero,noun,"earth, ground",307.6
@@ -337,7 +337,7 @@ rank,word,part_of_speech,english,per_million
 336,teni,verb,"to hold, to keep",285.3
 337,kune,adverb,together,285.0
 338,instrui,verb,to teach,283.5
-339,fini,verb,"to end, finish",283.1
+339,fini,verb,"to finish, to end (something)",283.1
 340,konsideri,verb,to consider,282.8
 341,gajni,verb,"to earn, to win",281.9
 342,filino,noun,daughter,280.2
@@ -358,10 +358,10 @@ rank,word,part_of_speech,english,per_million
 357,historio,noun,history,264.1
 358,ĉielo,noun,"sky, heaven",262.5
 359,zorgi,verb,"to worry, to care",262.4
-360,finfine,adverb,"at last, finally",262.0
+360,finfine,adverb,"at last, at long last",262.0
 361,signifi,verb,to mean,260.5
 362,iomete,adverb,a little,260.0
-363,manĝaĵo,noun,food,259.3
+363,manĝaĵo,noun,food (something to eat),259.3
 364,fali,verb,to fall,259.1
 365,sekvi,verb,to follow,258.9
 366,ege,adverb,extremely,257.9
@@ -384,7 +384,7 @@ rank,word,part_of_speech,english,per_million
 383,suno,noun,sun,243.0
 384,naskiĝi,verb,to be born,242.5
 385,elekti,verb,"to choose, elect",242.1
-386,plia,adjective,"further, additional",241.3
+386,plia,adjective,"additional, further",241.3
 387,kapti,verb,to catch,240.4
 388,malfacila,adjective,"difficult, hard",240.4
 389,arbaro,noun,forest,239.6
@@ -402,7 +402,7 @@ rank,word,part_of_speech,english,per_million
 401,pluvi,verb,to rain,233.6
 402,edzo,noun,husband,232.5
 403,maljuna,adjective,old (of people),232.4
-404,mensogi,verb,to lie,232.4
+404,mensogi,verb,to lie (not tell the truth),232.4
 405,celo,noun,"goal, aim, purpose",229.6
 406,konsenti,verb,to agree,227.6
 407,permesi,verb,"to allow, to permit",226.5
@@ -414,7 +414,7 @@ rank,word,part_of_speech,english,per_million
 413,kvar,numeral,four,223.8
 414,komputilo,noun,computer,223.4
 415,certa,adjective,"certain, sure",222.9
-416,plori,verb,"to cry, weep, mourn",221.7
+416,plori,verb,"to cry, to weep",221.7
 417,vino,noun,wine,220.7
 418,ekstere,adverb,outside,220.2
 419,novaĵo,noun,"news item, novelty",219.5
@@ -443,7 +443,7 @@ rank,word,part_of_speech,english,per_million
 442,kaŝi,verb,to hide,206.5
 443,ho,interjection,oh,206.3
 444,pomo,noun,apple,206.1
-445,malami,verb,"to hate, dislike",205.6
+445,malami,verb,to hate,205.6
 446,lavi,verb,to wash,205.4
 447,maro,noun,sea,205.3
 448,donaco,noun,"gift, present",204.9
@@ -461,7 +461,7 @@ rank,word,part_of_speech,english,per_million
 460,fumi,verb,to smoke,199.4
 461,rimarki,verb,to notice,199.1
 462,traduki,verb,to translate,198.4
-463,venki,verb,to conquer,197.7
+463,venki,verb,"to defeat, to conquer",197.7
 464,foto,noun,photo,197.4
 465,popolo,noun,people (a nation),195.5
 466,restoracio,noun,restaurant,195.5
@@ -477,7 +477,7 @@ rank,word,part_of_speech,english,per_million
 476,vojaĝo,noun,"journey, trip",191.7
 477,regi,verb,to rule,190.5
 478,multo,noun,"a large amount, many",190.3
-479,trafi,verb,"to hit, to strike",190.2
+479,trafi,verb,"to hit (a target), to strike",190.2
 480,kaŭzi,verb,to cause,189.8
 481,ridi,verb,to laugh,189.5
 482,unue,adverb,"first, firstly",189.5
@@ -537,7 +537,7 @@ rank,word,part_of_speech,english,per_million
 536,rifuzi,verb,to refuse,173.2
 537,laca,adjective,tired,173.0
 538,glaso,noun,drinking glass,172.5
-539,eta,adjective,"small, little",171.8
+539,eta,adjective,"little, tiny",171.8
 540,konstrui,verb,to build,171.8
 541,preta,adjective,ready,171.3
 542,verki,verb,"to write (a work), to compose",170.8
@@ -576,7 +576,7 @@ rank,word,part_of_speech,english,per_million
 575,kanto,noun,song,157.8
 576,prezo,noun,price,157.8
 577,dolaro,noun,dollar,157.1
-578,des,particle,the (in ju pli … des pli: the more … the more),156.9
+578,des,particle,the (second part of ju pli … des pli: the more … the more),156.9
 579,sano,noun,health,156.9
 580,ŝajne,adverb,"apparently, seemingly",156.7
 581,sinjorino,noun,"Mrs, madam, lady",156.7
@@ -611,7 +611,7 @@ rank,word,part_of_speech,english,per_million
 610,ses,numeral,six,149.7
 611,estonteco,noun,future,149.5
 612,farita,adjective,"done, made",149.5
-613,okupata,adjective,busy,149.4
+613,okupata,adjective,busy (with something),149.4
 614,ovo,noun,egg,149.4
 615,projekto,noun,"project, plan",149.2
 616,starigi,verb,"to set up, to put upright",148.8
@@ -619,7 +619,7 @@ rank,word,part_of_speech,english,per_million
 618,aldoni,verb,to add,148.5
 619,fama,adjective,famous,148.0
 620,prezenti,verb,"to present, to perform",148.0
-621,aĝa,adjective,"old, aged",147.6
+621,aĝa,adjective,"aged, … years old",147.6
 622,fajro,noun,fire,147.3
 623,bonega,adjective,"excellent, great",147.1
 624,kristnasko,noun,Christmas,147.0
@@ -643,7 +643,7 @@ rank,word,part_of_speech,english,per_million
 642,neĝo,noun,snow,141.1
 643,malvarma,adjective,cold,140.8
 644,usona,adjective,American (of the USA),140.3
-645,ju,particle,the (in ju pli … des pli: the more … the more),139.2
+645,ju,particle,the (first part of ju pli … des pli: the more … the more),139.2
 646,vilaĝo,noun,village,139.1
 647,enlitiĝi,verb,to go to bed,138.9
 648,edziĝi,verb,to marry (of a man),138.7
@@ -668,7 +668,7 @@ rank,word,part_of_speech,english,per_million
 667,facila,adjective,"easy, simple",135.0
 668,ĉina,adjective,Chinese,134.6
 669,robo,noun,dress,134.6
-670,vesto,noun,garment,134.4
+670,vesto,noun,"clothing, garment",134.4
 671,stiri,verb,to steer,134.3
 672,terura,adjective,terrible,134.1
 673,tuŝi,verb,to touch,133.8
@@ -680,7 +680,7 @@ rank,word,part_of_speech,english,per_million
 679,nuntempe,adverb,nowadays,132.0
 680,proksima,adjective,"near, close",132.0
 681,malsama,adjective,different,131.7
-682,okazo,noun,"occasion, chance",131.5
+682,okazo,noun,"occasion, case",131.5
 683,stelo,noun,star,131.4
 684,danĝera,adjective,dangerous,131.2
 685,viando,noun,meat,131.0
@@ -706,7 +706,7 @@ rank,word,part_of_speech,english,per_million
 705,inteligenta,adjective,intelligent,127.6
 706,celi,verb,to aim at,127.4
 707,dento,noun,tooth,127.2
-708,vestaĵo,noun,"garment, piece of clothing",127.2
+708,vestaĵo,noun,"piece of clothing, garment",127.2
 709,luno,noun,moon,126.7
 710,leciono,noun,lesson,126.2
 711,malmulte,adverb,"little, not much",126.0
@@ -725,14 +725,14 @@ rank,word,part_of_speech,english,per_million
 724,vespero,noun,evening,124.1
 725,religio,noun,religion,124.0
 726,kutimi,verb,to be in the habit of,123.6
-727,ree,adverb,again,123.6
+727,ree,adverb,again (cf. re-),123.6
 728,flava,adjective,yellow,123.3
 729,ago,noun,"act, action",123.1
 730,universitato,noun,university,122.9
 731,plezuro,noun,pleasure,122.6
 732,rusa,adjective,Russian,122.4
 733,sako,noun,"bag, sack",122.4
-734,revo,noun,dream,121.9
+734,revo,noun,"dream (wish, daydream)",121.9
 735,daŭrigi,verb,to continue (something),121.7
 736,manĝo,noun,meal,121.7
 737,biblioteko,noun,library,121.6
@@ -740,7 +740,7 @@ rank,word,part_of_speech,english,per_million
 739,interesiĝi,verb,to be interested,121.6
 740,onklo,noun,uncle,121.6
 741,mallonga,adjective,short,121.4
-742,nutraĵo,noun,food,121.4
+742,nutraĵo,noun,"food, nourishment",121.4
 743,fremda,adjective,"foreign, strange",121.2
 744,ripari,verb,"to repair, fix",120.9
 745,sperto,noun,experience,120.5
@@ -823,7 +823,7 @@ rank,word,part_of_speech,english,per_million
 822,malgraŭ,preposition,"despite, in spite of",108.4
 823,ĉarma,adjective,charming,107.9
 824,maljunulo,noun,old man,107.9
-825,bati,verb,"to hit, to beat",107.7
+825,bati,verb,"to beat, to hit",107.7
 826,france,adverb,in French,107.7
 827,avino,noun,grandmother,107.3
 828,jarcento,noun,century,107.2
@@ -853,7 +853,7 @@ rank,word,part_of_speech,english,per_million
 852,malsanulejo,noun,hospital,104.9
 853,formo,noun,"form, shape",104.8
 854,ene,adverb,"inside, within",104.3
-855,drinki,verb,to drink,103.9
+855,drinki,verb,to drink (alcohol),103.9
 856,enhavi,verb,"to contain, include",103.7
 857,klopodi,verb,"to strive, to make an effort",103.7
 858,veri,verb,to be true,103.7
@@ -861,9 +861,9 @@ rank,word,part_of_speech,english,per_million
 860,eskapi,verb,to escape,103.4
 861,krii,verb,"to shout, to cry out",103.4
 862,kaŭzo,noun,cause,103.1
-863,ordo,noun,order,103.1
+863,ordo,noun,"order (tidiness, arrangement)",103.1
 864,supo,noun,soup,103.1
-865,okupita,adjective,busy,102.9
+865,okupita,adjective,"occupied, taken (seat); busy",102.9
 866,enamiĝi,verb,to fall in love,102.7
 867,forte,adverb,strongly,102.7
 868,politiko,noun,politics,102.7
@@ -881,13 +881,13 @@ rank,word,part_of_speech,english,per_million
 880,observi,verb,to observe,100.8
 881,papero,noun,paper,100.8
 882,ties,correlative,"that one's, of that",100.8
-883,sonĝo,noun,dream,100.5
+883,sonĝo,noun,dream (in sleep),100.5
 884,teksto,noun,text,100.5
 885,demeti,verb,"to take off, to put down",100.3
 886,akompani,verb,to accompany,100.1
 887,antikva,adjective,ancient,100.1
 888,aserti,verb,"to assert, to claim",100.1
-889,ŝtato,noun,state,99.8
+889,ŝtato,noun,state (country),99.8
 890,elekto,noun,"choice, election",99.6
 891,ĝojo,noun,joy,99.6
 892,maltrafi,verb,to miss,99.6
@@ -920,7 +920,7 @@ rank,word,part_of_speech,english,per_million
 919,grandega,adjective,huge,94.7
 920,kompreneble,adverb,"of course, naturally",94.7
 921,kulturo,noun,culture,94.7
-922,mendi,verb,to order,94.7
+922,mendi,verb,"to order (goods, food)",94.7
 923,supre,adverb,"above, up",94.7
 924,kapablo,noun,ability,94.5
 925,raporto,noun,report,94.3
@@ -970,7 +970,7 @@ rank,word,part_of_speech,english,per_million
 969,socio,noun,society,89.9
 970,sesa,adjective,sixth,89.7
 971,trompi,verb,"to deceive, cheat",89.7
-972,ĵurnalo,noun,newspaper,89.5
+972,ĵurnalo,noun,newspaper (daily),89.5
 973,promeso,noun,promise,89.5
 974,malsani,verb,to be sick,89.3
 975,nazo,noun,nose,89.3

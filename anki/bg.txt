@@ -1,0 +1,1000 @@
+la	определителен член
+mi	аз
+esti	съм
+vi	ти, вие
+ne	не
+li	той
+de	от, на (принадлежност)
+al	към, на, до
+en	в
+ke	че, да (съюз)
+kaj	и
+tio	това, онова
+ĉu	дали; ли (въпросителна частица)
+ni	ние
+ŝi	тя
+tiu	онзи, този
+mia	мой
+por	за, за да
+povi	мога
+kiu	кой, който
+havi	имам
+ili	те
+ĉi	този, тук (както в tiu ĉi)
+ĝi	той, тя, то (за предмет или животно)
+sia	свой
+pri	за, относно
+fari	правя
+kio	какво
+via	твой, ваш
+diri	казвам
+voli	искам
+pli	повече, по-
+kun	с (заедно с)
+kiel	как, като
+scii	знам (факт)
+oni	човек, хората (обобщено лице)
+ĉiu	всеки, всички
+da	предлог след количество (glaso da akvo: чаша вода)
+devi	трябва да, длъжен съм
+iri	отивам, вървя
+tie	там
+sed	но, а
+kiam	кога, когато
+tre	много (пред прилагателно или наречие)
+el	от, из (отвътре навън)
+se	ако
+ŝati	харесвам
+ol	от, отколкото (при сравнение)
+lia	негов
+paroli	говоря
+nur	само
+vidi	виждам
+sur	на, върху
+plej	най-
+homo	човек
+per	чрез, с (помощта на)
+bona	добър
+unu	един
+je	общ предлог (je la tria: в три часа)
+nia	наш
+veni	идвам
+dum	по време на, докато
+alia	друг
+kial	защо
+io	нещо
+nun	сега
+kredi	вярвам
+tiel	така, толкова
+pro	поради, заради
+jam	вече
+neniam	никога
+bone	добре
+kie	къде
+si	себе си, се, си
+iu	някой, някакъв
+ĉio	всичко
+ankoraŭ	още, все още
+tempo	време
+ĉiam	винаги
+pensi	мисля
+granda	голям
+multa	много, многоброен
+manĝi	ям
+bezoni	имам нужда от
+aŭ	или
+antaŭ	пред, преди
+neniu	никой
+libro	книга
+infano	дете
+jaro	година
+lingvo	език
+multe	много (наречие)
+kiom	колко
+vere	наистина
+vivo	живот
+tago	ден
+okazi	случвам се
+ŝia	неин
+trovi	намирам, намеря
+du	два, две
+doni	давам, дам
+post	след, зад
+domo	къща
+ĉe	при, у
+nenio	нищо
+hodiaŭ	днес
+tro	твърде, прекалено
+ankaŭ	също, и
+plu	по-нататък, още (ne plu: вече не)
+helpi	помагам
+aĉeti	купувам
+resti	оставам
+mono	пари
+afero	работа, въпрос, нещо
+ĉar	защото
+amiko	приятел
+bela	красив
+nova	нов
+tute	съвсем, напълно
+peti	моля (за нещо)
+kompreni	разбирам
+eĉ	дори
+tuta	цял
+bonvoli	имам добрината да (bonvolu: моля)
+laboro	работа, труд
+labori	работя
+ĝis	до, чак до
+jen	ето
+vivi	живея, жив съм
+iom	малко, известно количество
+atendi	чакам
+laŭ	според, по
+patro	баща
+sen	без
+rigardi	гледам
+provi	опитвам
+lerni	уча (нещо), научавам
+aŭto	кола, автомобил
+tiom	толкова
+legi	чета
+vorto	дума
+tri	три
+kelka	няколко; известен (kelka tempo: известно време)
+aŭdi	чувам
+ami	обичам
+loĝi	живея (на някое място), обитавам
+horo	час
+deziri	желая
+ofte	често
+ajn	и да е (kiu ajn: който и да е)
+senti	чувствам
+sola	сам, единствен
+mem	сам, самият (подчертаване)
+mondo	свят
+problemo	проблем
+viro	мъж
+hundo	куче
+kia	какъв
+eble	може би
+lasi	оставям, позволявам
+koni	познавам (човек или място)
+tia	такъв
+ŝajni	струва ми се, изглежда
+hejme	у дома
+lando	страна, държава
+uzi	използвам
+morgaŭ	утре
+hieraŭ	вчера
+preni	вземам
+opinii	смятам, имам мнение
+iam	някога
+ludi	играя
+patrino	майка
+virino	жена
+ĉambro	стая
+inter	между
+alveni	пристигам
+kontraŭ	срещу, против
+ekzisti	съществувам
+unua	първи
+akvo	вода
+morti	умирам
+skribi	пиша
+lernejo	училище
+franca	френски
+sukcesi	успявам
+ja	нали, все пак (подчертаване)
+demandi	питам
+urbo	град
+foriri	тръгвам си, заминавам
+forgesi	забравям
+trinki	пия
+angla	английски
+rajti	имам право, мога (разрешено)
+do	значи, така че
+frazo	изречение, фраза
+dek	десет
+tuj	веднага
+nomo	име
+aspekti	изглеждам (на вид)
+demando	въпрос
+kato	котка
+iĝi	ставам (срв. -iĝ-)
+viziti	посещавам
+kapabli	способен съм
+perdi	губя
+ricevi	получавам
+dio	Бог, бог
+reveni	връщам се
+rapide	бързо
+preskaŭ	почти
+timi	страхувам се
+ilia	техен
+sufiĉe	достатъчно
+dormi	спя
+longe	дълго
+pordo	врата
+knabo	момче
+ĉesi	преставам, спирам
+plaĉi	харесвам се (ĝi plaĉas al mi: харесва ми)
+frato	брат
+esperi	надявам се
+okulo	око
+komenci	започвам (нещо)
+mano	ръка (от китката надолу)
+vero	истина
+tiam	тогава
+knabino	момиче
+malbona	лош
+edzino	съпруга
+renkonti	срещам
+ideo	идея
+instruisto	учител
+loko	място
+simple	просто
+necesi	необходимо е
+filo	син (дете)
+persono	човек, лице
+serĉi	търся
+studi	изучавам, следвам
+gepatro	родител
+vojo	път (пътека, шосе)
+meti	слагам, поставям
+montri	показвам
+baldaŭ	скоро
+denove	отново, пак
+juna	млад
+lasta	последен
+memori	помня
+ebli	възможно е
+grava	важен
+longa	дълъг
+feliĉa	щастлив
+eraro	грешка
+amo	любов
+tra	през
+letero	писмо
+atingi	достигам
+troviĝi	намирам се
+aŭskulti	слушам
+fratino	сестра
+arbo	дърво
+apud	до, близо до
+scipovi	умея
+nek	нито
+antaŭe	преди, по-рано
+decidi	вземам решение, решавам
+malgranda	малък
+nokto	нощ
+eliri	излизам
+respondi	отговарям
+vespere	вечерта, вечер
+semajno	седмица
+propra	собствен
+certe	със сигурност, разбира се
+fojo	път (като в „два пъти“), случай
+sama	същият
+vera	истински, верен
+poste	после, по-късно
+sub	под
+familio	семейство
+fariĝi	ставам, превръщам се
+frue	рано
+esperanto	есперанто (езикът)
+ĵus	току-що
+ambaŭ	и двамата, и двете
+sidi	седя
+pagi	плащам
+eniri	влизам
+alta	висок
+ŝanĝi	променям, сменям
+kafo	кафе
+kvin	пет
+kuracisto	лекар
+facile	лесно
+ekde	от (момент във времето)
+malpli	по-малко
+helpo	помощ
+tablo	маса
+ruĝa	червен
+fenestro	прозорец
+gravi	важно е
+tamen	обаче, все пак
+ĉirkaŭ	около
+filmo	филм
+malnova	стар (за вещи)
+trajno	влак
+rakonti	разказвам
+forlasi	напускам, изоставям
+koro	сърце
+akcepti	приемам
+tero	земя
+kanti	пея
+pasigi	прекарвам (време)
+jes	да
+sendi	изпращам
+sinjoro	господин
+blanka	бял
+malfermi	отварям
+manki	липсвам
+naĝi	плувам
+matene	сутринта, сутрин
+opinio	мнение
+kvazaŭ	като че ли, сякаш
+igi	правя (някакъв), карам (да направи)
+mortigi	убивам
+preferi	предпочитам
+morto	смърт
+intenci	възнамерявам
+stari	стоя
+minuto	минута
+strato	улица
+verŝajne	вероятно
+malfacile	трудно
+floro	цвете
+teni	държа
+kune	заедно
+instrui	преподавам, уча (някого)
+fini	завършвам, свършвам
+konsideri	разглеждам, смятам (за)
+gajni	печеля
+filino	дъщеря
+verda	зелен
+monato	месец
+kapo	глава
+dua	втори
+porti	нося
+plenumi	изпълнявам
+bedaŭri	съжалявам
+ĉiutage	всеки ден, ежедневно
+muziko	музика
+ĝardeno	градина
+kuri	тичам
+besto	животно
+festo	празник, тържество
+agi	действам
+historio	история
+ĉielo	небе
+zorgi	грижа се, тревожа се
+finfine	най-после
+signifi	означавам
+iomete	малко, мъничко
+manĝaĵo	храна
+fali	падам
+sekvi	следвам
+ege	изключително
+rivero	река
+respondo	отговор
+kutime	обикновено
+telefoni	звъня по телефона
+maniero	начин
+nomi	наричам, назовавам
+klarigi	обяснявам
+studento	студент
+forta	силен
+milito	война
+mil	хиляда
+birdo	птица
+nigra	черен
+situacio	положение, ситуация
+vetero	време (метеорологично)
+surhavi	нося (дрехи), облечен съм в
+suno	слънце
+naskiĝi	раждам се
+elekti	избирам
+plia	допълнителен, още един
+kapti	хващам
+malfacila	труден
+arbaro	гора
+veturi	пътувам (с превозно средство), карам
+momento	момент
+danko	благодарност
+kosti	струвам
+plena	пълен
+krom	освен
+parto	част
+fidi	доверявам се, имам доверие
+plano	план
+certi	уверен съм
+germana	немски
+pluvi	вали дъжд
+edzo	съпруг
+maljuna	стар (за хора)
+mensogi	лъжа (глагол)
+celo	цел
+konsenti	съгласявам се
+permesi	разрешавам
+atenti	внимавам
+same	също така, еднакво
+japana	японски
+vizaĝo	лице
+vendi	продавам
+kvar	четири
+komputilo	компютър
+certa	сигурен, определен
+plori	плача
+vino	вино
+ekstere	отвън
+novaĵo	новина, новост
+ĝia	негов, неин (на предмет или животно)
+malfrue	късно
+temi	става дума (за), засяга
+kvankam	въпреки че, макар че
+pano	хляб
+funkcii	функционирам, работя
+fakte	всъщност
+alporti	донасям
+pardoni	прощавам
+for	надалеч, настрана
+ĝuste	точно, именно
+kies	чий
+kreski	раста
+daŭri	трая, продължавам (непреходно)
+konduki	водя
+lumo	светлина
+blua	син (цвят)
+akiri	придобивам, получавам
+vojaĝi	пътувам
+teo	чай
+akcidento	злополука, инцидент
+riĉa	богат
+kaŝi	крия
+ho	о, ох (междуметие)
+pomo	ябълка
+malami	мразя
+lavi	мия, пера
+maro	море
+donaco	подарък
+ludo	игра
+lito	легло
+interesa	интересен
+ĉevalo	кон
+stulta	глупав
+stranga	странен
+promesi	обещавам
+tasko	задача
+homa	човешки
+pasi	минавам, преминавам
+skatolo	кутия
+fumi	пуша
+rimarki	забелязвам
+traduki	превеждам
+venki	побеждавам
+foto	снимка
+popolo	народ
+restoracio	ресторант
+finiĝi	свършвам, приключвам (непреходно)
+parko	парк
+tial	затова
+buso	автобус
+fermi	затварям
+aparteni	принадлежа
+muro	стена
+polico	полиция
+spekti	гледам (представление)
+vojaĝo	пътуване
+regi	управлявам, властвам
+multo	голямо количество, много
+trafi	улучвам, попадам
+kaŭzi	причинявам
+ridi	смея се
+unue	първо
+venonta	следващ, идващ
+ekzameno	изпит
+farti	чувствам се (за здраве)
+lakto	мляко
+ĝui	наслаждавам се
+nomiĝi	казвам се, наричам се
+aperi	появявам се
+ĝusta	правилен, точен
+super	над
+malfrui	закъснявам
+fiŝo	риба
+supozi	предполагам
+haro	косъм, коса
+leĝo	закон
+ĝoji	радвам се
+fakto	факт
+ĉeesti	присъствам
+kuŝi	лежа
+imagi	представям си
+daŭre	непрекъснато, продължително
+pravi	прав съм
+kisi	целувам
+oficejo	офис, канцелария
+ŝategi	много харесвам, обожавам
+ulo	човек, тип
+amikino	приятелка
+bildo	картина, изображение
+lernanto	ученик
+tridek	тридесет
+biciklo	колело, велосипед
+malsana	болен
+korpo	тяло
+nokte	нощем
+plura	няколко, повече от един
+ŝuo	обувка
+konsilo	съвет
+kialo	причина (защо), основание
+reĝo	крал
+sento	чувство
+monto	планина
+almenaŭ	поне
+apenaŭ	едва
+pasinta	минал
+precize	точно, прецизно
+nu	хайде, е, добре
+simili	приличам
+voĉo	глас
+voki	викам, повиквам
+suferi	страдам
+fino	край
+ŝlosilo	ключ
+komenciĝi	започвам (непреходно)
+sukceso	успех
+rifuzi	отказвам
+laca	уморен
+glaso	чаша (стъклена)
+eta	малък, мъничък
+konstrui	строя
+preta	готов
+verki	пиша (произведение), съчинявам
+alvoki	призовавам, повиквам
+kuiri	готвя
+dudek	двадесет
+temo	тема
+libera	свободен
+prepari	подготвям, приготвям
+solvi	решавам (задача)
+flugi	летя
+pluvo	дъжд
+hejmo	дом
+rezulto	резултат
+ŝipo	кораб
+rakonto	разказ
+telefono	телефон
+ŝanco	шанс, късмет
+rompi	чупя
+ŝteli	крада
+aĝo	възраст
+malantaŭ	зад
+feliĉo	щастие
+eviti	избягвам
+konstruaĵo	сграда
+seĝo	стол
+ekscii	научавам
+ĵeti	хвърлям
+biero	бира
+purigi	чистя, почиствам
+subite	внезапно
+malamiko	враг
+postuli	изисквам
+preti	готов съм
+vento	вятър
+kanto	песен
+prezo	цена
+dolaro	долар
+des	толкова (в ju pli … des pli: колкото повече … толкова повече)
+sano	здраве
+ŝajne	привидно, изглежда
+sinjorino	госпожа
+kuko	торта, сладкиш
+forto	сила
+vortaro	речник
+hotelo	хотел
+decido	решение (избор)
+ĝeni	притеснявам, преча
+rezigni	отказвам се
+fine	накрая
+frukto	плод
+panjo	мама
+danci	танцувам
+simpla	прост
+duono	половина
+proponi	предлагам
+scivoli	любопитен съм, питам се
+koloro	цвят
+malsano	болест
+varma	топъл, горещ
+reiri	отивам обратно, връщам се
+kelkfoje	понякога
+bebo	бебе
+pripensi	обмислям
+aĵo	предмет, вещ
+piedo	крак (стъпало)
+nepre	непременно
+bedaŭrinde	за съжаление
+folio	лист
+regulo	правило
+ses	шест
+estonteco	бъдеще
+farita	направен
+okupata	зает (с нещо)
+ovo	яйце
+projekto	проект
+starigi	поставям изправено, основавам
+ŝatata	любим
+aldoni	добавям
+fama	прочут, известен
+prezenti	представям
+aĝa	на … години; възрастен
+fajro	огън
+bonega	отличен, чудесен
+kristnasko	Коледа
+halti	спирам (на място)
+bruna	кафяв
+posedi	притежавам
+diferenco	разлика
+ia	някакъв
+penso	мисъл
+promeni	разхождам се
+krei	създавам
+erari	греша
+animo	душа
+danki	благодаря
+najbaro	съсед
+ŝanĝiĝi	променям се
+flanko	страна (лява, дясна)
+malbone	зле
+propono	предложение
+trakti	отнасям се с, разглеждам
+neĝo	сняг
+malvarma	студен
+usona	американски (на САЩ)
+ju	колкото (в ju pli … des pli: колкото повече … толкова повече)
+vilaĝo	село
+enlitiĝi	лягам си
+edziĝi	женя се (казва се за мъж)
+ellitiĝi	ставам от леглото
+proksime	близо
+registaro	правителство
+insulo	остров
+rajto	право
+prefere	за предпочитане, по-скоро
+aviadilo	самолет
+boni	добър съм, добре е
+ĉapelo	шапка
+malmulta	малоброен, малко
+emi	склонен съм
+valori	имам стойност, струвам
+inviti	каня
+ĉemizo	риза
+anstataŭ	вместо
+konfesi	признавам
+malaperi	изчезвам
+klaso	клас
+facila	лесен
+ĉina	китайски
+robo	рокля
+vesto	дреха
+stiri	управлявам (с кормило)
+terura	ужасен
+tuŝi	докосвам
+diskuti	обсъждам
+afabla	любезен
+sufiĉi	достатъчен съм, стига
+interesi	интересувам
+romano	роман
+nuntempe	в наши дни
+proksima	близък
+malsama	различен (не същият)
+okazo	случай, повод
+stelo	звезда
+danĝera	опасен
+viando	месо
+kuirejo	кухня
+savi	спасявам
+horloĝo	часовник
+malŝati	не харесвам
+proksimume	приблизително
+relative	относително
+ekiri	тръгвам
+mateno	сутрин
+paco	мир
+vespermanĝo	вечеря
+ĉie	навсякъде
+espero	надежда
+kastelo	замък
+naturo	природа
+nombro	число
+sekreto	тайна
+kampo	поле
+konsisti	състоя се от
+malfermita	отворен
+inteligenta	интелигентен
+celi	целя, прицелвам се
+dento	зъб
+vestaĵo	дреха, облекло
+luno	луна
+leciono	урок
+malmulte	малко (не много)
+situi	разположен съм
+aero	въздух
+doloro	болка
+forigi	премахвам
+brako	ръка (от рамото до китката)
+arto	изкуство
+neniel	по никакъв начин
+avo	дядо
+mesaĝo	съобщение
+plani	планирам
+aĝi	на (някаква) възраст съм
+informo	информация, сведение
+vespero	вечер
+religio	религия
+kutimi	имам навик да, свикнал съм
+ree	отново (срв. re-)
+flava	жълт
+ago	действие, постъпка
+universitato	университет
+plezuro	удоволствие
+rusa	руски
+sako	чанта, торба
+revo	мечта, блян
+daŭrigi	продължавам (нещо)
+manĝo	хранене, ястие
+biblioteko	библиотека
+foje	веднъж, някога
+interesiĝi	интересувам се
+onklo	чичо, вуйчо
+mallonga	кратък
+nutraĵo	храна, хранителен продукт
+fremda	чужд
+ripari	поправям
+sperto	опит
+taso	чаша (с дръжка)
+ŝajnigi	преструвам се
+konduti	държа се
+soni	звуча
+rapidi	бързам
+konservi	запазвам, съхранявам
+tria	трети
+rilato	отношение, връзка
+malkovri	откривам
+vekiĝi	събуждам се
+amuza	забавен
+pardono	прошка
+elteni	издържам, понасям
+diversa	разнообразен, различен
+lago	езеро
+partopreni	участвам
+koleri	ядосан съм, сърдя се
+saĝa	мъдър
+dika	дебел
+cent	сто
+teamo	отбор, екип
+kunveno	събрание, среща
+agrabla	приятен
+butiko	магазин
+konduto	поведение
+eblo	възможност
+scio	знание
+konsili	съветвам
+multekosta	скъп
+danĝero	опасност
+pura	чист
+bruo	шум
+esprimi	изразявам
+timo	страх
+deziro	желание
+planedo	планета
+ĉefurbo	столица
+kalkuli	изчислявам, броя
+mortinta	мъртъв
+malofte	рядко
+silenti	мълча
+taŭgi	подхождам, годен съм
+buŝo	уста
+malrapide	бавно
+dolori	боли
+hejmtasko	домашна работа
+estro	ръководител, шеф
+renkontiĝi	срещам се (с някого)
+rozo	роза
+orelo	ухо
+konata	познат
+grupo	група
+kioma	кой по ред (kioma horo estas? = колко е часът?)
+solvo	решение (на задача)
+somero	лято
+ŝerco	шега
+hispana	испански
+sep	седем
+posteno	пост, длъжност
+sciigi	съобщавам, уведомявам
+freneza	луд
+plendi	оплаквам се
+kontroli	проверявам, контролирам
+junulo	младеж
+prezidanto	президент, председател
+ferio	ваканция
+kontenta	доволен
+mensogo	лъжа (неистина)
+ie	някъде
+neniom	ни най-малко, никакво количество
+stacidomo	гара (сграда)
+ŝtono	камък
+surmeti	обличам, слагам си
+gazeto	вестник, списание
+kruro	крак (от бедрото надолу)
+medikamento	лекарство
+malgraŭ	въпреки
+ĉarma	очарователен
+maljunulo	старец
+bati	удрям, бия
+france	на френски
+avino	баба
+jarcento	век
+levi	вдигам
+gasto	гост
+meriti	заслужавам
+aliulo	някой друг
+komenco	начало
+malfacili	трудно е
+belega	прекрасен, великолепен
+paĉjo	татко
+posttagmeze	следобед
+edziniĝi	омъжвам се (казва се за жена)
+tranĉilo	нож
+dependi	завися
+menso	ум
+botelo	бутилка
+donaci	подарявам
+fojfoje	от време на време
+koramikino	приятелка (любима)
+griza	сив
+konscii	осъзнавам, съзнавам
+ponto	мост
+rekoni	разпознавам
+batali	боря се, бия се
+disponi	разполагам
+malsanulejo	болница
+formo	форма
+ene	вътре
+drinki	пия (алкохол)
+enhavi	съдържам
+klopodi	старая се, полагам усилия
+veri	вярно е
+ĝustatempe	навреме
+eskapi	измъквам се, избягвам (от някого)
+krii	викам, крещя
+kaŭzo	причина (която предизвиква нещо)
+ordo	ред
+supo	супа
+okupita	зает (за място), окупиран
+enamiĝi	влюбвам се
+forte	силно
+politiko	политика
+bongusta	вкусен
+televido	телевизия
+entrepreno	начинание, предприятие
+peco	парче
+turni	въртя, обръщам
+klare	ясно
+mirinda	чудесен, удивителен
+marŝi	вървя, марширувам
+rideti	усмихвам се
+ĉefa	главен
+fermita	затворен
+observi	наблюдавам
+papero	хартия
+ties	на онзи (притежание)
+sonĝo	сън
+teksto	текст
+demeti	свалям, оставям
+akompani	придружавам
+antikva	древен
+aserti	твърдя
+ŝtato	държава, щат
+elekto	избор
+ĝojo	радост
+maltrafi	пропускам, не улучвам
+ok	осем
+traduko	превод
+rimedo	средство
+ripozi	почивам си
+malriĉa	беден
+rapida	бърз
+regiono	регион, област
+banko	банка
+lundo	понеделник
+kutimo	навик, обичай
+malsati	гладен съм
+scienco	наука
+sekva	следващ
+subteni	подкрепям
+preĝejo	църква
+sistemo	система
+superi	надвишавам, превъзхождам
+konvinki	убеждавам
+malproksime	далеч
+vintro	зима
+saluto	поздрав
+miliono	милион
+matematiko	математика
+soldato	войник
+firmao	фирма
+frapi	удрям, чукам
+grandega	огромен
+kompreneble	разбира се
+kulturo	култура
+mendi	поръчвам
+supre	горе
+kapablo	способност
+raporto	доклад
+veki	будя
+komuna	общ
+okulvitro	очила
+loĝejo	жилище
+kara	мил, скъп
+paŝo	стъпка
+sango	кръв
+sorto	съдба
+homaro	човечество
+malhelpi	преча, възпрепятствам
+bileto	билет
+kinejo	кино
+eksterlande	в чужбина
+sperti	изпитвам, преживявам
+memoro	памет
+nutri	храня
+serioza	сериозен
+artikolo	статия
+hararo	коса (на главата)
+kolekti	събирам
+libereco	свобода
+trans	отвъд, през
+mantelo	палто, мантия
+sukero	захар
+samtempe	едновременно
+nubo	облак
+internacia	международен
+koncerne	относно
+perfekta	съвършен
+sidiĝi	сядам
+utili	полезен съм
+parolado	реч
+tagmanĝo	обяд
+malplena	празен
+rigardo	поглед
+freŝa	пресен
+premi	натискам, притискам
+devo	задължение
+haltigi	спирам (нещо)
+malsukcesi	не успявам
+krimo	престъпление
+manko	липса
+adreso	адрес
+socio	общество
+sesa	шести
+trompi	мамя, измамвам
+ĵurnalo	вестник (всекидневник)
+promeso	обещание
+malsani	болен съм
+nazo	нос
+utila	полезен
+itala	италиански
+stacio	станция, гара
+fieri	гордея се
+kurso	курс
+armilo	оръжие
+prizorgi	грижа се за
+advokato	адвокат
+flughaveno	летище
+numero	номер
+dubi	съмнявам се
+plenigi	пълня
+verko	произведение
+eŭropa	европейски
+tagmanĝi	обядвам
+antaŭa	предишен
+maltrankviliĝi	разтревожвам се
+protekti	защитавам
+redoni	връщам, давам обратно
+malfacilaĵo	трудност
+natura	естествен, природен
+necesa	необходим
+taŭga	подходящ
+malbono	зло, нещо лошо
+fingro	пръст

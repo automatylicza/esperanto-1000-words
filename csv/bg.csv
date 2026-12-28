@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,bulgarian,per_million
+1,la,article,определителен член,60872.6
+2,mi,pronoun,аз,44461.8
+3,esti,verb,съм,40933.8
+4,vi,pronoun,"ти, вие",25023.8
+5,ne,particle,не,24162.6
+6,li,pronoun,той,16212.2
+7,de,preposition,"от, на (принадлежност)",15991.5
+8,al,preposition,"към, на, до",14901.9
+9,en,preposition,в,14241.1
+10,ke,conjunction,"че, да (съюз)",11849.6
+11,kaj,conjunction,и,11331.8
+12,tio,correlative,"това, онова",10763.0
+13,ĉu,particle,дали; ли (въпросителна частица),10352.5
+14,ni,pronoun,ние,10077.2
+15,ŝi,pronoun,тя,8607.8
+16,tiu,correlative,"онзи, този",8421.1
+17,mia,possessive,мой,7759.4
+18,por,preposition,"за, за да",7021.5
+19,povi,verb,мога,6606.7
+20,kiu,correlative,"кой, който",6485.8
+21,havi,verb,имам,6342.6
+22,ili,pronoun,те,5824.4
+23,ĉi,particle,"този, тук (както в tiu ĉi)",5538.4
+24,ĝi,pronoun,"той, тя, то (за предмет или животно)",5272.9
+25,sia,possessive,свой,5229.9
+26,pri,preposition,"за, относно",5222.0
+27,fari,verb,правя,5113.3
+28,kio,correlative,какво,5080.7
+29,via,possessive,"твой, ваш",4979.4
+30,diri,verb,казвам,4600.4
+31,voli,verb,искам,4553.1
+32,pli,adverb,"повече, по-",4279.7
+33,kun,preposition,с (заедно с),4041.4
+34,kiel,correlative,"как, като",4040.2
+35,scii,verb,знам (факт),3648.9
+36,oni,pronoun,"човек, хората (обобщено лице)",3517.9
+37,ĉiu,correlative,"всеки, всички",3377.8
+38,da,preposition,предлог след количество (glaso da akvo: чаша вода),3185.5
+39,devi,verb,"трябва да, длъжен съм",3152.1
+40,iri,verb,"отивам, вървя",3050.1
+41,tie,correlative,там,2985.3
+42,sed,conjunction,"но, а",2967.6
+43,kiam,correlative,"кога, когато",2860.3
+44,tre,adverb,много (пред прилагателно или наречие),2826.6
+45,el,preposition,"от, из (отвътре навън)",2797.5
+46,se,conjunction,ако,2632.5
+47,ŝati,verb,харесвам,2560.2
+48,ol,conjunction,"от, отколкото (при сравнение)",2485.4
+49,lia,possessive,негов,2398.3
+50,paroli,verb,говоря,2367.4
+51,nur,adverb,само,2360.0
+52,vidi,verb,виждам,2349.9
+53,sur,preposition,"на, върху",2309.1
+54,plej,adverb,най-,2189.4
+55,homo,noun,човек,2181.0
+56,per,preposition,"чрез, с (помощта на)",2181.0
+57,bona,adjective,добър,1958.4
+58,unu,numeral,един,1926.9
+59,je,preposition,общ предлог (je la tria: в три часа),1855.0
+60,nia,possessive,наш,1837.9
+61,veni,verb,идвам,1815.4
+62,dum,preposition,"по време на, докато",1759.7
+63,alia,adjective,друг,1727.1
+64,kial,correlative,защо,1704.3
+65,io,correlative,нещо,1669.7
+66,nun,adverb,сега,1629.6
+67,kredi,verb,вярвам,1629.4
+68,tiel,correlative,"така, толкова",1620.8
+69,pro,preposition,"поради, заради",1616.5
+70,jam,adverb,вече,1597.7
+71,neniam,correlative,никога,1591.3
+72,bone,adverb,добре,1587.2
+73,kie,correlative,къде,1567.1
+74,si,pronoun,"себе си, се, си",1565.4
+75,iu,correlative,"някой, някакъв",1564.6
+76,ĉio,correlative,всичко,1541.9
+77,ankoraŭ,adverb,"още, все още",1528.0
+78,tempo,noun,време,1523.1
+79,ĉiam,correlative,винаги,1495.1
+80,pensi,verb,мисля,1480.5
+81,granda,adjective,голям,1473.3
+82,multa,adjective,"много, многоброен",1448.0
+83,manĝi,verb,ям,1443.3
+84,bezoni,verb,имам нужда от,1431.7
+85,aŭ,conjunction,или,1408.2
+86,antaŭ,preposition,"пред, преди",1401.0
+87,neniu,correlative,никой,1310.1
+88,libro,noun,книга,1296.7
+89,infano,noun,дете,1290.7
+90,jaro,noun,година,1289.9
+91,lingvo,noun,език,1247.2
+92,multe,adverb,много (наречие),1222.8
+93,kiom,correlative,колко,1217.3
+94,vere,adverb,наистина,1214.6
+95,vivo,noun,живот,1210.8
+96,tago,noun,ден,1197.8
+97,okazi,verb,случвам се,1193.7
+98,ŝia,possessive,неин,1186.3
+99,trovi,verb,"намирам, намеря",1186.1
+100,du,numeral,"два, две",1185.9
+101,doni,verb,"давам, дам",1146.0
+102,post,preposition,"след, зад",1135.5
+103,domo,noun,къща,1132.8
+104,ĉe,preposition,"при, у",1130.7
+105,nenio,correlative,нищо,1129.9
+106,hodiaŭ,adverb,днес,1124.7
+107,tro,adverb,"твърде, прекалено",1119.9
+108,ankaŭ,adverb,"също, и",1112.4
+109,plu,adverb,"по-нататък, още (ne plu: вече не)",1108.8
+110,helpi,verb,помагам,1100.0
+111,aĉeti,verb,купувам,1090.3
+112,resti,verb,оставам,1079.6
+113,mono,noun,пари,1078.1
+114,afero,noun,"работа, въпрос, нещо",1074.0
+115,ĉar,conjunction,защото,1073.6
+116,amiko,noun,приятел,1040.9
+117,bela,adjective,красив,1007.4
+118,nova,adjective,нов,1001.4
+119,tute,adverb,"съвсем, напълно",999.5
+120,peti,verb,моля (за нещо),976.2
+121,kompreni,verb,разбирам,950.7
+122,eĉ,adverb,дори,940.6
+123,tuta,adjective,цял,931.3
+124,bonvoli,verb,имам добрината да (bonvolu: моля),917.2
+125,laboro,noun,"работа, труд",901.1
+126,labori,verb,работя,897.5
+127,ĝis,preposition,"до, чак до",893.4
+128,jen,particle,ето,888.6
+129,vivi,verb,"живея, жив съм",886.5
+130,iom,correlative,"малко, известно количество",879.7
+131,atendi,verb,чакам,875.2
+132,laŭ,preposition,"според, по",873.0
+133,patro,noun,баща,860.1
+134,sen,preposition,без,846.4
+135,rigardi,verb,гледам,845.7
+136,provi,verb,опитвам,845.4
+137,lerni,verb,"уча (нещо), научавам",842.3
+138,aŭto,noun,"кола, автомобил",836.6
+139,tiom,correlative,толкова,834.6
+140,legi,verb,чета,827.6
+141,vorto,noun,дума,821.7
+142,tri,numeral,три,819.5
+143,kelka,adjective,няколко; известен (kelka tempo: известно време),803.7
+144,aŭdi,verb,чувам,800.5
+145,ami,verb,обичам,792.9
+146,loĝi,verb,"живея (на някое място), обитавам",789.0
+147,horo,noun,час,784.7
+148,deziri,verb,желая,777.7
+149,ofte,adverb,често,773.4
+150,ajn,particle,и да е (kiu ajn: който и да е),765.6
+151,senti,verb,чувствам,764.4
+152,sola,adjective,"сам, единствен",758.4
+153,mem,particle,"сам, самият (подчертаване)",756.7
+154,mondo,noun,свят,752.4
+155,problemo,noun,проблем,751.6
+156,viro,noun,мъж,746.3
+157,hundo,noun,куче,742.8
+158,kia,correlative,какъв,740.1
+159,eble,adverb,може би,738.7
+160,lasi,verb,"оставям, позволявам",735.1
+161,koni,verb,познавам (човек или място),726.9
+162,tia,correlative,такъв,725.5
+163,ŝajni,verb,"струва ми се, изглежда",724.7
+164,hejme,adverb,у дома,716.1
+165,lando,noun,"страна, държава",698.8
+166,uzi,verb,използвам,697.4
+167,morgaŭ,adverb,утре,677.3
+168,hieraŭ,adverb,вчера,674.6
+169,preni,verb,вземам,672.9
+170,opinii,verb,"смятам, имам мнение",672.7
+171,iam,correlative,някога,666.7
+172,ludi,verb,играя,666.5
+173,patrino,noun,майка,663.3
+174,virino,noun,жена,662.8
+175,ĉambro,noun,стая,653.8
+176,inter,preposition,между,653.3
+177,alveni,verb,пристигам,640.0
+178,kontraŭ,preposition,"срещу, против",637.7
+179,ekzisti,verb,съществувам,635.2
+180,unua,adjective,първи,634.1
+181,akvo,noun,вода,630.7
+182,morti,verb,умирам,628.0
+183,skribi,verb,пиша,628.0
+184,lernejo,noun,училище,626.1
+185,franca,adjective,френски,625.9
+186,sukcesi,verb,успявам,624.7
+187,ja,particle,"нали, все пак (подчертаване)",619.9
+188,demandi,verb,питам,617.3
+189,urbo,noun,град,613.2
+190,foriri,verb,"тръгвам си, заминавам",611.7
+191,forgesi,verb,забравям,592.1
+192,trinki,verb,пия,588.7
+193,angla,adjective,английски,582.5
+194,rajti,verb,"имам право, мога (разрешено)",579.1
+195,do,particle,"значи, така че",576.2
+196,frazo,noun,"изречение, фраза",572.7
+197,dek,numeral,десет,568.1
+198,tuj,adverb,веднага,563.5
+199,nomo,noun,име,556.6
+200,aspekti,verb,изглеждам (на вид),553.7
+201,demando,noun,въпрос,550.6
+202,kato,noun,котка,550.6
+203,iĝi,verb,ставам (срв. -iĝ-),543.6
+204,viziti,verb,посещавам,533.0
+205,kapabli,verb,способен съм,526.6
+206,perdi,verb,губя,520.9
+207,ricevi,verb,получавам,520.1
+208,dio,noun,"Бог, бог",517.3
+209,reveni,verb,връщам се,516.8
+210,rapide,adverb,бързо,514.8
+211,preskaŭ,adverb,почти,512.0
+212,timi,verb,страхувам се,510.1
+213,ilia,possessive,техен,510.0
+214,sufiĉe,adverb,достатъчно,507.4
+215,dormi,verb,спя,505.5
+216,longe,adverb,дълго,504.8
+217,pordo,noun,врата,494.2
+218,knabo,noun,момче,491.5
+219,ĉesi,verb,"преставам, спирам",483.2
+220,plaĉi,verb,харесвам се (ĝi plaĉas al mi: харесва ми),482.5
+221,frato,noun,брат,480.8
+222,esperi,verb,надявам се,479.5
+223,okulo,noun,око,478.9
+224,komenci,verb,започвам (нещо),476.9
+225,mano,noun,ръка (от китката надолу),475.5
+226,vero,noun,истина,472.8
+227,tiam,correlative,тогава,470.2
+228,knabino,noun,момиче,469.7
+229,malbona,adjective,лош,468.3
+230,edzino,noun,съпруга,461.8
+231,renkonti,verb,срещам,461.1
+232,ideo,noun,идея,459.0
+233,instruisto,noun,учител,450.8
+234,loko,noun,място,450.8
+235,simple,adverb,просто,449.6
+236,necesi,verb,необходимо е,444.6
+237,filo,noun,син (дете),444.3
+238,persono,noun,"човек, лице",443.8
+239,serĉi,verb,търся,435.4
+240,studi,verb,"изучавам, следвам",435.0
+241,gepatro,noun,родител,431.4
+242,vojo,noun,"път (пътека, шосе)",430.6
+243,meti,verb,"слагам, поставям",429.2
+244,montri,verb,показвам,428.9
+245,baldaŭ,adverb,скоро,428.7
+246,denove,adverb,"отново, пак",424.9
+247,juna,adjective,млад,423.9
+248,lasta,adjective,последен,420.6
+249,memori,verb,помня,417.0
+250,ebli,verb,възможно е,414.8
+251,grava,adjective,важен,410.0
+252,longa,adjective,дълъг,406.4
+253,feliĉa,adjective,щастлив,405.7
+254,eraro,noun,грешка,398.2
+255,amo,noun,любов,397.0
+256,tra,preposition,през,392.2
+257,letero,noun,писмо,391.3
+258,atingi,verb,достигам,388.9
+259,troviĝi,verb,намирам се,388.2
+260,aŭskulti,verb,слушам,388.1
+261,fratino,noun,сестра,388.1
+262,arbo,noun,дърво,387.2
+263,apud,preposition,"до, близо до",385.8
+264,scipovi,verb,умея,385.5
+265,nek,conjunction,нито,383.1
+266,antaŭe,adverb,"преди, по-рано",382.6
+267,decidi,verb,"вземам решение, решавам",381.9
+268,malgranda,adjective,малък,381.7
+269,nokto,noun,нощ,381.2
+270,eliri,verb,излизам,380.9
+271,respondi,verb,отговарям,378.8
+272,vespere,adverb,"вечерта, вечер",377.9
+273,semajno,noun,седмица,376.7
+274,propra,adjective,собствен,369.7
+275,certe,adverb,"със сигурност, разбира се",368.2
+276,fojo,noun,"път (като в „два пъти“), случай",366.8
+277,sama,adjective,същият,366.8
+278,vera,adjective,"истински, верен",362.0
+279,poste,adverb,"после, по-късно",361.0
+280,sub,preposition,под,355.3
+281,familio,noun,семейство,355.1
+282,fariĝi,verb,"ставам, превръщам се",354.3
+283,frue,adverb,рано,350.7
+284,esperanto,noun,есперанто (езикът),349.3
+285,ĵus,adverb,току-що,349.3
+286,ambaŭ,adjective,"и двамата, и двете",348.1
+287,sidi,verb,седя,342.8
+288,pagi,verb,плащам,341.1
+289,eniri,verb,влизам,339.2
+290,alta,adjective,висок,337.0
+291,ŝanĝi,verb,"променям, сменям",336.1
+292,kafo,noun,кафе,330.4
+293,kvin,numeral,пет,330.1
+294,kuracisto,noun,лекар,329.9
+295,facile,adverb,лесно,328.4
+296,ekde,preposition,от (момент във времето),327.9
+297,malpli,adverb,по-малко,325.8
+298,helpo,noun,помощ,325.3
+299,tablo,noun,маса,324.8
+300,ruĝa,adjective,червен,322.2
+301,fenestro,noun,прозорец,321.2
+302,gravi,verb,важно е,320.1
+303,tamen,adverb,"обаче, все пак",316.7
+304,ĉirkaŭ,preposition,около,313.6
+305,filmo,noun,филм,312.9
+306,malnova,adjective,стар (за вещи),309.7
+307,trajno,noun,влак,309.5
+308,rakonti,verb,разказвам,309.3
+309,forlasi,verb,"напускам, изоставям",309.0
+310,koro,noun,сърце,308.0
+311,akcepti,verb,приемам,307.8
+312,tero,noun,земя,307.6
+313,kanti,verb,пея,307.3
+314,pasigi,verb,прекарвам (време),306.3
+315,jes,particle,да,306.1
+316,sendi,verb,изпращам,305.4
+317,sinjoro,noun,господин,305.4
+318,blanka,adjective,бял,305.2
+319,malfermi,verb,отварям,305.1
+320,manki,verb,липсвам,303.9
+321,naĝi,verb,плувам,303.7
+322,matene,adverb,"сутринта, сутрин",300.9
+323,opinio,noun,мнение,300.8
+324,kvazaŭ,conjunction,"като че ли, сякаш",299.9
+325,igi,verb,"правя (някакъв), карам (да направи)",298.2
+326,mortigi,verb,убивам,295.5
+327,preferi,verb,предпочитам,293.9
+328,morto,noun,смърт,293.1
+329,intenci,verb,възнамерявам,292.5
+330,stari,verb,стоя,292.2
+331,minuto,noun,минута,291.7
+332,strato,noun,улица,289.1
+333,verŝajne,adverb,вероятно,286.9
+334,malfacile,adverb,трудно,286.2
+335,floro,noun,цвете,285.9
+336,teni,verb,държа,285.3
+337,kune,adverb,заедно,285.0
+338,instrui,verb,"преподавам, уча (някого)",283.5
+339,fini,verb,"завършвам, свършвам",283.1
+340,konsideri,verb,"разглеждам, смятам (за)",282.8
+341,gajni,verb,печеля,281.9
+342,filino,noun,дъщеря,280.2
+343,verda,adjective,зелен,279.9
+344,monato,noun,месец,278.8
+345,kapo,noun,глава,278.5
+346,dua,adjective,втори,277.6
+347,porti,verb,нося,277.3
+348,plenumi,verb,изпълнявам,276.6
+349,bedaŭri,verb,съжалявам,275.4
+350,ĉiutage,adverb,"всеки ден, ежедневно",275.1
+351,muziko,noun,музика,270.1
+352,ĝardeno,noun,градина,267.8
+353,kuri,verb,тичам,265.8
+354,besto,noun,животно,265.4
+355,festo,noun,"празник, тържество",265.3
+356,agi,verb,действам,264.8
+357,historio,noun,история,264.1
+358,ĉielo,noun,небе,262.5
+359,zorgi,verb,"грижа се, тревожа се",262.4
+360,finfine,adverb,най-после,262.0
+361,signifi,verb,означавам,260.5
+362,iomete,adverb,"малко, мъничко",260.0
+363,manĝaĵo,noun,храна,259.3
+364,fali,verb,падам,259.1
+365,sekvi,verb,следвам,258.9
+366,ege,adverb,изключително,257.9
+367,rivero,noun,река,257.2
+368,respondo,noun,отговор,256.2
+369,kutime,adverb,обикновено,255.7
+370,telefoni,verb,звъня по телефона,251.6
+371,maniero,noun,начин,250.5
+372,nomi,verb,"наричам, назовавам",249.8
+373,klarigi,verb,обяснявам,247.6
+374,studento,noun,студент,247.6
+375,forta,adjective,силен,246.6
+376,milito,noun,война,246.2
+377,mil,numeral,хиляда,245.9
+378,birdo,noun,птица,244.5
+379,nigra,adjective,черен,244.5
+380,situacio,noun,"положение, ситуация",244.5
+381,vetero,noun,време (метеорологично),244.0
+382,surhavi,verb,"нося (дрехи), облечен съм в",243.3
+383,suno,noun,слънце,243.0
+384,naskiĝi,verb,раждам се,242.5
+385,elekti,verb,избирам,242.1
+386,plia,adjective,"допълнителен, още един",241.3
+387,kapti,verb,хващам,240.4
+388,malfacila,adjective,труден,240.4
+389,arbaro,noun,гора,239.6
+390,veturi,verb,"пътувам (с превозно средство), карам",239.6
+391,momento,noun,момент,238.5
+392,danko,noun,благодарност,237.5
+393,kosti,verb,струвам,237.3
+394,plena,adjective,пълен,236.0
+395,krom,preposition,освен,235.8
+396,parto,noun,част,235.6
+397,fidi,verb,"доверявам се, имам доверие",235.3
+398,plano,noun,план,234.2
+399,certi,verb,уверен съм,234.1
+400,germana,adjective,немски,234.1
+401,pluvi,verb,вали дъжд,233.6
+402,edzo,noun,съпруг,232.5
+403,maljuna,adjective,стар (за хора),232.4
+404,mensogi,verb,лъжа (глагол),232.4
+405,celo,noun,цел,229.6
+406,konsenti,verb,съгласявам се,227.6
+407,permesi,verb,разрешавам,226.5
+408,atenti,verb,внимавам,225.5
+409,same,adverb,"също така, еднакво",225.5
+410,japana,adjective,японски,224.6
+411,vizaĝo,noun,лице,224.3
+412,vendi,verb,продавам,224.1
+413,kvar,numeral,четири,223.8
+414,komputilo,noun,компютър,223.4
+415,certa,adjective,"сигурен, определен",222.9
+416,plori,verb,плача,221.7
+417,vino,noun,вино,220.7
+418,ekstere,adverb,отвън,220.2
+419,novaĵo,noun,"новина, новост",219.5
+420,ĝia,possessive,"негов, неин (на предмет или животно)",218.5
+421,malfrue,adverb,късно,218.5
+422,temi,verb,"става дума (за), засяга",218.3
+423,kvankam,conjunction,"въпреки че, макар че",217.4
+424,pano,noun,хляб,217.1
+425,funkcii,verb,"функционирам, работя",216.2
+426,fakte,adverb,всъщност,215.9
+427,alporti,verb,донасям,213.8
+428,pardoni,verb,прощавам,213.8
+429,for,adverb,"надалеч, настрана",212.8
+430,ĝuste,adverb,"точно, именно",212.5
+431,kies,correlative,чий,211.8
+432,kreski,verb,раста,211.8
+433,daŭri,verb,"трая, продължавам (непреходно)",210.7
+434,konduki,verb,водя,209.7
+435,lumo,noun,светлина,209.4
+436,blua,adjective,син (цвят),209.0
+437,akiri,verb,"придобивам, получавам",208.7
+438,vojaĝi,verb,пътувам,208.0
+439,teo,noun,чай,207.8
+440,akcidento,noun,"злополука, инцидент",207.7
+441,riĉa,adjective,богат,206.6
+442,kaŝi,verb,крия,206.5
+443,ho,interjection,"о, ох (междуметие)",206.3
+444,pomo,noun,ябълка,206.1
+445,malami,verb,мразя,205.6
+446,lavi,verb,"мия, пера",205.4
+447,maro,noun,море,205.3
+448,donaco,noun,подарък,204.9
+449,ludo,noun,игра,204.7
+450,lito,noun,легло,204.4
+451,interesa,adjective,интересен,203.9
+452,ĉevalo,noun,кон,202.2
+453,stulta,adjective,глупав,202.2
+454,stranga,adjective,странен,202.0
+455,promesi,verb,обещавам,201.1
+456,tasko,noun,задача,199.9
+457,homa,adjective,човешки,199.8
+458,pasi,verb,"минавам, преминавам",199.6
+459,skatolo,noun,кутия,199.6
+460,fumi,verb,пуша,199.4
+461,rimarki,verb,забелязвам,199.1
+462,traduki,verb,превеждам,198.4
+463,venki,verb,побеждавам,197.7
+464,foto,noun,снимка,197.4
+465,popolo,noun,народ,195.5
+466,restoracio,noun,ресторант,195.5
+467,finiĝi,verb,"свършвам, приключвам (непреходно)",195.1
+468,parko,noun,парк,195.0
+469,tial,correlative,затова,194.8
+470,buso,noun,автобус,194.5
+471,fermi,verb,затварям,193.3
+472,aparteni,verb,принадлежа,193.1
+473,muro,noun,стена,193.1
+474,polico,noun,полиция,193.1
+475,spekti,verb,гледам (представление),192.6
+476,vojaĝo,noun,пътуване,191.7
+477,regi,verb,"управлявам, властвам",190.5
+478,multo,noun,"голямо количество, много",190.3
+479,trafi,verb,"улучвам, попадам",190.2
+480,kaŭzi,verb,причинявам,189.8
+481,ridi,verb,смея се,189.5
+482,unue,adverb,първо,189.5
+483,venonta,adjective,"следващ, идващ",188.8
+484,ekzameno,noun,изпит,188.3
+485,farti,verb,чувствам се (за здраве),187.6
+486,lakto,noun,мляко,187.6
+487,ĝui,verb,наслаждавам се,187.4
+488,nomiĝi,verb,"казвам се, наричам се",187.3
+489,aperi,verb,появявам се,186.7
+490,ĝusta,adjective,"правилен, точен",186.7
+491,super,preposition,над,186.4
+492,malfrui,verb,закъснявам,185.5
+493,fiŝo,noun,риба,185.4
+494,supozi,verb,предполагам,184.7
+495,haro,noun,"косъм, коса",184.5
+496,leĝo,noun,закон,184.3
+497,ĝoji,verb,радвам се,184.0
+498,fakto,noun,факт,183.7
+499,ĉeesti,verb,присъствам,183.0
+500,kuŝi,verb,лежа,182.6
+501,imagi,verb,представям си,182.5
+502,daŭre,adverb,"непрекъснато, продължително",181.3
+503,pravi,verb,прав съм,181.1
+504,kisi,verb,целувам,180.7
+505,oficejo,noun,"офис, канцелария",180.2
+506,ŝategi,verb,"много харесвам, обожавам",180.2
+507,ulo,noun,"човек, тип",179.9
+508,amikino,noun,приятелка,179.7
+509,bildo,noun,"картина, изображение",179.5
+510,lernanto,noun,ученик,179.0
+511,tridek,numeral,тридесет,179.0
+512,biciklo,noun,"колело, велосипед",178.0
+513,malsana,adjective,болен,177.8
+514,korpo,noun,тяло,177.7
+515,nokte,adverb,нощем,177.7
+516,plura,adjective,"няколко, повече от един",177.5
+517,ŝuo,noun,обувка,176.6
+518,konsilo,noun,съвет,176.5
+519,kialo,noun,"причина (защо), основание",176.3
+520,reĝo,noun,крал,175.9
+521,sento,noun,чувство,175.9
+522,monto,noun,планина,175.6
+523,almenaŭ,adverb,поне,175.3
+524,apenaŭ,adverb,едва,175.3
+525,pasinta,adjective,минал,175.3
+526,precize,adverb,"точно, прецизно",175.3
+527,nu,particle,"хайде, е, добре",175.1
+528,simili,verb,приличам,174.9
+529,voĉo,noun,глас,174.4
+530,voki,verb,"викам, повиквам",174.2
+531,suferi,verb,страдам,174.1
+532,fino,noun,край,173.9
+533,ŝlosilo,noun,ключ,173.5
+534,komenciĝi,verb,започвам (непреходно),173.4
+535,sukceso,noun,успех,173.4
+536,rifuzi,verb,отказвам,173.2
+537,laca,adjective,уморен,173.0
+538,glaso,noun,чаша (стъклена),172.5
+539,eta,adjective,"малък, мъничък",171.8
+540,konstrui,verb,строя,171.8
+541,preta,adjective,готов,171.3
+542,verki,verb,"пиша (произведение), съчинявам",170.8
+543,alvoki,verb,"призовавам, повиквам",170.4
+544,kuiri,verb,готвя,170.3
+545,dudek,numeral,двадесет,170.1
+546,temo,noun,тема,169.2
+547,libera,adjective,свободен,168.6
+548,prepari,verb,"подготвям, приготвям",168.4
+549,solvi,verb,решавам (задача),167.5
+550,flugi,verb,летя,167.4
+551,pluvo,noun,дъжд,167.2
+552,hejmo,noun,дом,166.3
+553,rezulto,noun,резултат,166.2
+554,ŝipo,noun,кораб,166.0
+555,rakonto,noun,разказ,165.8
+556,telefono,noun,телефон,165.3
+557,ŝanco,noun,"шанс, късмет",164.3
+558,rompi,verb,чупя,163.4
+559,ŝteli,verb,крада,162.4
+560,aĝo,noun,възраст,162.0
+561,malantaŭ,preposition,зад,161.5
+562,feliĉo,noun,щастие,161.4
+563,eviti,verb,избягвам,161.0
+564,konstruaĵo,noun,сграда,161.0
+565,seĝo,noun,стол,160.7
+566,ekscii,verb,научавам,160.3
+567,ĵeti,verb,хвърлям,160.2
+568,biero,noun,бира,159.5
+569,purigi,verb,"чистя, почиствам",159.5
+570,subite,adverb,внезапно,159.0
+571,malamiko,noun,враг,158.8
+572,postuli,verb,изисквам,158.6
+573,preti,verb,готов съм,158.4
+574,vento,noun,вятър,158.3
+575,kanto,noun,песен,157.8
+576,prezo,noun,цена,157.8
+577,dolaro,noun,долар,157.1
+578,des,particle,толкова (в ju pli … des pli: колкото повече … толкова повече),156.9
+579,sano,noun,здраве,156.9
+580,ŝajne,adverb,"привидно, изглежда",156.7
+581,sinjorino,noun,госпожа,156.7
+582,kuko,noun,"торта, сладкиш",156.6
+583,forto,noun,сила,156.0
+584,vortaro,noun,речник,156.0
+585,hotelo,noun,хотел,155.9
+586,decido,noun,решение (избор),155.5
+587,ĝeni,verb,"притеснявам, преча",155.5
+588,rezigni,verb,отказвам се,155.4
+589,fine,adverb,накрая,155.2
+590,frukto,noun,плод,154.7
+591,panjo,noun,мама,154.0
+592,danci,verb,танцувам,153.8
+593,simpla,adjective,прост,153.8
+594,duono,noun,половина,152.3
+595,proponi,verb,предлагам,152.3
+596,scivoli,verb,"любопитен съм, питам се",151.9
+597,koloro,noun,цвят,151.6
+598,malsano,noun,болест,151.6
+599,varma,adjective,"топъл, горещ",151.6
+600,reiri,verb,"отивам обратно, връщам се",151.2
+601,kelkfoje,adverb,понякога,151.1
+602,bebo,noun,бебе,150.9
+603,pripensi,verb,обмислям,150.4
+604,aĵo,noun,"предмет, вещ",150.2
+605,piedo,noun,крак (стъпало),150.2
+606,nepre,adverb,непременно,150.0
+607,bedaŭrinde,adverb,за съжаление,149.9
+608,folio,noun,лист,149.9
+609,regulo,noun,правило,149.7
+610,ses,numeral,шест,149.7
+611,estonteco,noun,бъдеще,149.5
+612,farita,adjective,направен,149.5
+613,okupata,adjective,зает (с нещо),149.4
+614,ovo,noun,яйце,149.4
+615,projekto,noun,проект,149.2
+616,starigi,verb,"поставям изправено, основавам",148.8
+617,ŝatata,adjective,любим,148.7
+618,aldoni,verb,добавям,148.5
+619,fama,adjective,"прочут, известен",148.0
+620,prezenti,verb,представям,148.0
+621,aĝa,adjective,на … години; възрастен,147.6
+622,fajro,noun,огън,147.3
+623,bonega,adjective,"отличен, чудесен",147.1
+624,kristnasko,noun,Коледа,147.0
+625,halti,verb,спирам (на място),146.6
+626,bruna,adjective,кафяв,145.8
+627,posedi,verb,притежавам,145.8
+628,diferenco,noun,разлика,145.4
+629,ia,correlative,някакъв,145.2
+630,penso,noun,мисъл,144.7
+631,promeni,verb,разхождам се,144.7
+632,krei,verb,създавам,144.4
+633,erari,verb,греша,144.2
+634,animo,noun,душа,143.9
+635,danki,verb,благодаря,143.7
+636,najbaro,noun,съсед,142.8
+637,ŝanĝiĝi,verb,променям се,142.5
+638,flanko,noun,"страна (лява, дясна)",142.3
+639,malbone,adverb,зле,142.0
+640,propono,noun,предложение,142.0
+641,trakti,verb,"отнасям се с, разглеждам",141.8
+642,neĝo,noun,сняг,141.1
+643,malvarma,adjective,студен,140.8
+644,usona,adjective,американски (на САЩ),140.3
+645,ju,particle,колкото (в ju pli … des pli: колкото повече … толкова повече),139.2
+646,vilaĝo,noun,село,139.1
+647,enlitiĝi,verb,лягам си,138.9
+648,edziĝi,verb,женя се (казва се за мъж),138.7
+649,ellitiĝi,verb,ставам от леглото,138.7
+650,proksime,adverb,близо,138.6
+651,registaro,noun,правителство,138.6
+652,insulo,noun,остров,138.4
+653,rajto,noun,право,138.2
+654,prefere,adverb,"за предпочитане, по-скоро",137.7
+655,aviadilo,noun,самолет,137.2
+656,boni,verb,"добър съм, добре е",137.2
+657,ĉapelo,noun,шапка,136.7
+658,malmulta,adjective,"малоброен, малко",136.3
+659,emi,verb,склонен съм,136.2
+660,valori,verb,"имам стойност, струвам",136.2
+661,inviti,verb,каня,136.0
+662,ĉemizo,noun,риза,135.8
+663,anstataŭ,preposition,вместо,135.5
+664,konfesi,verb,признавам,135.5
+665,malaperi,verb,изчезвам,135.5
+666,klaso,noun,клас,135.1
+667,facila,adjective,лесен,135.0
+668,ĉina,adjective,китайски,134.6
+669,robo,noun,рокля,134.6
+670,vesto,noun,дреха,134.4
+671,stiri,verb,управлявам (с кормило),134.3
+672,terura,adjective,ужасен,134.1
+673,tuŝi,verb,докосвам,133.8
+674,diskuti,verb,обсъждам,133.2
+675,afabla,adjective,любезен,133.1
+676,sufiĉi,verb,"достатъчен съм, стига",132.9
+677,interesi,verb,интересувам,132.2
+678,romano,noun,роман,132.2
+679,nuntempe,adverb,в наши дни,132.0
+680,proksima,adjective,близък,132.0
+681,malsama,adjective,различен (не същият),131.7
+682,okazo,noun,"случай, повод",131.5
+683,stelo,noun,звезда,131.4
+684,danĝera,adjective,опасен,131.2
+685,viando,noun,месо,131.0
+686,kuirejo,noun,кухня,130.8
+687,savi,verb,спасявам,130.8
+688,horloĝo,noun,часовник,130.7
+689,malŝati,verb,не харесвам,130.3
+690,proksimume,adverb,приблизително,130.3
+691,relative,adverb,относително,130.3
+692,ekiri,verb,тръгвам,129.8
+693,mateno,noun,сутрин,129.3
+694,paco,noun,мир,129.3
+695,vespermanĝo,noun,вечеря,129.3
+696,ĉie,correlative,навсякъде,129.1
+697,espero,noun,надежда,128.8
+698,kastelo,noun,замък,128.8
+699,naturo,noun,природа,128.6
+700,nombro,noun,число,128.6
+701,sekreto,noun,тайна,128.1
+702,kampo,noun,поле,127.9
+703,konsisti,verb,състоя се от,127.9
+704,malfermita,adjective,отворен,127.8
+705,inteligenta,adjective,интелигентен,127.6
+706,celi,verb,"целя, прицелвам се",127.4
+707,dento,noun,зъб,127.2
+708,vestaĵo,noun,"дреха, облекло",127.2
+709,luno,noun,луна,126.7
+710,leciono,noun,урок,126.2
+711,malmulte,adverb,малко (не много),126.0
+712,situi,verb,разположен съм,126.0
+713,aero,noun,въздух,125.7
+714,doloro,noun,болка,125.7
+715,forigi,verb,премахвам,125.7
+716,brako,noun,ръка (от рамото до китката),125.5
+717,arto,noun,изкуство,125.4
+718,neniel,correlative,по никакъв начин,125.2
+719,avo,noun,дядо,124.5
+720,mesaĝo,noun,съобщение,124.5
+721,plani,verb,планирам,124.3
+722,aĝi,verb,на (някаква) възраст съм,124.1
+723,informo,noun,"информация, сведение",124.1
+724,vespero,noun,вечер,124.1
+725,religio,noun,религия,124.0
+726,kutimi,verb,"имам навик да, свикнал съм",123.6
+727,ree,adverb,отново (срв. re-),123.6
+728,flava,adjective,жълт,123.3
+729,ago,noun,"действие, постъпка",123.1
+730,universitato,noun,университет,122.9
+731,plezuro,noun,удоволствие,122.6
+732,rusa,adjective,руски,122.4
+733,sako,noun,"чанта, торба",122.4
+734,revo,noun,"мечта, блян",121.9
+735,daŭrigi,verb,продължавам (нещо),121.7
+736,manĝo,noun,"хранене, ястие",121.7
+737,biblioteko,noun,библиотека,121.6
+738,foje,adverb,"веднъж, някога",121.6
+739,interesiĝi,verb,интересувам се,121.6
+740,onklo,noun,"чичо, вуйчо",121.6
+741,mallonga,adjective,кратък,121.4
+742,nutraĵo,noun,"храна, хранителен продукт",121.4
+743,fremda,adjective,чужд,121.2
+744,ripari,verb,поправям,120.9
+745,sperto,noun,опит,120.5
+746,taso,noun,чаша (с дръжка),120.2
+747,ŝajnigi,verb,преструвам се,120.0
+748,konduti,verb,държа се,119.7
+749,soni,verb,звуча,119.7
+750,rapidi,verb,бързам,119.5
+751,konservi,verb,"запазвам, съхранявам",119.2
+752,tria,adjective,трети,119.2
+753,rilato,noun,"отношение, връзка",119.0
+754,malkovri,verb,откривам,118.8
+755,vekiĝi,verb,събуждам се,118.7
+756,amuza,adjective,забавен,118.1
+757,pardono,noun,прошка,117.6
+758,elteni,verb,"издържам, понасям",117.5
+759,diversa,adjective,"разнообразен, различен",117.3
+760,lago,noun,езеро,117.3
+761,partopreni,verb,участвам,117.1
+762,koleri,verb,"ядосан съм, сърдя се",116.9
+763,saĝa,adjective,мъдър,116.8
+764,dika,adjective,дебел,116.4
+765,cent,numeral,сто,116.3
+766,teamo,noun,"отбор, екип",116.1
+767,kunveno,noun,"събрание, среща",115.9
+768,agrabla,adjective,приятен,115.7
+769,butiko,noun,магазин,115.7
+770,konduto,noun,поведение,115.7
+771,eblo,noun,възможност,115.2
+772,scio,noun,знание,115.2
+773,konsili,verb,съветвам,115.1
+774,multekosta,adjective,скъп,115.1
+775,danĝero,noun,опасност,114.9
+776,pura,adjective,чист,114.7
+777,bruo,noun,шум,114.5
+778,esprimi,verb,изразявам,114.5
+779,timo,noun,страх,114.5
+780,deziro,noun,желание,114.4
+781,planedo,noun,планета,114.4
+782,ĉefurbo,noun,столица,114.2
+783,kalkuli,verb,"изчислявам, броя",114.2
+784,mortinta,adjective,мъртъв,114.2
+785,malofte,adverb,рядко,114.0
+786,silenti,verb,мълча,114.0
+787,taŭgi,verb,"подхождам, годен съм",113.9
+788,buŝo,noun,уста,113.5
+789,malrapide,adverb,бавно,113.5
+790,dolori,verb,боли,113.3
+791,hejmtasko,noun,домашна работа,113.3
+792,estro,noun,"ръководител, шеф",113.0
+793,renkontiĝi,verb,срещам се (с някого),113.0
+794,rozo,noun,роза,112.8
+795,orelo,noun,ухо,112.7
+796,konata,adjective,познат,112.1
+797,grupo,noun,група,112.0
+798,kioma,adjective,кой по ред (kioma horo estas? = колко е часът?),112.0
+799,solvo,noun,решение (на задача),112.0
+800,somero,noun,лято,112.0
+801,ŝerco,noun,шега,111.8
+802,hispana,adjective,испански,111.5
+803,sep,numeral,седем,111.3
+804,posteno,noun,"пост, длъжност",111.1
+805,sciigi,verb,"съобщавам, уведомявам",111.1
+806,freneza,adjective,луд,110.9
+807,plendi,verb,оплаквам се,110.9
+808,kontroli,verb,"проверявам, контролирам",110.4
+809,junulo,noun,младеж,110.1
+810,prezidanto,noun,"президент, председател",110.1
+811,ferio,noun,ваканция,109.7
+812,kontenta,adjective,доволен,109.1
+813,mensogo,noun,лъжа (неистина),109.1
+814,ie,correlative,някъде,108.7
+815,neniom,correlative,"ни най-малко, никакво количество",108.7
+816,stacidomo,noun,гара (сграда),108.7
+817,ŝtono,noun,камък,108.7
+818,surmeti,verb,"обличам, слагам си",108.7
+819,gazeto,noun,"вестник, списание",108.5
+820,kruro,noun,крак (от бедрото надолу),108.5
+821,medikamento,noun,лекарство,108.5
+822,malgraŭ,preposition,въпреки,108.4
+823,ĉarma,adjective,очарователен,107.9
+824,maljunulo,noun,старец,107.9
+825,bati,verb,"удрям, бия",107.7
+826,france,adverb,на френски,107.7
+827,avino,noun,баба,107.3
+828,jarcento,noun,век,107.2
+829,levi,verb,вдигам,107.2
+830,gasto,noun,гост,107.0
+831,meriti,verb,заслужавам,107.0
+832,aliulo,noun,някой друг,106.8
+833,komenco,noun,начало,106.8
+834,malfacili,verb,трудно е,106.8
+835,belega,adjective,"прекрасен, великолепен",106.7
+836,paĉjo,noun,татко,106.7
+837,posttagmeze,adverb,следобед,106.7
+838,edziniĝi,verb,омъжвам се (казва се за жена),106.5
+839,tranĉilo,noun,нож,106.5
+840,dependi,verb,завися,106.3
+841,menso,noun,ум,106.3
+842,botelo,noun,бутилка,106.0
+843,donaci,verb,подарявам,106.0
+844,fojfoje,adverb,от време на време,106.0
+845,koramikino,noun,приятелка (любима),106.0
+846,griza,adjective,сив,105.8
+847,konscii,verb,"осъзнавам, съзнавам",105.5
+848,ponto,noun,мост,105.3
+849,rekoni,verb,разпознавам,105.3
+850,batali,verb,"боря се, бия се",104.9
+851,disponi,verb,разполагам,104.9
+852,malsanulejo,noun,болница,104.9
+853,formo,noun,форма,104.8
+854,ene,adverb,вътре,104.3
+855,drinki,verb,пия (алкохол),103.9
+856,enhavi,verb,съдържам,103.7
+857,klopodi,verb,"старая се, полагам усилия",103.7
+858,veri,verb,вярно е,103.7
+859,ĝustatempe,adverb,навреме,103.6
+860,eskapi,verb,"измъквам се, избягвам (от някого)",103.4
+861,krii,verb,"викам, крещя",103.4
+862,kaŭzo,noun,причина (която предизвиква нещо),103.1
+863,ordo,noun,ред,103.1
+864,supo,noun,супа,103.1
+865,okupita,adjective,"зает (за място), окупиран",102.9
+866,enamiĝi,verb,влюбвам се,102.7
+867,forte,adverb,силно,102.7
+868,politiko,noun,политика,102.7
+869,bongusta,adjective,вкусен,102.4
+870,televido,noun,телевизия,102.4
+871,entrepreno,noun,"начинание, предприятие",102.0
+872,peco,noun,парче,102.0
+873,turni,verb,"въртя, обръщам",102.0
+874,klare,adverb,ясно,101.9
+875,mirinda,adjective,"чудесен, удивителен",101.7
+876,marŝi,verb,"вървя, марширувам",101.3
+877,rideti,verb,усмихвам се,101.3
+878,ĉefa,adjective,главен,101.0
+879,fermita,adjective,затворен,101.0
+880,observi,verb,наблюдавам,100.8
+881,papero,noun,хартия,100.8
+882,ties,correlative,на онзи (притежание),100.8
+883,sonĝo,noun,сън,100.5
+884,teksto,noun,текст,100.5
+885,demeti,verb,"свалям, оставям",100.3
+886,akompani,verb,придружавам,100.1
+887,antikva,adjective,древен,100.1
+888,aserti,verb,твърдя,100.1
+889,ŝtato,noun,"държава, щат",99.8
+890,elekto,noun,избор,99.6
+891,ĝojo,noun,радост,99.6
+892,maltrafi,verb,"пропускам, не улучвам",99.6
+893,ok,numeral,осем,99.6
+894,traduko,noun,превод,99.6
+895,rimedo,noun,средство,99.1
+896,ripozi,verb,почивам си,98.9
+897,malriĉa,adjective,беден,98.8
+898,rapida,adjective,бърз,98.8
+899,regiono,noun,"регион, област",98.6
+900,banko,noun,банка,97.9
+901,lundo,noun,понеделник,97.9
+902,kutimo,noun,"навик, обичай",97.6
+903,malsati,verb,гладен съм,97.4
+904,scienco,noun,наука,97.2
+905,sekva,adjective,следващ,96.5
+906,subteni,verb,подкрепям,96.4
+907,preĝejo,noun,църква,95.7
+908,sistemo,noun,система,95.7
+909,superi,verb,"надвишавам, превъзхождам",95.7
+910,konvinki,verb,убеждавам,95.5
+911,malproksime,adverb,далеч,95.5
+912,vintro,noun,зима,95.3
+913,saluto,noun,поздрав,95.2
+914,miliono,noun,милион,95.0
+915,matematiko,noun,математика,94.8
+916,soldato,noun,войник,94.8
+917,firmao,noun,фирма,94.7
+918,frapi,verb,"удрям, чукам",94.7
+919,grandega,adjective,огромен,94.7
+920,kompreneble,adverb,разбира се,94.7
+921,kulturo,noun,култура,94.7
+922,mendi,verb,поръчвам,94.7
+923,supre,adverb,горе,94.7
+924,kapablo,noun,способност,94.5
+925,raporto,noun,доклад,94.3
+926,veki,verb,будя,94.3
+927,komuna,adjective,общ,94.1
+928,okulvitro,noun,очила,94.1
+929,loĝejo,noun,жилище,94.0
+930,kara,adjective,"мил, скъп",93.8
+931,paŝo,noun,стъпка,93.8
+932,sango,noun,кръв,93.8
+933,sorto,noun,съдба,93.8
+934,homaro,noun,човечество,93.6
+935,malhelpi,verb,"преча, възпрепятствам",93.6
+936,bileto,noun,билет,93.1
+937,kinejo,noun,кино,92.8
+938,eksterlande,adverb,в чужбина,92.6
+939,sperti,verb,"изпитвам, преживявам",92.6
+940,memoro,noun,памет,92.4
+941,nutri,verb,храня,92.4
+942,serioza,adjective,сериозен,92.4
+943,artikolo,noun,статия,92.3
+944,hararo,noun,коса (на главата),92.3
+945,kolekti,verb,събирам,91.9
+946,libereco,noun,свобода,91.9
+947,trans,preposition,"отвъд, през",91.9
+948,mantelo,noun,"палто, мантия",91.7
+949,sukero,noun,захар,91.7
+950,samtempe,adverb,едновременно,91.6
+951,nubo,noun,облак,91.2
+952,internacia,adjective,международен,91.1
+953,koncerne,adverb,относно,91.1
+954,perfekta,adjective,съвършен,91.1
+955,sidiĝi,verb,сядам,91.1
+956,utili,verb,полезен съм,91.1
+957,parolado,noun,реч,90.9
+958,tagmanĝo,noun,обяд,90.9
+959,malplena,adjective,празен,90.7
+960,rigardo,noun,поглед,90.7
+961,freŝa,adjective,пресен,90.5
+962,premi,verb,"натискам, притискам",90.5
+963,devo,noun,задължение,90.2
+964,haltigi,verb,спирам (нещо),90.2
+965,malsukcesi,verb,не успявам,90.2
+966,krimo,noun,престъпление,90.0
+967,manko,noun,липса,90.0
+968,adreso,noun,адрес,89.9
+969,socio,noun,общество,89.9
+970,sesa,adjective,шести,89.7
+971,trompi,verb,"мамя, измамвам",89.7
+972,ĵurnalo,noun,вестник (всекидневник),89.5
+973,promeso,noun,обещание,89.5
+974,malsani,verb,болен съм,89.3
+975,nazo,noun,нос,89.3
+976,utila,adjective,полезен,89.3
+977,itala,adjective,италиански,89.0
+978,stacio,noun,"станция, гара",89.0
+979,fieri,verb,гордея се,88.7
+980,kurso,noun,курс,88.5
+981,armilo,noun,оръжие,88.3
+982,prizorgi,verb,грижа се за,88.1
+983,advokato,noun,адвокат,88.0
+984,flughaveno,noun,летище,88.0
+985,numero,noun,номер,88.0
+986,dubi,verb,съмнявам се,87.8
+987,plenigi,verb,пълня,87.8
+988,verko,noun,произведение,87.8
+989,eŭropa,adjective,европейски,87.5
+990,tagmanĝi,verb,обядвам,87.5
+991,antaŭa,adjective,предишен,87.1
+992,maltrankviliĝi,verb,разтревожвам се,87.1
+993,protekti,verb,защитавам,87.1
+994,redoni,verb,"връщам, давам обратно",87.1
+995,malfacilaĵo,noun,трудност,86.8
+996,natura,adjective,"естествен, природен",86.8
+997,necesa,adjective,необходим,86.8
+998,taŭga,adjective,подходящ,86.6
+999,malbono,noun,"зло, нещо лошо",86.4
+1000,fingro,noun,пръст,86.3

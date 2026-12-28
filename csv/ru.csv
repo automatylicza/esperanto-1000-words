@@ -22,7 +22,7 @@ rank,word,part_of_speech,russian,per_million
 21,havi,verb,иметь,6342.6
 22,ili,pronoun,они,5824.4
 23,ĉi,particle,"здесь, этот (как в tiu ĉi)",5538.4
-24,ĝi,pronoun,"оно (о предметах, животных)",5272.9
+24,ĝi,pronoun,"он, она, оно (о предмете или животном)",5272.9
 25,sia,possessive,свой,5229.9
 26,pri,preposition,"о, об, про",5222.0
 27,fari,verb,делать,5113.3
@@ -45,7 +45,7 @@ rank,word,part_of_speech,russian,per_million
 44,tre,adverb,очень,2826.6
 45,el,preposition,из,2797.5
 46,se,conjunction,если,2632.5
-47,ŝati,verb,"любить, ценить",2560.2
+47,ŝati,verb,"любить, ценить (mi ŝatas = мне нравится)",2560.2
 48,ol,conjunction,чем (при сравнении),2485.4
 49,lia,possessive,его,2398.3
 50,paroli,verb,говорить,2367.4
@@ -107,7 +107,7 @@ rank,word,part_of_speech,russian,per_million
 106,hodiaŭ,adverb,сегодня,1124.7
 107,tro,adverb,слишком,1119.9
 108,ankaŭ,adverb,"тоже, также",1112.4
-109,plu,adverb,"дальше, ещё",1108.8
+109,plu,adverb,"дальше, ещё (ne plu: больше не)",1108.8
 110,helpi,verb,помогать,1100.0
 111,aĉeti,verb,"покупать, купить",1090.3
 112,resti,verb,оставаться,1079.6
@@ -152,7 +152,7 @@ rank,word,part_of_speech,russian,per_million
 151,senti,verb,чувствовать,764.4
 152,sola,adjective,"единственный, одинокий",758.4
 153,mem,particle,сам (подчёркивание),756.7
-154,mondo,noun,"мир, свет",752.4
+154,mondo,noun,мир (весь свет),752.4
 155,problemo,noun,проблема,751.6
 156,viro,noun,мужчина,746.3
 157,hundo,noun,собака,742.8
@@ -201,7 +201,7 @@ rank,word,part_of_speech,russian,per_million
 200,aspekti,verb,выглядеть,553.7
 201,demando,noun,вопрос,550.6
 202,kato,noun,"кошка, кот",550.6
-203,iĝi,verb,"становиться, стать",543.6
+203,iĝi,verb,"становиться, стать (ср. -iĝ-)",543.6
 204,viziti,verb,"посещать, навещать",533.0
 205,kapabli,verb,быть способным,526.6
 206,perdi,verb,"терять, потерять",520.9
@@ -236,9 +236,9 @@ rank,word,part_of_speech,russian,per_million
 235,simple,adverb,просто,449.6
 236,necesi,verb,быть необходимым,444.6
 237,filo,noun,сын,444.3
-238,persono,noun,"персона, лицо",443.8
+238,persono,noun,"человек (личность), лицо",443.8
 239,serĉi,verb,искать,435.4
-240,studi,verb,"изучать, учиться",435.0
+240,studi,verb,"изучать, учиться (в вузе)",435.0
 241,gepatro,noun,родитель,431.4
 242,vojo,noun,"дорога, путь",430.6
 243,meti,verb,"класть, ставить",429.2
@@ -273,14 +273,14 @@ rank,word,part_of_speech,russian,per_million
 272,vespere,adverb,вечером,377.9
 273,semajno,noun,неделя,376.7
 274,propra,adjective,"собственный, свой",369.7
-275,certe,adverb,"конечно, несомненно",368.2
+275,certe,adverb,"несомненно, конечно",368.2
 276,fojo,noun,раз,366.8
 277,sama,adjective,"тот же, такой же",366.8
 278,vera,adjective,"настоящий, истинный",362.0
 279,poste,adverb,"потом, затем",361.0
 280,sub,preposition,под,355.3
 281,familio,noun,семья,355.1
-282,fariĝi,verb,"становиться, стать",354.3
+282,fariĝi,verb,"становиться, стать (кем-то, чем-то)",354.3
 283,frue,adverb,рано,350.7
 284,esperanto,noun,эсперанто (язык),349.3
 285,ĵus,adverb,только что,349.3
@@ -304,7 +304,7 @@ rank,word,part_of_speech,russian,per_million
 303,tamen,adverb,"однако, всё же",316.7
 304,ĉirkaŭ,preposition,"вокруг, около",313.6
 305,filmo,noun,фильм,312.9
-306,malnova,adjective,старый,309.7
+306,malnova,adjective,старый (о вещах),309.7
 307,trajno,noun,поезд,309.5
 308,rakonti,verb,рассказывать,309.3
 309,forlasi,verb,"покидать, оставлять",309.0
@@ -357,7 +357,7 @@ rank,word,part_of_speech,russian,per_million
 356,agi,verb,"действовать, поступать",264.8
 357,historio,noun,история,264.1
 358,ĉielo,noun,"небо, небеса",262.5
-359,zorgi,verb,заботиться,262.4
+359,zorgi,verb,"заботиться, беспокоиться",262.4
 360,finfine,adverb,"наконец, в конце концов",262.0
 361,signifi,verb,"значить, означать",260.5
 362,iomete,adverb,"немного, чуть-чуть",260.0
@@ -418,7 +418,7 @@ rank,word,part_of_speech,russian,per_million
 417,vino,noun,вино,220.7
 418,ekstere,adverb,снаружи,220.2
 419,novaĵo,noun,"новость, новинка",219.5
-420,ĝia,possessive,"его, её (о предмете)",218.5
+420,ĝia,possessive,"его, её (о предмете, животном)",218.5
 421,malfrue,adverb,поздно,218.5
 422,temi,verb,"говориться (о чём-то), касаться",218.3
 423,kvankam,conjunction,хотя,217.4
@@ -428,7 +428,7 @@ rank,word,part_of_speech,russian,per_million
 427,alporti,verb,"приносить, принести",213.8
 428,pardoni,verb,"прощать, простить",213.8
 429,for,adverb,прочь,212.8
-430,ĝuste,adverb,"точно, как раз",212.5
+430,ĝuste,adverb,"как раз, именно; точно",212.5
 431,kies,correlative,чей,211.8
 432,kreski,verb,расти,211.8
 433,daŭri,verb,"длиться, продолжаться",210.7
@@ -444,7 +444,7 @@ rank,word,part_of_speech,russian,per_million
 443,ho,interjection,"о, ох (междометие)",206.3
 444,pomo,noun,яблоко,206.1
 445,malami,verb,ненавидеть,205.6
-446,lavi,verb,мыть,205.4
+446,lavi,verb,"мыть, стирать",205.4
 447,maro,noun,море,205.3
 448,donaco,noun,"подарок, дар",204.9
 449,ludo,noun,игра,204.7
@@ -486,7 +486,7 @@ rank,word,part_of_speech,russian,per_million
 485,farti,verb,чувствовать себя (о здоровье),187.6
 486,lakto,noun,молоко,187.6
 487,ĝui,verb,наслаждаться,187.4
-488,nomiĝi,verb,называться,187.3
+488,nomiĝi,verb,"зваться, называться (меня зовут…)",187.3
 489,aperi,verb,"появляться, выходить",186.7
 490,ĝusta,adjective,"правильный, верный",186.7
 491,super,preposition,"над, сверх",186.4
@@ -517,7 +517,7 @@ rank,word,part_of_speech,russian,per_million
 516,plura,adjective,несколько,177.5
 517,ŝuo,noun,"туфля, ботинок",176.6
 518,konsilo,noun,совет,176.5
-519,kialo,noun,причина,176.3
+519,kialo,noun,"причина (почему), основание",176.3
 520,reĝo,noun,"король, царь",175.9
 521,sento,noun,чувство,175.9
 522,monto,noun,гора,175.6
@@ -537,7 +537,7 @@ rank,word,part_of_speech,russian,per_million
 536,rifuzi,verb,"отказываться, отказывать",173.2
 537,laca,adjective,усталый,173.0
 538,glaso,noun,стакан,172.5
-539,eta,adjective,"небольшой, маленький",171.8
+539,eta,adjective,"крошечный, маленький",171.8
 540,konstrui,verb,строить,171.8
 541,preta,adjective,готовый,171.3
 542,verki,verb,"сочинять, писать (произведение)",170.8
@@ -584,10 +584,10 @@ rank,word,part_of_speech,russian,per_million
 583,forto,noun,сила,156.0
 584,vortaro,noun,словарь,156.0
 585,hotelo,noun,"гостиница, отель",155.9
-586,decido,noun,решение,155.5
+586,decido,noun,решение (выбор),155.5
 587,ĝeni,verb,"беспокоить, мешать",155.5
 588,rezigni,verb,отказываться (от чего-то),155.4
-589,fine,adverb,наконец,155.2
+589,fine,adverb,"в заключение, наконец",155.2
 590,frukto,noun,"фрукт, плод",154.7
 591,panjo,noun,мама,154.0
 592,danci,verb,танцевать,153.8
@@ -603,7 +603,7 @@ rank,word,part_of_speech,russian,per_million
 602,bebo,noun,"младенец, малыш",150.9
 603,pripensi,verb,обдумывать,150.4
 604,aĵo,noun,"вещь, предмет",150.2
-605,piedo,noun,"нога, ступня",150.2
+605,piedo,noun,"ступня, нога",150.2
 606,nepre,adverb,"непременно, обязательно",150.0
 607,bedaŭrinde,adverb,к сожалению,149.9
 608,folio,noun,лист,149.9
@@ -617,9 +617,9 @@ rank,word,part_of_speech,russian,per_million
 616,starigi,verb,"ставить, устанавливать",148.8
 617,ŝatata,adjective,любимый,148.7
 618,aldoni,verb,"добавлять, добавить",148.5
-619,fama,adjective,"известный, знаменитый",148.0
+619,fama,adjective,"знаменитый, известный",148.0
 620,prezenti,verb,"представлять, показывать",148.0
-621,aĝa,adjective,пожилой; имеющий возраст,147.6
+621,aĝa,adjective,"в возрасте (… лет), пожилой",147.6
 622,fajro,noun,огонь,147.3
 623,bonega,adjective,"превосходный, отличный",147.1
 624,kristnasko,noun,Рождество,147.0
@@ -679,7 +679,7 @@ rank,word,part_of_speech,russian,per_million
 678,romano,noun,роман,132.2
 679,nuntempe,adverb,"ныне, в наше время",132.0
 680,proksima,adjective,близкий,132.0
-681,malsama,adjective,"другой, различный",131.7
+681,malsama,adjective,"различный, другой (не такой же)",131.7
 682,okazo,noun,"случай, событие",131.5
 683,stelo,noun,звезда,131.4
 684,danĝera,adjective,опасный,131.2
@@ -696,7 +696,7 @@ rank,word,part_of_speech,russian,per_million
 695,vespermanĝo,noun,ужин,129.3
 696,ĉie,correlative,"везде, всюду",129.1
 697,espero,noun,надежда,128.8
-698,kastelo,noun,замок,128.8
+698,kastelo,noun,замок (крепость),128.8
 699,naturo,noun,природа,128.6
 700,nombro,noun,число,128.6
 701,sekreto,noun,"тайна, секрет",128.1
@@ -710,7 +710,7 @@ rank,word,part_of_speech,russian,per_million
 709,luno,noun,луна,126.7
 710,leciono,noun,урок,126.2
 711,malmulte,adverb,мало,126.0
-712,situi,verb,"находиться, располагаться",126.0
+712,situi,verb,"располагаться, находиться",126.0
 713,aero,noun,воздух,125.7
 714,doloro,noun,боль,125.7
 715,forigi,verb,"удалять, убирать",125.7
@@ -725,7 +725,7 @@ rank,word,part_of_speech,russian,per_million
 724,vespero,noun,вечер,124.1
 725,religio,noun,религия,124.0
 726,kutimi,verb,иметь обыкновение,123.6
-727,ree,adverb,"снова, опять",123.6
+727,ree,adverb,"снова, ещё раз (ср. re-)",123.6
 728,flava,adjective,жёлтый,123.3
 729,ago,noun,"действие, поступок",123.1
 730,universitato,noun,университет,122.9
@@ -740,7 +740,7 @@ rank,word,part_of_speech,russian,per_million
 739,interesiĝi,verb,интересоваться,121.6
 740,onklo,noun,дядя,121.6
 741,mallonga,adjective,короткий,121.4
-742,nutraĵo,noun,"пища, еда",121.4
+742,nutraĵo,noun,"питание, пища",121.4
 743,fremda,adjective,"чужой, иностранный",121.2
 744,ripari,verb,"чинить, ремонтировать",120.9
 745,sperto,noun,опыт,120.5
@@ -752,7 +752,7 @@ rank,word,part_of_speech,russian,per_million
 751,konservi,verb,"сохранять, хранить",119.2
 752,tria,adjective,третий,119.2
 753,rilato,noun,"отношение, связь",119.0
-754,malkovri,verb,"открывать, обнаруживать",118.8
+754,malkovri,verb,"обнаруживать, открывать (новое)",118.8
 755,vekiĝi,verb,просыпаться,118.7
 756,amuza,adjective,"забавный, весёлый",118.1
 757,pardono,noun,"прощение, извинение",117.6
@@ -797,7 +797,7 @@ rank,word,part_of_speech,russian,per_million
 796,konata,adjective,"известный, знакомый",112.1
 797,grupo,noun,группа,112.0
 798,kioma,adjective,который (по счёту),112.0
-799,solvo,noun,решение,112.0
+799,solvo,noun,решение (задачи),112.0
 800,somero,noun,лето,112.0
 801,ŝerco,noun,шутка,111.8
 802,hispana,adjective,испанский,111.5
@@ -818,7 +818,7 @@ rank,word,part_of_speech,russian,per_million
 817,ŝtono,noun,камень,108.7
 818,surmeti,verb,"надевать, надеть",108.7
 819,gazeto,noun,"газета, журнал",108.5
-820,kruro,noun,нога,108.5
+820,kruro,noun,нога (от бедра до ступни),108.5
 821,medikamento,noun,лекарство,108.5
 822,malgraŭ,preposition,несмотря на,108.4
 823,ĉarma,adjective,"очаровательный, милый",107.9
@@ -860,10 +860,10 @@ rank,word,part_of_speech,russian,per_million
 859,ĝustatempe,adverb,вовремя,103.6
 860,eskapi,verb,"убегать, спасаться",103.4
 861,krii,verb,кричать,103.4
-862,kaŭzo,noun,причина,103.1
+862,kaŭzo,noun,причина (что вызвало),103.1
 863,ordo,noun,порядок,103.1
 864,supo,noun,суп,103.1
-865,okupita,adjective,занятой,102.9
+865,okupita,adjective,занятый (о месте),102.9
 866,enamiĝi,verb,влюбляться,102.7
 867,forte,adverb,сильно,102.7
 868,politiko,noun,политика,102.7
@@ -874,7 +874,7 @@ rank,word,part_of_speech,russian,per_million
 873,turni,verb,"поворачивать, вертеть",102.0
 874,klare,adverb,ясно,101.9
 875,mirinda,adjective,"удивительный, чудесный",101.7
-876,marŝi,verb,"идти, шагать, маршировать",101.3
+876,marŝi,verb,"шагать, идти (пешком), маршировать",101.3
 877,rideti,verb,улыбаться,101.3
 878,ĉefa,adjective,"главный, основной",101.0
 879,fermita,adjective,закрытый,101.0
@@ -945,7 +945,7 @@ rank,word,part_of_speech,russian,per_million
 944,hararo,noun,"волосы, шевелюра",92.3
 945,kolekti,verb,собирать,91.9
 946,libereco,noun,свобода,91.9
-947,trans,preposition,"через, за",91.9
+947,trans,preposition,по ту сторону; через,91.9
 948,mantelo,noun,"плащ, пальто",91.7
 949,sukero,noun,сахар,91.7
 950,samtempe,adverb,одновременно,91.6
@@ -970,9 +970,9 @@ rank,word,part_of_speech,russian,per_million
 969,socio,noun,общество,89.9
 970,sesa,adjective,шестой,89.7
 971,trompi,verb,обманывать,89.7
-972,ĵurnalo,noun,"газета, журнал",89.5
+972,ĵurnalo,noun,газета (ежедневная),89.5
 973,promeso,noun,обещание,89.5
-974,malsani,verb,болеть,89.3
+974,malsani,verb,"болеть, хворать (быть больным)",89.3
 975,nazo,noun,нос,89.3
 976,utila,adjective,полезный,89.3
 977,itala,adjective,итальянский,89.0
@@ -980,7 +980,7 @@ rank,word,part_of_speech,russian,per_million
 979,fieri,verb,гордиться,88.7
 980,kurso,noun,курс,88.5
 981,armilo,noun,оружие,88.3
-982,prizorgi,verb,"заботиться, ухаживать",88.1
+982,prizorgi,verb,"ухаживать, заботиться",88.1
 983,advokato,noun,адвокат,88.0
 984,flughaveno,noun,аэропорт,88.0
 985,numero,noun,номер,88.0

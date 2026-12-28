@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,norwegian,per_million
+1,la,article,"bestemt artikkel (tilsvarer -en, -et, -ene)",60872.6
+2,mi,pronoun,"jeg, meg",44461.8
+3,esti,verb,være,40933.8
+4,vi,pronoun,"du, dere (ikke norsk «vi»)",25023.8
+5,ne,particle,"nei, ikke",24162.6
+6,li,pronoun,"han, ham",16212.2
+7,de,preposition,"av, fra (uttrykker også eie, som genitiv)",15991.5
+8,al,preposition,"til, mot",14901.9
+9,en,preposition,"i, inn i",14241.1
+10,ke,conjunction,at (subjunksjon),11849.6
+11,kaj,conjunction,og,11331.8
+12,tio,correlative,"det, det der",10763.0
+13,ĉu,particle,om; innleder et ja/nei-spørsmål,10352.5
+14,ni,pronoun,"vi, oss (ikke tallet «ni»)",10077.2
+15,ŝi,pronoun,"hun, henne",8607.8
+16,tiu,correlative,"den der, den",8421.1
+17,mia,possessive,"min, mitt, mine",7759.4
+18,por,preposition,"for, til, for å",7021.5
+19,povi,verb,"kunne, ha lov til",6606.7
+20,kiu,correlative,"hvem, hvilken, som",6485.8
+21,havi,verb,ha,6342.6
+22,ili,pronoun,"de, dem",5824.4
+23,ĉi,particle,"her, denne (som i tiu ĉi)",5538.4
+24,ĝi,pronoun,"den, det (om ting og dyr)",5272.9
+25,sia,possessive,"sin, sitt, sine (egen)",5229.9
+26,pri,preposition,"om, angående",5222.0
+27,fari,verb,"gjøre, lage",5113.3
+28,kio,correlative,hva,5080.7
+29,via,possessive,"din, ditt, dine; deres (om flere)",4979.4
+30,diri,verb,"si, fortelle",4600.4
+31,voli,verb,ville,4553.1
+32,pli,adverb,mer,4279.7
+33,kun,preposition,med,4041.4
+34,kiel,correlative,"hvordan, som",4040.2
+35,scii,verb,vite (et faktum),3648.9
+36,oni,pronoun,"man, folk (generelt)",3517.9
+37,ĉiu,correlative,"hver, alle",3377.8
+38,da,preposition,av (etter en mengde),3185.5
+39,devi,verb,"måtte, burde, skulle",3152.1
+40,iri,verb,"gå, dra (til)",3050.1
+41,tie,correlative,der,2985.3
+42,sed,conjunction,men,2967.6
+43,kiam,correlative,"når, da",2860.3
+44,tre,adverb,"veldig, svært (ikke tallet «tre»; det heter tri)",2826.6
+45,el,preposition,"ut av, av, fra",2797.5
+46,se,conjunction,hvis,2632.5
+47,ŝati,verb,"like, synes om",2560.2
+48,ol,conjunction,enn (ved sammenligning),2485.4
+49,lia,possessive,hans,2398.3
+50,paroli,verb,"snakke, tale",2367.4
+51,nur,adverb,"bare, kun",2360.0
+52,vidi,verb,se,2349.9
+53,sur,preposition,på,2309.1
+54,plej,adverb,mest (superlativ),2189.4
+55,homo,noun,menneske,2181.0
+56,per,preposition,"ved hjelp av, med (et middel)",2181.0
+57,bona,adjective,god,1958.4
+58,unu,numeral,"én, ett (tallet)",1926.9
+59,je,preposition,allmenn preposisjon (je la tria: klokken tre),1855.0
+60,nia,possessive,"vår, vårt, våre",1837.9
+61,veni,verb,komme,1815.4
+62,dum,preposition,"mens, i løpet av",1759.7
+63,alia,adjective,"annen, annet, andre",1727.1
+64,kial,correlative,hvorfor,1704.3
+65,io,correlative,noe,1669.7
+66,nun,adverb,nå,1629.6
+67,kredi,verb,tro,1629.4
+68,tiel,correlative,"slik, på den måten, så",1620.8
+69,pro,preposition,på grunn av,1616.5
+70,jam,adverb,allerede,1597.7
+71,neniam,correlative,aldri,1591.3
+72,bone,adverb,"godt, bra",1587.2
+73,kie,correlative,hvor,1567.1
+74,si,pronoun,"seg, seg selv",1565.4
+75,iu,correlative,"noen, en eller annen",1564.6
+76,ĉio,correlative,alt,1541.9
+77,ankoraŭ,adverb,"fortsatt, ennå",1528.0
+78,tempo,noun,tid,1523.1
+79,ĉiam,correlative,alltid,1495.1
+80,pensi,verb,tenke,1480.5
+81,granda,adjective,stor,1473.3
+82,multa,adjective,"mye, mange",1448.0
+83,manĝi,verb,spise,1443.3
+84,bezoni,verb,trenge,1431.7
+85,aŭ,conjunction,eller,1408.2
+86,antaŭ,preposition,"før, foran",1401.0
+87,neniu,correlative,ingen,1310.1
+88,libro,noun,bok,1296.7
+89,infano,noun,barn,1290.7
+90,jaro,noun,år,1289.9
+91,lingvo,noun,språk,1247.2
+92,multe,adverb,mye,1222.8
+93,kiom,correlative,"hvor mye, hvor mange",1217.3
+94,vere,adverb,virkelig,1214.6
+95,vivo,noun,liv,1210.8
+96,tago,noun,dag,1197.8
+97,okazi,verb,"skje, finne sted",1193.7
+98,ŝia,possessive,hennes,1186.3
+99,trovi,verb,finne,1186.1
+100,du,numeral,to,1185.9
+101,doni,verb,gi,1146.0
+102,post,preposition,"etter, bak",1135.5
+103,domo,noun,hus,1132.8
+104,ĉe,preposition,"ved, hos",1130.7
+105,nenio,correlative,ingenting,1129.9
+106,hodiaŭ,adverb,i dag,1124.7
+107,tro,adverb,"for, altfor",1119.9
+108,ankaŭ,adverb,også,1112.4
+109,plu,adverb,"videre, lenger (ne plu: ikke lenger)",1108.8
+110,helpi,verb,hjelpe,1100.0
+111,aĉeti,verb,kjøpe,1090.3
+112,resti,verb,"bli (værende), forbli",1079.6
+113,mono,noun,penger,1078.1
+114,afero,noun,"ting, sak",1074.0
+115,ĉar,conjunction,fordi,1073.6
+116,amiko,noun,venn,1040.9
+117,bela,adjective,"vakker, pen",1007.4
+118,nova,adjective,ny,1001.4
+119,tute,adverb,"helt, aldeles",999.5
+120,peti,verb,be (om),976.2
+121,kompreni,verb,forstå,950.7
+122,eĉ,adverb,"til og med, selv",940.6
+123,tuta,adjective,hel,931.3
+124,bonvoli,verb,være så snill å (bonvolu: vær så snill),917.2
+125,laboro,noun,"arbeid, jobb",901.1
+126,labori,verb,arbeide,897.5
+127,ĝis,preposition,"til, inntil",893.4
+128,jen,particle,"se her, her er",888.6
+129,vivi,verb,leve,886.5
+130,iom,correlative,"noe, litt",879.7
+131,atendi,verb,vente (på),875.2
+132,laŭ,preposition,"ifølge, langs",873.0
+133,patro,noun,far,860.1
+134,sen,preposition,uten,846.4
+135,rigardi,verb,"se på, kikke på",845.7
+136,provi,verb,prøve,845.4
+137,lerni,verb,lære (seg),842.3
+138,aŭto,noun,bil,836.6
+139,tiom,correlative,"så mye, så mange",834.6
+140,legi,verb,lese,827.6
+141,vorto,noun,ord,821.7
+142,tri,numeral,tre (tallet 3),819.5
+143,kelka,adjective,"noen, et par",803.7
+144,aŭdi,verb,høre,800.5
+145,ami,verb,elske,792.9
+146,loĝi,verb,bo,789.0
+147,horo,noun,time,784.7
+148,deziri,verb,"ønske, ønske seg",777.7
+149,ofte,adverb,ofte,773.4
+150,ajn,particle,som helst (kiu ajn: hvem som helst),765.6
+151,senti,verb,føle,764.4
+152,sola,adjective,"alene, eneste",758.4
+153,mem,particle,selv (forsterkende),756.7
+154,mondo,noun,verden,752.4
+155,problemo,noun,problem,751.6
+156,viro,noun,mann,746.3
+157,hundo,noun,hund,742.8
+158,kia,correlative,"hva slags, hvilken type",740.1
+159,eble,adverb,"kanskje, muligens",738.7
+160,lasi,verb,"la, etterlate",735.1
+161,koni,verb,kjenne (en person eller et sted),726.9
+162,tia,correlative,"en slik, en sånn",725.5
+163,ŝajni,verb,"synes, virke",724.7
+164,hejme,adverb,hjemme,716.1
+165,lando,noun,land,698.8
+166,uzi,verb,bruke,697.4
+167,morgaŭ,adverb,i morgen,677.3
+168,hieraŭ,adverb,i går,674.6
+169,preni,verb,ta,672.9
+170,opinii,verb,mene,672.7
+171,iam,correlative,"en eller annen gang, noensinne",666.7
+172,ludi,verb,"leke, spille",666.5
+173,patrino,noun,mor,663.3
+174,virino,noun,kvinne,662.8
+175,ĉambro,noun,"rom, værelse",653.8
+176,inter,preposition,"mellom, blant",653.3
+177,alveni,verb,ankomme,640.0
+178,kontraŭ,preposition,"mot, rett overfor",637.7
+179,ekzisti,verb,"finnes, eksistere",635.2
+180,unua,adjective,første,634.1
+181,akvo,noun,vann,630.7
+182,morti,verb,dø,628.0
+183,skribi,verb,skrive,628.0
+184,lernejo,noun,skole,626.1
+185,franca,adjective,fransk,625.9
+186,sukcesi,verb,lykkes,624.7
+187,ja,particle,"jo, sannelig (forsterkende; «ja» heter jes)",619.9
+188,demandi,verb,spørre,617.3
+189,urbo,noun,by,613.2
+190,foriri,verb,"gå sin vei, dra av sted",611.7
+191,forgesi,verb,glemme,592.1
+192,trinki,verb,drikke,588.7
+193,angla,adjective,engelsk,582.5
+194,rajti,verb,"ha rett til, få lov til",579.1
+195,do,particle,"altså, så",576.2
+196,frazo,noun,setning,572.7
+197,dek,numeral,ti,568.1
+198,tuj,adverb,"straks, med en gang",563.5
+199,nomo,noun,navn,556.6
+200,aspekti,verb,se ut,553.7
+201,demando,noun,spørsmål,550.6
+202,kato,noun,katt,550.6
+203,iĝi,verb,bli,543.6
+204,viziti,verb,besøke,533.0
+205,kapabli,verb,"være i stand til, kunne",526.6
+206,perdi,verb,"miste, tape",520.9
+207,ricevi,verb,"motta, få",520.1
+208,dio,noun,"Gud, gud",517.3
+209,reveni,verb,"komme tilbake, vende tilbake",516.8
+210,rapide,adverb,raskt,514.8
+211,preskaŭ,adverb,nesten,512.0
+212,timi,verb,"frykte, være redd for",510.1
+213,ilia,possessive,deres,510.0
+214,sufiĉe,adverb,"nok, tilstrekkelig",507.4
+215,dormi,verb,sove,505.5
+216,longe,adverb,lenge,504.8
+217,pordo,noun,"dør, port",494.2
+218,knabo,noun,gutt,491.5
+219,ĉesi,verb,"slutte, opphøre",483.2
+220,plaĉi,verb,"behage, falle i smak",482.5
+221,frato,noun,bror,480.8
+222,esperi,verb,håpe,479.5
+223,okulo,noun,øye,478.9
+224,komenci,verb,"begynne, starte",476.9
+225,mano,noun,hånd,475.5
+226,vero,noun,sannhet,472.8
+227,tiam,correlative,"da, den gang",470.2
+228,knabino,noun,jente,469.7
+229,malbona,adjective,dårlig,468.3
+230,edzino,noun,kone,461.8
+231,renkonti,verb,"møte, treffe",461.1
+232,ideo,noun,idé,459.0
+233,instruisto,noun,lærer,450.8
+234,loko,noun,sted,450.8
+235,simple,adverb,"enkelt, rett og slett",449.6
+236,necesi,verb,være nødvendig,444.6
+237,filo,noun,sønn,444.3
+238,persono,noun,person,443.8
+239,serĉi,verb,"lete etter, søke",435.4
+240,studi,verb,studere,435.0
+241,gepatro,noun,forelder,431.4
+242,vojo,noun,vei,430.6
+243,meti,verb,"legge, sette, stille",429.2
+244,montri,verb,vise,428.9
+245,baldaŭ,adverb,snart,428.7
+246,denove,adverb,"igjen, på nytt",424.9
+247,juna,adjective,ung,423.9
+248,lasta,adjective,siste,420.6
+249,memori,verb,huske,417.0
+250,ebli,verb,være mulig,414.8
+251,grava,adjective,viktig,410.0
+252,longa,adjective,lang,406.4
+253,feliĉa,adjective,"lykkelig, glad",405.7
+254,eraro,noun,feil,398.2
+255,amo,noun,kjærlighet,397.0
+256,tra,preposition,gjennom,392.2
+257,letero,noun,brev,391.3
+258,atingi,verb,"nå (fram til), oppnå",388.9
+259,troviĝi,verb,"befinne seg, finnes",388.2
+260,aŭskulti,verb,lytte (til),388.1
+261,fratino,noun,søster,388.1
+262,arbo,noun,tre (plante),387.2
+263,apud,preposition,ved siden av,385.8
+264,scipovi,verb,"kunne (som i «jeg kan norsk»), beherske",385.5
+265,nek,conjunction,"verken, heller ikke",383.1
+266,antaŭe,adverb,"før, tidligere",382.6
+267,decidi,verb,"bestemme, beslutte",381.9
+268,malgranda,adjective,liten,381.7
+269,nokto,noun,natt,381.2
+270,eliri,verb,gå ut,380.9
+271,respondi,verb,svare,378.8
+272,vespere,adverb,om kvelden,377.9
+273,semajno,noun,uke,376.7
+274,propra,adjective,egen,369.7
+275,certe,adverb,"bestemt, helt sikkert",368.2
+276,fojo,noun,gang,366.8
+277,sama,adjective,samme,366.8
+278,vera,adjective,sann,362.0
+279,poste,adverb,"etterpå, senere",361.0
+280,sub,preposition,under,355.3
+281,familio,noun,familie,355.1
+282,fariĝi,verb,"bli, bli til, skje",354.3
+283,frue,adverb,tidlig,350.7
+284,esperanto,noun,esperanto (språket),349.3
+285,ĵus,adverb,nettopp,349.3
+286,ambaŭ,adjective,begge,348.1
+287,sidi,verb,sitte,342.8
+288,pagi,verb,betale,341.1
+289,eniri,verb,gå inn,339.2
+290,alta,adjective,høy,337.0
+291,ŝanĝi,verb,"endre, skifte",336.1
+292,kafo,noun,kaffe,330.4
+293,kvin,numeral,fem,330.1
+294,kuracisto,noun,lege,329.9
+295,facile,adverb,"lett, enkelt",328.4
+296,ekde,preposition,"siden, fra (et tidspunkt)",327.9
+297,malpli,adverb,mindre,325.8
+298,helpo,noun,hjelp,325.3
+299,tablo,noun,bord,324.8
+300,ruĝa,adjective,rød,322.2
+301,fenestro,noun,vindu,321.2
+302,gravi,verb,"ha betydning, være viktig",320.1
+303,tamen,adverb,"likevel, imidlertid",316.7
+304,ĉirkaŭ,preposition,"rundt, omkring, cirka",313.6
+305,filmo,noun,film,312.9
+306,malnova,adjective,gammel (om ting),309.7
+307,trajno,noun,tog,309.5
+308,rakonti,verb,fortelle,309.3
+309,forlasi,verb,forlate,309.0
+310,koro,noun,hjerte,308.0
+311,akcepti,verb,"akseptere, ta imot",307.8
+312,tero,noun,jord,307.6
+313,kanti,verb,synge,307.3
+314,pasigi,verb,tilbringe (tid),306.3
+315,jes,particle,ja,306.1
+316,sendi,verb,sende,305.4
+317,sinjoro,noun,"herr, herre",305.4
+318,blanka,adjective,hvit,305.2
+319,malfermi,verb,åpne,305.1
+320,manki,verb,mangle,303.9
+321,naĝi,verb,svømme,303.7
+322,matene,adverb,om morgenen,300.9
+323,opinio,noun,mening,300.8
+324,kvazaŭ,conjunction,som om,299.9
+325,igi,verb,"få (noen) til å, gjøre til",298.2
+326,mortigi,verb,drepe,295.5
+327,preferi,verb,foretrekke,293.9
+328,morto,noun,død (livets slutt),293.1
+329,intenci,verb,"ha til hensikt, ha tenkt å",292.5
+330,stari,verb,stå,292.2
+331,minuto,noun,minutt,291.7
+332,strato,noun,gate,289.1
+333,verŝajne,adverb,sannsynligvis,286.9
+334,malfacile,adverb,"med vanskelighet, vanskelig",286.2
+335,floro,noun,blomst,285.9
+336,teni,verb,"holde, beholde",285.3
+337,kune,adverb,sammen,285.0
+338,instrui,verb,undervise,283.5
+339,fini,verb,"avslutte, gjøre ferdig",283.1
+340,konsideri,verb,"vurdere, betrakte",282.8
+341,gajni,verb,"tjene, vinne",281.9
+342,filino,noun,datter,280.2
+343,verda,adjective,grønn,279.9
+344,monato,noun,måned,278.8
+345,kapo,noun,hode,278.5
+346,dua,adjective,andre (nummer to),277.6
+347,porti,verb,bære,277.3
+348,plenumi,verb,"oppfylle, utføre",276.6
+349,bedaŭri,verb,"beklage, angre",275.4
+350,ĉiutage,adverb,"hver dag, daglig",275.1
+351,muziko,noun,musikk,270.1
+352,ĝardeno,noun,hage,267.8
+353,kuri,verb,løpe,265.8
+354,besto,noun,dyr (levende vesen),265.4
+355,festo,noun,fest,265.3
+356,agi,verb,"handle, gjøre noe",264.8
+357,historio,noun,historie,264.1
+358,ĉielo,noun,himmel,262.5
+359,zorgi,verb,"bekymre seg, sørge for",262.4
+360,finfine,adverb,"endelig, omsider",262.0
+361,signifi,verb,bety,260.5
+362,iomete,adverb,"litt, en smule",260.0
+363,manĝaĵo,noun,mat,259.3
+364,fali,verb,falle,259.1
+365,sekvi,verb,følge,258.9
+366,ege,adverb,"ekstremt, overordentlig",257.9
+367,rivero,noun,elv,257.2
+368,respondo,noun,svar,256.2
+369,kutime,adverb,"vanligvis, som regel",255.7
+370,telefoni,verb,"ringe, telefonere",251.6
+371,maniero,noun,måte,250.5
+372,nomi,verb,"kalle, gi navn",249.8
+373,klarigi,verb,forklare,247.6
+374,studento,noun,student,247.6
+375,forta,adjective,sterk,246.6
+376,milito,noun,krig,246.2
+377,mil,numeral,tusen,245.9
+378,birdo,noun,fugl,244.5
+379,nigra,adjective,svart,244.5
+380,situacio,noun,situasjon,244.5
+381,vetero,noun,vær,244.0
+382,surhavi,verb,ha på seg,243.3
+383,suno,noun,sol,243.0
+384,naskiĝi,verb,bli født,242.5
+385,elekti,verb,velge,242.1
+386,plia,adjective,"ytterligere, ekstra",241.3
+387,kapti,verb,fange,240.4
+388,malfacila,adjective,"vanskelig, tung",240.4
+389,arbaro,noun,skog,239.6
+390,veturi,verb,"kjøre, reise (med kjøretøy)",239.6
+391,momento,noun,øyeblikk,238.5
+392,danko,noun,takk,237.5
+393,kosti,verb,koste,237.3
+394,plena,adjective,"full, fullstendig",236.0
+395,krom,preposition,"unntatt, i tillegg til",235.8
+396,parto,noun,del,235.6
+397,fidi,verb,"stole på, ha tillit til",235.3
+398,plano,noun,plan,234.2
+399,certi,verb,være sikker,234.1
+400,germana,adjective,tysk,234.1
+401,pluvi,verb,regne (om regnvær),233.6
+402,edzo,noun,"ektemann, mann",232.5
+403,maljuna,adjective,gammel (om mennesker),232.4
+404,mensogi,verb,lyve,232.4
+405,celo,noun,"mål, formål",229.6
+406,konsenti,verb,"være enig, gi sitt samtykke",227.6
+407,permesi,verb,tillate,226.5
+408,atenti,verb,være oppmerksom,225.5
+409,same,adverb,"likeledes, på samme måte",225.5
+410,japana,adjective,japansk,224.6
+411,vizaĝo,noun,ansikt,224.3
+412,vendi,verb,selge,224.1
+413,kvar,numeral,fire,223.8
+414,komputilo,noun,datamaskin,223.4
+415,certa,adjective,"sikker, viss",222.9
+416,plori,verb,gråte,221.7
+417,vino,noun,vin,220.7
+418,ekstere,adverb,"ute, utenfor",220.2
+419,novaĵo,noun,nyhet,219.5
+420,ĝia,possessive,"dens, dets",218.5
+421,malfrue,adverb,sent,218.5
+422,temi,verb,handle om,218.3
+423,kvankam,conjunction,selv om,217.4
+424,pano,noun,brød,217.1
+425,funkcii,verb,fungere,216.2
+426,fakte,adverb,faktisk,215.9
+427,alporti,verb,"bringe, hente",213.8
+428,pardoni,verb,tilgi,213.8
+429,for,adverb,bort,212.8
+430,ĝuste,adverb,"akkurat, riktig",212.5
+431,kies,correlative,hvis (spørrende eller relativt),211.8
+432,kreski,verb,vokse,211.8
+433,daŭri,verb,"vare, fortsette",210.7
+434,konduki,verb,"føre, lede",209.7
+435,lumo,noun,lys,209.4
+436,blua,adjective,blå,209.0
+437,akiri,verb,"skaffe seg, få tak i",208.7
+438,vojaĝi,verb,reise,208.0
+439,teo,noun,te,207.8
+440,akcidento,noun,ulykke,207.7
+441,riĉa,adjective,rik,206.6
+442,kaŝi,verb,"skjule, gjemme",206.5
+443,ho,interjection,å,206.3
+444,pomo,noun,eple,206.1
+445,malami,verb,"hate, avsky",205.6
+446,lavi,verb,vaske,205.4
+447,maro,noun,hav,205.3
+448,donaco,noun,gave,204.9
+449,ludo,noun,"spill, lek",204.7
+450,lito,noun,seng,204.4
+451,interesa,adjective,interessant,203.9
+452,ĉevalo,noun,hest,202.2
+453,stulta,adjective,dum,202.2
+454,stranga,adjective,"rar, merkelig",202.0
+455,promesi,verb,love,201.1
+456,tasko,noun,oppgave,199.9
+457,homa,adjective,menneskelig,199.8
+458,pasi,verb,"passere, gå forbi",199.6
+459,skatolo,noun,"eske, kasse",199.6
+460,fumi,verb,røyke,199.4
+461,rimarki,verb,legge merke til,199.1
+462,traduki,verb,oversette,198.4
+463,venki,verb,"seire, beseire",197.7
+464,foto,noun,foto,197.4
+465,popolo,noun,folk,195.5
+466,restoracio,noun,restaurant,195.5
+467,finiĝi,verb,"slutte, ta slutt",195.1
+468,parko,noun,park,195.0
+469,tial,correlative,derfor,194.8
+470,buso,noun,buss,194.5
+471,fermi,verb,"lukke, stenge",193.3
+472,aparteni,verb,tilhøre,193.1
+473,muro,noun,"mur, vegg",193.1
+474,polico,noun,politi,193.1
+475,spekti,verb,se på (en forestilling),192.6
+476,vojaĝo,noun,"reise, tur",191.7
+477,regi,verb,"herske, regjere",190.5
+478,multo,noun,"en stor mengde, mange",190.3
+479,trafi,verb,treffe (målet),190.2
+480,kaŭzi,verb,forårsake,189.8
+481,ridi,verb,le,189.5
+482,unue,adverb,først,189.5
+483,venonta,adjective,"kommende, neste",188.8
+484,ekzameno,noun,"eksamen, prøve",188.3
+485,farti,verb,ha det (om helsen),187.6
+486,lakto,noun,melk,187.6
+487,ĝui,verb,nyte,187.4
+488,nomiĝi,verb,hete,187.3
+489,aperi,verb,"dukke opp, vise seg",186.7
+490,ĝusta,adjective,"riktig, korrekt",186.7
+491,super,preposition,over,186.4
+492,malfrui,verb,komme for sent,185.5
+493,fiŝo,noun,fisk,185.4
+494,supozi,verb,"anta, formode",184.7
+495,haro,noun,"hår, hårstrå",184.5
+496,leĝo,noun,lov,184.3
+497,ĝoji,verb,"glede seg, være glad",184.0
+498,fakto,noun,faktum,183.7
+499,ĉeesti,verb,"være til stede ved, overvære",183.0
+500,kuŝi,verb,ligge,182.6
+501,imagi,verb,forestille seg,182.5
+502,daŭre,adverb,"vedvarende, uavbrutt",181.3
+503,pravi,verb,ha rett,181.1
+504,kisi,verb,kysse,180.7
+505,oficejo,noun,kontor,180.2
+506,ŝategi,verb,"være svært glad i, sette stor pris på",180.2
+507,ulo,noun,"fyr, type",179.9
+508,amikino,noun,venninne,179.7
+509,bildo,noun,bilde,179.5
+510,lernanto,noun,"elev, en som lærer",179.0
+511,tridek,numeral,tretti,179.0
+512,biciklo,noun,sykkel,178.0
+513,malsana,adjective,syk,177.8
+514,korpo,noun,kropp,177.7
+515,nokte,adverb,om natten,177.7
+516,plura,adjective,flere,177.5
+517,ŝuo,noun,sko,176.6
+518,konsilo,noun,råd,176.5
+519,kialo,noun,"grunn, begrunnelse",176.3
+520,reĝo,noun,konge,175.9
+521,sento,noun,følelse,175.9
+522,monto,noun,fjell,175.6
+523,almenaŭ,adverb,i det minste,175.3
+524,apenaŭ,adverb,"nesten ikke, knapt",175.3
+525,pasinta,adjective,"forrige, forgangen",175.3
+526,precize,adverb,presist,175.3
+527,nu,particle,"vel, nå ja",175.1
+528,simili,verb,ligne,174.9
+529,voĉo,noun,stemme,174.4
+530,voki,verb,"rope på, kalle på",174.2
+531,suferi,verb,lide,174.1
+532,fino,noun,"slutt, ende",173.9
+533,ŝlosilo,noun,nøkkel,173.5
+534,komenciĝi,verb,"begynne, starte (uten objekt)",173.4
+535,sukceso,noun,suksess,173.4
+536,rifuzi,verb,"avvise, nekte",173.2
+537,laca,adjective,"trøtt, sliten",173.0
+538,glaso,noun,glass,172.5
+539,eta,adjective,"ørliten, bitte liten",171.8
+540,konstrui,verb,bygge,171.8
+541,preta,adjective,klar,171.3
+542,verki,verb,"skrive (et verk), forfatte",170.8
+543,alvoki,verb,"tilkalle, henvende seg til",170.4
+544,kuiri,verb,"lage mat, koke",170.3
+545,dudek,numeral,tjue,170.1
+546,temo,noun,"emne, tema",169.2
+547,libera,adjective,fri,168.6
+548,prepari,verb,forberede,168.4
+549,solvi,verb,løse,167.5
+550,flugi,verb,fly (gjennom lufta),167.4
+551,pluvo,noun,regn,167.2
+552,hejmo,noun,hjem,166.3
+553,rezulto,noun,resultat,166.2
+554,ŝipo,noun,skip,166.0
+555,rakonto,noun,"fortelling, historie",165.8
+556,telefono,noun,telefon,165.3
+557,ŝanco,noun,"sjanse, hell",164.3
+558,rompi,verb,"bryte, knekke",163.4
+559,ŝteli,verb,stjele,162.4
+560,aĝo,noun,alder,162.0
+561,malantaŭ,preposition,bak,161.5
+562,feliĉo,noun,lykke,161.4
+563,eviti,verb,unngå,161.0
+564,konstruaĵo,noun,bygning,161.0
+565,seĝo,noun,stol,160.7
+566,ekscii,verb,"få vite, finne ut",160.3
+567,ĵeti,verb,kaste,160.2
+568,biero,noun,øl,159.5
+569,purigi,verb,"rense, gjøre rent",159.5
+570,subite,adverb,plutselig,159.0
+571,malamiko,noun,fiende,158.8
+572,postuli,verb,kreve,158.6
+573,preti,verb,være klar,158.4
+574,vento,noun,vind,158.3
+575,kanto,noun,sang,157.8
+576,prezo,noun,pris,157.8
+577,dolaro,noun,dollar,157.1
+578,des,particle,desto (ju pli … des pli: jo mer … desto mer),156.9
+579,sano,noun,helse,156.9
+580,ŝajne,adverb,tilsynelatende,156.7
+581,sinjorino,noun,"fru, dame",156.7
+582,kuko,noun,kake,156.6
+583,forto,noun,"styrke, kraft",156.0
+584,vortaro,noun,ordbok,156.0
+585,hotelo,noun,hotell,155.9
+586,decido,noun,beslutning,155.5
+587,ĝeni,verb,"plage, forstyrre",155.5
+588,rezigni,verb,gi opp,155.4
+589,fine,adverb,til slutt,155.2
+590,frukto,noun,frukt,154.7
+591,panjo,noun,mamma,154.0
+592,danci,verb,danse,153.8
+593,simpla,adjective,enkel,153.8
+594,duono,noun,halvdel,152.3
+595,proponi,verb,foreslå,152.3
+596,scivoli,verb,"være nysgjerrig, lure på",151.9
+597,koloro,noun,farge,151.6
+598,malsano,noun,sykdom,151.6
+599,varma,adjective,varm,151.6
+600,reiri,verb,gå tilbake,151.2
+601,kelkfoje,adverb,noen ganger,151.1
+602,bebo,noun,baby,150.9
+603,pripensi,verb,"tenke over, overveie",150.4
+604,aĵo,noun,ting (gjenstand),150.2
+605,piedo,noun,fot,150.2
+606,nepre,adverb,"absolutt, ubetinget",150.0
+607,bedaŭrinde,adverb,dessverre,149.9
+608,folio,noun,"blad, ark",149.9
+609,regulo,noun,regel,149.7
+610,ses,numeral,seks,149.7
+611,estonteco,noun,fremtid,149.5
+612,farita,adjective,"gjort, laget",149.5
+613,okupata,adjective,opptatt (travel),149.4
+614,ovo,noun,egg,149.4
+615,projekto,noun,"prosjekt, plan",149.2
+616,starigi,verb,"sette opp, reise opp",148.8
+617,ŝatata,adjective,"avholdt, yndlings-",148.7
+618,aldoni,verb,legge til,148.5
+619,fama,adjective,berømt,148.0
+620,prezenti,verb,"presentere, fremføre",148.0
+621,aĝa,adjective,"(… år) gammel, eldre",147.6
+622,fajro,noun,"ild, brann",147.3
+623,bonega,adjective,"utmerket, fremragende",147.1
+624,kristnasko,noun,jul,147.0
+625,halti,verb,"stanse, stoppe",146.6
+626,bruna,adjective,brun,145.8
+627,posedi,verb,"eie, besitte",145.8
+628,diferenco,noun,forskjell,145.4
+629,ia,correlative,"en slags, en eller annen",145.2
+630,penso,noun,tanke,144.7
+631,promeni,verb,"gå tur, spasere",144.7
+632,krei,verb,skape,144.4
+633,erari,verb,"ta feil, feile",144.2
+634,animo,noun,"sjel, ånd",143.9
+635,danki,verb,takke,143.7
+636,najbaro,noun,nabo,142.8
+637,ŝanĝiĝi,verb,endre seg,142.5
+638,flanko,noun,side,142.3
+639,malbone,adverb,"ille, dårlig",142.0
+640,propono,noun,forslag,142.0
+641,trakti,verb,"behandle, ta for seg",141.8
+642,neĝo,noun,snø,141.1
+643,malvarma,adjective,kald,140.8
+644,usona,adjective,amerikansk (om USA),140.3
+645,ju,particle,jo (ju pli … des pli: jo mer … desto mer),139.2
+646,vilaĝo,noun,landsby,139.1
+647,enlitiĝi,verb,gå til sengs,138.9
+648,edziĝi,verb,gifte seg (om en mann),138.7
+649,ellitiĝi,verb,stå opp,138.7
+650,proksime,adverb,"nær, i nærheten",138.6
+651,registaro,noun,regjering,138.6
+652,insulo,noun,øy,138.4
+653,rajto,noun,"rett, myndighet",138.2
+654,prefere,adverb,"helst, heller",137.7
+655,aviadilo,noun,fly (luftfartøy),137.2
+656,boni,verb,være god,137.2
+657,ĉapelo,noun,hatt,136.7
+658,malmulta,adjective,"få, lite",136.3
+659,emi,verb,være tilbøyelig til,136.2
+660,valori,verb,være verdt,136.2
+661,inviti,verb,invitere,136.0
+662,ĉemizo,noun,skjorte,135.8
+663,anstataŭ,preposition,i stedet for,135.5
+664,konfesi,verb,"tilstå, bekjenne",135.5
+665,malaperi,verb,forsvinne,135.5
+666,klaso,noun,klasse,135.1
+667,facila,adjective,"lett, enkel",135.0
+668,ĉina,adjective,kinesisk,134.6
+669,robo,noun,kjole,134.6
+670,vesto,noun,"klær, plagg",134.4
+671,stiri,verb,styre,134.3
+672,terura,adjective,forferdelig,134.1
+673,tuŝi,verb,"røre, berøre",133.8
+674,diskuti,verb,diskutere,133.2
+675,afabla,adjective,"vennlig, snill",133.1
+676,sufiĉi,verb,"være nok, strekke til",132.9
+677,interesi,verb,interessere,132.2
+678,romano,noun,roman,132.2
+679,nuntempe,adverb,nå for tiden,132.0
+680,proksima,adjective,nær,132.0
+681,malsama,adjective,forskjellig,131.7
+682,okazo,noun,"anledning, tilfelle",131.5
+683,stelo,noun,stjerne,131.4
+684,danĝera,adjective,farlig,131.2
+685,viando,noun,kjøtt,131.0
+686,kuirejo,noun,kjøkken,130.8
+687,savi,verb,redde,130.8
+688,horloĝo,noun,"ur, klokke",130.7
+689,malŝati,verb,"mislike, ikke like",130.3
+690,proksimume,adverb,omtrent,130.3
+691,relative,adverb,forholdsvis,130.3
+692,ekiri,verb,"dra av sted, legge i vei",129.8
+693,mateno,noun,morgen,129.3
+694,paco,noun,fred,129.3
+695,vespermanĝo,noun,"middag, kveldsmat",129.3
+696,ĉie,correlative,overalt,129.1
+697,espero,noun,håp,128.8
+698,kastelo,noun,slott,128.8
+699,naturo,noun,natur,128.6
+700,nombro,noun,"tall, antall",128.6
+701,sekreto,noun,hemmelighet,128.1
+702,kampo,noun,"åker, mark, felt",127.9
+703,konsisti,verb,bestå av,127.9
+704,malfermita,adjective,"åpen, åpnet",127.8
+705,inteligenta,adjective,intelligent,127.6
+706,celi,verb,sikte mot,127.4
+707,dento,noun,tann,127.2
+708,vestaĵo,noun,"klesplagg, klær",127.2
+709,luno,noun,måne,126.7
+710,leciono,noun,leksjon,126.2
+711,malmulte,adverb,"lite, ikke mye",126.0
+712,situi,verb,"ligge, være plassert",126.0
+713,aero,noun,luft,125.7
+714,doloro,noun,smerte,125.7
+715,forigi,verb,fjerne,125.7
+716,brako,noun,arm,125.5
+717,arto,noun,kunst,125.4
+718,neniel,correlative,på ingen måte,125.2
+719,avo,noun,bestefar,124.5
+720,mesaĝo,noun,melding,124.5
+721,plani,verb,planlegge,124.3
+722,aĝi,verb,være … år gammel,124.1
+723,informo,noun,"opplysning, informasjon",124.1
+724,vespero,noun,kveld,124.1
+725,religio,noun,religion,124.0
+726,kutimi,verb,"ha for vane, pleie",123.6
+727,ree,adverb,igjen,123.6
+728,flava,adjective,gul,123.3
+729,ago,noun,handling,123.1
+730,universitato,noun,universitet,122.9
+731,plezuro,noun,"fornøyelse, glede",122.6
+732,rusa,adjective,russisk,122.4
+733,sako,noun,"sekk, pose",122.4
+734,revo,noun,"drøm (ønske), dagdrøm",121.9
+735,daŭrigi,verb,fortsette (med noe),121.7
+736,manĝo,noun,måltid,121.7
+737,biblioteko,noun,bibliotek,121.6
+738,foje,adverb,en gang,121.6
+739,interesiĝi,verb,være interessert,121.6
+740,onklo,noun,onkel,121.6
+741,mallonga,adjective,kort,121.4
+742,nutraĵo,noun,"næring, føde",121.4
+743,fremda,adjective,"fremmed, utenlandsk",121.2
+744,ripari,verb,reparere,120.9
+745,sperto,noun,erfaring,120.5
+746,taso,noun,kopp,120.2
+747,ŝajnigi,verb,late som,120.0
+748,konduti,verb,oppføre seg,119.7
+749,soni,verb,lyde,119.7
+750,rapidi,verb,skynde seg,119.5
+751,konservi,verb,"bevare, ta vare på",119.2
+752,tria,adjective,tredje,119.2
+753,rilato,noun,"forhold, relasjon",119.0
+754,malkovri,verb,oppdage,118.8
+755,vekiĝi,verb,våkne,118.7
+756,amuza,adjective,"morsom, gøy",118.1
+757,pardono,noun,"tilgivelse, benådning",117.6
+758,elteni,verb,"tåle, holde ut",117.5
+759,diversa,adjective,"diverse, variert",117.3
+760,lago,noun,innsjø,117.3
+761,partopreni,verb,delta,117.1
+762,koleri,verb,være sint,116.9
+763,saĝa,adjective,"klok, vis",116.8
+764,dika,adjective,tykk,116.4
+765,cent,numeral,hundre,116.3
+766,teamo,noun,"lag, team",116.1
+767,kunveno,noun,møte,115.9
+768,agrabla,adjective,"behagelig, hyggelig",115.7
+769,butiko,noun,butikk,115.7
+770,konduto,noun,oppførsel,115.7
+771,eblo,noun,mulighet,115.2
+772,scio,noun,kunnskap,115.2
+773,konsili,verb,"gi råd, rådgi",115.1
+774,multekosta,adjective,dyr (koster mye),115.1
+775,danĝero,noun,fare,114.9
+776,pura,adjective,ren,114.7
+777,bruo,noun,støy,114.5
+778,esprimi,verb,uttrykke,114.5
+779,timo,noun,frykt,114.5
+780,deziro,noun,ønske (noe man ønsker seg),114.4
+781,planedo,noun,planet,114.4
+782,ĉefurbo,noun,hovedstad,114.2
+783,kalkuli,verb,"beregne, regne (ut)",114.2
+784,mortinta,adjective,død (ikke lenger i live),114.2
+785,malofte,adverb,sjelden,114.0
+786,silenti,verb,"tie, være stille",114.0
+787,taŭgi,verb,"egne seg, være egnet",113.9
+788,buŝo,noun,munn,113.5
+789,malrapide,adverb,langsomt,113.5
+790,dolori,verb,gjøre vondt,113.3
+791,hejmtasko,noun,lekser,113.3
+792,estro,noun,"leder, sjef",113.0
+793,renkontiĝi,verb,møtes,113.0
+794,rozo,noun,rose,112.8
+795,orelo,noun,øre,112.7
+796,konata,adjective,kjent,112.1
+797,grupo,noun,gruppe,112.0
+798,kioma,adjective,hvilken i rekkefølgen (kioma horo: hva er klokken),112.0
+799,solvo,noun,løsning,112.0
+800,somero,noun,sommer,112.0
+801,ŝerco,noun,"spøk, vits",111.8
+802,hispana,adjective,spansk,111.5
+803,sep,numeral,sju,111.3
+804,posteno,noun,"stilling, post",111.1
+805,sciigi,verb,"meddele, gi beskjed",111.1
+806,freneza,adjective,"gal, sprø",110.9
+807,plendi,verb,klage,110.9
+808,kontroli,verb,"kontrollere, sjekke",110.4
+809,junulo,noun,"ung mann, ungdom",110.1
+810,prezidanto,noun,"president, formann",110.1
+811,ferio,noun,ferie,109.7
+812,kontenta,adjective,"fornøyd, tilfreds",109.1
+813,mensogo,noun,løgn,109.1
+814,ie,correlative,et eller annet sted,108.7
+815,neniom,correlative,"ikke i det hele tatt, ingenting av det",108.7
+816,stacidomo,noun,jernbanestasjon,108.7
+817,ŝtono,noun,stein,108.7
+818,surmeti,verb,"ta på seg, sette på",108.7
+819,gazeto,noun,"avis, blad",108.5
+820,kruro,noun,ben,108.5
+821,medikamento,noun,medisin,108.5
+822,malgraŭ,preposition,til tross for,108.4
+823,ĉarma,adjective,sjarmerende,107.9
+824,maljunulo,noun,gammel mann,107.9
+825,bati,verb,slå,107.7
+826,france,adverb,på fransk,107.7
+827,avino,noun,bestemor,107.3
+828,jarcento,noun,århundre,107.2
+829,levi,verb,løfte (opp),107.2
+830,gasto,noun,gjest,107.0
+831,meriti,verb,fortjene,107.0
+832,aliulo,noun,en annen (person),106.8
+833,komenco,noun,"begynnelse, start",106.8
+834,malfacili,verb,være vanskelig,106.8
+835,belega,adjective,"praktfull, svært vakker",106.7
+836,paĉjo,noun,pappa,106.7
+837,posttagmeze,adverb,om ettermiddagen,106.7
+838,edziniĝi,verb,gifte seg (om en kvinne),106.5
+839,tranĉilo,noun,kniv,106.5
+840,dependi,verb,avhenge (av),106.3
+841,menso,noun,sinn,106.3
+842,botelo,noun,flaske,106.0
+843,donaci,verb,gi i gave,106.0
+844,fojfoje,adverb,av og til,106.0
+845,koramikino,noun,kjæreste (jente),106.0
+846,griza,adjective,grå,105.8
+847,konscii,verb,"være klar over, være seg bevisst",105.5
+848,ponto,noun,bro,105.3
+849,rekoni,verb,kjenne igjen,105.3
+850,batali,verb,"kjempe, slåss",104.9
+851,disponi,verb,ha til disposisjon,104.9
+852,malsanulejo,noun,sykehus,104.9
+853,formo,noun,form,104.8
+854,ene,adverb,inni,104.3
+855,drinki,verb,"drikke alkohol, svire",103.9
+856,enhavi,verb,inneholde,103.7
+857,klopodi,verb,"streve, anstrenge seg",103.7
+858,veri,verb,være sant,103.7
+859,ĝustatempe,adverb,i tide,103.6
+860,eskapi,verb,"slippe unna, flykte",103.4
+861,krii,verb,"rope, skrike",103.4
+862,kaŭzo,noun,årsak,103.1
+863,ordo,noun,orden,103.1
+864,supo,noun,suppe,103.1
+865,okupita,adjective,opptatt (ikke ledig),102.9
+866,enamiĝi,verb,forelske seg,102.7
+867,forte,adverb,"sterkt, kraftig",102.7
+868,politiko,noun,politikk,102.7
+869,bongusta,adjective,"velsmakende, god",102.4
+870,televido,noun,"fjernsyn, tv",102.4
+871,entrepreno,noun,"foretak, prosjekt",102.0
+872,peco,noun,"stykke, bit",102.0
+873,turni,verb,"snu, vende",102.0
+874,klare,adverb,"tydelig, klart",101.9
+875,mirinda,adjective,"fantastisk, vidunderlig",101.7
+876,marŝi,verb,"gå, marsjere",101.3
+877,rideti,verb,smile,101.3
+878,ĉefa,adjective,"viktigste, hoved-",101.0
+879,fermita,adjective,lukket,101.0
+880,observi,verb,"iaktta, observere",100.8
+881,papero,noun,papir,100.8
+882,ties,correlative,"den personens, den tingens (eieform av tiu)",100.8
+883,sonĝo,noun,drøm (i søvne),100.5
+884,teksto,noun,tekst,100.5
+885,demeti,verb,"ta av, legge fra seg",100.3
+886,akompani,verb,"følge, ledsage",100.1
+887,antikva,adjective,"antikk, oldtids-",100.1
+888,aserti,verb,hevde,100.1
+889,ŝtato,noun,stat,99.8
+890,elekto,noun,valg,99.6
+891,ĝojo,noun,glede,99.6
+892,maltrafi,verb,"bomme på, ikke rekke",99.6
+893,ok,numeral,åtte,99.6
+894,traduko,noun,oversettelse,99.6
+895,rimedo,noun,middel,99.1
+896,ripozi,verb,hvile,98.9
+897,malriĉa,adjective,fattig,98.8
+898,rapida,adjective,"rask, kjapp",98.8
+899,regiono,noun,region,98.6
+900,banko,noun,bank,97.9
+901,lundo,noun,mandag,97.9
+902,kutimo,noun,"vane, skikk",97.6
+903,malsati,verb,være sulten,97.4
+904,scienco,noun,vitenskap,97.2
+905,sekva,adjective,"følgende, neste",96.5
+906,subteni,verb,støtte,96.4
+907,preĝejo,noun,kirke,95.7
+908,sistemo,noun,system,95.7
+909,superi,verb,overgå,95.7
+910,konvinki,verb,overbevise,95.5
+911,malproksime,adverb,langt unna,95.5
+912,vintro,noun,vinter,95.3
+913,saluto,noun,hilsen,95.2
+914,miliono,noun,million,95.0
+915,matematiko,noun,matematikk,94.8
+916,soldato,noun,soldat,94.8
+917,firmao,noun,"firma, bedrift",94.7
+918,frapi,verb,"slå, banke",94.7
+919,grandega,adjective,"enorm, kjempestor",94.7
+920,kompreneble,adverb,selvfølgelig,94.7
+921,kulturo,noun,kultur,94.7
+922,mendi,verb,bestille,94.7
+923,supre,adverb,"oppe, ovenfor",94.7
+924,kapablo,noun,evne,94.5
+925,raporto,noun,rapport,94.3
+926,veki,verb,vekke,94.3
+927,komuna,adjective,felles,94.1
+928,okulvitro,noun,briller,94.1
+929,loĝejo,noun,bolig,94.0
+930,kara,adjective,"kjær, dyr",93.8
+931,paŝo,noun,skritt,93.8
+932,sango,noun,blod,93.8
+933,sorto,noun,"skjebne, hell",93.8
+934,homaro,noun,menneskeheten,93.6
+935,malhelpi,verb,"hindre, forhindre",93.6
+936,bileto,noun,billett,93.1
+937,kinejo,noun,kino,92.8
+938,eksterlande,adverb,i utlandet,92.6
+939,sperti,verb,oppleve,92.6
+940,memoro,noun,"hukommelse, minne",92.4
+941,nutri,verb,"gi mat, nære",92.4
+942,serioza,adjective,alvorlig,92.4
+943,artikolo,noun,artikkel,92.3
+944,hararo,noun,hår (på hodet),92.3
+945,kolekti,verb,samle,91.9
+946,libereco,noun,frihet,91.9
+947,trans,preposition,"på den andre siden av, over",91.9
+948,mantelo,noun,"kåpe, kappe",91.7
+949,sukero,noun,sukker,91.7
+950,samtempe,adverb,samtidig,91.6
+951,nubo,noun,sky,91.2
+952,internacia,adjective,internasjonal,91.1
+953,koncerne,adverb,"angående, vedrørende",91.1
+954,perfekta,adjective,"perfekt, feilfri",91.1
+955,sidiĝi,verb,sette seg,91.1
+956,utili,verb,være til nytte,91.1
+957,parolado,noun,tale,90.9
+958,tagmanĝo,noun,lunsj,90.9
+959,malplena,adjective,tom,90.7
+960,rigardo,noun,blikk,90.7
+961,freŝa,adjective,"frisk, fersk",90.5
+962,premi,verb,trykke,90.5
+963,devo,noun,plikt,90.2
+964,haltigi,verb,stanse (noe),90.2
+965,malsukcesi,verb,mislykkes,90.2
+966,krimo,noun,forbrytelse,90.0
+967,manko,noun,mangel,90.0
+968,adreso,noun,adresse,89.9
+969,socio,noun,samfunn,89.9
+970,sesa,adjective,sjette,89.7
+971,trompi,verb,"lure, bedra",89.7
+972,ĵurnalo,noun,avis,89.5
+973,promeso,noun,løfte (noe man lover),89.5
+974,malsani,verb,være syk,89.3
+975,nazo,noun,nese,89.3
+976,utila,adjective,nyttig,89.3
+977,itala,adjective,italiensk,89.0
+978,stacio,noun,stasjon,89.0
+979,fieri,verb,være stolt,88.7
+980,kurso,noun,kurs,88.5
+981,armilo,noun,våpen,88.3
+982,prizorgi,verb,ta seg av,88.1
+983,advokato,noun,advokat,88.0
+984,flughaveno,noun,"lufthavn, flyplass",88.0
+985,numero,noun,nummer,88.0
+986,dubi,verb,tvile,87.8
+987,plenigi,verb,fylle,87.8
+988,verko,noun,verk,87.8
+989,eŭropa,adjective,europeisk,87.5
+990,tagmanĝi,verb,spise lunsj,87.5
+991,antaŭa,adjective,"forrige, tidligere",87.1
+992,maltrankviliĝi,verb,bli urolig,87.1
+993,protekti,verb,beskytte,87.1
+994,redoni,verb,gi tilbake,87.1
+995,malfacilaĵo,noun,vanskelighet,86.8
+996,natura,adjective,naturlig,86.8
+997,necesa,adjective,nødvendig,86.8
+998,taŭga,adjective,egnet,86.6
+999,malbono,noun,"det onde, noe dårlig",86.4
+1000,fingro,noun,finger,86.3

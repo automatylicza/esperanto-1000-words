@@ -30,7 +30,7 @@ rank,word,part_of_speech,portuguese,per_million
 29,via,possessive,"seu, teu, vosso",4979.4
 30,diri,verb,dizer,4600.4
 31,voli,verb,querer,4553.1
-32,pli,adverb,mais,4279.7
+32,pli,adverb,mais (comparação),4279.7
 33,kun,preposition,com,4041.4
 34,kiel,correlative,como,4040.2
 35,scii,verb,saber (um fato),3648.9
@@ -76,7 +76,7 @@ rank,word,part_of_speech,portuguese,per_million
 75,iu,correlative,"alguém, algum",1564.6
 76,ĉio,correlative,tudo,1541.9
 77,ankoraŭ,adverb,ainda,1528.0
-78,tempo,noun,tempo,1523.1
+78,tempo,noun,tempo (que passa),1523.1
 79,ĉiam,correlative,sempre,1495.1
 80,pensi,verb,pensar,1480.5
 81,granda,adjective,grande,1473.3
@@ -107,7 +107,7 @@ rank,word,part_of_speech,portuguese,per_million
 106,hodiaŭ,adverb,hoje,1124.7
 107,tro,adverb,"demais, excessivamente",1119.9
 108,ankaŭ,adverb,também,1112.4
-109,plu,adverb,mais (continuação),1108.8
+109,plu,adverb,mais (continuação); ne plu: não … mais,1108.8
 110,helpi,verb,ajudar,1100.0
 111,aĉeti,verb,comprar,1090.3
 112,resti,verb,"ficar, permanecer",1079.6
@@ -170,7 +170,7 @@ rank,word,part_of_speech,portuguese,per_million
 169,preni,verb,"pegar, tomar",672.9
 170,opinii,verb,"achar, ser da opinião",672.7
 171,iam,correlative,"alguma vez, um dia",666.7
-172,ludi,verb,"brincar, jogar",666.5
+172,ludi,verb,"brincar, jogar, tocar (um instrumento)",666.5
 173,patrino,noun,mãe,663.3
 174,virino,noun,mulher,662.8
 175,ĉambro,noun,"cômodo, quarto",653.8
@@ -222,7 +222,7 @@ rank,word,part_of_speech,portuguese,per_million
 221,frato,noun,irmão,480.8
 222,esperi,verb,"ter esperança, esperar que",479.5
 223,okulo,noun,olho,478.9
-224,komenci,verb,começar,476.9
+224,komenci,verb,começar (algo),476.9
 225,mano,noun,mão,475.5
 226,vero,noun,verdade,472.8
 227,tiam,correlative,"então, naquele tempo",470.2
@@ -285,11 +285,11 @@ rank,word,part_of_speech,portuguese,per_million
 284,esperanto,noun,esperanto (a língua),349.3
 285,ĵus,adverb,"há pouco, agora mesmo",349.3
 286,ambaŭ,adjective,ambos,348.1
-287,sidi,verb,"sentar-se, estar sentado",342.8
+287,sidi,verb,estar sentado,342.8
 288,pagi,verb,pagar,341.1
 289,eniri,verb,entrar,339.2
 290,alta,adjective,alto,337.0
-291,ŝanĝi,verb,"mudar, trocar",336.1
+291,ŝanĝi,verb,"mudar (algo), trocar",336.1
 292,kafo,noun,café,330.4
 293,kvin,numeral,cinco,330.1
 294,kuracisto,noun,médico,329.9
@@ -337,14 +337,14 @@ rank,word,part_of_speech,portuguese,per_million
 336,teni,verb,"segurar, manter",285.3
 337,kune,adverb,"juntos, em conjunto",285.0
 338,instrui,verb,ensinar,283.5
-339,fini,verb,"terminar, acabar",283.1
+339,fini,verb,"terminar (algo), acabar",283.1
 340,konsideri,verb,considerar,282.8
 341,gajni,verb,ganhar,281.9
 342,filino,noun,filha,280.2
 343,verda,adjective,verde,279.9
 344,monato,noun,mês,278.8
 345,kapo,noun,cabeça,278.5
-346,dua,adjective,segundo,277.6
+346,dua,adjective,segundo (2.º),277.6
 347,porti,verb,"carregar, levar",277.3
 348,plenumi,verb,"cumprir, realizar",276.6
 349,bedaŭri,verb,lamentar,275.4
@@ -355,10 +355,10 @@ rank,word,part_of_speech,portuguese,per_million
 354,besto,noun,"animal, bicho",265.4
 355,festo,noun,festa,265.3
 356,agi,verb,agir,264.8
-357,historio,noun,história,264.1
+357,historio,noun,história (o passado),264.1
 358,ĉielo,noun,céu,262.5
 359,zorgi,verb,"cuidar de, preocupar-se",262.4
-360,finfine,adverb,"finalmente, por fim",262.0
+360,finfine,adverb,"finalmente, até que enfim",262.0
 361,signifi,verb,"significar, querer dizer",260.5
 362,iomete,adverb,um pouquinho,260.0
 363,manĝaĵo,noun,comida,259.3
@@ -384,7 +384,7 @@ rank,word,part_of_speech,portuguese,per_million
 383,suno,noun,sol,243.0
 384,naskiĝi,verb,nascer,242.5
 385,elekti,verb,escolher,242.1
-386,plia,adjective,"mais, adicional",241.3
+386,plia,adjective,"adicional, mais um",241.3
 387,kapti,verb,"pegar, capturar",240.4
 388,malfacila,adjective,difícil,240.4
 389,arbaro,noun,"floresta, bosque",239.6
@@ -397,7 +397,7 @@ rank,word,part_of_speech,portuguese,per_million
 396,parto,noun,parte,235.6
 397,fidi,verb,confiar,235.3
 398,plano,noun,plano,234.2
-399,certi,verb,"ter certeza, estar certo",234.1
+399,certi,verb,ter certeza,234.1
 400,germana,adjective,alemão,234.1
 401,pluvi,verb,chover,233.6
 402,edzo,noun,"marido, esposo",232.5
@@ -413,7 +413,7 @@ rank,word,part_of_speech,portuguese,per_million
 412,vendi,verb,vender,224.1
 413,kvar,numeral,quatro,223.8
 414,komputilo,noun,computador,223.4
-415,certa,adjective,"certo, seguro",222.9
+415,certa,adjective,"seguro, certo (sem dúvida)",222.9
 416,plori,verb,chorar,221.7
 417,vino,noun,vinho,220.7
 418,ekstere,adverb,"fora, do lado de fora",220.2
@@ -451,7 +451,7 @@ rank,word,part_of_speech,portuguese,per_million
 450,lito,noun,cama,204.4
 451,interesa,adjective,interessante,203.9
 452,ĉevalo,noun,cavalo,202.2
-453,stulta,adjective,"bobo, tolo",202.2
+453,stulta,adjective,"estúpido, tolo",202.2
 454,stranga,adjective,estranho,202.0
 455,promesi,verb,prometer,201.1
 456,tasko,noun,tarefa,199.9
@@ -465,7 +465,7 @@ rank,word,part_of_speech,portuguese,per_million
 464,foto,noun,"foto, fotografia",197.4
 465,popolo,noun,povo,195.5
 466,restoracio,noun,restaurante,195.5
-467,finiĝi,verb,"acabar, terminar",195.1
+467,finiĝi,verb,"acabar, terminar (chegar ao fim)",195.1
 468,parko,noun,parque,195.0
 469,tial,correlative,"por isso, portanto",194.8
 470,buso,noun,ônibus,194.5
@@ -508,12 +508,12 @@ rank,word,part_of_speech,portuguese,per_million
 507,ulo,noun,"sujeito, cara, indivíduo",179.9
 508,amikino,noun,amiga,179.7
 509,bildo,noun,"imagem, figura, quadro",179.5
-510,lernanto,noun,"aprendiz, aluno",179.0
+510,lernanto,noun,"aluno, aprendiz",179.0
 511,tridek,numeral,trinta,179.0
 512,biciklo,noun,bicicleta,178.0
 513,malsana,adjective,doente,177.8
 514,korpo,noun,corpo,177.7
-515,nokte,adverb,"à noite, de noite",177.7
+515,nokte,adverb,"de noite, durante a noite",177.7
 516,plura,adjective,"vários, diversos",177.5
 517,ŝuo,noun,sapato,176.6
 518,konsilo,noun,conselho,176.5
@@ -553,7 +553,7 @@ rank,word,part_of_speech,portuguese,per_million
 552,hejmo,noun,lar,166.3
 553,rezulto,noun,resultado,166.2
 554,ŝipo,noun,"navio, barco",166.0
-555,rakonto,noun,"história, conto",165.8
+555,rakonto,noun,"conto, história (narrada)",165.8
 556,telefono,noun,telefone,165.3
 557,ŝanco,noun,"chance, sorte",164.3
 558,rompi,verb,"quebrar, romper",163.4
@@ -587,7 +587,7 @@ rank,word,part_of_speech,portuguese,per_million
 586,decido,noun,decisão,155.5
 587,ĝeni,verb,"incomodar, atrapalhar",155.5
 588,rezigni,verb,"desistir, renunciar",155.4
-589,fine,adverb,"por fim, finalmente",155.2
+589,fine,adverb,"no fim, finalmente",155.2
 590,frukto,noun,"fruta, fruto",154.7
 591,panjo,noun,mamãe,154.0
 592,danci,verb,dançar,153.8
@@ -611,15 +611,15 @@ rank,word,part_of_speech,portuguese,per_million
 610,ses,numeral,seis,149.7
 611,estonteco,noun,futuro,149.5
 612,farita,adjective,"feito, fabricado",149.5
-613,okupata,adjective,ocupado,149.4
+613,okupata,adjective,ocupado (fazendo algo),149.4
 614,ovo,noun,ovo,149.4
 615,projekto,noun,projeto,149.2
 616,starigi,verb,"erguer, instalar, fundar",148.8
-617,ŝatata,adjective,"preferido, querido",148.7
+617,ŝatata,adjective,"apreciado, preferido",148.7
 618,aldoni,verb,"acrescentar, adicionar",148.5
 619,fama,adjective,famoso,148.0
 620,prezenti,verb,apresentar,148.0
-621,aĝa,adjective,"idoso, com certa idade",147.6
+621,aĝa,adjective,"de … anos (de idade), idoso",147.6
 622,fajro,noun,fogo,147.3
 623,bonega,adjective,"ótimo, excelente",147.1
 624,kristnasko,noun,Natal,147.0
@@ -668,7 +668,7 @@ rank,word,part_of_speech,portuguese,per_million
 667,facila,adjective,fácil,135.0
 668,ĉina,adjective,chinês,134.6
 669,robo,noun,vestido,134.6
-670,vesto,noun,"roupa, peça de roupa",134.4
+670,vesto,noun,"roupa, vestimenta",134.4
 671,stiri,verb,"dirigir, guiar, pilotar",134.3
 672,terura,adjective,terrível,134.1
 673,tuŝi,verb,tocar,133.8
@@ -678,9 +678,9 @@ rank,word,part_of_speech,portuguese,per_million
 677,interesi,verb,interessar,132.2
 678,romano,noun,romance,132.2
 679,nuntempe,adverb,"hoje em dia, atualmente",132.0
-680,proksima,adjective,"próximo, perto",132.0
+680,proksima,adjective,próximo (que está perto),132.0
 681,malsama,adjective,diferente,131.7
-682,okazo,noun,"ocasião, oportunidade",131.5
+682,okazo,noun,"ocasião, caso",131.5
 683,stelo,noun,estrela,131.4
 684,danĝera,adjective,perigoso,131.2
 685,viando,noun,carne,131.0
@@ -706,7 +706,7 @@ rank,word,part_of_speech,portuguese,per_million
 705,inteligenta,adjective,inteligente,127.6
 706,celi,verb,"visar, ter por objetivo",127.4
 707,dento,noun,dente,127.2
-708,vestaĵo,noun,"roupa, peça de roupa",127.2
+708,vestaĵo,noun,peça de roupa,127.2
 709,luno,noun,lua,126.7
 710,leciono,noun,"lição, aula",126.2
 711,malmulte,adverb,pouco,126.0
@@ -732,7 +732,7 @@ rank,word,part_of_speech,portuguese,per_million
 731,plezuro,noun,prazer,122.6
 732,rusa,adjective,russo,122.4
 733,sako,noun,"saco, sacola",122.4
-734,revo,noun,sonho,121.9
+734,revo,noun,sonho (desejo),121.9
 735,daŭrigi,verb,"continuar, prosseguir",121.7
 736,manĝo,noun,refeição,121.7
 737,biblioteko,noun,biblioteca,121.6
@@ -774,7 +774,7 @@ rank,word,part_of_speech,portuguese,per_million
 773,konsili,verb,aconselhar,115.1
 774,multekosta,adjective,caro,115.1
 775,danĝero,noun,perigo,114.9
-776,pura,adjective,"puro, limpo",114.7
+776,pura,adjective,"limpo, puro",114.7
 777,bruo,noun,"barulho, ruído",114.5
 778,esprimi,verb,expressar,114.5
 779,timo,noun,medo,114.5
@@ -810,10 +810,10 @@ rank,word,part_of_speech,portuguese,per_million
 809,junulo,noun,"jovem, rapaz",110.1
 810,prezidanto,noun,presidente,110.1
 811,ferio,noun,"férias, feriado",109.7
-812,kontenta,adjective,"contente, satisfeito",109.1
+812,kontenta,adjective,"satisfeito, contente",109.1
 813,mensogo,noun,mentira,109.1
 814,ie,correlative,em algum lugar,108.7
-815,neniom,correlative,"nada, nenhum",108.7
+815,neniom,correlative,nada (nenhuma quantidade),108.7
 816,stacidomo,noun,estação ferroviária,108.7
 817,ŝtono,noun,pedra,108.7
 818,surmeti,verb,"vestir, pôr sobre si",108.7
@@ -822,7 +822,7 @@ rank,word,part_of_speech,portuguese,per_million
 821,medikamento,noun,"remédio, medicamento",108.5
 822,malgraŭ,preposition,apesar de,108.4
 823,ĉarma,adjective,"encantador, charmoso",107.9
-824,maljunulo,noun,"velho, idoso",107.9
+824,maljunulo,noun,"homem idoso, velho",107.9
 825,bati,verb,bater,107.7
 826,france,adverb,em francês,107.7
 827,avino,noun,avó,107.3
@@ -861,9 +861,9 @@ rank,word,part_of_speech,portuguese,per_million
 860,eskapi,verb,"escapar, fugir",103.4
 861,krii,verb,gritar,103.4
 862,kaŭzo,noun,causa,103.1
-863,ordo,noun,ordem,103.1
+863,ordo,noun,ordem (boa organização),103.1
 864,supo,noun,sopa,103.1
-865,okupita,adjective,ocupado,102.9
+865,okupita,adjective,ocupado (não livre),102.9
 866,enamiĝi,verb,apaixonar-se,102.7
 867,forte,adverb,"fortemente, com força",102.7
 868,politiko,noun,política,102.7
@@ -881,13 +881,13 @@ rank,word,part_of_speech,portuguese,per_million
 880,observi,verb,observar,100.8
 881,papero,noun,papel,100.8
 882,ties,correlative,"daquele(a), de tal",100.8
-883,sonĝo,noun,sonho,100.5
+883,sonĝo,noun,sonho (ao dormir),100.5
 884,teksto,noun,texto,100.5
 885,demeti,verb,"tirar (roupa), pôr no chão",100.3
 886,akompani,verb,acompanhar,100.1
 887,antikva,adjective,antigo,100.1
 888,aserti,verb,"afirmar, declarar",100.1
-889,ŝtato,noun,estado,99.8
+889,ŝtato,noun,Estado (país),99.8
 890,elekto,noun,"escolha, eleição",99.6
 891,ĝojo,noun,alegria,99.6
 892,maltrafi,verb,"perder (o trem), errar o alvo",99.6
@@ -898,7 +898,7 @@ rank,word,part_of_speech,portuguese,per_million
 897,malriĉa,adjective,pobre,98.8
 898,rapida,adjective,rápido,98.8
 899,regiono,noun,região,98.6
-900,banko,noun,banco,97.9
+900,banko,noun,banco (instituição financeira),97.9
 901,lundo,noun,segunda-feira,97.9
 902,kutimo,noun,"costume, hábito",97.6
 903,malsati,verb,ter fome,97.4
@@ -925,7 +925,7 @@ rank,word,part_of_speech,portuguese,per_million
 924,kapablo,noun,capacidade,94.5
 925,raporto,noun,"relatório, relato",94.3
 926,veki,verb,acordar (alguém),94.3
-927,komuna,adjective,"comum, em comum",94.1
+927,komuna,adjective,"comum (a todos), compartilhado",94.1
 928,okulvitro,noun,óculos,94.1
 929,loĝejo,noun,"moradia, residência",94.0
 930,kara,adjective,"querido, caro",93.8

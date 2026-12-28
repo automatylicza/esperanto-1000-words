@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,hungarian,per_million
+1,la,article,"határozott névelő (a, az)",60872.6
+2,mi,pronoun,én,44461.8
+3,esti,verb,lenni,40933.8
+4,vi,pronoun,"te, ti; ön, önök",25023.8
+5,ne,particle,nem,24162.6
+6,li,pronoun,ő (férfi),16212.2
+7,de,preposition,-tól/-től; birtokos (libro de Petro: Péter könyve); által,15991.5
+8,al,preposition,"-hoz/-hez/-höz, felé; (valakinek) -nak/-nek",14901.9
+9,en,preposition,-ban/-ben; -ba/-be (-n-nel),14241.1
+10,ke,conjunction,hogy (kötőszó),11849.6
+11,kaj,conjunction,és,11331.8
+12,tio,correlative,az (dolog),10763.0
+13,ĉu,particle,"eldöntendő kérdést jelöl; -e, vajon",10352.5
+14,ni,pronoun,mi (többes szám),10077.2
+15,ŝi,pronoun,ő (nő),8607.8
+16,tiu,correlative,"az, az a",8421.1
+17,mia,possessive,"az én …, enyém",7759.4
+18,por,preposition,-ért; számára; céljából,7021.5
+19,povi,verb,"tudni, képesnek lenni; -hat/-het",6606.7
+20,kiu,correlative,"ki, melyik; aki",6485.8
+21,havi,verb,birtokolni; (valakinek) van,6342.6
+22,ili,pronoun,ők,5824.4
+23,ĉi,particle,"ez, itt (tiu ĉi: ez az)",5538.4
+24,ĝi,pronoun,"az, ez (dolog, állat)",5272.9
+25,sia,possessive,saját (a mondat alanyáé),5229.9
+26,pri,preposition,-ról/-ről (téma),5222.0
+27,fari,verb,"csinálni, tenni",5113.3
+28,kio,correlative,mi (kérdőszó: mi?),5080.7
+29,via,possessive,"a te …, a ti …; tiéd",4979.4
+30,diri,verb,mondani,4600.4
+31,voli,verb,akarni,4553.1
+32,pli,adverb,több; -bb (középfok),4279.7
+33,kun,preposition,-val/-vel (együtt),4041.4
+34,kiel,correlative,hogyan; mint,4040.2
+35,scii,verb,tudni (tényt),3648.9
+36,oni,pronoun,az ember (általános alany),3517.9
+37,ĉiu,correlative,"minden, mindenki, mindegyik",3377.8
+38,da,preposition,(mennyiség után; magyarul nincs megfelelője),3185.5
+39,devi,verb,"kell, muszáj; kötelesnek lenni",3152.1
+40,iri,verb,menni,3050.1
+41,tie,correlative,ott,2985.3
+42,sed,conjunction,"de, hanem",2967.6
+43,kiam,correlative,mikor; amikor,2860.3
+44,tre,adverb,nagyon,2826.6
+45,el,preposition,-ból/-ből; közül,2797.5
+46,se,conjunction,ha,2632.5
+47,ŝati,verb,"kedvelni, szeretni",2560.2
+48,ol,conjunction,mint (összehasonlításban),2485.4
+49,lia,possessive,"az ő …, övé (férfi)",2398.3
+50,paroli,verb,beszélni,2367.4
+51,nur,adverb,"csak, csupán",2360.0
+52,vidi,verb,látni,2349.9
+53,sur,preposition,"-on/-en/-ön, -ra/-re",2309.1
+54,plej,adverb,leg-…-bb (felsőfok),2189.4
+55,homo,noun,ember,2181.0
+56,per,preposition,-val/-vel (eszközzel); útján,2181.0
+57,bona,adjective,jó,1958.4
+58,unu,numeral,egy,1926.9
+59,je,preposition,általános elöljárószó (je la tria: háromkor),1855.0
+60,nia,possessive,"a mi …, miénk",1837.9
+61,veni,verb,jönni,1815.4
+62,dum,preposition,"közben, alatt (idő); míg",1759.7
+63,alia,adjective,"másik, más",1727.1
+64,kial,correlative,miért,1704.3
+65,io,correlative,valami,1669.7
+66,nun,adverb,most,1629.6
+67,kredi,verb,"hinni, elhinni",1629.4
+68,tiel,correlative,"így, úgy",1620.8
+69,pro,preposition,miatt,1616.5
+70,jam,adverb,már,1597.7
+71,neniam,correlative,soha,1591.3
+72,bone,adverb,jól,1587.2
+73,kie,correlative,hol,1567.1
+74,si,pronoun,"önmaga, magát (visszaható)",1565.4
+75,iu,correlative,"valaki, valamelyik",1564.6
+76,ĉio,correlative,minden (dolog),1541.9
+77,ankoraŭ,adverb,"még, még mindig",1528.0
+78,tempo,noun,idő,1523.1
+79,ĉiam,correlative,mindig,1495.1
+80,pensi,verb,"gondolni, gondolkodni",1480.5
+81,granda,adjective,nagy,1473.3
+82,multa,adjective,sok,1448.0
+83,manĝi,verb,enni,1443.3
+84,bezoni,verb,szüksége van (valamire),1431.7
+85,aŭ,conjunction,vagy,1408.2
+86,antaŭ,preposition,előtt,1401.0
+87,neniu,correlative,"senki, semelyik",1310.1
+88,libro,noun,könyv,1296.7
+89,infano,noun,"gyerek, gyermek",1290.7
+90,jaro,noun,év,1289.9
+91,lingvo,noun,nyelv,1247.2
+92,multe,adverb,"sokat, sok",1222.8
+93,kiom,correlative,"mennyi, hány",1217.3
+94,vere,adverb,"igazán, valóban, tényleg",1214.6
+95,vivo,noun,élet,1210.8
+96,tago,noun,nap (időegység),1197.8
+97,okazi,verb,"történni, megtörténni",1193.7
+98,ŝia,possessive,"az ő …, övé (női)",1186.3
+99,trovi,verb,találni,1186.1
+100,du,numeral,"kettő, két",1185.9
+101,doni,verb,adni,1146.0
+102,post,preposition,után; mögött,1135.5
+103,domo,noun,ház,1132.8
+104,ĉe,preposition,-nál/-nél,1130.7
+105,nenio,correlative,semmi,1129.9
+106,hodiaŭ,adverb,ma,1124.7
+107,tro,adverb,"túl, túl sok",1119.9
+108,ankaŭ,adverb,"is, szintén",1112.4
+109,plu,adverb,tovább; (tagadással) többé,1108.8
+110,helpi,verb,segíteni,1100.0
+111,aĉeti,verb,"venni, vásárolni",1090.3
+112,resti,verb,maradni,1079.6
+113,mono,noun,pénz,1078.1
+114,afero,noun,"ügy, dolog",1074.0
+115,ĉar,conjunction,mert,1073.6
+116,amiko,noun,barát,1040.9
+117,bela,adjective,szép,1007.4
+118,nova,adjective,új,1001.4
+119,tute,adverb,"teljesen, egészen",999.5
+120,peti,verb,kérni,976.2
+121,kompreni,verb,"érteni, megérteni",950.7
+122,eĉ,adverb,"még … is, sőt",940.6
+123,tuta,adjective,"egész, teljes",931.3
+124,bonvoli,verb,szíveskedni (bonvolu: légy szíves),917.2
+125,laboro,noun,munka,901.1
+126,labori,verb,dolgozni,897.5
+127,ĝis,preposition,-ig; amíg,893.4
+128,jen,particle,"íme, tessék",888.6
+129,vivi,verb,élni,886.5
+130,iom,correlative,"kicsit, valamennyi",879.7
+131,atendi,verb,várni,875.2
+132,laŭ,preposition,szerint; mentén,873.0
+133,patro,noun,apa,860.1
+134,sen,preposition,nélkül,846.4
+135,rigardi,verb,nézni,845.7
+136,provi,verb,"próbálni, kipróbálni",845.4
+137,lerni,verb,"tanulni, megtanulni",842.3
+138,aŭto,noun,autó,836.6
+139,tiom,correlative,"annyi, annyira",834.6
+140,legi,verb,olvasni,827.6
+141,vorto,noun,szó,821.7
+142,tri,numeral,három,819.5
+143,kelka,adjective,"néhány, pár",803.7
+144,aŭdi,verb,hallani,800.5
+145,ami,verb,szeretni (érzelmileg),792.9
+146,loĝi,verb,lakni,789.0
+147,horo,noun,óra (időegység),784.7
+148,deziri,verb,"kívánni, óhajtani",777.7
+149,ofte,adverb,gyakran,773.4
+150,ajn,particle,"bár-, akár- (kiu ajn: bárki)",765.6
+151,senti,verb,érezni,764.4
+152,sola,adjective,"egyedüli, egyetlen; egyedül lévő",758.4
+153,mem,particle,maga (nyomatékosító: mi mem = én magam),756.7
+154,mondo,noun,világ,752.4
+155,problemo,noun,"probléma, gond",751.6
+156,viro,noun,férfi,746.3
+157,hundo,noun,kutya,742.8
+158,kia,correlative,milyen,740.1
+159,eble,adverb,"talán, esetleg",738.7
+160,lasi,verb,hagyni,735.1
+161,koni,verb,ismerni,726.9
+162,tia,correlative,"olyan, ilyen",725.5
+163,ŝajni,verb,"látszani, tűnni",724.7
+164,hejme,adverb,otthon (hol?),716.1
+165,lando,noun,ország,698.8
+166,uzi,verb,használni,697.4
+167,morgaŭ,adverb,holnap,677.3
+168,hieraŭ,adverb,tegnap,674.6
+169,preni,verb,"elvenni, fogni",672.9
+170,opinii,verb,"vélni, gondolni",672.7
+171,iam,correlative,"valamikor, valaha",666.7
+172,ludi,verb,játszani,666.5
+173,patrino,noun,anya,663.3
+174,virino,noun,nő,662.8
+175,ĉambro,noun,szoba,653.8
+176,inter,preposition,között,653.3
+177,alveni,verb,megérkezni,640.0
+178,kontraŭ,preposition,ellen; szemben,637.7
+179,ekzisti,verb,létezni,635.2
+180,unua,adjective,első,634.1
+181,akvo,noun,víz,630.7
+182,morti,verb,meghalni,628.0
+183,skribi,verb,írni,628.0
+184,lernejo,noun,iskola,626.1
+185,franca,adjective,francia,625.9
+186,sukcesi,verb,"sikerülni, sikerrel járni",624.7
+187,ja,particle,"hiszen, bizony (nyomatékosító szócska)",619.9
+188,demandi,verb,kérdezni,617.3
+189,urbo,noun,város,613.2
+190,foriri,verb,elmenni,611.7
+191,forgesi,verb,elfelejteni,592.1
+192,trinki,verb,inni,588.7
+193,angla,adjective,angol,582.5
+194,rajti,verb,jogosultnak lenni; szabad,579.1
+195,do,particle,"tehát, hát",576.2
+196,frazo,noun,mondat,572.7
+197,dek,numeral,tíz,568.1
+198,tuj,adverb,"azonnal, rögtön",563.5
+199,nomo,noun,név,556.6
+200,aspekti,verb,kinézni (valamilyennek),553.7
+201,demando,noun,kérdés,550.6
+202,kato,noun,macska,550.6
+203,iĝi,verb,"válni, lenni (vö. -iĝ-)",543.6
+204,viziti,verb,meglátogatni,533.0
+205,kapabli,verb,képesnek lenni,526.6
+206,perdi,verb,elveszíteni,520.9
+207,ricevi,verb,kapni,520.1
+208,dio,noun,"Isten, isten",517.3
+209,reveni,verb,"visszajönni, visszatérni",516.8
+210,rapide,adverb,gyorsan,514.8
+211,preskaŭ,adverb,"majdnem, szinte",512.0
+212,timi,verb,félni,510.1
+213,ilia,possessive,"az ő …, övék",510.0
+214,sufiĉe,adverb,"elég, eléggé",507.4
+215,dormi,verb,aludni,505.5
+216,longe,adverb,"sokáig, hosszan",504.8
+217,pordo,noun,"ajtó, kapu",494.2
+218,knabo,noun,fiú (gyerek),491.5
+219,ĉesi,verb,"megszűnni, abbahagyni",483.2
+220,plaĉi,verb,tetszeni,482.5
+221,frato,noun,"fiútestvér (fivér, báty, öcs)",480.8
+222,esperi,verb,remélni,479.5
+223,okulo,noun,szem,478.9
+224,komenci,verb,"kezdeni, elkezdeni",476.9
+225,mano,noun,kéz,475.5
+226,vero,noun,igazság,472.8
+227,tiam,correlative,akkor,470.2
+228,knabino,noun,lány (gyerek),469.7
+229,malbona,adjective,rossz,468.3
+230,edzino,noun,feleség,461.8
+231,renkonti,verb,találkozni (valakivel),461.1
+232,ideo,noun,"ötlet, eszme",459.0
+233,instruisto,noun,"tanár, tanító",450.8
+234,loko,noun,hely,450.8
+235,simple,adverb,egyszerűen,449.6
+236,necesi,verb,szükségesnek lenni,444.6
+237,filo,noun,fiú (valakinek a fia),444.3
+238,persono,noun,személy,443.8
+239,serĉi,verb,keresni,435.4
+240,studi,verb,"tanulmányozni, tanulni (egyetemen)",435.0
+241,gepatro,noun,szülő,431.4
+242,vojo,noun,út,430.6
+243,meti,verb,"tenni, helyezni",429.2
+244,montri,verb,"mutatni, megmutatni",428.9
+245,baldaŭ,adverb,hamarosan,428.7
+246,denove,adverb,"újra, ismét",424.9
+247,juna,adjective,fiatal,423.9
+248,lasta,adjective,utolsó,420.6
+249,memori,verb,emlékezni,417.0
+250,ebli,verb,lehetségesnek lenni,414.8
+251,grava,adjective,fontos,410.0
+252,longa,adjective,hosszú,406.4
+253,feliĉa,adjective,boldog,405.7
+254,eraro,noun,"hiba, tévedés",398.2
+255,amo,noun,"szeretet, szerelem",397.0
+256,tra,preposition,"át, keresztül",392.2
+257,letero,noun,levél,391.3
+258,atingi,verb,elérni,388.9
+259,troviĝi,verb,"(valahol) lenni, elhelyezkedni",388.2
+260,aŭskulti,verb,hallgatni (valamit),388.1
+261,fratino,noun,"lánytestvér (nővér, húg)",388.1
+262,arbo,noun,fa,387.2
+263,apud,preposition,mellett,385.8
+264,scipovi,verb,tudni (képesség: úszni tudni),385.5
+265,nek,conjunction,sem,383.1
+266,antaŭe,adverb,"korábban, előtte",382.6
+267,decidi,verb,"elhatározni, eldönteni",381.9
+268,malgranda,adjective,kicsi,381.7
+269,nokto,noun,"éjszaka, éj",381.2
+270,eliri,verb,kimenni,380.9
+271,respondi,verb,válaszolni,378.8
+272,vespere,adverb,este (mikor?),377.9
+273,semajno,noun,hét (időszak),376.7
+274,propra,adjective,saját,369.7
+275,certe,adverb,biztosan,368.2
+276,fojo,noun,alkalom; -szor/-szer/-ször (unu fojo: egyszer),366.8
+277,sama,adjective,"ugyanaz, azonos",366.8
+278,vera,adjective,"igaz, valódi",362.0
+279,poste,adverb,"később, utána",361.0
+280,sub,preposition,alatt (hely),355.3
+281,familio,noun,család,355.1
+282,fariĝi,verb,"lenni, válni (valamivé)",354.3
+283,frue,adverb,korán,350.7
+284,esperanto,noun,eszperantó (a nyelv),349.3
+285,ĵus,adverb,"az imént, éppen most",349.3
+286,ambaŭ,adjective,"mindkettő, mindkét",348.1
+287,sidi,verb,ülni,342.8
+288,pagi,verb,fizetni,341.1
+289,eniri,verb,"bemenni, belépni",339.2
+290,alta,adjective,magas,337.0
+291,ŝanĝi,verb,"változtatni, cserélni",336.1
+292,kafo,noun,kávé,330.4
+293,kvin,numeral,öt,330.1
+294,kuracisto,noun,orvos,329.9
+295,facile,adverb,könnyen,328.4
+296,ekde,preposition,-tól/-től kezdve; óta,327.9
+297,malpli,adverb,"kevésbé, kevesebb",325.8
+298,helpo,noun,segítség,325.3
+299,tablo,noun,asztal,324.8
+300,ruĝa,adjective,"piros, vörös",322.2
+301,fenestro,noun,ablak,321.2
+302,gravi,verb,"fontosnak lenni, számítani",320.1
+303,tamen,adverb,"mégis, azonban",316.7
+304,ĉirkaŭ,preposition,körül; körülbelül,313.6
+305,filmo,noun,film,312.9
+306,malnova,adjective,régi,309.7
+307,trajno,noun,vonat,309.5
+308,rakonti,verb,"mesélni, elmesélni",309.3
+309,forlasi,verb,"elhagyni, otthagyni",309.0
+310,koro,noun,szív,308.0
+311,akcepti,verb,elfogadni,307.8
+312,tero,noun,"föld, talaj",307.6
+313,kanti,verb,énekelni,307.3
+314,pasigi,verb,tölteni (időt),306.3
+315,jes,particle,igen,306.1
+316,sendi,verb,küldeni,305.4
+317,sinjoro,noun,"úr, uram",305.4
+318,blanka,adjective,fehér,305.2
+319,malfermi,verb,"kinyitni, megnyitni",305.1
+320,manki,verb,hiányozni,303.9
+321,naĝi,verb,úszni,303.7
+322,matene,adverb,reggel (mikor?),300.9
+323,opinio,noun,vélemény,300.8
+324,kvazaŭ,conjunction,mintha,299.9
+325,igi,verb,valamivé tenni; műveltető -at/-et,298.2
+326,mortigi,verb,megölni,295.5
+327,preferi,verb,"jobban szeretni, előnyben részesíteni",293.9
+328,morto,noun,halál,293.1
+329,intenci,verb,szándékozni,292.5
+330,stari,verb,állni,292.2
+331,minuto,noun,perc,291.7
+332,strato,noun,utca,289.1
+333,verŝajne,adverb,valószínűleg,286.9
+334,malfacile,adverb,nehezen,286.2
+335,floro,noun,virág,285.9
+336,teni,verb,tartani,285.3
+337,kune,adverb,együtt,285.0
+338,instrui,verb,tanítani,283.5
+339,fini,verb,"befejezni, végezni",283.1
+340,konsideri,verb,megfontolni; tekinteni (valaminek),282.8
+341,gajni,verb,nyerni; keresni (pénzt),281.9
+342,filino,noun,lány (valakinek a lánya),280.2
+343,verda,adjective,zöld,279.9
+344,monato,noun,hónap,278.8
+345,kapo,noun,fej,278.5
+346,dua,adjective,második,277.6
+347,porti,verb,"vinni, hordani",277.3
+348,plenumi,verb,teljesíteni,276.6
+349,bedaŭri,verb,sajnálni,275.4
+350,ĉiutage,adverb,mindennap,275.1
+351,muziko,noun,zene,270.1
+352,ĝardeno,noun,kert,267.8
+353,kuri,verb,futni,265.8
+354,besto,noun,állat,265.4
+355,festo,noun,"ünnepség, buli",265.3
+356,agi,verb,cselekedni,264.8
+357,historio,noun,"történelem, történet",264.1
+358,ĉielo,noun,ég,262.5
+359,zorgi,verb,"gondoskodni, törődni; aggódni",262.4
+360,finfine,adverb,végre,262.0
+361,signifi,verb,jelenteni,260.5
+362,iomete,adverb,"egy kicsit, kissé",260.0
+363,manĝaĵo,noun,étel,259.3
+364,fali,verb,"esni, leesni",259.1
+365,sekvi,verb,követni,258.9
+366,ege,adverb,rendkívül,257.9
+367,rivero,noun,folyó,257.2
+368,respondo,noun,válasz,256.2
+369,kutime,adverb,"általában, rendszerint",255.7
+370,telefoni,verb,telefonálni,251.6
+371,maniero,noun,"mód, módszer",250.5
+372,nomi,verb,nevezni,249.8
+373,klarigi,verb,"megmagyarázni, elmagyarázni",247.6
+374,studento,noun,"diák, egyetemista",247.6
+375,forta,adjective,erős,246.6
+376,milito,noun,háború,246.2
+377,mil,numeral,ezer,245.9
+378,birdo,noun,madár,244.5
+379,nigra,adjective,fekete,244.5
+380,situacio,noun,helyzet,244.5
+381,vetero,noun,időjárás,244.0
+382,surhavi,verb,"viselni (ruhát), magán hordani",243.3
+383,suno,noun,Nap (égitest),243.0
+384,naskiĝi,verb,születni,242.5
+385,elekti,verb,"választani, kiválasztani",242.1
+386,plia,adjective,további,241.3
+387,kapti,verb,"elkapni, megfogni",240.4
+388,malfacila,adjective,nehéz,240.4
+389,arbaro,noun,erdő,239.6
+390,veturi,verb,"járművel menni, utazni",239.6
+391,momento,noun,pillanat,238.5
+392,danko,noun,köszönet,237.5
+393,kosti,verb,kerülni (pénzbe),237.3
+394,plena,adjective,"tele, teljes",236.0
+395,krom,preposition,"kivéve, -n kívül",235.8
+396,parto,noun,rész,235.6
+397,fidi,verb,bízni,235.3
+398,plano,noun,terv,234.2
+399,certi,verb,biztosnak lenni (valamiben),234.1
+400,germana,adjective,német,234.1
+401,pluvi,verb,esni (az eső),233.6
+402,edzo,noun,férj,232.5
+403,maljuna,adjective,"idős, öreg",232.4
+404,mensogi,verb,hazudni,232.4
+405,celo,noun,cél,229.6
+406,konsenti,verb,"egyetérteni, beleegyezni",227.6
+407,permesi,verb,"megengedni, engedélyezni",226.5
+408,atenti,verb,"figyelni, ügyelni",225.5
+409,same,adverb,ugyanúgy,225.5
+410,japana,adjective,japán,224.6
+411,vizaĝo,noun,arc,224.3
+412,vendi,verb,eladni,224.1
+413,kvar,numeral,négy,223.8
+414,komputilo,noun,számítógép,223.4
+415,certa,adjective,"biztos, bizonyos",222.9
+416,plori,verb,sírni,221.7
+417,vino,noun,bor,220.7
+418,ekstere,adverb,"kívül, kint",220.2
+419,novaĵo,noun,"hír, újdonság",219.5
+420,ĝia,possessive,"ennek a …, annak a … (dolog, állat)",218.5
+421,malfrue,adverb,későn,218.5
+422,temi,verb,szólni (valamiről),218.3
+423,kvankam,conjunction,"bár, habár, noha",217.4
+424,pano,noun,kenyér,217.1
+425,funkcii,verb,működni,216.2
+426,fakte,adverb,"valójában, tulajdonképpen",215.9
+427,alporti,verb,"hozni, odavinni",213.8
+428,pardoni,verb,megbocsátani,213.8
+429,for,adverb,"el, messze (távolodás)",212.8
+430,ĝuste,adverb,"éppen, pontosan; helyesen",212.5
+431,kies,correlative,"kinek a …, akinek a …",211.8
+432,kreski,verb,nőni,211.8
+433,daŭri,verb,"tartani (időben), folytatódni",210.7
+434,konduki,verb,"vezetni, elvezetni",209.7
+435,lumo,noun,fény,209.4
+436,blua,adjective,kék,209.0
+437,akiri,verb,"szerezni, megszerezni",208.7
+438,vojaĝi,verb,utazni,208.0
+439,teo,noun,tea,207.8
+440,akcidento,noun,baleset,207.7
+441,riĉa,adjective,gazdag,206.6
+442,kaŝi,verb,elrejteni,206.5
+443,ho,interjection,ó (felkiáltás),206.3
+444,pomo,noun,alma,206.1
+445,malami,verb,"gyűlölni, utálni",205.6
+446,lavi,verb,mosni,205.4
+447,maro,noun,tenger,205.3
+448,donaco,noun,ajándék,204.9
+449,ludo,noun,játék,204.7
+450,lito,noun,ágy,204.4
+451,interesa,adjective,érdekes,203.9
+452,ĉevalo,noun,ló,202.2
+453,stulta,adjective,"buta, ostoba",202.2
+454,stranga,adjective,"furcsa, különös",202.0
+455,promesi,verb,ígérni,201.1
+456,tasko,noun,feladat,199.9
+457,homa,adjective,emberi,199.8
+458,pasi,verb,elhaladni; telni (idő),199.6
+459,skatolo,noun,doboz,199.6
+460,fumi,verb,dohányozni; füstölni,199.4
+461,rimarki,verb,észrevenni,199.1
+462,traduki,verb,fordítani (más nyelvre),198.4
+463,venki,verb,győzni; legyőzni,197.7
+464,foto,noun,"fénykép, fotó",197.4
+465,popolo,noun,nép,195.5
+466,restoracio,noun,étterem,195.5
+467,finiĝi,verb,véget érni,195.1
+468,parko,noun,park,195.0
+469,tial,correlative,ezért,194.8
+470,buso,noun,busz,194.5
+471,fermi,verb,"becsukni, bezárni",193.3
+472,aparteni,verb,"tartozni (valakihez), valakié lenni",193.1
+473,muro,noun,fal,193.1
+474,polico,noun,rendőrség,193.1
+475,spekti,verb,"nézni (filmet, előadást)",192.6
+476,vojaĝo,noun,utazás,191.7
+477,regi,verb,uralkodni,190.5
+478,multo,noun,"nagy mennyiség, sok",190.3
+479,trafi,verb,eltalálni,190.2
+480,kaŭzi,verb,okozni,189.8
+481,ridi,verb,nevetni,189.5
+482,unue,adverb,először,189.5
+483,venonta,adjective,jövő (venonta jaro: jövő év),188.8
+484,ekzameno,noun,vizsga,188.3
+485,farti,verb,érezni magát (egészségileg),187.6
+486,lakto,noun,tej,187.6
+487,ĝui,verb,élvezni,187.4
+488,nomiĝi,verb,"(valahogy) hívják, nevezik",187.3
+489,aperi,verb,megjelenni,186.7
+490,ĝusta,adjective,helyes,186.7
+491,super,preposition,"fölött, felett",186.4
+492,malfrui,verb,késni,185.5
+493,fiŝo,noun,hal,185.4
+494,supozi,verb,feltételezni,184.7
+495,haro,noun,"haj, szőr, hajszál",184.5
+496,leĝo,noun,törvény,184.3
+497,ĝoji,verb,örülni,184.0
+498,fakto,noun,tény,183.7
+499,ĉeesti,verb,jelen lenni,183.0
+500,kuŝi,verb,feküdni,182.6
+501,imagi,verb,"elképzelni, képzelni",182.5
+502,daŭre,adverb,folyamatosan,181.3
+503,pravi,verb,igaza van,181.1
+504,kisi,verb,csókolni,180.7
+505,oficejo,noun,"hivatal, iroda",180.2
+506,ŝategi,verb,nagyon kedvelni,180.2
+507,ulo,noun,"fickó, alak",179.9
+508,amikino,noun,barátnő,179.7
+509,bildo,noun,kép,179.5
+510,lernanto,noun,tanuló,179.0
+511,tridek,numeral,harminc,179.0
+512,biciklo,noun,"kerékpár, bicikli",178.0
+513,malsana,adjective,beteg,177.8
+514,korpo,noun,test,177.7
+515,nokte,adverb,"éjjel, éjszaka",177.7
+516,plura,adjective,"több, számos",177.5
+517,ŝuo,noun,cipő,176.6
+518,konsilo,noun,tanács,176.5
+519,kialo,noun,"ok (miért?), indok",176.3
+520,reĝo,noun,király,175.9
+521,sento,noun,érzés,175.9
+522,monto,noun,hegy,175.6
+523,almenaŭ,adverb,legalább,175.3
+524,apenaŭ,adverb,alig,175.3
+525,pasinta,adjective,"múlt, elmúlt",175.3
+526,precize,adverb,pontosan,175.3
+527,nu,particle,"hát, nos, na",175.1
+528,simili,verb,hasonlítani,174.9
+529,voĉo,noun,hang,174.4
+530,voki,verb,"hívni, szólítani",174.2
+531,suferi,verb,szenvedni,174.1
+532,fino,noun,vég,173.9
+533,ŝlosilo,noun,kulcs,173.5
+534,komenciĝi,verb,"elkezdődni, kezdődni",173.4
+535,sukceso,noun,siker,173.4
+536,rifuzi,verb,"visszautasítani, elutasítani",173.2
+537,laca,adjective,fáradt,173.0
+538,glaso,noun,pohár,172.5
+539,eta,adjective,"kis, apró",171.8
+540,konstrui,verb,építeni,171.8
+541,preta,adjective,kész,171.3
+542,verki,verb,"írni (művet), alkotni",170.8
+543,alvoki,verb,"odahívni, felszólítani",170.4
+544,kuiri,verb,"főzni, sütni",170.3
+545,dudek,numeral,húsz,170.1
+546,temo,noun,téma,169.2
+547,libera,adjective,szabad,168.6
+548,prepari,verb,"előkészíteni, elkészíteni",168.4
+549,solvi,verb,megoldani,167.5
+550,flugi,verb,repülni,167.4
+551,pluvo,noun,eső,167.2
+552,hejmo,noun,otthon (lakóhely),166.3
+553,rezulto,noun,eredmény,166.2
+554,ŝipo,noun,hajó,166.0
+555,rakonto,noun,"történet, elbeszélés",165.8
+556,telefono,noun,telefon,165.3
+557,ŝanco,noun,"esély, szerencse",164.3
+558,rompi,verb,"törni, eltörni",163.4
+559,ŝteli,verb,lopni,162.4
+560,aĝo,noun,"életkor, kor",162.0
+561,malantaŭ,preposition,mögött,161.5
+562,feliĉo,noun,boldogság,161.4
+563,eviti,verb,elkerülni,161.0
+564,konstruaĵo,noun,épület,161.0
+565,seĝo,noun,szék,160.7
+566,ekscii,verb,megtudni,160.3
+567,ĵeti,verb,"dobni, hajítani",160.2
+568,biero,noun,sör,159.5
+569,purigi,verb,"takarítani, megtisztítani",159.5
+570,subite,adverb,hirtelen,159.0
+571,malamiko,noun,ellenség,158.8
+572,postuli,verb,követelni,158.6
+573,preti,verb,készen lenni,158.4
+574,vento,noun,szél,158.3
+575,kanto,noun,"dal, ének",157.8
+576,prezo,noun,ár,157.8
+577,dolaro,noun,dollár,157.1
+578,des,particle,annál (ju pli … des pli: minél több … annál több),156.9
+579,sano,noun,egészség,156.9
+580,ŝajne,adverb,"úgy tűnik, látszólag",156.7
+581,sinjorino,noun,"asszony, hölgy",156.7
+582,kuko,noun,"sütemény, torta",156.6
+583,forto,noun,erő,156.0
+584,vortaro,noun,szótár,156.0
+585,hotelo,noun,"szálloda, hotel",155.9
+586,decido,noun,"döntés, elhatározás",155.5
+587,ĝeni,verb,zavarni,155.5
+588,rezigni,verb,"lemondani, feladni",155.4
+589,fine,adverb,"végül, végre",155.2
+590,frukto,noun,gyümölcs,154.7
+591,panjo,noun,"anyu, mama",154.0
+592,danci,verb,táncolni,153.8
+593,simpla,adjective,egyszerű,153.8
+594,duono,noun,fele; fél rész,152.3
+595,proponi,verb,"javasolni, ajánlani",152.3
+596,scivoli,verb,"kíváncsinak lenni, tudni akarni",151.9
+597,koloro,noun,szín,151.6
+598,malsano,noun,betegség,151.6
+599,varma,adjective,meleg,151.6
+600,reiri,verb,visszamenni,151.2
+601,kelkfoje,adverb,"néha, időnként",151.1
+602,bebo,noun,baba,150.9
+603,pripensi,verb,átgondolni,150.4
+604,aĵo,noun,"dolog, tárgy",150.2
+605,piedo,noun,lábfej; láb,150.2
+606,nepre,adverb,"mindenképpen, feltétlenül",150.0
+607,bedaŭrinde,adverb,sajnos,149.9
+608,folio,noun,"lap, levél (növényé)",149.9
+609,regulo,noun,szabály,149.7
+610,ses,numeral,hat,149.7
+611,estonteco,noun,"jövő, jövendő",149.5
+612,farita,adjective,"megcsinált, elkészített",149.5
+613,okupata,adjective,elfoglalt,149.4
+614,ovo,noun,tojás,149.4
+615,projekto,noun,"projekt, terv",149.2
+616,starigi,verb,"felállítani, létrehozni",148.8
+617,ŝatata,adjective,"kedvelt, kedvenc",148.7
+618,aldoni,verb,hozzáadni,148.5
+619,fama,adjective,híres,148.0
+620,prezenti,verb,"bemutatni, előadni",148.0
+621,aĝa,adjective,"… éves, idős (kiom aĝa: hány éves)",147.6
+622,fajro,noun,tűz,147.3
+623,bonega,adjective,"kiváló, nagyszerű",147.1
+624,kristnasko,noun,karácsony,147.0
+625,halti,verb,megállni,146.6
+626,bruna,adjective,barna,145.8
+627,posedi,verb,birtokolni,145.8
+628,diferenco,noun,különbség,145.4
+629,ia,correlative,valamilyen,145.2
+630,penso,noun,gondolat,144.7
+631,promeni,verb,sétálni,144.7
+632,krei,verb,"teremteni, alkotni",144.4
+633,erari,verb,tévedni,144.2
+634,animo,noun,lélek,143.9
+635,danki,verb,megköszönni,143.7
+636,najbaro,noun,szomszéd,142.8
+637,ŝanĝiĝi,verb,"megváltozni, változni",142.5
+638,flanko,noun,oldal,142.3
+639,malbone,adverb,rosszul,142.0
+640,propono,noun,"javaslat, ajánlat",142.0
+641,trakti,verb,kezelni; (témáról) szólni,141.8
+642,neĝo,noun,hó,141.1
+643,malvarma,adjective,hideg,140.8
+644,usona,adjective,amerikai (USA-beli),140.3
+645,ju,particle,minél (ju pli … des pli: minél több … annál több),139.2
+646,vilaĝo,noun,falu,139.1
+647,enlitiĝi,verb,lefeküdni (aludni),138.9
+648,edziĝi,verb,megnősülni (férfi),138.7
+649,ellitiĝi,verb,felkelni (az ágyból),138.7
+650,proksime,adverb,közel,138.6
+651,registaro,noun,kormány,138.6
+652,insulo,noun,sziget,138.4
+653,rajto,noun,jog,138.2
+654,prefere,adverb,"inkább, szívesebben",137.7
+655,aviadilo,noun,repülőgép,137.2
+656,boni,verb,jónak lenni,137.2
+657,ĉapelo,noun,kalap,136.7
+658,malmulta,adjective,kevés,136.3
+659,emi,verb,hajlamosnak lenni (valamire),136.2
+660,valori,verb,"érni (értéket), megérni",136.2
+661,inviti,verb,meghívni,136.0
+662,ĉemizo,noun,ing,135.8
+663,anstataŭ,preposition,helyett,135.5
+664,konfesi,verb,bevallani,135.5
+665,malaperi,verb,eltűnni,135.5
+666,klaso,noun,osztály,135.1
+667,facila,adjective,könnyű,135.0
+668,ĉina,adjective,kínai,134.6
+669,robo,noun,női ruha,134.6
+670,vesto,noun,"ruha, öltözék",134.4
+671,stiri,verb,"kormányozni, irányítani",134.3
+672,terura,adjective,"szörnyű, rettenetes",134.1
+673,tuŝi,verb,"megérinteni, érinteni",133.8
+674,diskuti,verb,"megvitatni, megbeszélni",133.2
+675,afabla,adjective,"kedves, barátságos",133.1
+676,sufiĉi,verb,elegendőnek lenni,132.9
+677,interesi,verb,érdekelni,132.2
+678,romano,noun,regény,132.2
+679,nuntempe,adverb,manapság,132.0
+680,proksima,adjective,közeli,132.0
+681,malsama,adjective,különböző,131.7
+682,okazo,noun,"alkalom, eset",131.5
+683,stelo,noun,csillag,131.4
+684,danĝera,adjective,veszélyes,131.2
+685,viando,noun,hús,131.0
+686,kuirejo,noun,konyha,130.8
+687,savi,verb,megmenteni,130.8
+688,horloĝo,noun,óra (időmérő),130.7
+689,malŝati,verb,nem kedvelni,130.3
+690,proksimume,adverb,körülbelül,130.3
+691,relative,adverb,viszonylag,130.3
+692,ekiri,verb,elindulni,129.8
+693,mateno,noun,reggel (napszak),129.3
+694,paco,noun,béke,129.3
+695,vespermanĝo,noun,vacsora,129.3
+696,ĉie,correlative,mindenhol,129.1
+697,espero,noun,remény,128.8
+698,kastelo,noun,"kastély, vár",128.8
+699,naturo,noun,természet,128.6
+700,nombro,noun,szám,128.6
+701,sekreto,noun,titok,128.1
+702,kampo,noun,mező,127.9
+703,konsisti,verb,állni (valamiből),127.9
+704,malfermita,adjective,nyitott,127.8
+705,inteligenta,adjective,"értelmes, intelligens",127.6
+706,celi,verb,célozni (valamire),127.4
+707,dento,noun,fog,127.2
+708,vestaĵo,noun,ruhadarab,127.2
+709,luno,noun,Hold (égitest),126.7
+710,leciono,noun,"lecke, tanóra",126.2
+711,malmulte,adverb,"keveset, kevéssé",126.0
+712,situi,verb,elhelyezkedni,126.0
+713,aero,noun,levegő,125.7
+714,doloro,noun,fájdalom,125.7
+715,forigi,verb,"eltávolítani, eltüntetni",125.7
+716,brako,noun,kar,125.5
+717,arto,noun,művészet,125.4
+718,neniel,correlative,sehogy,125.2
+719,avo,noun,nagyapa,124.5
+720,mesaĝo,noun,üzenet,124.5
+721,plani,verb,tervezni,124.3
+722,aĝi,verb,… évesnek lenni,124.1
+723,informo,noun,"információ, tájékoztatás",124.1
+724,vespero,noun,este (napszak),124.1
+725,religio,noun,vallás,124.0
+726,kutimi,verb,szokni; szokása van,123.6
+727,ree,adverb,"újra, megint (vö. re-)",123.6
+728,flava,adjective,sárga,123.3
+729,ago,noun,"cselekedet, tett",123.1
+730,universitato,noun,egyetem,122.9
+731,plezuro,noun,"élvezet, öröm",122.6
+732,rusa,adjective,orosz,122.4
+733,sako,noun,"zsák, táska",122.4
+734,revo,noun,"vágyálom, ábránd",121.9
+735,daŭrigi,verb,folytatni,121.7
+736,manĝo,noun,étkezés,121.7
+737,biblioteko,noun,könyvtár,121.6
+738,foje,adverb,"egyszer, olykor",121.6
+739,interesiĝi,verb,érdeklődni,121.6
+740,onklo,noun,"nagybácsi, bácsi",121.6
+741,mallonga,adjective,rövid,121.4
+742,nutraĵo,noun,"táplálék, élelem",121.4
+743,fremda,adjective,"idegen, külföldi",121.2
+744,ripari,verb,"megjavítani, javítani",120.9
+745,sperto,noun,tapasztalat,120.5
+746,taso,noun,csésze,120.2
+747,ŝajnigi,verb,"tettetni, színlelni",120.0
+748,konduti,verb,viselkedni,119.7
+749,soni,verb,hangzani,119.7
+750,rapidi,verb,sietni,119.5
+751,konservi,verb,megőrizni,119.2
+752,tria,adjective,harmadik,119.2
+753,rilato,noun,"kapcsolat, viszony",119.0
+754,malkovri,verb,felfedezni,118.8
+755,vekiĝi,verb,felébredni,118.7
+756,amuza,adjective,"vicces, mulatságos",118.1
+757,pardono,noun,"bocsánat, megbocsátás",117.6
+758,elteni,verb,"elviselni, kibírni",117.5
+759,diversa,adjective,"különféle, különböző",117.3
+760,lago,noun,tó,117.3
+761,partopreni,verb,részt venni,117.1
+762,koleri,verb,haragudni,116.9
+763,saĝa,adjective,bölcs,116.8
+764,dika,adjective,vastag; kövér,116.4
+765,cent,numeral,száz,116.3
+766,teamo,noun,csapat,116.1
+767,kunveno,noun,"gyűlés, találkozó",115.9
+768,agrabla,adjective,kellemes,115.7
+769,butiko,noun,"bolt, üzlet",115.7
+770,konduto,noun,viselkedés,115.7
+771,eblo,noun,lehetőség,115.2
+772,scio,noun,"tudás, ismeret",115.2
+773,konsili,verb,tanácsolni,115.1
+774,multekosta,adjective,drága,115.1
+775,danĝero,noun,veszély,114.9
+776,pura,adjective,tiszta,114.7
+777,bruo,noun,zaj,114.5
+778,esprimi,verb,kifejezni,114.5
+779,timo,noun,félelem,114.5
+780,deziro,noun,"kívánság, vágy",114.4
+781,planedo,noun,bolygó,114.4
+782,ĉefurbo,noun,főváros,114.2
+783,kalkuli,verb,"számolni, kiszámítani",114.2
+784,mortinta,adjective,"halott, meghalt",114.2
+785,malofte,adverb,ritkán,114.0
+786,silenti,verb,"csendben lenni, hallgatni",114.0
+787,taŭgi,verb,"alkalmasnak lenni, megfelelni",113.9
+788,buŝo,noun,száj,113.5
+789,malrapide,adverb,lassan,113.5
+790,dolori,verb,fájni,113.3
+791,hejmtasko,noun,házi feladat,113.3
+792,estro,noun,"vezető, főnök",113.0
+793,renkontiĝi,verb,találkozni (egymással),113.0
+794,rozo,noun,rózsa,112.8
+795,orelo,noun,fül,112.7
+796,konata,adjective,"ismert, ismerős",112.1
+797,grupo,noun,csoport,112.0
+798,kioma,adjective,hányadik,112.0
+799,solvo,noun,megoldás,112.0
+800,somero,noun,nyár,112.0
+801,ŝerco,noun,"tréfa, vicc",111.8
+802,hispana,adjective,spanyol,111.5
+803,sep,numeral,hét (szám),111.3
+804,posteno,noun,"állás, beosztás",111.1
+805,sciigi,verb,"értesíteni, tudatni",111.1
+806,freneza,adjective,"őrült, bolond",110.9
+807,plendi,verb,panaszkodni,110.9
+808,kontroli,verb,ellenőrizni,110.4
+809,junulo,noun,"fiatalember, fiatal",110.1
+810,prezidanto,noun,elnök,110.1
+811,ferio,noun,"szabadnap; szünidő, szabadság",109.7
+812,kontenta,adjective,elégedett,109.1
+813,mensogo,noun,hazugság,109.1
+814,ie,correlative,valahol,108.7
+815,neniom,correlative,semennyi; egyáltalán nem,108.7
+816,stacidomo,noun,vasútállomás,108.7
+817,ŝtono,noun,kő,108.7
+818,surmeti,verb,"felvenni (ruhát), ráhelyezni",108.7
+819,gazeto,noun,újság,108.5
+820,kruro,noun,láb (alsó végtag),108.5
+821,medikamento,noun,gyógyszer,108.5
+822,malgraŭ,preposition,ellenére,108.4
+823,ĉarma,adjective,"bájos, elbűvölő",107.9
+824,maljunulo,noun,"öregember, idős férfi",107.9
+825,bati,verb,"ütni, verni",107.7
+826,france,adverb,franciául,107.7
+827,avino,noun,"nagymama, nagyanya",107.3
+828,jarcento,noun,évszázad,107.2
+829,levi,verb,felemelni,107.2
+830,gasto,noun,vendég,107.0
+831,meriti,verb,megérdemelni,107.0
+832,aliulo,noun,valaki más,106.8
+833,komenco,noun,kezdet,106.8
+834,malfacili,verb,nehéznek lenni,106.8
+835,belega,adjective,gyönyörű,106.7
+836,paĉjo,noun,"apu, apa",106.7
+837,posttagmeze,adverb,délután,106.7
+838,edziniĝi,verb,férjhez menni,106.5
+839,tranĉilo,noun,kés,106.5
+840,dependi,verb,függeni (valamitől),106.3
+841,menso,noun,"elme, ész",106.3
+842,botelo,noun,"palack, üveg",106.0
+843,donaci,verb,ajándékozni,106.0
+844,fojfoje,adverb,időnként,106.0
+845,koramikino,noun,barátnő (párkapcsolatban),106.0
+846,griza,adjective,szürke,105.8
+847,konscii,verb,tudatában lenni,105.5
+848,ponto,noun,híd,105.3
+849,rekoni,verb,felismerni,105.3
+850,batali,verb,harcolni,104.9
+851,disponi,verb,rendelkezni (valamivel),104.9
+852,malsanulejo,noun,kórház,104.9
+853,formo,noun,"forma, alak",104.8
+854,ene,adverb,"bent, benne",104.3
+855,drinki,verb,inni (alkoholt),103.9
+856,enhavi,verb,tartalmazni,103.7
+857,klopodi,verb,"igyekezni, törekedni",103.7
+858,veri,verb,igaznak lenni,103.7
+859,ĝustatempe,adverb,időben,103.6
+860,eskapi,verb,megszökni,103.4
+861,krii,verb,kiáltani,103.4
+862,kaŭzo,noun,ok (ami kiváltja),103.1
+863,ordo,noun,rend,103.1
+864,supo,noun,leves,103.1
+865,okupita,adjective,foglalt (hely),102.9
+866,enamiĝi,verb,beleszeretni,102.7
+867,forte,adverb,erősen,102.7
+868,politiko,noun,politika,102.7
+869,bongusta,adjective,"finom, ízletes",102.4
+870,televido,noun,"televízió, tévé",102.4
+871,entrepreno,noun,vállalkozás,102.0
+872,peco,noun,darab,102.0
+873,turni,verb,"fordítani, forgatni",102.0
+874,klare,adverb,világosan,101.9
+875,mirinda,adjective,csodálatos,101.7
+876,marŝi,verb,"gyalogolni, menetelni",101.3
+877,rideti,verb,mosolyogni,101.3
+878,ĉefa,adjective,fő,101.0
+879,fermita,adjective,zárt,101.0
+880,observi,verb,megfigyelni; betartani,100.8
+881,papero,noun,papír,100.8
+882,ties,correlative,"annak a …, azé",100.8
+883,sonĝo,noun,álom,100.5
+884,teksto,noun,szöveg,100.5
+885,demeti,verb,"letenni, levenni (ruhát)",100.3
+886,akompani,verb,"elkísérni, kísérni",100.1
+887,antikva,adjective,"ókori, antik",100.1
+888,aserti,verb,állítani,100.1
+889,ŝtato,noun,állam,99.8
+890,elekto,noun,választás,99.6
+891,ĝojo,noun,öröm,99.6
+892,maltrafi,verb,elhibázni; lekésni (járatot),99.6
+893,ok,numeral,nyolc,99.6
+894,traduko,noun,fordítás,99.6
+895,rimedo,noun,"eszköz, megoldás",99.1
+896,ripozi,verb,pihenni,98.9
+897,malriĉa,adjective,szegény,98.8
+898,rapida,adjective,gyors,98.8
+899,regiono,noun,"régió, vidék",98.6
+900,banko,noun,bank,97.9
+901,lundo,noun,hétfő,97.9
+902,kutimo,noun,szokás,97.6
+903,malsati,verb,éhesnek lenni,97.4
+904,scienco,noun,tudomány,97.2
+905,sekva,adjective,következő,96.5
+906,subteni,verb,támogatni,96.4
+907,preĝejo,noun,templom,95.7
+908,sistemo,noun,rendszer,95.7
+909,superi,verb,felülmúlni,95.7
+910,konvinki,verb,meggyőzni,95.5
+911,malproksime,adverb,messze,95.5
+912,vintro,noun,tél,95.3
+913,saluto,noun,"üdvözlés, köszöntés",95.2
+914,miliono,noun,millió,95.0
+915,matematiko,noun,matematika,94.8
+916,soldato,noun,katona,94.8
+917,firmao,noun,"cég, vállalat",94.7
+918,frapi,verb,"ütni, kopogni",94.7
+919,grandega,adjective,"hatalmas, óriási",94.7
+920,kompreneble,adverb,"természetesen, persze",94.7
+921,kulturo,noun,kultúra,94.7
+922,mendi,verb,"rendelni, megrendelni",94.7
+923,supre,adverb,"fent, felül",94.7
+924,kapablo,noun,képesség,94.5
+925,raporto,noun,"jelentés, beszámoló",94.3
+926,veki,verb,"felébreszteni, felkelteni",94.3
+927,komuna,adjective,közös,94.1
+928,okulvitro,noun,szemüveg,94.1
+929,loĝejo,noun,"lakás, lakóhely",94.0
+930,kara,adjective,"kedves, drága",93.8
+931,paŝo,noun,lépés,93.8
+932,sango,noun,vér,93.8
+933,sorto,noun,sors,93.8
+934,homaro,noun,emberiség,93.6
+935,malhelpi,verb,"megakadályozni, akadályozni",93.6
+936,bileto,noun,jegy,93.1
+937,kinejo,noun,mozi,92.8
+938,eksterlande,adverb,"külföldön, külföldre",92.6
+939,sperti,verb,"tapasztalni, átélni",92.6
+940,memoro,noun,"emlékezet, memória",92.4
+941,nutri,verb,"táplálni, etetni",92.4
+942,serioza,adjective,komoly,92.4
+943,artikolo,noun,cikk; névelő,92.3
+944,hararo,noun,haj (a fejen),92.3
+945,kolekti,verb,gyűjteni,91.9
+946,libereco,noun,szabadság,91.9
+947,trans,preposition,"túloldalán, túl (valamin)",91.9
+948,mantelo,noun,"kabát, köpeny",91.7
+949,sukero,noun,cukor,91.7
+950,samtempe,adverb,"egyszerre, egy időben",91.6
+951,nubo,noun,felhő,91.2
+952,internacia,adjective,nemzetközi,91.1
+953,koncerne,adverb,"…-t illetően, vonatkozóan",91.1
+954,perfekta,adjective,tökéletes,91.1
+955,sidiĝi,verb,leülni,91.1
+956,utili,verb,hasznosnak lenni,91.1
+957,parolado,noun,beszéd,90.9
+958,tagmanĝo,noun,ebéd,90.9
+959,malplena,adjective,üres,90.7
+960,rigardo,noun,"pillantás, tekintet",90.7
+961,freŝa,adjective,friss,90.5
+962,premi,verb,"nyomni, megnyomni",90.5
+963,devo,noun,kötelesség,90.2
+964,haltigi,verb,megállítani,90.2
+965,malsukcesi,verb,kudarcot vallani,90.2
+966,krimo,noun,"bűncselekmény, bűntény",90.0
+967,manko,noun,hiány,90.0
+968,adreso,noun,cím,89.9
+969,socio,noun,társadalom,89.9
+970,sesa,adjective,hatodik,89.7
+971,trompi,verb,"becsapni, megtéveszteni",89.7
+972,ĵurnalo,noun,"újság, napilap",89.5
+973,promeso,noun,ígéret,89.5
+974,malsani,verb,betegnek lenni,89.3
+975,nazo,noun,orr,89.3
+976,utila,adjective,hasznos,89.3
+977,itala,adjective,olasz,89.0
+978,stacio,noun,állomás,89.0
+979,fieri,verb,büszkének lenni,88.7
+980,kurso,noun,"tanfolyam, kurzus",88.5
+981,armilo,noun,fegyver,88.3
+982,prizorgi,verb,"gondozni, ellátni",88.1
+983,advokato,noun,ügyvéd,88.0
+984,flughaveno,noun,repülőtér,88.0
+985,numero,noun,"sorszám, szám (azonosító)",88.0
+986,dubi,verb,kételkedni,87.8
+987,plenigi,verb,"megtölteni, kitölteni",87.8
+988,verko,noun,"mű, alkotás",87.8
+989,eŭropa,adjective,európai,87.5
+990,tagmanĝi,verb,ebédelni,87.5
+991,antaŭa,adjective,"előző, korábbi",87.1
+992,maltrankviliĝi,verb,"nyugtalankodni, aggódni",87.1
+993,protekti,verb,"védeni, óvni",87.1
+994,redoni,verb,visszaadni,87.1
+995,malfacilaĵo,noun,nehézség,86.8
+996,natura,adjective,természetes,86.8
+997,necesa,adjective,szükséges,86.8
+998,taŭga,adjective,"alkalmas, megfelelő",86.6
+999,malbono,noun,"rossz (dolog), gonoszság",86.4
+1000,fingro,noun,ujj,86.3

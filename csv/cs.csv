@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,czech,per_million
+1,la,article,určitý člen (čeština ho nemá),60872.6
+2,mi,pronoun,"já, mě, mně",44461.8
+3,esti,verb,být,40933.8
+4,vi,pronoun,"ty, vy (i při vykání)",25023.8
+5,ne,particle,"ne, nikoli",24162.6
+6,li,pronoun,on,16212.2
+7,de,preposition,"od, z; nahrazuje 2. pád",15991.5
+8,al,preposition,"k, do; komu, čemu",14901.9
+9,en,preposition,"v, ve; do (dovnitř)",14241.1
+10,ke,conjunction,"že, aby",11849.6
+11,kaj,conjunction,"a, i",11331.8
+12,tio,correlative,to (věc),10763.0
+13,ĉu,particle,"zda, jestli (otázka ano/ne)",10352.5
+14,ni,pronoun,my,10077.2
+15,ŝi,pronoun,ona,8607.8
+16,tiu,correlative,"ten, tamten",8421.1
+17,mia,possessive,můj,7759.4
+18,por,preposition,"pro, na, aby",7021.5
+19,povi,verb,"moci, mít možnost",6606.7
+20,kiu,correlative,"kdo, který",6485.8
+21,havi,verb,mít,6342.6
+22,ili,pronoun,"oni, ony, ona",5824.4
+23,ĉi,particle,částice blízkosti (tiu ĉi = tento),5538.4
+24,ĝi,pronoun,"on, ona, ono (o věcech a zvířatech)",5272.9
+25,sia,possessive,svůj,5229.9
+26,pri,preposition,"o (čem), ohledně",5222.0
+27,fari,verb,"dělat, udělat",5113.3
+28,kio,correlative,co,5080.7
+29,via,possessive,"tvůj, váš",4979.4
+30,diri,verb,"říkat, říct",4600.4
+31,voli,verb,chtít,4553.1
+32,pli,adverb,"více, víc",4279.7
+33,kun,preposition,"s, se",4041.4
+34,kiel,correlative,"jak, jako",4040.2
+35,scii,verb,vědět,3648.9
+36,oni,pronoun,"neurčitý podmět (lidé, člověk, se)",3517.9
+37,ĉiu,correlative,"každý, všichni",3377.8
+38,da,preposition,předložka množství (kilo da… = kilo čeho),3185.5
+39,devi,verb,"muset, mít povinnost",3152.1
+40,iri,verb,"jít, jet",3050.1
+41,tie,correlative,tam,2985.3
+42,sed,conjunction,"ale, avšak",2967.6
+43,kiam,correlative,"kdy, když",2860.3
+44,tre,adverb,"velmi, moc",2826.6
+45,el,preposition,"z, ze (zevnitř, ze skupiny)",2797.5
+46,se,conjunction,"jestliže, pokud, kdyby",2632.5
+47,ŝati,verb,"mít rád, cenit si",2560.2
+48,ol,conjunction,než,2485.4
+49,lia,possessive,jeho,2398.3
+50,paroli,verb,"mluvit, hovořit",2367.4
+51,nur,adverb,"jen, pouze",2360.0
+52,vidi,verb,vidět,2349.9
+53,sur,preposition,na (povrchu),2309.1
+54,plej,adverb,"nejvíce, nej-",2189.4
+55,homo,noun,člověk,2181.0
+56,per,preposition,"pomocí, prostřednictvím; 7. pád (nástroj)",2181.0
+57,bona,adjective,dobrý,1958.4
+58,unu,numeral,jeden,1926.9
+59,je,preposition,obecná předložka (je la tria: ve tři hodiny),1855.0
+60,nia,possessive,náš,1837.9
+61,veni,verb,"přicházet, přijít",1815.4
+62,dum,preposition,"během, zatímco",1759.7
+63,alia,adjective,"jiný, druhý",1727.1
+64,kial,correlative,proč,1704.3
+65,io,correlative,něco,1669.7
+66,nun,adverb,"nyní, teď",1629.6
+67,kredi,verb,věřit,1629.4
+68,tiel,correlative,tak,1620.8
+69,pro,preposition,"kvůli, z důvodu",1616.5
+70,jam,adverb,"už, již",1597.7
+71,neniam,correlative,nikdy,1591.3
+72,bone,adverb,dobře,1587.2
+73,kie,correlative,kde,1567.1
+74,si,pronoun,"se, si, sebe",1565.4
+75,iu,correlative,"někdo, nějaký",1564.6
+76,ĉio,correlative,"všechno, vše",1541.9
+77,ankoraŭ,adverb,"ještě, stále",1528.0
+78,tempo,noun,čas,1523.1
+79,ĉiam,correlative,"vždy, pořád",1495.1
+80,pensi,verb,"myslet, přemýšlet",1480.5
+81,granda,adjective,velký,1473.3
+82,multa,adjective,"mnohý, mnoho",1448.0
+83,manĝi,verb,jíst,1443.3
+84,bezoni,verb,potřebovat,1431.7
+85,aŭ,conjunction,"nebo, či",1408.2
+86,antaŭ,preposition,před,1401.0
+87,neniu,correlative,"nikdo, žádný",1310.1
+88,libro,noun,kniha,1296.7
+89,infano,noun,dítě,1290.7
+90,jaro,noun,rok,1289.9
+91,lingvo,noun,"jazyk, řeč",1247.2
+92,multe,adverb,"hodně, mnoho",1222.8
+93,kiom,correlative,kolik,1217.3
+94,vere,adverb,"opravdu, skutečně",1214.6
+95,vivo,noun,život,1210.8
+96,tago,noun,den,1197.8
+97,okazi,verb,"dít se, stát se, konat se",1193.7
+98,ŝia,possessive,její,1186.3
+99,trovi,verb,"nacházet, najít",1186.1
+100,du,numeral,"dva, dvě",1185.9
+101,doni,verb,"dávat, dát",1146.0
+102,post,preposition,"po, za (časově)",1135.5
+103,domo,noun,dům,1132.8
+104,ĉe,preposition,"u, při",1130.7
+105,nenio,correlative,nic,1129.9
+106,hodiaŭ,adverb,dnes,1124.7
+107,tro,adverb,příliš,1119.9
+108,ankaŭ,adverb,"také, taky",1112.4
+109,plu,adverb,"dále, nadále (ne plu = už ne)",1108.8
+110,helpi,verb,"pomáhat, pomoci",1100.0
+111,aĉeti,verb,"kupovat, koupit",1090.3
+112,resti,verb,"zůstávat, zůstat",1079.6
+113,mono,noun,peníze,1078.1
+114,afero,noun,"věc, záležitost",1074.0
+115,ĉar,conjunction,"protože, neboť",1073.6
+116,amiko,noun,"přítel, kamarád",1040.9
+117,bela,adjective,"krásný, pěkný",1007.4
+118,nova,adjective,nový,1001.4
+119,tute,adverb,"úplně, zcela",999.5
+120,peti,verb,"žádat, prosit",976.2
+121,kompreni,verb,"rozumět, chápat",950.7
+122,eĉ,adverb,"dokonce, i",940.6
+123,tuta,adjective,celý,931.3
+124,bonvoli,verb,být tak laskav (bonvolu = prosím),917.2
+125,laboro,noun,práce,901.1
+126,labori,verb,pracovat,897.5
+127,ĝis,preposition,"do, až do (též pozdrav: nashle)",893.4
+128,jen,particle,"hle, tady je (jsou)",888.6
+129,vivi,verb,žít,886.5
+130,iom,correlative,"trochu, nějaké množství",879.7
+131,atendi,verb,čekat,875.2
+132,laŭ,preposition,"podle, podél",873.0
+133,patro,noun,otec,860.1
+134,sen,preposition,bez,846.4
+135,rigardi,verb,"dívat se, podívat se",845.7
+136,provi,verb,"zkoušet, zkusit",845.4
+137,lerni,verb,učit se,842.3
+138,aŭto,noun,auto,836.6
+139,tiom,correlative,tolik,834.6
+140,legi,verb,číst,827.6
+141,vorto,noun,slovo,821.7
+142,tri,numeral,tři,819.5
+143,kelka,adjective,"několik, nějaký",803.7
+144,aŭdi,verb,slyšet,800.5
+145,ami,verb,milovat,792.9
+146,loĝi,verb,bydlet,789.0
+147,horo,noun,hodina,784.7
+148,deziri,verb,"přát si, toužit",777.7
+149,ofte,adverb,často,773.4
+150,ajn,particle,"-koli, -koliv (kiu ajn = kdokoli)",765.6
+151,senti,verb,cítit,764.4
+152,sola,adjective,"sám, jediný",758.4
+153,mem,particle,sám (zdůraznění),756.7
+154,mondo,noun,svět,752.4
+155,problemo,noun,problém,751.6
+156,viro,noun,muž,746.3
+157,hundo,noun,pes,742.8
+158,kia,correlative,jaký,740.1
+159,eble,adverb,"možná, snad",738.7
+160,lasi,verb,"nechávat, nechat",735.1
+161,koni,verb,"znát (osobu, místo)",726.9
+162,tia,correlative,takový,725.5
+163,ŝajni,verb,zdát se,724.7
+164,hejme,adverb,doma,716.1
+165,lando,noun,země (stát),698.8
+166,uzi,verb,"používat, použít",697.4
+167,morgaŭ,adverb,zítra,677.3
+168,hieraŭ,adverb,včera,674.6
+169,preni,verb,"brát, vzít",672.9
+170,opinii,verb,"domnívat se, myslet si",672.7
+171,iam,correlative,"někdy, kdysi",666.7
+172,ludi,verb,"hrát, hrát si",666.5
+173,patrino,noun,matka,663.3
+174,virino,noun,žena,662.8
+175,ĉambro,noun,"pokoj, místnost",653.8
+176,inter,preposition,mezi,653.3
+177,alveni,verb,"dorazit, přijet",640.0
+178,kontraŭ,preposition,"proti, naproti",637.7
+179,ekzisti,verb,existovat,635.2
+180,unua,adjective,první,634.1
+181,akvo,noun,voda,630.7
+182,morti,verb,"umírat, zemřít",628.0
+183,skribi,verb,"psát, napsat",628.0
+184,lernejo,noun,škola,626.1
+185,franca,adjective,francouzský,625.9
+186,sukcesi,verb,"uspět, podařit se",624.7
+187,ja,particle,"přece, vždyť (zdůraznění)",619.9
+188,demandi,verb,"ptát se, zeptat se",617.3
+189,urbo,noun,město,613.2
+190,foriri,verb,"odcházet, odejít",611.7
+191,forgesi,verb,"zapomínat, zapomenout",592.1
+192,trinki,verb,pít,588.7
+193,angla,adjective,anglický,582.5
+194,rajti,verb,"smět, mít právo",579.1
+195,do,particle,"tedy, takže",576.2
+196,frazo,noun,"věta, fráze",572.7
+197,dek,numeral,deset,568.1
+198,tuj,adverb,"hned, ihned",563.5
+199,nomo,noun,"jméno, název",556.6
+200,aspekti,verb,vypadat,553.7
+201,demando,noun,otázka,550.6
+202,kato,noun,kočka,550.6
+203,iĝi,verb,"stávat se, stát se",543.6
+204,viziti,verb,"navštěvovat, navštívit",533.0
+205,kapabli,verb,"být schopen, dokázat",526.6
+206,perdi,verb,"ztrácet, ztratit",520.9
+207,ricevi,verb,"dostávat, dostat",520.1
+208,dio,noun,"Bůh, bůh",517.3
+209,reveni,verb,"vracet se, vrátit se",516.8
+210,rapide,adverb,rychle,514.8
+211,preskaŭ,adverb,"skoro, téměř",512.0
+212,timi,verb,bát se,510.1
+213,ilia,possessive,jejich,510.0
+214,sufiĉe,adverb,"dost, dostatečně",507.4
+215,dormi,verb,spát,505.5
+216,longe,adverb,dlouho,504.8
+217,pordo,noun,dveře,494.2
+218,knabo,noun,"chlapec, kluk",491.5
+219,ĉesi,verb,"přestávat, přestat",483.2
+220,plaĉi,verb,líbit se,482.5
+221,frato,noun,bratr,480.8
+222,esperi,verb,doufat,479.5
+223,okulo,noun,oko,478.9
+224,komenci,verb,"začínat, začít (něco)",476.9
+225,mano,noun,ruka,475.5
+226,vero,noun,pravda,472.8
+227,tiam,correlative,"tehdy, v tu dobu",470.2
+228,knabino,noun,"dívka, děvče",469.7
+229,malbona,adjective,"špatný, zlý",468.3
+230,edzino,noun,manželka,461.8
+231,renkonti,verb,"potkat, setkat se",461.1
+232,ideo,noun,"nápad, myšlenka",459.0
+233,instruisto,noun,učitel,450.8
+234,loko,noun,místo,450.8
+235,simple,adverb,"jednoduše, prostě",449.6
+236,necesi,verb,"být nutné, být potřeba",444.6
+237,filo,noun,syn,444.3
+238,persono,noun,osoba,443.8
+239,serĉi,verb,hledat,435.4
+240,studi,verb,studovat,435.0
+241,gepatro,noun,rodič,431.4
+242,vojo,noun,"cesta, silnice",430.6
+243,meti,verb,"dát někam, položit",429.2
+244,montri,verb,"ukazovat, ukázat",428.9
+245,baldaŭ,adverb,"brzy, zanedlouho",428.7
+246,denove,adverb,"znovu, opět",424.9
+247,juna,adjective,mladý,423.9
+248,lasta,adjective,poslední,420.6
+249,memori,verb,pamatovat si,417.0
+250,ebli,verb,být možné,414.8
+251,grava,adjective,"důležitý, vážný",410.0
+252,longa,adjective,dlouhý,406.4
+253,feliĉa,adjective,šťastný,405.7
+254,eraro,noun,"chyba, omyl",398.2
+255,amo,noun,láska,397.0
+256,tra,preposition,"skrz, přes",392.2
+257,letero,noun,dopis,391.3
+258,atingi,verb,"dosahovat, dosáhnout",388.9
+259,troviĝi,verb,"nacházet se, být k nalezení",388.2
+260,aŭskulti,verb,poslouchat,388.1
+261,fratino,noun,sestra,388.1
+262,arbo,noun,strom,387.2
+263,apud,preposition,"vedle, poblíž",385.8
+264,scipovi,verb,umět,385.5
+265,nek,conjunction,ani,383.1
+266,antaŭe,adverb,"dříve, předtím",382.6
+267,decidi,verb,"rozhodovat se, rozhodnout se",381.9
+268,malgranda,adjective,malý,381.7
+269,nokto,noun,noc,381.2
+270,eliri,verb,"vycházet, vyjít",380.9
+271,respondi,verb,"odpovídat, odpovědět",378.8
+272,vespere,adverb,"večer, ve večerních hodinách",377.9
+273,semajno,noun,týden,376.7
+274,propra,adjective,vlastní,369.7
+275,certe,adverb,"jistě, určitě",368.2
+276,fojo,noun,krát (unu fojon = jednou),366.8
+277,sama,adjective,"stejný, týž",366.8
+278,vera,adjective,"pravdivý, skutečný",362.0
+279,poste,adverb,"potom, později",361.0
+280,sub,preposition,pod,355.3
+281,familio,noun,rodina,355.1
+282,fariĝi,verb,"stát se (čím), vzniknout",354.3
+283,frue,adverb,"brzy (ne pozdě), časně",350.7
+284,esperanto,noun,esperanto (jazyk),349.3
+285,ĵus,adverb,"právě, před chvílí",349.3
+286,ambaŭ,adjective,"oba, obě",348.1
+287,sidi,verb,sedět,342.8
+288,pagi,verb,"platit, zaplatit",341.1
+289,eniri,verb,"vcházet, vejít",339.2
+290,alta,adjective,vysoký,337.0
+291,ŝanĝi,verb,"měnit, změnit",336.1
+292,kafo,noun,káva,330.4
+293,kvin,numeral,pět,330.1
+294,kuracisto,noun,"lékař, doktor",329.9
+295,facile,adverb,"snadno, lehce",328.4
+296,ekde,preposition,od (určitého času),327.9
+297,malpli,adverb,méně,325.8
+298,helpo,noun,pomoc,325.3
+299,tablo,noun,stůl,324.8
+300,ruĝa,adjective,červený,322.2
+301,fenestro,noun,okno,321.2
+302,gravi,verb,"záležet, být důležitý",320.1
+303,tamen,adverb,"přesto, nicméně",316.7
+304,ĉirkaŭ,preposition,"kolem, okolo",313.6
+305,filmo,noun,film,312.9
+306,malnova,adjective,starý (o věci),309.7
+307,trajno,noun,vlak,309.5
+308,rakonti,verb,vyprávět,309.3
+309,forlasi,verb,"opouštět, opustit",309.0
+310,koro,noun,srdce,308.0
+311,akcepti,verb,"přijímat, přijmout",307.8
+312,tero,noun,"země, půda; Země (planeta)",307.6
+313,kanti,verb,zpívat,307.3
+314,pasigi,verb,"trávit, strávit (čas)",306.3
+315,jes,particle,ano,306.1
+316,sendi,verb,"posílat, poslat",305.4
+317,sinjoro,noun,pan,305.4
+318,blanka,adjective,bílý,305.2
+319,malfermi,verb,"otevírat, otevřít",305.1
+320,manki,verb,chybět,303.9
+321,naĝi,verb,plavat,303.7
+322,matene,adverb,"ráno, v ranních hodinách",300.9
+323,opinio,noun,"názor, mínění",300.8
+324,kvazaŭ,conjunction,"jako by, jakoby",299.9
+325,igi,verb,"činit (jakým), přimět, způsobit",298.2
+326,mortigi,verb,"zabíjet, zabít",295.5
+327,preferi,verb,"preferovat, dávat přednost",293.9
+328,morto,noun,smrt,293.1
+329,intenci,verb,"mít v úmyslu, zamýšlet",292.5
+330,stari,verb,stát (na místě),292.2
+331,minuto,noun,minuta,291.7
+332,strato,noun,ulice,289.1
+333,verŝajne,adverb,"pravděpodobně, nejspíš",286.9
+334,malfacile,adverb,"obtížně, těžko",286.2
+335,floro,noun,"květ, květina",285.9
+336,teni,verb,držet,285.3
+337,kune,adverb,"společně, spolu",285.0
+338,instrui,verb,"učit (někoho), vyučovat",283.5
+339,fini,verb,"končit, dokončit (něco)",283.1
+340,konsideri,verb,"zvažovat, považovat za",282.8
+341,gajni,verb,"vydělávat, vyhrát",281.9
+342,filino,noun,dcera,280.2
+343,verda,adjective,zelený,279.9
+344,monato,noun,měsíc (kalendářní),278.8
+345,kapo,noun,hlava,278.5
+346,dua,adjective,druhý,277.6
+347,porti,verb,"nosit, nést",277.3
+348,plenumi,verb,"plnit, splnit",276.6
+349,bedaŭri,verb,litovat,275.4
+350,ĉiutage,adverb,"denně, každý den",275.1
+351,muziko,noun,hudba,270.1
+352,ĝardeno,noun,zahrada,267.8
+353,kuri,verb,"běžet, běhat",265.8
+354,besto,noun,zvíře,265.4
+355,festo,noun,"oslava, slavnost",265.3
+356,agi,verb,"jednat, konat",264.8
+357,historio,noun,"historie, dějiny",264.1
+358,ĉielo,noun,"nebe, obloha",262.5
+359,zorgi,verb,"starat se, pečovat",262.4
+360,finfine,adverb,"konečně, nakonec",262.0
+361,signifi,verb,znamenat,260.5
+362,iomete,adverb,"trošku, maličko",260.0
+363,manĝaĵo,noun,"jídlo, pokrm",259.3
+364,fali,verb,"padat, spadnout",259.1
+365,sekvi,verb,následovat,258.9
+366,ege,adverb,"nesmírně, mimořádně",257.9
+367,rivero,noun,řeka,257.2
+368,respondo,noun,odpověď,256.2
+369,kutime,adverb,"obvykle, zpravidla",255.7
+370,telefoni,verb,"telefonovat, volat",251.6
+371,maniero,noun,způsob,250.5
+372,nomi,verb,"nazývat, pojmenovat",249.8
+373,klarigi,verb,"vysvětlovat, vysvětlit",247.6
+374,studento,noun,student,247.6
+375,forta,adjective,silný,246.6
+376,milito,noun,válka,246.2
+377,mil,numeral,tisíc,245.9
+378,birdo,noun,pták,244.5
+379,nigra,adjective,černý,244.5
+380,situacio,noun,situace,244.5
+381,vetero,noun,počasí,244.0
+382,surhavi,verb,"mít na sobě, nosit",243.3
+383,suno,noun,slunce,243.0
+384,naskiĝi,verb,narodit se,242.5
+385,elekti,verb,"vybírat, vybrat; zvolit",242.1
+386,plia,adjective,"další (navíc), dodatečný",241.3
+387,kapti,verb,"chytat, chytit",240.4
+388,malfacila,adjective,"těžký, obtížný",240.4
+389,arbaro,noun,les,239.6
+390,veturi,verb,"jet, jezdit (vozidlem)",239.6
+391,momento,noun,"okamžik, chvíle",238.5
+392,danko,noun,"díky, poděkování",237.5
+393,kosti,verb,stát (o ceně),237.3
+394,plena,adjective,"plný, úplný",236.0
+395,krom,preposition,kromě,235.8
+396,parto,noun,"část, díl",235.6
+397,fidi,verb,"důvěřovat, spoléhat se",235.3
+398,plano,noun,plán,234.2
+399,certi,verb,být si jistý,234.1
+400,germana,adjective,německý,234.1
+401,pluvi,verb,pršet,233.6
+402,edzo,noun,manžel,232.5
+403,maljuna,adjective,starý (o lidech),232.4
+404,mensogi,verb,lhát,232.4
+405,celo,noun,cíl,229.6
+406,konsenti,verb,souhlasit,227.6
+407,permesi,verb,"dovolovat, dovolit",226.5
+408,atenti,verb,dávat pozor,225.5
+409,same,adverb,"stejně, rovněž",225.5
+410,japana,adjective,japonský,224.6
+411,vizaĝo,noun,"obličej, tvář",224.3
+412,vendi,verb,"prodávat, prodat",224.1
+413,kvar,numeral,čtyři,223.8
+414,komputilo,noun,počítač,223.4
+415,certa,adjective,"jistý, určitý",222.9
+416,plori,verb,plakat,221.7
+417,vino,noun,víno,220.7
+418,ekstere,adverb,venku,220.2
+419,novaĵo,noun,"novinka, zpráva",219.5
+420,ĝia,possessive,"jeho, její (věci, zvířete)",218.5
+421,malfrue,adverb,pozdě,218.5
+422,temi,verb,"jít o, týkat se",218.3
+423,kvankam,conjunction,"ačkoli, přestože",217.4
+424,pano,noun,chléb,217.1
+425,funkcii,verb,fungovat,216.2
+426,fakte,adverb,"ve skutečnosti, vlastně",215.9
+427,alporti,verb,"přinášet, přinést",213.8
+428,pardoni,verb,"odpouštět, odpustit",213.8
+429,for,adverb,pryč,212.8
+430,ĝuste,adverb,"právě, přesně",212.5
+431,kies,correlative,"čí, jehož",211.8
+432,kreski,verb,růst,211.8
+433,daŭri,verb,trvat,210.7
+434,konduki,verb,"vést, vodit",209.7
+435,lumo,noun,světlo,209.4
+436,blua,adjective,modrý,209.0
+437,akiri,verb,"získávat, získat",208.7
+438,vojaĝi,verb,cestovat,208.0
+439,teo,noun,čaj,207.8
+440,akcidento,noun,nehoda,207.7
+441,riĉa,adjective,bohatý,206.6
+442,kaŝi,verb,"skrývat, skrýt",206.5
+443,ho,interjection,"ach, ó",206.3
+444,pomo,noun,jablko,206.1
+445,malami,verb,nenávidět,205.6
+446,lavi,verb,"mýt, prát",205.4
+447,maro,noun,moře,205.3
+448,donaco,noun,"dárek, dar",204.9
+449,ludo,noun,hra,204.7
+450,lito,noun,postel,204.4
+451,interesa,adjective,zajímavý,203.9
+452,ĉevalo,noun,kůň,202.2
+453,stulta,adjective,hloupý,202.2
+454,stranga,adjective,"divný, zvláštní",202.0
+455,promesi,verb,"slibovat, slíbit",201.1
+456,tasko,noun,úkol,199.9
+457,homa,adjective,lidský,199.8
+458,pasi,verb,"míjet, plynout (o čase)",199.6
+459,skatolo,noun,krabice,199.6
+460,fumi,verb,kouřit,199.4
+461,rimarki,verb,"všímat si, všimnout si",199.1
+462,traduki,verb,"překládat, přeložit",198.4
+463,venki,verb,"zvítězit, porazit",197.7
+464,foto,noun,"fotografie, fotka",197.4
+465,popolo,noun,"lid, národ",195.5
+466,restoracio,noun,restaurace,195.5
+467,finiĝi,verb,"končit, skončit (o dění)",195.1
+468,parko,noun,park,195.0
+469,tial,correlative,proto,194.8
+470,buso,noun,autobus,194.5
+471,fermi,verb,"zavírat, zavřít",193.3
+472,aparteni,verb,patřit,193.1
+473,muro,noun,zeď,193.1
+474,polico,noun,policie,193.1
+475,spekti,verb,"sledovat (představení, zápas)",192.6
+476,vojaĝo,noun,"cesta (cestování), výlet",191.7
+477,regi,verb,vládnout,190.5
+478,multo,noun,"množství, spousta",190.3
+479,trafi,verb,"trefit, zasáhnout",190.2
+480,kaŭzi,verb,"způsobovat, způsobit",189.8
+481,ridi,verb,smát se,189.5
+482,unue,adverb,"nejprve, za prvé",189.5
+483,venonta,adjective,"příští, nadcházející",188.8
+484,ekzameno,noun,zkouška,188.3
+485,farti,verb,"mít se, dařit se",187.6
+486,lakto,noun,mléko,187.6
+487,ĝui,verb,užívat si,187.4
+488,nomiĝi,verb,jmenovat se,187.3
+489,aperi,verb,"objevovat se, objevit se",186.7
+490,ĝusta,adjective,správný,186.7
+491,super,preposition,nad,186.4
+492,malfrui,verb,"zpožďovat se, zpozdit se",185.5
+493,fiŝo,noun,ryba,185.4
+494,supozi,verb,"předpokládat, domnívat se",184.7
+495,haro,noun,"vlas, vlasy",184.5
+496,leĝo,noun,zákon,184.3
+497,ĝoji,verb,radovat se,184.0
+498,fakto,noun,"fakt, skutečnost",183.7
+499,ĉeesti,verb,být přítomen,183.0
+500,kuŝi,verb,ležet,182.6
+501,imagi,verb,"představovat si, představit si",182.5
+502,daŭre,adverb,"neustále, stále",181.3
+503,pravi,verb,mít pravdu,181.1
+504,kisi,verb,"líbat, políbit",180.7
+505,oficejo,noun,"kancelář, úřad",180.2
+506,ŝategi,verb,"zbožňovat, mít moc rád",180.2
+507,ulo,noun,"chlap, chlapík",179.9
+508,amikino,noun,"přítelkyně, kamarádka",179.7
+509,bildo,noun,"obraz, obrázek",179.5
+510,lernanto,noun,"žák, učící se",179.0
+511,tridek,numeral,třicet,179.0
+512,biciklo,noun,"kolo, jízdní kolo",178.0
+513,malsana,adjective,nemocný,177.8
+514,korpo,noun,tělo,177.7
+515,nokte,adverb,v noci,177.7
+516,plura,adjective,"vícero, několik",177.5
+517,ŝuo,noun,bota,176.6
+518,konsilo,noun,rada,176.5
+519,kialo,noun,"důvod, příčina",176.3
+520,reĝo,noun,král,175.9
+521,sento,noun,pocit,175.9
+522,monto,noun,hora,175.6
+523,almenaŭ,adverb,"alespoň, aspoň",175.3
+524,apenaŭ,adverb,"sotva, stěží",175.3
+525,pasinta,adjective,minulý,175.3
+526,precize,adverb,přesně,175.3
+527,nu,particle,"no, nuže",175.1
+528,simili,verb,podobat se,174.9
+529,voĉo,noun,hlas,174.4
+530,voki,verb,volat,174.2
+531,suferi,verb,trpět,174.1
+532,fino,noun,konec,173.9
+533,ŝlosilo,noun,klíč,173.5
+534,komenciĝi,verb,"začínat, začít (o dění)",173.4
+535,sukceso,noun,úspěch,173.4
+536,rifuzi,verb,"odmítat, odmítnout",173.2
+537,laca,adjective,unavený,173.0
+538,glaso,noun,"sklenice, sklenka",172.5
+539,eta,adjective,"malinký, drobný",171.8
+540,konstrui,verb,"stavět, postavit",171.8
+541,preta,adjective,"hotový, připravený",171.3
+542,verki,verb,"tvořit, psát (dílo)",170.8
+543,alvoki,verb,"přivolat, vyzvat",170.4
+544,kuiri,verb,vařit,170.3
+545,dudek,numeral,dvacet,170.1
+546,temo,noun,téma,169.2
+547,libera,adjective,"volný, svobodný",168.6
+548,prepari,verb,"připravovat, připravit",168.4
+549,solvi,verb,"řešit, vyřešit",167.5
+550,flugi,verb,"letět, létat",167.4
+551,pluvo,noun,déšť,167.2
+552,hejmo,noun,domov,166.3
+553,rezulto,noun,výsledek,166.2
+554,ŝipo,noun,loď,166.0
+555,rakonto,noun,"příběh, povídka",165.8
+556,telefono,noun,telefon,165.3
+557,ŝanco,noun,šance (na úspěch),164.3
+558,rompi,verb,"lámat, rozbít",163.4
+559,ŝteli,verb,"krást, ukrást",162.4
+560,aĝo,noun,věk,162.0
+561,malantaŭ,preposition,"za (místně), vzadu",161.5
+562,feliĉo,noun,štěstí,161.4
+563,eviti,verb,"vyhýbat se, vyhnout se",161.0
+564,konstruaĵo,noun,"budova, stavba",161.0
+565,seĝo,noun,židle,160.7
+566,ekscii,verb,"zjistit, dozvědět se",160.3
+567,ĵeti,verb,"házet, hodit",160.2
+568,biero,noun,pivo,159.5
+569,purigi,verb,"čistit, uklízet",159.5
+570,subite,adverb,"najednou, náhle",159.0
+571,malamiko,noun,nepřítel,158.8
+572,postuli,verb,požadovat,158.6
+573,preti,verb,být připraven,158.4
+574,vento,noun,vítr,158.3
+575,kanto,noun,"píseň, zpěv",157.8
+576,prezo,noun,cena,157.8
+577,dolaro,noun,dolar,157.1
+578,des,particle,tím (ju pli… des pli = čím víc… tím víc),156.9
+579,sano,noun,zdraví,156.9
+580,ŝajne,adverb,"zdánlivě, jak se zdá",156.7
+581,sinjorino,noun,paní,156.7
+582,kuko,noun,"dort, koláč",156.6
+583,forto,noun,síla,156.0
+584,vortaro,noun,slovník,156.0
+585,hotelo,noun,hotel,155.9
+586,decido,noun,rozhodnutí,155.5
+587,ĝeni,verb,"obtěžovat, vadit",155.5
+588,rezigni,verb,"vzdát se, rezignovat",155.4
+589,fine,adverb,"nakonec, závěrem",155.2
+590,frukto,noun,"ovoce, plod",154.7
+591,panjo,noun,"máma, maminka",154.0
+592,danci,verb,tančit,153.8
+593,simpla,adjective,"jednoduchý, prostý",153.8
+594,duono,noun,polovina,152.3
+595,proponi,verb,"navrhovat, navrhnout",152.3
+596,scivoli,verb,být zvědavý,151.9
+597,koloro,noun,barva,151.6
+598,malsano,noun,nemoc,151.6
+599,varma,adjective,teplý,151.6
+600,reiri,verb,jít zpátky,151.2
+601,kelkfoje,adverb,"někdy (občas), několikrát",151.1
+602,bebo,noun,miminko,150.9
+603,pripensi,verb,"promýšlet, promyslet",150.4
+604,aĵo,noun,"věc, předmět",150.2
+605,piedo,noun,noha (chodidlo),150.2
+606,nepre,adverb,"nutně, bezpodmínečně",150.0
+607,bedaŭrinde,adverb,bohužel,149.9
+608,folio,noun,"list (papíru, rostliny)",149.9
+609,regulo,noun,pravidlo,149.7
+610,ses,numeral,šest,149.7
+611,estonteco,noun,budoucnost,149.5
+612,farita,adjective,"udělaný, vyrobený",149.5
+613,okupata,adjective,zaneprázdněný,149.4
+614,ovo,noun,vejce,149.4
+615,projekto,noun,"projekt, plán",149.2
+616,starigi,verb,"postavit, zřídit",148.8
+617,ŝatata,adjective,oblíbený,148.7
+618,aldoni,verb,"přidávat, přidat",148.5
+619,fama,adjective,"slavný, proslulý",148.0
+620,prezenti,verb,"představit, prezentovat",148.0
+621,aĝa,adjective,ve věku (naŭ jarojn aĝa = devět let starý),147.6
+622,fajro,noun,oheň,147.3
+623,bonega,adjective,"skvělý, výborný",147.1
+624,kristnasko,noun,Vánoce,147.0
+625,halti,verb,zastavit se,146.6
+626,bruna,adjective,hnědý,145.8
+627,posedi,verb,vlastnit,145.8
+628,diferenco,noun,rozdíl,145.4
+629,ia,correlative,"jakýsi, nějaký",145.2
+630,penso,noun,myšlenka,144.7
+631,promeni,verb,procházet se,144.7
+632,krei,verb,"vytvářet, vytvořit",144.4
+633,erari,verb,mýlit se,144.2
+634,animo,noun,duše,143.9
+635,danki,verb,"děkovat, poděkovat",143.7
+636,najbaro,noun,soused,142.8
+637,ŝanĝiĝi,verb,"měnit se, změnit se",142.5
+638,flanko,noun,"strana, bok",142.3
+639,malbone,adverb,špatně,142.0
+640,propono,noun,"návrh, nabídka",142.0
+641,trakti,verb,"pojednávat o, zacházet s",141.8
+642,neĝo,noun,sníh,141.1
+643,malvarma,adjective,"studený, chladný",140.8
+644,usona,adjective,americký (z USA),140.3
+645,ju,particle,čím (ju pli… des pli = čím víc… tím víc),139.2
+646,vilaĝo,noun,vesnice,139.1
+647,enlitiĝi,verb,"jít spát, lehnout si",138.9
+648,edziĝi,verb,oženit se,138.7
+649,ellitiĝi,verb,"vstávat z postele, vstát",138.7
+650,proksime,adverb,blízko,138.6
+651,registaro,noun,vláda,138.6
+652,insulo,noun,ostrov,138.4
+653,rajto,noun,"právo, oprávnění",138.2
+654,prefere,adverb,"raději, nejraději",137.7
+655,aviadilo,noun,letadlo,137.2
+656,boni,verb,být dobrý,137.2
+657,ĉapelo,noun,klobouk,136.7
+658,malmulta,adjective,"nemnohý, málo",136.3
+659,emi,verb,mít sklon,136.2
+660,valori,verb,"mít cenu, stát za",136.2
+661,inviti,verb,"zvát, pozvat",136.0
+662,ĉemizo,noun,košile,135.8
+663,anstataŭ,preposition,"namísto, místo (něčeho)",135.5
+664,konfesi,verb,"přiznávat se, vyznávat",135.5
+665,malaperi,verb,"mizet, zmizet",135.5
+666,klaso,noun,třída,135.1
+667,facila,adjective,"snadný, lehký",135.0
+668,ĉina,adjective,čínský,134.6
+669,robo,noun,"šaty, róba",134.6
+670,vesto,noun,"oděv, oblečení",134.4
+671,stiri,verb,"řídit, kormidlovat",134.3
+672,terura,adjective,"hrozný, strašný",134.1
+673,tuŝi,verb,"dotýkat se, dotknout se",133.8
+674,diskuti,verb,diskutovat,133.2
+675,afabla,adjective,"laskavý, přívětivý",133.1
+676,sufiĉi,verb,stačit,132.9
+677,interesi,verb,zajímat,132.2
+678,romano,noun,román,132.2
+679,nuntempe,adverb,"v současnosti, dnes",132.0
+680,proksima,adjective,blízký,132.0
+681,malsama,adjective,"odlišný, rozdílný",131.7
+682,okazo,noun,"příležitost, případ",131.5
+683,stelo,noun,hvězda,131.4
+684,danĝera,adjective,nebezpečný,131.2
+685,viando,noun,maso,131.0
+686,kuirejo,noun,kuchyně,130.8
+687,savi,verb,"zachraňovat, zachránit",130.8
+688,horloĝo,noun,"hodiny, hodinky",130.7
+689,malŝati,verb,nemít rád,130.3
+690,proksimume,adverb,"přibližně, asi",130.3
+691,relative,adverb,"relativně, poměrně",130.3
+692,ekiri,verb,"vyrazit, vydat se",129.8
+693,mateno,noun,ráno,129.3
+694,paco,noun,mír,129.3
+695,vespermanĝo,noun,večeře,129.3
+696,ĉie,correlative,všude,129.1
+697,espero,noun,naděje,128.8
+698,kastelo,noun,"hrad, zámek",128.8
+699,naturo,noun,příroda,128.6
+700,nombro,noun,"počet, číslo",128.6
+701,sekreto,noun,tajemství,128.1
+702,kampo,noun,pole,127.9
+703,konsisti,verb,skládat se z,127.9
+704,malfermita,adjective,otevřený,127.8
+705,inteligenta,adjective,inteligentní,127.6
+706,celi,verb,"mířit na, usilovat o",127.4
+707,dento,noun,zub,127.2
+708,vestaĵo,noun,kus oděvu,127.2
+709,luno,noun,měsíc (na obloze),126.7
+710,leciono,noun,lekce,126.2
+711,malmulte,adverb,málo,126.0
+712,situi,verb,"ležet, být umístěn",126.0
+713,aero,noun,vzduch,125.7
+714,doloro,noun,bolest,125.7
+715,forigi,verb,"odstraňovat, odstranit",125.7
+716,brako,noun,paže,125.5
+717,arto,noun,umění,125.4
+718,neniel,correlative,"nijak, žádným způsobem",125.2
+719,avo,noun,dědeček,124.5
+720,mesaĝo,noun,"zpráva, vzkaz",124.5
+721,plani,verb,plánovat,124.3
+722,aĝi,verb,mít věk (Li aĝas dek jarojn = je mu deset),124.1
+723,informo,noun,informace,124.1
+724,vespero,noun,večer,124.1
+725,religio,noun,náboženství,124.0
+726,kutimi,verb,mít ve zvyku,123.6
+727,ree,adverb,"znovu, zase",123.6
+728,flava,adjective,žlutý,123.3
+729,ago,noun,"čin, skutek",123.1
+730,universitato,noun,univerzita,122.9
+731,plezuro,noun,"potěšení, požitek",122.6
+732,rusa,adjective,ruský,122.4
+733,sako,noun,"pytel, taška",122.4
+734,revo,noun,"sen (touha, snění)",121.9
+735,daŭrigi,verb,pokračovat,121.7
+736,manĝo,noun,"jídlo (oběd, večeře apod.), jedení",121.7
+737,biblioteko,noun,knihovna,121.6
+738,foje,adverb,"jednou, kdysi",121.6
+739,interesiĝi,verb,zajímat se,121.6
+740,onklo,noun,strýc,121.6
+741,mallonga,adjective,krátký,121.4
+742,nutraĵo,noun,potrava,121.4
+743,fremda,adjective,cizí,121.2
+744,ripari,verb,"opravovat, opravit",120.9
+745,sperto,noun,zkušenost,120.5
+746,taso,noun,"šálek, hrnek",120.2
+747,ŝajnigi,verb,předstírat,120.0
+748,konduti,verb,chovat se,119.7
+749,soni,verb,znít,119.7
+750,rapidi,verb,spěchat,119.5
+751,konservi,verb,"uchovávat, konzervovat",119.2
+752,tria,adjective,třetí,119.2
+753,rilato,noun,vztah,119.0
+754,malkovri,verb,"objevovat, objevit",118.8
+755,vekiĝi,verb,"probouzet se, probudit se",118.7
+756,amuza,adjective,"zábavný, legrační",118.1
+757,pardono,noun,"odpuštění, prominutí",117.6
+758,elteni,verb,"vydržet, snést",117.5
+759,diversa,adjective,"různý, rozmanitý",117.3
+760,lago,noun,jezero,117.3
+761,partopreni,verb,účastnit se,117.1
+762,koleri,verb,"zlobit se, hněvat se",116.9
+763,saĝa,adjective,moudrý,116.8
+764,dika,adjective,tlustý,116.4
+765,cent,numeral,sto,116.3
+766,teamo,noun,"tým, družstvo",116.1
+767,kunveno,noun,"schůze, setkání",115.9
+768,agrabla,adjective,příjemný,115.7
+769,butiko,noun,obchod,115.7
+770,konduto,noun,chování,115.7
+771,eblo,noun,možnost,115.2
+772,scio,noun,"znalost, vědomost",115.2
+773,konsili,verb,"radit, poradit",115.1
+774,multekosta,adjective,"drahý (o ceně), nákladný",115.1
+775,danĝero,noun,nebezpečí,114.9
+776,pura,adjective,čistý,114.7
+777,bruo,noun,hluk,114.5
+778,esprimi,verb,"vyjadřovat, vyjádřit",114.5
+779,timo,noun,strach,114.5
+780,deziro,noun,"přání, touha",114.4
+781,planedo,noun,planeta,114.4
+782,ĉefurbo,noun,hlavní město,114.2
+783,kalkuli,verb,"počítat, vypočítat",114.2
+784,mortinta,adjective,"mrtvý, zemřelý",114.2
+785,malofte,adverb,"zřídka, málokdy",114.0
+786,silenti,verb,mlčet,114.0
+787,taŭgi,verb,"hodit se, být vhodný",113.9
+788,buŝo,noun,ústa,113.5
+789,malrapide,adverb,pomalu,113.5
+790,dolori,verb,bolet,113.3
+791,hejmtasko,noun,domácí úkol,113.3
+792,estro,noun,"vedoucí, šéf",113.0
+793,renkontiĝi,verb,"scházet se, setkat se",113.0
+794,rozo,noun,růže,112.8
+795,orelo,noun,ucho,112.7
+796,konata,adjective,známý,112.1
+797,grupo,noun,skupina,112.0
+798,kioma,adjective,kolikátý,112.0
+799,solvo,noun,řešení,112.0
+800,somero,noun,léto,112.0
+801,ŝerco,noun,"vtip, žert",111.8
+802,hispana,adjective,španělský,111.5
+803,sep,numeral,sedm,111.3
+804,posteno,noun,"pracovní místo, funkce",111.1
+805,sciigi,verb,"informovat, oznámit",111.1
+806,freneza,adjective,"šílený, bláznivý",110.9
+807,plendi,verb,stěžovat si,110.9
+808,kontroli,verb,"kontrolovat, ověřovat",110.4
+809,junulo,noun,"mladík, mladý člověk",110.1
+810,prezidanto,noun,"předseda, prezident",110.1
+811,ferio,noun,"volný den, prázdniny",109.7
+812,kontenta,adjective,spokojený,109.1
+813,mensogo,noun,lež,109.1
+814,ie,correlative,někde,108.7
+815,neniom,correlative,"ani trochu, vůbec nic",108.7
+816,stacidomo,noun,nádraží,108.7
+817,ŝtono,noun,kámen,108.7
+818,surmeti,verb,"obléknout si, nasadit si",108.7
+819,gazeto,noun,"noviny, časopis",108.5
+820,kruro,noun,noha (dolní končetina),108.5
+821,medikamento,noun,lék,108.5
+822,malgraŭ,preposition,"navzdory, přes",108.4
+823,ĉarma,adjective,"okouzlující, roztomilý",107.9
+824,maljunulo,noun,"stařec, starý člověk",107.9
+825,bati,verb,"bít, mlátit",107.7
+826,france,adverb,francouzsky,107.7
+827,avino,noun,babička,107.3
+828,jarcento,noun,století,107.2
+829,levi,verb,"zvedat, zvednout",107.2
+830,gasto,noun,host,107.0
+831,meriti,verb,zasloužit si,107.0
+832,aliulo,noun,někdo jiný,106.8
+833,komenco,noun,začátek,106.8
+834,malfacili,verb,být obtížný,106.8
+835,belega,adjective,nádherný,106.7
+836,paĉjo,noun,"táta, tatínek",106.7
+837,posttagmeze,adverb,odpoledne,106.7
+838,edziniĝi,verb,"provdat se, vdát se",106.5
+839,tranĉilo,noun,nůž,106.5
+840,dependi,verb,záviset,106.3
+841,menso,noun,"mysl, rozum",106.3
+842,botelo,noun,láhev,106.0
+843,donaci,verb,darovat,106.0
+844,fojfoje,adverb,"občas, čas od času",106.0
+845,koramikino,noun,přítelkyně (partnerka),106.0
+846,griza,adjective,šedý,105.8
+847,konscii,verb,být si vědom,105.5
+848,ponto,noun,most,105.3
+849,rekoni,verb,"poznat, rozpoznat",105.3
+850,batali,verb,bojovat,104.9
+851,disponi,verb,disponovat (čím),104.9
+852,malsanulejo,noun,nemocnice,104.9
+853,formo,noun,"tvar, forma",104.8
+854,ene,adverb,uvnitř,104.3
+855,drinki,verb,"pít (alkohol), popíjet",103.9
+856,enhavi,verb,obsahovat,103.7
+857,klopodi,verb,"usilovat, snažit se",103.7
+858,veri,verb,být pravda,103.7
+859,ĝustatempe,adverb,včas,103.6
+860,eskapi,verb,"uniknout, utéct",103.4
+861,krii,verb,křičet,103.4
+862,kaŭzo,noun,příčina,103.1
+863,ordo,noun,"pořádek, řád",103.1
+864,supo,noun,polévka,103.1
+865,okupita,adjective,"obsazený, zaneprázdněný",102.9
+866,enamiĝi,verb,zamilovat se,102.7
+867,forte,adverb,"silně, hodně",102.7
+868,politiko,noun,politika,102.7
+869,bongusta,adjective,chutný,102.4
+870,televido,noun,televize,102.4
+871,entrepreno,noun,"podnik, podnikání",102.0
+872,peco,noun,"kus, kousek",102.0
+873,turni,verb,"otáčet, obrátit",102.0
+874,klare,adverb,jasně,101.9
+875,mirinda,adjective,"úžasný, podivuhodný",101.7
+876,marŝi,verb,"jít pěšky, kráčet",101.3
+877,rideti,verb,usmívat se,101.3
+878,ĉefa,adjective,hlavní,101.0
+879,fermita,adjective,zavřený,101.0
+880,observi,verb,pozorovat,100.8
+881,papero,noun,papír,100.8
+882,ties,correlative,"toho, těch (přivlastnění)",100.8
+883,sonĝo,noun,sen (ve spánku),100.5
+884,teksto,noun,text,100.5
+885,demeti,verb,"sundat, odložit",100.3
+886,akompani,verb,doprovázet,100.1
+887,antikva,adjective,"starověký, antický",100.1
+888,aserti,verb,tvrdit,100.1
+889,ŝtato,noun,"stát, státní zřízení",99.8
+890,elekto,noun,"výběr, volba",99.6
+891,ĝojo,noun,radost,99.6
+892,maltrafi,verb,"minout (cíl), netrefit",99.6
+893,ok,numeral,osm,99.6
+894,traduko,noun,překlad,99.6
+895,rimedo,noun,prostředek,99.1
+896,ripozi,verb,odpočívat,98.9
+897,malriĉa,adjective,chudý,98.8
+898,rapida,adjective,rychlý,98.8
+899,regiono,noun,"oblast, kraj",98.6
+900,banko,noun,banka,97.9
+901,lundo,noun,pondělí,97.9
+902,kutimo,noun,"zvyk, návyk",97.6
+903,malsati,verb,mít hlad,97.4
+904,scienco,noun,věda,97.2
+905,sekva,adjective,"následující, další",96.5
+906,subteni,verb,podporovat,96.4
+907,preĝejo,noun,"kostel, chrám",95.7
+908,sistemo,noun,"systém, soustava",95.7
+909,superi,verb,"překonávat, překonat",95.7
+910,konvinki,verb,"přesvědčovat, přesvědčit",95.5
+911,malproksime,adverb,daleko,95.5
+912,vintro,noun,zima,95.3
+913,saluto,noun,pozdrav,95.2
+914,miliono,noun,milion,95.0
+915,matematiko,noun,matematika,94.8
+916,soldato,noun,voják,94.8
+917,firmao,noun,firma,94.7
+918,frapi,verb,"udeřit, klepat",94.7
+919,grandega,adjective,obrovský,94.7
+920,kompreneble,adverb,samozřejmě,94.7
+921,kulturo,noun,kultura,94.7
+922,mendi,verb,"objednávat, objednat",94.7
+923,supre,adverb,nahoře,94.7
+924,kapablo,noun,schopnost,94.5
+925,raporto,noun,"hlášení, zpráva (úřední)",94.3
+926,veki,verb,"budit, probudit",94.3
+927,komuna,adjective,společný,94.1
+928,okulvitro,noun,brýle,94.1
+929,loĝejo,noun,"obydlí, byt",94.0
+930,kara,adjective,"drahý, milý",93.8
+931,paŝo,noun,krok,93.8
+932,sango,noun,krev,93.8
+933,sorto,noun,osud,93.8
+934,homaro,noun,lidstvo,93.6
+935,malhelpi,verb,"bránit, překážet",93.6
+936,bileto,noun,"lístek, jízdenka, vstupenka",93.1
+937,kinejo,noun,kino,92.8
+938,eksterlande,adverb,v zahraničí,92.6
+939,sperti,verb,"zažívat, zažít",92.6
+940,memoro,noun,paměť,92.4
+941,nutri,verb,"živit, krmit",92.4
+942,serioza,adjective,vážný,92.4
+943,artikolo,noun,článek,92.3
+944,hararo,noun,vlasy,92.3
+945,kolekti,verb,"sbírat, shromažďovat",91.9
+946,libereco,noun,svoboda,91.9
+947,trans,preposition,"přes, za (na druhé straně)",91.9
+948,mantelo,noun,"plášť, kabát",91.7
+949,sukero,noun,cukr,91.7
+950,samtempe,adverb,"současně, zároveň",91.6
+951,nubo,noun,"mrak, oblak",91.2
+952,internacia,adjective,mezinárodní,91.1
+953,koncerne,adverb,"pokud jde o, ohledně",91.1
+954,perfekta,adjective,dokonalý,91.1
+955,sidiĝi,verb,"sednout si, usadit se",91.1
+956,utili,verb,"být užitečný, prospívat",91.1
+957,parolado,noun,"projev, proslov",90.9
+958,tagmanĝo,noun,oběd,90.9
+959,malplena,adjective,prázdný,90.7
+960,rigardo,noun,pohled,90.7
+961,freŝa,adjective,čerstvý,90.5
+962,premi,verb,"tisknout, mačkat",90.5
+963,devo,noun,povinnost,90.2
+964,haltigi,verb,"zastavovat, zastavit",90.2
+965,malsukcesi,verb,"neuspět, selhat",90.2
+966,krimo,noun,zločin,90.0
+967,manko,noun,nedostatek,90.0
+968,adreso,noun,adresa,89.9
+969,socio,noun,společnost,89.9
+970,sesa,adjective,šestý,89.7
+971,trompi,verb,"klamat, oklamat",89.7
+972,ĵurnalo,noun,"noviny, deník",89.5
+973,promeso,noun,slib,89.5
+974,malsani,verb,"být nemocný, stonat",89.3
+975,nazo,noun,nos,89.3
+976,utila,adjective,užitečný,89.3
+977,itala,adjective,italský,89.0
+978,stacio,noun,stanice,89.0
+979,fieri,verb,být hrdý,88.7
+980,kurso,noun,kurz,88.5
+981,armilo,noun,zbraň,88.3
+982,prizorgi,verb,pečovat o,88.1
+983,advokato,noun,"advokát, právník",88.0
+984,flughaveno,noun,letiště,88.0
+985,numero,noun,číslo (pořadové),88.0
+986,dubi,verb,pochybovat,87.8
+987,plenigi,verb,"naplňovat, naplnit",87.8
+988,verko,noun,dílo,87.8
+989,eŭropa,adjective,evropský,87.5
+990,tagmanĝi,verb,obědvat,87.5
+991,antaŭa,adjective,"předchozí, bývalý",87.1
+992,maltrankviliĝi,verb,"znepokojovat se, znepokojit se",87.1
+993,protekti,verb,chránit,87.1
+994,redoni,verb,"vracet, vrátit",87.1
+995,malfacilaĵo,noun,"obtíž, potíž",86.8
+996,natura,adjective,"přírodní, přirozený",86.8
+997,necesa,adjective,"nutný, nezbytný",86.8
+998,taŭga,adjective,vhodný,86.6
+999,malbono,noun,zlo,86.4
+1000,fingro,noun,prst,86.3

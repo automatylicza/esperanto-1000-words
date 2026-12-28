@@ -1,6 +1,6 @@
 la	der, die, das
 mi	ich, mich
-esti	sein
+esti	sein (Verb)
 vi	du, ihr, Sie
 ne	nein, nicht
 li	er, ihn
@@ -13,7 +13,7 @@ tio	das (Sache)
 ĉu	ob; leitet eine Ja-Nein-Frage ein
 ni	wir, uns
 ŝi	sie (Singular)
-tiu	dieser, jener, der da
+tiu	jener, der da, dieser
 mia	mein
 por	für, um … zu
 povi	können
@@ -21,7 +21,7 @@ kiu	wer, welcher, der
 havi	haben
 ili	sie (Plural)
 ĉi	hier, dieser (wie in tiu ĉi)
-ĝi	es
+ĝi	er, sie, es (Ding oder Tier)
 sia	sein eigener, ihr eigener
 pri	über (ein Thema)
 fari	machen, tun
@@ -40,7 +40,7 @@ devi	müssen, sollen
 iri	gehen, fahren
 tie	dort, da
 sed	aber, sondern
-kiam	wann, wenn
+kiam	wann, wenn, als (zeitlich)
 tre	sehr
 el	aus, aus … heraus
 se	wenn, falls
@@ -53,7 +53,7 @@ vidi	sehen
 sur	auf
 plej	am meisten (Superlativ)
 homo	Mensch
-per	mit, mittels
+per	mithilfe von, mit
 bona	gut
 unu	eins, ein
 je	um, an, zu (allgemeine Präposition)
@@ -106,7 +106,7 @@ nenio	nichts
 hodiaŭ	heute
 tro	zu, zu viel
 ankaŭ	auch
-plu	weiter, noch
+plu	weiter, noch (ne plu: nicht mehr)
 helpi	helfen
 aĉeti	kaufen
 resti	bleiben
@@ -164,7 +164,7 @@ tia	solch, so ein
 hejme	zu Hause
 lando	Land
 uzi	benutzen, verwenden
-morgaŭ	morgen
+morgaŭ	morgen (am nächsten Tag)
 hieraŭ	gestern
 preni	nehmen
 opinii	meinen
@@ -207,7 +207,7 @@ perdi	verlieren
 ricevi	bekommen, erhalten
 dio	Gott
 reveni	zurückkommen
-rapide	schnell
+rapide	schnell (Adverb)
 preskaŭ	fast, beinahe
 timi	fürchten, Angst haben
 ilia	ihr (von ihnen)
@@ -226,7 +226,7 @@ mano	Hand
 vero	Wahrheit
 tiam	dann, damals
 knabino	Mädchen
-malbona	schlecht
+malbona	schlecht, schlimm
 edzino	Ehefrau
 renkonti	treffen, begegnen
 ideo	Idee
@@ -262,7 +262,7 @@ fratino	Schwester
 arbo	Baum
 apud	neben, bei
 scipovi	können, beherrschen
-nek	weder, noch
+nek	auch nicht, weder … noch
 antaŭe	vorher, früher
 decidi	entscheiden, beschließen
 malgranda	klein
@@ -279,7 +279,7 @@ vera	wahr, echt
 poste	danach, später
 sub	unter
 familio	Familie
-fariĝi	werden
+fariĝi	werden, entstehen
 frue	früh
 esperanto	Esperanto (die Sprache)
 ĵus	gerade eben, soeben
@@ -292,7 +292,7 @@ alta	hoch, groß gewachsen
 kafo	Kaffee
 kvin	fünf
 kuracisto	Arzt, Ärztin
-facile	leicht, einfach
+facile	leicht (Adverb), mühelos
 ekde	seit, ab
 malpli	weniger
 helpo	Hilfe
@@ -303,7 +303,7 @@ gravi	wichtig sein
 tamen	dennoch, trotzdem
 ĉirkaŭ	um, etwa
 filmo	Film
-malnova	alt
+malnova	alt (bei Dingen)
 trajno	Zug
 rakonti	erzählen
 forlasi	verlassen
@@ -344,7 +344,7 @@ verda	grün
 monato	Monat
 kapo	Kopf
 dua	zweiter
-porti	tragen, bringen
+porti	tragen (mit sich)
 plenumi	erfüllen, ausführen
 bedaŭri	bedauern
 ĉiutage	täglich, jeden Tag
@@ -354,10 +354,10 @@ kuri	laufen, rennen
 besto	Tier
 festo	Fest, Feier
 agi	handeln, tätig sein
-historio	Geschichte
+historio	Geschichte (Vergangenheit)
 ĉielo	Himmel
 zorgi	sich kümmern, sorgen
-finfine	schließlich, endlich
+finfine	endlich (nach langem Warten), schließlich
 signifi	bedeuten
 iomete	ein wenig, ein bisschen
 manĝaĵo	Essen, Speise
@@ -417,7 +417,7 @@ plori	weinen
 vino	Wein
 ekstere	draußen, außerhalb
 novaĵo	Neuigkeit, Nachricht
-ĝia	sein (von es)
+ĝia	sein, ihr (Ding oder Tier)
 malfrue	spät
 temi	handeln von, es geht um
 kvankam	obwohl, obgleich
@@ -535,7 +535,7 @@ komenciĝi	beginnen, anfangen (intransitiv)
 sukceso	Erfolg
 rifuzi	ablehnen, verweigern
 laca	müde
-glaso	Glas
+glaso	Glas (zum Trinken)
 eta	klein, winzig
 konstrui	bauen, errichten
 preta	bereit, fertig
@@ -586,7 +586,7 @@ hotelo	Hotel
 decido	Entscheidung, Beschluss
 ĝeni	stören
 rezigni	verzichten, aufgeben
-fine	endlich, schließlich
+fine	schließlich, am Ende
 frukto	Frucht, Obst
 panjo	Mama, Mutti
 danci	tanzen
@@ -610,7 +610,7 @@ regulo	Regel
 ses	sechs
 estonteco	Zukunft
 farita	gemacht, getan
-okupata	beschäftigt, besetzt
+okupata	beschäftigt (mit etwas)
 ovo	Ei
 projekto	Projekt, Plan
 starigi	aufstellen, errichten
@@ -618,7 +618,7 @@ starigi	aufstellen, errichten
 aldoni	hinzufügen
 fama	berühmt
 prezenti	vorstellen, präsentieren
-aĝa	alt, betagt
+aĝa	… Jahre alt, betagt
 fajro	Feuer
 bonega	ausgezeichnet, großartig
 kristnasko	Weihnachten
@@ -636,7 +636,7 @@ danki	danken
 najbaro	Nachbar
 ŝanĝiĝi	sich ändern
 flanko	Seite
-malbone	schlecht
+malbone	schlecht (Adverb)
 propono	Vorschlag, Angebot
 trakti	behandeln
 neĝo	Schnee
@@ -667,7 +667,7 @@ klaso	Klasse
 facila	leicht, einfach
 ĉina	chinesisch
 robo	Kleid
-vesto	Kleidungsstück
+vesto	Kleidung, Kleidungsstück
 stiri	steuern, lenken
 terura	schrecklich, furchtbar
 tuŝi	berühren
@@ -686,11 +686,11 @@ viando	Fleisch
 kuirejo	Küche
 savi	retten
 horloĝo	Uhr
-malŝati	nicht mögen, missbilligen
+malŝati	nicht mögen, gering schätzen
 proksimume	ungefähr, etwa
 relative	verhältnismäßig, relativ
 ekiri	aufbrechen, losgehen
-mateno	Morgen
+mateno	Morgen (Tageszeit)
 paco	Frieden
 vespermanĝo	Abendessen
 ĉie	überall
@@ -705,7 +705,7 @@ malfermita	offen, geöffnet
 inteligenta	intelligent, klug
 celi	zielen auf, abzielen
 dento	Zahn
-vestaĵo	Kleidungsstück
+vestaĵo	Kleidungsstück (einzelnes Teil)
 luno	Mond
 leciono	Lektion, Unterrichtsstunde
 malmulte	wenig
@@ -713,7 +713,7 @@ situi	liegen, sich befinden
 aero	Luft
 doloro	Schmerz
 forigi	entfernen, beseitigen
-brako	Arm
+brako	Arm (Körperteil)
 arto	Kunst
 neniel	auf keine Weise
 avo	Großvater, Opa
@@ -731,7 +731,7 @@ universitato	Universität
 plezuro	Vergnügen, Freude
 rusa	russisch
 sako	Sack, Beutel
-revo	Tagtraum, Traum
+revo	Traum (Wunsch), Tagtraum
 daŭrigi	fortsetzen, weiterführen
 manĝo	Mahlzeit, Essen
 biblioteko	Bibliothek
@@ -757,7 +757,7 @@ amuza	lustig, amüsant
 pardono	Verzeihung, Vergebung
 elteni	aushalten, ertragen
 diversa	verschieden, vielfältig
-lago	See
+lago	See (Binnensee)
 partopreni	teilnehmen
 koleri	wütend sein, zornig sein
 saĝa	weise, klug
@@ -862,7 +862,7 @@ krii	schreien, rufen
 kaŭzo	Ursache
 ordo	Ordnung
 supo	Suppe
-okupita	beschäftigt, besetzt
+okupita	besetzt, beschäftigt
 enamiĝi	sich verlieben
 forte	stark, kräftig
 politiko	Politik
@@ -894,10 +894,10 @@ ok	acht
 traduko	Übersetzung
 rimedo	Mittel
 ripozi	sich ausruhen, ruhen
-malriĉa	arm
-rapida	schnell
+malriĉa	arm (nicht reich)
+rapida	schnell (Adjektiv)
 regiono	Region, Gegend
-banko	Bank
+banko	Bank (Geldinstitut)
 lundo	Montag
 kutimo	Gewohnheit, Brauch
 malsati	hungrig sein, Hunger haben

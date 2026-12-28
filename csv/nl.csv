@@ -1,7 +1,7 @@
 rank,word,part_of_speech,dutch,per_million
 1,la,article,"de, het",60872.6
 2,mi,pronoun,"ik, mij",44461.8
-3,esti,verb,zijn,40933.8
+3,esti,verb,zijn (werkwoord),40933.8
 4,vi,pronoun,"jij, je, u, jullie",25023.8
 5,ne,particle,"nee, niet",24162.6
 6,li,pronoun,"hij, hem",16212.2
@@ -16,13 +16,13 @@ rank,word,part_of_speech,dutch,per_million
 15,ŝi,pronoun,"zij, haar (enkelvoud)",8607.8
 16,tiu,correlative,"die, dat, die daar",8421.1
 17,mia,possessive,mijn,7759.4
-18,por,preposition,"voor, om te",7021.5
+18,por,preposition,"voor (ten behoeve van), om te",7021.5
 19,povi,verb,kunnen,6606.7
 20,kiu,correlative,"wie, welke, die",6485.8
 21,havi,verb,hebben,6342.6
 22,ili,pronoun,"zij, ze, hen (meervoud)",5824.4
 23,ĉi,particle,"hier, deze (zoals in tiu ĉi)",5538.4
-24,ĝi,pronoun,het,5272.9
+24,ĝi,pronoun,"het, hij, zij (ding of dier)",5272.9
 25,sia,possessive,"zijn eigen, haar eigen, hun eigen",5229.9
 26,pri,preposition,over (een onderwerp),5222.0
 27,fari,verb,"doen, maken",5113.3
@@ -30,7 +30,7 @@ rank,word,part_of_speech,dutch,per_million
 29,via,possessive,"jouw, uw, jullie",4979.4
 30,diri,verb,zeggen,4600.4
 31,voli,verb,willen,4553.1
-32,pli,adverb,meer,4279.7
+32,pli,adverb,meer (grotere hoeveelheid),4279.7
 33,kun,preposition,met,4041.4
 34,kiel,correlative,"hoe, zoals",4040.2
 35,scii,verb,weten,3648.9
@@ -54,8 +54,8 @@ rank,word,part_of_speech,dutch,per_million
 53,sur,preposition,op,2309.1
 54,plej,adverb,meest (overtreffende trap),2189.4
 55,homo,noun,mens,2181.0
-56,per,preposition,"met, door middel van",2181.0
-57,bona,adjective,goed,1958.4
+56,per,preposition,"door middel van, met",2181.0
+57,bona,adjective,goed (bijvoeglijk),1958.4
 58,unu,numeral,"een, één",1926.9
 59,je,preposition,"om, op, aan (algemeen voorzetsel)",1855.0
 60,nia,possessive,"ons, onze",1837.9
@@ -70,7 +70,7 @@ rank,word,part_of_speech,dutch,per_million
 69,pro,preposition,"wegens, vanwege",1616.5
 70,jam,adverb,"al, reeds",1597.7
 71,neniam,correlative,nooit,1591.3
-72,bone,adverb,goed,1587.2
+72,bone,adverb,goed (bijwoord),1587.2
 73,kie,correlative,waar,1567.1
 74,si,pronoun,zich,1565.4
 75,iu,correlative,"iemand, een zekere",1564.6
@@ -80,11 +80,11 @@ rank,word,part_of_speech,dutch,per_million
 79,ĉiam,correlative,altijd,1495.1
 80,pensi,verb,denken,1480.5
 81,granda,adjective,groot,1473.3
-82,multa,adjective,veel,1448.0
+82,multa,adjective,"veel, vele",1448.0
 83,manĝi,verb,eten,1443.3
 84,bezoni,verb,nodig hebben,1431.7
 85,aŭ,conjunction,of,1408.2
-86,antaŭ,preposition,"voor, vóór",1401.0
+86,antaŭ,preposition,"voor, vóór (in plaats en tijd)",1401.0
 87,neniu,correlative,"niemand, geen",1310.1
 88,libro,noun,boek,1296.7
 89,infano,noun,kind,1290.7
@@ -93,7 +93,7 @@ rank,word,part_of_speech,dutch,per_million
 92,multe,adverb,"veel, erg",1222.8
 93,kiom,correlative,hoeveel,1217.3
 94,vere,adverb,"echt, werkelijk",1214.6
-95,vivo,noun,leven,1210.8
+95,vivo,noun,leven (het leven),1210.8
 96,tago,noun,dag,1197.8
 97,okazi,verb,"gebeuren, plaatsvinden",1193.7
 98,ŝia,possessive,haar (van haar),1186.3
@@ -107,7 +107,7 @@ rank,word,part_of_speech,dutch,per_million
 106,hodiaŭ,adverb,vandaag,1124.7
 107,tro,adverb,"te, te veel",1119.9
 108,ankaŭ,adverb,ook,1112.4
-109,plu,adverb,"verder, langer",1108.8
+109,plu,adverb,"verder, langer (ne plu: niet meer)",1108.8
 110,helpi,verb,helpen,1100.0
 111,aĉeti,verb,kopen,1090.3
 112,resti,verb,blijven,1079.6
@@ -127,7 +127,7 @@ rank,word,part_of_speech,dutch,per_million
 126,labori,verb,werken,897.5
 127,ĝis,preposition,tot,893.4
 128,jen,particle,"kijk, hier is",888.6
-129,vivi,verb,leven,886.5
+129,vivi,verb,leven (werkwoord),886.5
 130,iom,correlative,"wat, een beetje",879.7
 131,atendi,verb,"wachten, verwachten",875.2
 132,laŭ,preposition,"volgens, langs",873.0
@@ -214,7 +214,7 @@ rank,word,part_of_speech,dutch,per_million
 213,ilia,possessive,hun,510.0
 214,sufiĉe,adverb,"genoeg, voldoende",507.4
 215,dormi,verb,slapen,505.5
-216,longe,adverb,lang,504.8
+216,longe,adverb,lang (tijdsduur),504.8
 217,pordo,noun,deur,494.2
 218,knabo,noun,jongen,491.5
 219,ĉesi,verb,"ophouden, stoppen",483.2
@@ -227,7 +227,7 @@ rank,word,part_of_speech,dutch,per_million
 226,vero,noun,waarheid,472.8
 227,tiam,correlative,"toen, dan",470.2
 228,knabino,noun,meisje,469.7
-229,malbona,adjective,slecht,468.3
+229,malbona,adjective,slecht (bijvoeglijk),468.3
 230,edzino,noun,"echtgenote, vrouw",461.8
 231,renkonti,verb,ontmoeten,461.1
 232,ideo,noun,idee,459.0
@@ -240,7 +240,7 @@ rank,word,part_of_speech,dutch,per_million
 239,serĉi,verb,zoeken,435.4
 240,studi,verb,studeren,435.0
 241,gepatro,noun,ouder (vader of moeder),431.4
-242,vojo,noun,weg,430.6
+242,vojo,noun,"weg, route",430.6
 243,meti,verb,"zetten, plaatsen, leggen",429.2
 244,montri,verb,"tonen, laten zien",428.9
 245,baldaŭ,adverb,binnenkort,428.7
@@ -250,7 +250,7 @@ rank,word,part_of_speech,dutch,per_million
 249,memori,verb,"zich herinneren, onthouden",417.0
 250,ebli,verb,mogelijk zijn,414.8
 251,grava,adjective,belangrijk,410.0
-252,longa,adjective,lang,406.4
+252,longa,adjective,lang (van lengte),406.4
 253,feliĉa,adjective,gelukkig,405.7
 254,eraro,noun,"fout, vergissing",398.2
 255,amo,noun,liefde,397.0
@@ -268,7 +268,7 @@ rank,word,part_of_speech,dutch,per_million
 267,decidi,verb,"beslissen, besluiten",381.9
 268,malgranda,adjective,klein,381.7
 269,nokto,noun,nacht,381.2
-270,eliri,verb,"naar buiten gaan, verlaten",380.9
+270,eliri,verb,"naar buiten gaan, uitgaan",380.9
 271,respondi,verb,antwoorden,378.8
 272,vespere,adverb,'s avonds,377.9
 273,semajno,noun,week,376.7
@@ -279,8 +279,8 @@ rank,word,part_of_speech,dutch,per_million
 278,vera,adjective,"waar, echt",362.0
 279,poste,adverb,"daarna, later",361.0
 280,sub,preposition,onder,355.3
-281,familio,noun,familie,355.1
-282,fariĝi,verb,worden,354.3
+281,familio,noun,"familie, gezin",355.1
+282,fariĝi,verb,"worden, ontstaan",354.3
 283,frue,adverb,vroeg,350.7
 284,esperanto,noun,Esperanto (de taal),349.3
 285,ĵus,adverb,"net, zojuist",349.3
@@ -304,7 +304,7 @@ rank,word,part_of_speech,dutch,per_million
 303,tamen,adverb,"toch, echter",316.7
 304,ĉirkaŭ,preposition,"rond, om, ongeveer",313.6
 305,filmo,noun,film,312.9
-306,malnova,adjective,oud,309.7
+306,malnova,adjective,oud (van dingen),309.7
 307,trajno,noun,trein,309.5
 308,rakonti,verb,vertellen,309.3
 309,forlasi,verb,verlaten,309.0
@@ -318,7 +318,7 @@ rank,word,part_of_speech,dutch,per_million
 317,sinjoro,noun,"meneer, heer",305.4
 318,blanka,adjective,wit,305.2
 319,malfermi,verb,openen,305.1
-320,manki,verb,"ontbreken, missen",303.9
+320,manki,verb,ontbreken,303.9
 321,naĝi,verb,zwemmen,303.7
 322,matene,adverb,'s ochtends,300.9
 323,opinio,noun,mening,300.8
@@ -345,7 +345,7 @@ rank,word,part_of_speech,dutch,per_million
 344,monato,noun,maand,278.8
 345,kapo,noun,hoofd,278.5
 346,dua,adjective,tweede,277.6
-347,porti,verb,"dragen, brengen",277.3
+347,porti,verb,dragen (bij zich),277.3
 348,plenumi,verb,"vervullen, uitvoeren",276.6
 349,bedaŭri,verb,"betreuren, spijt hebben",275.4
 350,ĉiutage,adverb,"elke dag, dagelijks",275.1
@@ -379,12 +379,12 @@ rank,word,part_of_speech,dutch,per_million
 378,birdo,noun,vogel,244.5
 379,nigra,adjective,zwart,244.5
 380,situacio,noun,"situatie, toestand",244.5
-381,vetero,noun,weer,244.0
+381,vetero,noun,"weer (zon, regen)",244.0
 382,surhavi,verb,"aanhebben, dragen (kleding)",243.3
 383,suno,noun,zon,243.0
 384,naskiĝi,verb,geboren worden,242.5
 385,elekti,verb,"kiezen, uitkiezen",242.1
-386,plia,adjective,"verder, extra",241.3
+386,plia,adjective,"extra, bijkomend",241.3
 387,kapti,verb,"vangen, grijpen",240.4
 388,malfacila,adjective,"moeilijk, lastig",240.4
 389,arbaro,noun,bos,239.6
@@ -418,7 +418,7 @@ rank,word,part_of_speech,dutch,per_million
 417,vino,noun,wijn,220.7
 418,ekstere,adverb,buiten,220.2
 419,novaĵo,noun,"nieuws, nieuwtje",219.5
-420,ĝia,possessive,zijn (van het),218.5
+420,ĝia,possessive,"zijn, haar (van een ding of dier)",218.5
 421,malfrue,adverb,laat,218.5
 422,temi,verb,gaan over,218.3
 423,kvankam,conjunction,hoewel,217.4
@@ -427,7 +427,7 @@ rank,word,part_of_speech,dutch,per_million
 426,fakte,adverb,"in feite, eigenlijk",215.9
 427,alporti,verb,"brengen, halen",213.8
 428,pardoni,verb,vergeven,213.8
-429,for,adverb,weg,212.8
+429,for,adverb,weg (niet meer hier),212.8
 430,ĝuste,adverb,"precies, juist",212.5
 431,kies,correlative,wiens,211.8
 432,kreski,verb,groeien,211.8
@@ -461,7 +461,7 @@ rank,word,part_of_speech,dutch,per_million
 460,fumi,verb,roken,199.4
 461,rimarki,verb,"opmerken, merken",199.1
 462,traduki,verb,vertalen,198.4
-463,venki,verb,"overwinnen, winnen",197.7
+463,venki,verb,"overwinnen, verslaan",197.7
 464,foto,noun,foto,197.4
 465,popolo,noun,volk,195.5
 466,restoracio,noun,restaurant,195.5
@@ -493,7 +493,7 @@ rank,word,part_of_speech,dutch,per_million
 492,malfrui,verb,te laat zijn,185.5
 493,fiŝo,noun,vis,185.4
 494,supozi,verb,"veronderstellen, aannemen",184.7
-495,haro,noun,haar,184.5
+495,haro,noun,haar (één haar),184.5
 496,leĝo,noun,wet,184.3
 497,ĝoji,verb,"blij zijn, zich verheugen",184.0
 498,fakto,noun,feit,183.7
@@ -536,7 +536,7 @@ rank,word,part_of_speech,dutch,per_million
 535,sukceso,noun,succes,173.4
 536,rifuzi,verb,"weigeren, afwijzen",173.2
 537,laca,adjective,moe,173.0
-538,glaso,noun,glas,172.5
+538,glaso,noun,glas (om te drinken),172.5
 539,eta,adjective,"klein, piepklein",171.8
 540,konstrui,verb,bouwen,171.8
 541,preta,adjective,"klaar, gereed",171.3
@@ -587,7 +587,7 @@ rank,word,part_of_speech,dutch,per_million
 586,decido,noun,"besluit, beslissing",155.5
 587,ĝeni,verb,"storen, hinderen",155.5
 588,rezigni,verb,"opgeven, afzien van",155.4
-589,fine,adverb,"eindelijk, tot slot",155.2
+589,fine,adverb,"tot slot, ten slotte",155.2
 590,frukto,noun,"fruit, vrucht",154.7
 591,panjo,noun,mama,154.0
 592,danci,verb,dansen,153.8
@@ -611,7 +611,7 @@ rank,word,part_of_speech,dutch,per_million
 610,ses,numeral,zes,149.7
 611,estonteco,noun,toekomst,149.5
 612,farita,adjective,"gedaan, gemaakt",149.5
-613,okupata,adjective,"bezig, bezet",149.4
+613,okupata,adjective,"bezig (met iets), druk",149.4
 614,ovo,noun,ei,149.4
 615,projekto,noun,"project, plan",149.2
 616,starigi,verb,"oprichten, rechtop zetten",148.8
@@ -619,7 +619,7 @@ rank,word,part_of_speech,dutch,per_million
 618,aldoni,verb,toevoegen,148.5
 619,fama,adjective,"beroemd, befaamd",148.0
 620,prezenti,verb,"voorstellen, presenteren",148.0
-621,aĝa,adjective,"bejaard, op leeftijd",147.6
+621,aĝa,adjective,"… jaar oud, op leeftijd",147.6
 622,fajro,noun,vuur,147.3
 623,bonega,adjective,"uitstekend, geweldig",147.1
 624,kristnasko,noun,Kerstmis,147.0
@@ -637,7 +637,7 @@ rank,word,part_of_speech,dutch,per_million
 636,najbaro,noun,buur,142.8
 637,ŝanĝiĝi,verb,veranderen (onovergankelijk),142.5
 638,flanko,noun,"kant, zijde",142.3
-639,malbone,adverb,slecht,142.0
+639,malbone,adverb,slecht (bijwoord),142.0
 640,propono,noun,"voorstel, aanbod",142.0
 641,trakti,verb,behandelen,141.8
 642,neĝo,noun,sneeuw,141.1
@@ -648,7 +648,7 @@ rank,word,part_of_speech,dutch,per_million
 647,enlitiĝi,verb,naar bed gaan,138.9
 648,edziĝi,verb,trouwen (van een man),138.7
 649,ellitiĝi,verb,opstaan (uit bed),138.7
-650,proksime,adverb,"dichtbij, nabij",138.6
+650,proksime,adverb,"dichtbij, in de buurt",138.6
 651,registaro,noun,regering,138.6
 652,insulo,noun,eiland,138.4
 653,rajto,noun,recht,138.2
@@ -656,7 +656,7 @@ rank,word,part_of_speech,dutch,per_million
 655,aviadilo,noun,vliegtuig,137.2
 656,boni,verb,goed zijn,137.2
 657,ĉapelo,noun,hoed,136.7
-658,malmulta,adjective,weinig,136.3
+658,malmulta,adjective,"weinig, weinige",136.3
 659,emi,verb,"geneigd zijn, neigen",136.2
 660,valori,verb,"waard zijn, gelden",136.2
 661,inviti,verb,uitnodigen,136.0
@@ -668,8 +668,8 @@ rank,word,part_of_speech,dutch,per_million
 667,facila,adjective,"gemakkelijk, eenvoudig",135.0
 668,ĉina,adjective,Chinees,134.6
 669,robo,noun,jurk,134.6
-670,vesto,noun,kledingstuk,134.4
-671,stiri,verb,"sturen, besturen",134.3
+670,vesto,noun,"kleding, kledingstuk",134.4
+671,stiri,verb,"besturen, sturen",134.3
 672,terura,adjective,"verschrikkelijk, afschuwelijk",134.1
 673,tuŝi,verb,aanraken,133.8
 674,diskuti,verb,"bespreken, discussiëren",133.2
@@ -678,7 +678,7 @@ rank,word,part_of_speech,dutch,per_million
 677,interesi,verb,interesseren,132.2
 678,romano,noun,roman,132.2
 679,nuntempe,adverb,tegenwoordig,132.0
-680,proksima,adjective,"dichtbij, nabij",132.0
+680,proksima,adjective,"nabij, dichtbij gelegen",132.0
 681,malsama,adjective,"verschillend, anders",131.7
 682,okazo,noun,"gelegenheid, geval",131.5
 683,stelo,noun,ster,131.4
@@ -706,15 +706,15 @@ rank,word,part_of_speech,dutch,per_million
 705,inteligenta,adjective,"intelligent, slim",127.6
 706,celi,verb,"mikken op, beogen",127.4
 707,dento,noun,tand,127.2
-708,vestaĵo,noun,kledingstuk,127.2
+708,vestaĵo,noun,kledingstuk (één stuk),127.2
 709,luno,noun,maan,126.7
 710,leciono,noun,les,126.2
-711,malmulte,adverb,weinig,126.0
+711,malmulte,adverb,weinig (bijwoord),126.0
 712,situi,verb,"gelegen zijn, zich bevinden",126.0
 713,aero,noun,lucht,125.7
 714,doloro,noun,pijn,125.7
 715,forigi,verb,"verwijderen, wegdoen",125.7
-716,brako,noun,arm,125.5
+716,brako,noun,arm (lichaamsdeel),125.5
 717,arto,noun,kunst,125.4
 718,neniel,correlative,op geen enkele manier,125.2
 719,avo,noun,"grootvader, opa",124.5
@@ -732,7 +732,7 @@ rank,word,part_of_speech,dutch,per_million
 731,plezuro,noun,"plezier, genoegen",122.6
 732,rusa,adjective,Russisch,122.4
 733,sako,noun,zak,122.4
-734,revo,noun,droom,121.9
+734,revo,noun,"droom (wens), dagdroom",121.9
 735,daŭrigi,verb,"voortzetten, doorgaan met",121.7
 736,manĝo,noun,"maaltijd, eten",121.7
 737,biblioteko,noun,bibliotheek,121.6
@@ -758,7 +758,7 @@ rank,word,part_of_speech,dutch,per_million
 757,pardono,noun,vergeving,117.6
 758,elteni,verb,"verdragen, uithouden",117.5
 759,diversa,adjective,"verschillend, divers",117.3
-760,lago,noun,meer,117.3
+760,lago,noun,meer (water),117.3
 761,partopreni,verb,deelnemen,117.1
 762,koleri,verb,boos zijn,116.9
 763,saĝa,adjective,wijs,116.8
@@ -813,8 +813,8 @@ rank,word,part_of_speech,dutch,per_million
 812,kontenta,adjective,tevreden,109.1
 813,mensogo,noun,leugen,109.1
 814,ie,correlative,ergens,108.7
-815,neniom,correlative,"niets, in het geheel niet",108.7
-816,stacidomo,noun,station,108.7
+815,neniom,correlative,"niets (geen hoeveelheid), in het geheel niet",108.7
+816,stacidomo,noun,"station (gebouw), treinstation",108.7
 817,ŝtono,noun,steen,108.7
 818,surmeti,verb,"aantrekken, opzetten",108.7
 819,gazeto,noun,"krant, tijdschrift",108.5
@@ -863,7 +863,7 @@ rank,word,part_of_speech,dutch,per_million
 862,kaŭzo,noun,oorzaak,103.1
 863,ordo,noun,orde,103.1
 864,supo,noun,soep,103.1
-865,okupita,adjective,"bezig, bezet",102.9
+865,okupita,adjective,"bezet, bezig",102.9
 866,enamiĝi,verb,verliefd worden,102.7
 867,forte,adverb,"sterk, krachtig",102.7
 868,politiko,noun,politiek,102.7
@@ -873,7 +873,7 @@ rank,word,part_of_speech,dutch,per_million
 872,peco,noun,stuk,102.0
 873,turni,verb,"draaien, keren",102.0
 874,klare,adverb,duidelijk,101.9
-875,mirinda,adjective,"wonderlijk, verbazingwekkend",101.7
+875,mirinda,adjective,"wonderbaarlijk, verbazingwekkend",101.7
 876,marŝi,verb,"lopen, marcheren",101.3
 877,rideti,verb,glimlachen,101.3
 878,ĉefa,adjective,"hoofd-, voornaamste",101.0
@@ -895,10 +895,10 @@ rank,word,part_of_speech,dutch,per_million
 894,traduko,noun,vertaling,99.6
 895,rimedo,noun,middel,99.1
 896,ripozi,verb,"rusten, uitrusten",98.9
-897,malriĉa,adjective,arm,98.8
+897,malriĉa,adjective,arm (niet rijk),98.8
 898,rapida,adjective,"snel, vlug",98.8
 899,regiono,noun,"streek, regio",98.6
-900,banko,noun,bank,97.9
+900,banko,noun,bank (geldinstelling),97.9
 901,lundo,noun,maandag,97.9
 902,kutimo,noun,gewoonte,97.6
 903,malsati,verb,honger hebben,97.4
@@ -942,7 +942,7 @@ rank,word,part_of_speech,dutch,per_million
 941,nutri,verb,voeden,92.4
 942,serioza,adjective,"serieus, ernstig",92.4
 943,artikolo,noun,artikel,92.3
-944,hararo,noun,"haar, haardos",92.3
+944,hararo,noun,"haar (op het hoofd), haardos",92.3
 945,kolekti,verb,verzamelen,91.9
 946,libereco,noun,vrijheid,91.9
 947,trans,preposition,"over, aan de overkant van",91.9

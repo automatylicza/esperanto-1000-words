@@ -1,0 +1,1001 @@
+rank,word,part_of_speech,latvian,per_million
+1,la,article,noteiktais artikuls (latviešu valodā tāda nav),60872.6
+2,mi,pronoun,es,44461.8
+3,esti,verb,būt,40933.8
+4,vi,pronoun,"tu, jūs",25023.8
+5,ne,particle,ne; nē,24162.6
+6,li,pronoun,viņš,16212.2
+7,de,preposition,no; izsaka arī ģenitīvu (la libro de Ana – „Anas grāmata”),15991.5
+8,al,preposition,"uz, pie; izsaka arī datīvu (al mi – „man”)",14901.9
+9,en,preposition,iekšā; izsaka arī lokatīvu (en la domo – „mājā”),14241.1
+10,ke,conjunction,ka (saiklis),11849.6
+11,kaj,conjunction,un,11331.8
+12,tio,correlative,tas (lieta),10763.0
+13,ĉu,particle,vai (jautājumā),10352.5
+14,ni,pronoun,mēs,10077.2
+15,ŝi,pronoun,viņa,8607.8
+16,tiu,correlative,"tas, tā (konkrēts cilvēks vai lieta)",8421.1
+17,mia,possessive,mans,7759.4
+18,por,preposition,kam kas domāts (por vi – „tev”); lai,7021.5
+19,povi,verb,"varēt, spēt",6606.7
+20,kiu,correlative,kas (cilvēks); kurš,6485.8
+21,havi,verb,būt kādam (mi havas – „man ir”),6342.6
+22,ili,pronoun,"viņi, viņas; tie, tās",5824.4
+23,ĉi,particle,norāda uz tuvumu (tiu ĉi – „šis”),5538.4
+24,ĝi,pronoun,"tas, tā (lieta vai dzīvnieks)",5272.9
+25,sia,possessive,savs (tikai 3. personā),5229.9
+26,pri,preposition,par (kaut ko),5222.0
+27,fari,verb,"darīt, taisīt",5113.3
+28,kio,correlative,kas (lieta),5080.7
+29,via,possessive,"tavs, jūsu",4979.4
+30,diri,verb,"teikt, sacīt",4600.4
+31,voli,verb,gribēt,4553.1
+32,pli,adverb,vairāk,4279.7
+33,kun,preposition,"ar, kopā ar",4041.4
+34,kiel,correlative,kā,4040.2
+35,scii,verb,zināt (faktu),3648.9
+36,oni,pronoun,cilvēki vispār (oni diras – „saka”),3517.9
+37,ĉiu,correlative,"katrs, ikviens",3377.8
+38,da,preposition,ģenitīvs pēc daudzuma (glaso da akvo – „glāze ūdens”),3185.5
+39,devi,verb,vajadzēt (mi devas iri – „man jāiet”),3152.1
+40,iri,verb,"iet, doties",3050.1
+41,tie,correlative,tur,2985.3
+42,sed,conjunction,bet,2967.6
+43,kiam,correlative,kad,2860.3
+44,tre,adverb,ļoti,2826.6
+45,el,preposition,no (iekšienes),2797.5
+46,se,conjunction,ja,2632.5
+47,ŝati,verb,patikt (mi ŝatas – „man patīk”),2560.2
+48,ol,conjunction,nekā,2485.4
+49,lia,possessive,viņa (lia libro – „viņa grāmata”),2398.3
+50,paroli,verb,runāt,2367.4
+51,nur,adverb,tikai,2360.0
+52,vidi,verb,redzēt,2349.9
+53,sur,preposition,uz (virsū),2309.1
+54,plej,adverb,visvairāk (plej bona – „vislabākais”),2189.4
+55,homo,noun,cilvēks,2181.0
+56,per,preposition,ar (rīku vai līdzekli),2181.0
+57,bona,adjective,labs,1958.4
+58,unu,numeral,viens,1926.9
+59,je,preposition,prievārds bez noteiktas nozīmes (je la tria – „trijos”),1855.0
+60,nia,possessive,mūsu,1837.9
+61,veni,verb,"nākt, atnākt",1815.4
+62,dum,preposition,(kā) laikā; kamēr,1759.7
+63,alia,adjective,cits,1727.1
+64,kial,correlative,kāpēc,1704.3
+65,io,correlative,kaut kas,1669.7
+66,nun,adverb,tagad,1629.6
+67,kredi,verb,ticēt,1629.4
+68,tiel,correlative,"tā, tik",1620.8
+69,pro,preposition,(kā) dēļ,1616.5
+70,jam,adverb,jau,1597.7
+71,neniam,correlative,nekad,1591.3
+72,bone,adverb,labi,1587.2
+73,kie,correlative,kur,1567.1
+74,si,pronoun,"sevi, sev (tikai 3. personā)",1565.4
+75,iu,correlative,kāds,1564.6
+76,ĉio,correlative,viss,1541.9
+77,ankoraŭ,adverb,"vēl, joprojām",1528.0
+78,tempo,noun,laiks (nevis laikapstākļi),1523.1
+79,ĉiam,correlative,vienmēr,1495.1
+80,pensi,verb,domāt,1480.5
+81,granda,adjective,liels,1473.3
+82,multa,adjective,daudz (pie lietvārda),1448.0
+83,manĝi,verb,ēst,1443.3
+84,bezoni,verb,vajadzēt (mi bezonas helpon – „man vajag palīdzību”),1431.7
+85,aŭ,conjunction,vai (starp vārdiem),1408.2
+86,antaŭ,preposition,pirms; priekšā,1401.0
+87,neniu,correlative,neviens,1310.1
+88,libro,noun,grāmata,1296.7
+89,infano,noun,bērns,1290.7
+90,jaro,noun,gads,1289.9
+91,lingvo,noun,valoda,1247.2
+92,multe,adverb,daudz (pie darbības vārda),1222.8
+93,kiom,correlative,"cik, cik daudz",1217.3
+94,vere,adverb,"tiešām, patiešām",1214.6
+95,vivo,noun,"dzīve, dzīvība",1210.8
+96,tago,noun,diena,1197.8
+97,okazi,verb,"notikt, gadīties",1193.7
+98,ŝia,possessive,viņas,1186.3
+99,trovi,verb,atrast,1186.1
+100,du,numeral,divi,1185.9
+101,doni,verb,"dot, iedot",1146.0
+102,post,preposition,pēc; aiz,1135.5
+103,domo,noun,"māja, nams",1132.8
+104,ĉe,preposition,pie,1130.7
+105,nenio,correlative,nekas,1129.9
+106,hodiaŭ,adverb,šodien,1124.7
+107,tro,adverb,pārāk,1119.9
+108,ankaŭ,adverb,arī,1112.4
+109,plu,adverb,tālāk (ne plu – „vairs ne”),1108.8
+110,helpi,verb,palīdzēt,1100.0
+111,aĉeti,verb,pirkt,1090.3
+112,resti,verb,palikt,1079.6
+113,mono,noun,nauda,1078.1
+114,afero,noun,"lieta, darīšana",1074.0
+115,ĉar,conjunction,"jo, tāpēc ka",1073.6
+116,amiko,noun,draugs,1040.9
+117,bela,adjective,skaists,1007.4
+118,nova,adjective,jauns (par lietu),1001.4
+119,tute,adverb,"pavisam, pilnīgi",999.5
+120,peti,verb,lūgt,976.2
+121,kompreni,verb,saprast,950.7
+122,eĉ,adverb,pat,940.6
+123,tuta,adjective,"viss, vesels",931.3
+124,bonvoli,verb,būt tik laipnam (bonvolu – „lūdzu”),917.2
+125,laboro,noun,darbs,901.1
+126,labori,verb,strādāt,897.5
+127,ĝis,preposition,līdz; atā! (atvadoties),893.4
+128,jen,particle,"lūk, te ir",888.6
+129,vivi,verb,dzīvot (būt dzīvam),886.5
+130,iom,correlative,"mazliet, nedaudz",879.7
+131,atendi,verb,gaidīt,875.2
+132,laŭ,preposition,"pēc, saskaņā ar; gar",873.0
+133,patro,noun,tēvs,860.1
+134,sen,preposition,bez,846.4
+135,rigardi,verb,skatīties,845.7
+136,provi,verb,"mēģināt, izmēģināt",845.4
+137,lerni,verb,mācīties,842.3
+138,aŭto,noun,automašīna,836.6
+139,tiom,correlative,tik daudz,834.6
+140,legi,verb,lasīt,827.6
+141,vorto,noun,vārds (valodā),821.7
+142,tri,numeral,trīs,819.5
+143,kelka,adjective,"daži, nedaudzi",803.7
+144,aŭdi,verb,dzirdēt,800.5
+145,ami,verb,mīlēt,792.9
+146,loĝi,verb,dzīvot (kaut kur),789.0
+147,horo,noun,stunda (60 minūšu),784.7
+148,deziri,verb,vēlēties,777.7
+149,ofte,adverb,bieži,773.4
+150,ajn,particle,jeb- (kiu ajn – „jebkurš”),765.6
+151,senti,verb,just,764.4
+152,sola,adjective,viens pats; vienīgais,758.4
+153,mem,particle,pats (uzsverot),756.7
+154,mondo,noun,pasaule,752.4
+155,problemo,noun,problēma,751.6
+156,viro,noun,vīrietis,746.3
+157,hundo,noun,suns,742.8
+158,kia,correlative,kāds (par īpašību),740.1
+159,eble,adverb,varbūt,738.7
+160,lasi,verb,ļaut; atstāt,735.1
+161,koni,verb,pazīt (cilvēku vai vietu),726.9
+162,tia,correlative,tāds,725.5
+163,ŝajni,verb,šķist,724.7
+164,hejme,adverb,mājās,716.1
+165,lando,noun,"valsts, zeme",698.8
+166,uzi,verb,"lietot, izmantot",697.4
+167,morgaŭ,adverb,rīt,677.3
+168,hieraŭ,adverb,vakar,674.6
+169,preni,verb,"ņemt, paņemt",672.9
+170,opinii,verb,"uzskatīt, domāt",672.7
+171,iam,correlative,"kādreiz, kaut kad",666.7
+172,ludi,verb,"spēlēt, spēlēties",666.5
+173,patrino,noun,māte,663.3
+174,virino,noun,sieviete,662.8
+175,ĉambro,noun,istaba,653.8
+176,inter,preposition,starp,653.3
+177,alveni,verb,ierasties,640.0
+178,kontraŭ,preposition,pret; pretī,637.7
+179,ekzisti,verb,"pastāvēt, eksistēt",635.2
+180,unua,adjective,pirmais,634.1
+181,akvo,noun,ūdens,630.7
+182,morti,verb,mirt,628.0
+183,skribi,verb,rakstīt,628.0
+184,lernejo,noun,skola,626.1
+185,franca,adjective,"franču, Francijas",625.9
+186,sukcesi,verb,"izdoties, gūt panākumus",624.7
+187,ja,particle,"taču, patiešām (uzsverot)",619.9
+188,demandi,verb,jautāt,617.3
+189,urbo,noun,pilsēta,613.2
+190,foriri,verb,"aiziet, doties prom",611.7
+191,forgesi,verb,aizmirst,592.1
+192,trinki,verb,dzert,588.7
+193,angla,adjective,"angļu, Anglijas",582.5
+194,rajti,verb,"drīkstēt, būt tiesīgam",579.1
+195,do,particle,"tātad, tad",576.2
+196,frazo,noun,"teikums, frāze",572.7
+197,dek,numeral,desmit,568.1
+198,tuj,adverb,tūlīt,563.5
+199,nomo,noun,vārds (cilvēka); nosaukums,556.6
+200,aspekti,verb,izskatīties,553.7
+201,demando,noun,jautājums,550.6
+202,kato,noun,kaķis,550.6
+203,iĝi,verb,kļūt (sal. -iĝ-),543.6
+204,viziti,verb,"apmeklēt, apciemot",533.0
+205,kapabli,verb,"spēt, būt spējīgam",526.6
+206,perdi,verb,"zaudēt, pazaudēt",520.9
+207,ricevi,verb,"saņemt, dabūt",520.1
+208,dio,noun,Dievs; dievs,517.3
+209,reveni,verb,atgriezties,516.8
+210,rapide,adverb,ātri,514.8
+211,preskaŭ,adverb,gandrīz,512.0
+212,timi,verb,baidīties,510.1
+213,ilia,possessive,viņu; to (ilia domo – „viņu māja”),510.0
+214,sufiĉe,adverb,"pietiekami, gana",507.4
+215,dormi,verb,gulēt (miegā),505.5
+216,longe,adverb,ilgi,504.8
+217,pordo,noun,durvis,494.2
+218,knabo,noun,zēns,491.5
+219,ĉesi,verb,"mitēties, pārstāt",483.2
+220,plaĉi,verb,patikt (kādam),482.5
+221,frato,noun,brālis,480.8
+222,esperi,verb,cerēt,479.5
+223,okulo,noun,acs,478.9
+224,komenci,verb,sākt,476.9
+225,mano,noun,roka (plauksta),475.5
+226,vero,noun,patiesība,472.8
+227,tiam,correlative,"tad, tolaik",470.2
+228,knabino,noun,meitene,469.7
+229,malbona,adjective,slikts,468.3
+230,edzino,noun,sieva,461.8
+231,renkonti,verb,"satikt, sastapt",461.1
+232,ideo,noun,ideja,459.0
+233,instruisto,noun,skolotājs,450.8
+234,loko,noun,vieta,450.8
+235,simple,adverb,vienkārši,449.6
+236,necesi,verb,būt nepieciešamam,444.6
+237,filo,noun,dēls,444.3
+238,persono,noun,persona,443.8
+239,serĉi,verb,meklēt,435.4
+240,studi,verb,"studēt, mācīties",435.0
+241,gepatro,noun,viens no vecākiem,431.4
+242,vojo,noun,ceļš,430.6
+243,meti,verb,"likt, nolikt",429.2
+244,montri,verb,"rādīt, parādīt",428.9
+245,baldaŭ,adverb,drīz,428.7
+246,denove,adverb,"atkal, vēlreiz",424.9
+247,juna,adjective,jauns (par cilvēku),423.9
+248,lasta,adjective,pēdējais,420.6
+249,memori,verb,atcerēties,417.0
+250,ebli,verb,būt iespējamam,414.8
+251,grava,adjective,svarīgs,410.0
+252,longa,adjective,"garš, ilgs",406.4
+253,feliĉa,adjective,laimīgs,405.7
+254,eraro,noun,kļūda,398.2
+255,amo,noun,mīlestība,397.0
+256,tra,preposition,"cauri, caur",392.2
+257,letero,noun,vēstule,391.3
+258,atingi,verb,sasniegt,388.9
+259,troviĝi,verb,atrasties,388.2
+260,aŭskulti,verb,klausīties,388.1
+261,fratino,noun,māsa,388.1
+262,arbo,noun,koks (augs),387.2
+263,apud,preposition,blakus,385.8
+264,scipovi,verb,"prast, mācēt",385.5
+265,nek,conjunction,"arī ne (nek … nek – „ne …, ne”)",383.1
+266,antaŭe,adverb,"agrāk, iepriekš",382.6
+267,decidi,verb,"izlemt, nolemt",381.9
+268,malgranda,adjective,mazs,381.7
+269,nokto,noun,nakts,381.2
+270,eliri,verb,iziet,380.9
+271,respondi,verb,atbildēt,378.8
+272,vespere,adverb,vakarā,377.9
+273,semajno,noun,nedēļa,376.7
+274,propra,adjective,"paša, savs",369.7
+275,certe,adverb,"noteikti, droši",368.2
+276,fojo,noun,reize,366.8
+277,sama,adjective,"tas pats, tāds pats",366.8
+278,vera,adjective,"patiess, īsts",362.0
+279,poste,adverb,"vēlāk, pēc tam",361.0
+280,sub,preposition,zem,355.3
+281,familio,noun,ģimene,355.1
+282,fariĝi,verb,"kļūt, pārvērsties",354.3
+283,frue,adverb,agri,350.7
+284,esperanto,noun,esperanto (valoda),349.3
+285,ĵus,adverb,tikko,349.3
+286,ambaŭ,adjective,abi,348.1
+287,sidi,verb,sēdēt,342.8
+288,pagi,verb,"maksāt, samaksāt",341.1
+289,eniri,verb,ieiet,339.2
+290,alta,adjective,augsts; garš (par cilvēku),337.0
+291,ŝanĝi,verb,mainīt,336.1
+292,kafo,noun,kafija,330.4
+293,kvin,numeral,pieci,330.1
+294,kuracisto,noun,ārsts,329.9
+295,facile,adverb,viegli (bez grūtībām),328.4
+296,ekde,preposition,"kopš, sākot ar",327.9
+297,malpli,adverb,mazāk,325.8
+298,helpo,noun,palīdzība,325.3
+299,tablo,noun,galds,324.8
+300,ruĝa,adjective,sarkans,322.2
+301,fenestro,noun,logs,321.2
+302,gravi,verb,būt svarīgam,320.1
+303,tamen,adverb,tomēr,316.7
+304,ĉirkaŭ,preposition,"ap, apkārt; apmēram",313.6
+305,filmo,noun,filma,312.9
+306,malnova,adjective,vecs (par lietu),309.7
+307,trajno,noun,vilciens,309.5
+308,rakonti,verb,stāstīt,309.3
+309,forlasi,verb,"pamest, atstāt",309.0
+310,koro,noun,sirds,308.0
+311,akcepti,verb,pieņemt,307.8
+312,tero,noun,zeme; Zeme (planēta),307.6
+313,kanti,verb,dziedāt,307.3
+314,pasigi,verb,pavadīt (laiku),306.3
+315,jes,particle,jā,306.1
+316,sendi,verb,sūtīt,305.4
+317,sinjoro,noun,kungs,305.4
+318,blanka,adjective,balts,305.2
+319,malfermi,verb,atvērt,305.1
+320,manki,verb,"trūkt, pietrūkt",303.9
+321,naĝi,verb,peldēt,303.7
+322,matene,adverb,no rīta,300.9
+323,opinio,noun,"viedoklis, uzskats",300.8
+324,kvazaŭ,conjunction,it kā,299.9
+325,igi,verb,padarīt (par ko); likt (ko darīt),298.2
+326,mortigi,verb,nogalināt,295.5
+327,preferi,verb,dot priekšroku,293.9
+328,morto,noun,nāve,293.1
+329,intenci,verb,"nodomāt, grasīties",292.5
+330,stari,verb,stāvēt,292.2
+331,minuto,noun,minūte,291.7
+332,strato,noun,iela,289.1
+333,verŝajne,adverb,droši vien,286.9
+334,malfacile,adverb,grūti,286.2
+335,floro,noun,"puķe, zieds",285.9
+336,teni,verb,turēt,285.3
+337,kune,adverb,kopā,285.0
+338,instrui,verb,mācīt (citus),283.5
+339,fini,verb,"beigt, pabeigt",283.1
+340,konsideri,verb,apsvērt; uzskatīt (par),282.8
+341,gajni,verb,nopelnīt; laimēt,281.9
+342,filino,noun,meita,280.2
+343,verda,adjective,zaļš,279.9
+344,monato,noun,mēnesis,278.8
+345,kapo,noun,galva,278.5
+346,dua,adjective,otrais,277.6
+347,porti,verb,nest; valkāt,277.3
+348,plenumi,verb,izpildīt,276.6
+349,bedaŭri,verb,nožēlot,275.4
+350,ĉiutage,adverb,katru dienu,275.1
+351,muziko,noun,mūzika,270.1
+352,ĝardeno,noun,dārzs,267.8
+353,kuri,verb,skriet,265.8
+354,besto,noun,dzīvnieks,265.4
+355,festo,noun,"svētki, svinības",265.3
+356,agi,verb,"rīkoties, darboties",264.8
+357,historio,noun,vēsture,264.1
+358,ĉielo,noun,debesis,262.5
+359,zorgi,verb,rūpēties; raizēties,262.4
+360,finfine,adverb,"galu galā, beidzot",262.0
+361,signifi,verb,nozīmēt,260.5
+362,iomete,adverb,"mazliet, drusku",260.0
+363,manĝaĵo,noun,"ēdiens, ēdamais",259.3
+364,fali,verb,krist,259.1
+365,sekvi,verb,sekot,258.9
+366,ege,adverb,"ārkārtīgi, ļoti",257.9
+367,rivero,noun,upe,257.2
+368,respondo,noun,atbilde,256.2
+369,kutime,adverb,parasti,255.7
+370,telefoni,verb,zvanīt (pa tālruni),251.6
+371,maniero,noun,"veids, maniere",250.5
+372,nomi,verb,"saukt (par), nosaukt",249.8
+373,klarigi,verb,"paskaidrot, izskaidrot",247.6
+374,studento,noun,students,247.6
+375,forta,adjective,"stiprs, spēcīgs",246.6
+376,milito,noun,karš,246.2
+377,mil,numeral,"tūkstotis, tūkstoš",245.9
+378,birdo,noun,putns,244.5
+379,nigra,adjective,melns,244.5
+380,situacio,noun,"situācija, stāvoklis",244.5
+381,vetero,noun,"laiks, laikapstākļi",244.0
+382,surhavi,verb,"valkāt, būt mugurā",243.3
+383,suno,noun,saule,243.0
+384,naskiĝi,verb,"piedzimt, dzimt",242.5
+385,elekti,verb,izvēlēties; ievēlēt,242.1
+386,plia,adjective,"papildu, vēl viens",241.3
+387,kapti,verb,"ķert, noķert",240.4
+388,malfacila,adjective,grūts,240.4
+389,arbaro,noun,mežs,239.6
+390,veturi,verb,braukt,239.6
+391,momento,noun,"brīdis, mirklis",238.5
+392,danko,noun,pateicība,237.5
+393,kosti,verb,maksāt (par cenu),237.3
+394,plena,adjective,pilns,236.0
+395,krom,preposition,izņemot; papildus (kam),235.8
+396,parto,noun,daļa,235.6
+397,fidi,verb,uzticēties,235.3
+398,plano,noun,plāns,234.2
+399,certi,verb,būt pārliecinātam,234.1
+400,germana,adjective,"vācu, Vācijas",234.1
+401,pluvi,verb,līt (par lietu),233.6
+402,edzo,noun,vīrs (precēts),232.5
+403,maljuna,adjective,vecs (par cilvēku),232.4
+404,mensogi,verb,melot,232.4
+405,celo,noun,mērķis,229.6
+406,konsenti,verb,piekrist,227.6
+407,permesi,verb,atļaut,226.5
+408,atenti,verb,"pievērst uzmanību, uzmanīties",225.5
+409,same,adverb,tāpat,225.5
+410,japana,adjective,"japāņu, Japānas",224.6
+411,vizaĝo,noun,seja,224.3
+412,vendi,verb,pārdot,224.1
+413,kvar,numeral,četri,223.8
+414,komputilo,noun,dators,223.4
+415,certa,adjective,"pārliecināts; drošs, noteikts",222.9
+416,plori,verb,raudāt,221.7
+417,vino,noun,vīns,220.7
+418,ekstere,adverb,"ārā, ārpusē",220.2
+419,novaĵo,noun,"jaunums, ziņa",219.5
+420,ĝia,possessive,"tā, tās (par lietu vai dzīvnieku)",218.5
+421,malfrue,adverb,vēlu,218.5
+422,temi,verb,būt runai (temas pri – „runa ir par”),218.3
+423,kvankam,conjunction,"lai gan, kaut gan",217.4
+424,pano,noun,maize,217.1
+425,funkcii,verb,darboties (par ierīci),216.2
+426,fakte,adverb,"faktiski, patiesībā",215.9
+427,alporti,verb,atnest,213.8
+428,pardoni,verb,piedot,213.8
+429,for,adverb,"prom, projām",212.8
+430,ĝuste,adverb,tieši; pareizi,212.5
+431,kies,correlative,"kā, kura (kies libro – „kā grāmata”)",211.8
+432,kreski,verb,augt,211.8
+433,daŭri,verb,"ilgt, turpināties",210.7
+434,konduki,verb,"vest, vadīt",209.7
+435,lumo,noun,gaisma,209.4
+436,blua,adjective,zils,209.0
+437,akiri,verb,iegūt,208.7
+438,vojaĝi,verb,ceļot,208.0
+439,teo,noun,tēja,207.8
+440,akcidento,noun,"negadījums, avārija",207.7
+441,riĉa,adjective,bagāts,206.6
+442,kaŝi,verb,"slēpt, paslēpt",206.5
+443,ho,interjection,"ak, o",206.3
+444,pomo,noun,ābols,206.1
+445,malami,verb,ienīst,205.6
+446,lavi,verb,mazgāt,205.4
+447,maro,noun,jūra,205.3
+448,donaco,noun,dāvana,204.9
+449,ludo,noun,"spēle, rotaļa",204.7
+450,lito,noun,gulta,204.4
+451,interesa,adjective,interesants,203.9
+452,ĉevalo,noun,zirgs,202.2
+453,stulta,adjective,"muļķīgs, dumjš",202.2
+454,stranga,adjective,"dīvains, savāds",202.0
+455,promesi,verb,"solīt, apsolīt",201.1
+456,tasko,noun,uzdevums,199.9
+457,homa,adjective,"cilvēka, cilvēcisks",199.8
+458,pasi,verb,"paiet, iet garām",199.6
+459,skatolo,noun,"kaste, kārba",199.6
+460,fumi,verb,smēķēt; kūpēt,199.4
+461,rimarki,verb,pamanīt,199.1
+462,traduki,verb,tulkot,198.4
+463,venki,verb,uzvarēt,197.7
+464,foto,noun,"fotogrāfija, foto",197.4
+465,popolo,noun,tauta,195.5
+466,restoracio,noun,restorāns,195.5
+467,finiĝi,verb,beigties,195.1
+468,parko,noun,parks,195.0
+469,tial,correlative,tāpēc,194.8
+470,buso,noun,autobuss,194.5
+471,fermi,verb,aizvērt,193.3
+472,aparteni,verb,piederēt,193.1
+473,muro,noun,"siena, mūris",193.1
+474,polico,noun,policija,193.1
+475,spekti,verb,skatīties (izrādi vai spēli),192.6
+476,vojaĝo,noun,"ceļojums, brauciens",191.7
+477,regi,verb,"valdīt, pārvaldīt",190.5
+478,multo,noun,liels daudzums,190.3
+479,trafi,verb,trāpīt,190.2
+480,kaŭzi,verb,"izraisīt, radīt",189.8
+481,ridi,verb,smieties,189.5
+482,unue,adverb,"vispirms, pirmkārt",189.5
+483,venonta,adjective,nākamais,188.8
+484,ekzameno,noun,eksāmens,188.3
+485,farti,verb,klāties (mi fartas bone – „man klājas labi”),187.6
+486,lakto,noun,piens,187.6
+487,ĝui,verb,"baudīt, izbaudīt",187.4
+488,nomiĝi,verb,saukties (mi nomiĝas – „mani sauc”),187.3
+489,aperi,verb,parādīties,186.7
+490,ĝusta,adjective,"pareizs, īstais",186.7
+491,super,preposition,virs,186.4
+492,malfrui,verb,"kavēties, nokavēt",185.5
+493,fiŝo,noun,zivs,185.4
+494,supozi,verb,"pieņemt, domāt (ka tā ir)",184.7
+495,haro,noun,mats (haroj – „mati”),184.5
+496,leĝo,noun,likums (valsts likums),184.3
+497,ĝoji,verb,priecāties,184.0
+498,fakto,noun,fakts,183.7
+499,ĉeesti,verb,būt klāt,183.0
+500,kuŝi,verb,gulēt (būt guļus),182.6
+501,imagi,verb,"iedomāties, iztēloties",182.5
+502,daŭre,adverb,"pastāvīgi, nepārtraukti",181.3
+503,pravi,verb,būt taisnībai (mi pravas – „man ir taisnība”),181.1
+504,kisi,verb,skūpstīt,180.7
+505,oficejo,noun,birojs,180.2
+506,ŝategi,verb,ļoti patikt (mi ŝategas – „man ļoti patīk”),180.2
+507,ulo,noun,"tips, cilvēks (sarunvalodā)",179.9
+508,amikino,noun,draudzene,179.7
+509,bildo,noun,"attēls, bilde",179.5
+510,lernanto,noun,"skolēns, audzēknis",179.0
+511,tridek,numeral,trīsdesmit,179.0
+512,biciklo,noun,velosipēds,178.0
+513,malsana,adjective,slims,177.8
+514,korpo,noun,ķermenis,177.7
+515,nokte,adverb,naktī,177.7
+516,plura,adjective,vairāki (parasti daudzskaitlī: pluraj),177.5
+517,ŝuo,noun,kurpe,176.6
+518,konsilo,noun,padoms,176.5
+519,kialo,noun,iemesls,176.3
+520,reĝo,noun,karalis,175.9
+521,sento,noun,"sajūta, jūtas",175.9
+522,monto,noun,kalns,175.6
+523,almenaŭ,adverb,vismaz,175.3
+524,apenaŭ,adverb,"tik tikko, knapi; tiklīdz",175.3
+525,pasinta,adjective,pagājušais,175.3
+526,precize,adverb,precīzi,175.3
+527,nu,particle,nu,175.1
+528,simili,verb,"līdzināties, būt līdzīgam",174.9
+529,voĉo,noun,balss,174.4
+530,voki,verb,"saukt, pasaukt",174.2
+531,suferi,verb,ciest,174.1
+532,fino,noun,beigas,173.9
+533,ŝlosilo,noun,atslēga,173.5
+534,komenciĝi,verb,sākties,173.4
+535,sukceso,noun,"panākumi, izdošanās",173.4
+536,rifuzi,verb,"atteikties (ko darīt), noraidīt",173.2
+537,laca,adjective,noguris,173.0
+538,glaso,noun,glāze,172.5
+539,eta,adjective,"sīks, maziņš",171.8
+540,konstrui,verb,"būvēt, celt",171.8
+541,preta,adjective,gatavs,171.3
+542,verki,verb,"sacerēt, rakstīt (darbu)",170.8
+543,alvoki,verb,"pasaukt, aicināt",170.4
+544,kuiri,verb,"gatavot (ēst), vārīt",170.3
+545,dudek,numeral,divdesmit,170.1
+546,temo,noun,"temats, tēma",169.2
+547,libera,adjective,brīvs,168.6
+548,prepari,verb,"sagatavot, gatavot",168.4
+549,solvi,verb,"atrisināt, risināt",167.5
+550,flugi,verb,lidot,167.4
+551,pluvo,noun,lietus,167.2
+552,hejmo,noun,mājas (kur cilvēks dzīvo),166.3
+553,rezulto,noun,rezultāts,166.2
+554,ŝipo,noun,kuģis,166.0
+555,rakonto,noun,stāsts,165.8
+556,telefono,noun,"tālrunis, telefons",165.3
+557,ŝanco,noun,"izredzes, iespēja",164.3
+558,rompi,verb,"lauzt, salauzt",163.4
+559,ŝteli,verb,zagt,162.4
+560,aĝo,noun,vecums,162.0
+561,malantaŭ,preposition,aiz,161.5
+562,feliĉo,noun,laime,161.4
+563,eviti,verb,izvairīties,161.0
+564,konstruaĵo,noun,"ēka, celtne",161.0
+565,seĝo,noun,krēsls,160.7
+566,ekscii,verb,uzzināt,160.3
+567,ĵeti,verb,"mest, sviest",160.2
+568,biero,noun,alus,159.5
+569,purigi,verb,tīrīt,159.5
+570,subite,adverb,pēkšņi,159.0
+571,malamiko,noun,ienaidnieks,158.8
+572,postuli,verb,"prasīt, pieprasīt",158.6
+573,preti,verb,būt gatavam,158.4
+574,vento,noun,vējš,158.3
+575,kanto,noun,dziesma,157.8
+576,prezo,noun,cena,157.8
+577,dolaro,noun,dolārs,157.1
+578,des,particle,"jo (otrā daļa: ju pli … des pli – „jo vairāk …, jo vairāk”)",156.9
+579,sano,noun,veselība,156.9
+580,ŝajne,adverb,"šķiet, acīmredzot",156.7
+581,sinjorino,noun,kundze,156.7
+582,kuko,noun,kūka,156.6
+583,forto,noun,spēks,156.0
+584,vortaro,noun,vārdnīca,156.0
+585,hotelo,noun,viesnīca,155.9
+586,decido,noun,lēmums,155.5
+587,ĝeni,verb,traucēt,155.5
+588,rezigni,verb,"atteikties (no kaut kā), atmest",155.4
+589,fine,adverb,"beigās, beidzot",155.2
+590,frukto,noun,auglis,154.7
+591,panjo,noun,"mamma, māmiņa",154.0
+592,danci,verb,dejot,153.8
+593,simpla,adjective,vienkāršs,153.8
+594,duono,noun,puse (viena no divām daļām),152.3
+595,proponi,verb,"piedāvāt, ierosināt",152.3
+596,scivoli,verb,"gribēt zināt, būt ziņkārīgam",151.9
+597,koloro,noun,krāsa,151.6
+598,malsano,noun,slimība,151.6
+599,varma,adjective,silts,151.6
+600,reiri,verb,iet atpakaļ,151.2
+601,kelkfoje,adverb,"dažreiz, reizēm",151.1
+602,bebo,noun,"zīdainis, mazulis",150.9
+603,pripensi,verb,"pārdomāt, apdomāt",150.4
+604,aĵo,noun,"lieta, priekšmets",150.2
+605,piedo,noun,pēda,150.2
+606,nepre,adverb,"noteikti, katrā ziņā",150.0
+607,bedaŭrinde,adverb,diemžēl,149.9
+608,folio,noun,lapa,149.9
+609,regulo,noun,"noteikums, likums",149.7
+610,ses,numeral,seši,149.7
+611,estonteco,noun,nākotne,149.5
+612,farita,adjective,"izdarīts, izgatavots",149.5
+613,okupata,adjective,aizņemts (ar darbu),149.4
+614,ovo,noun,ola,149.4
+615,projekto,noun,projekts,149.2
+616,starigi,verb,"nostatīt stāvus, uzcelt",148.8
+617,ŝatata,adjective,"iecienīts, mīļākais",148.7
+618,aldoni,verb,"pievienot, pielikt",148.5
+619,fama,adjective,slavens,148.0
+620,prezenti,verb,"iepazīstināt (ar), parādīt",148.0
+621,aĝa,adjective,… gadus vecs; gados vecs,147.6
+622,fajro,noun,uguns,147.3
+623,bonega,adjective,"lielisks, teicams",147.1
+624,kristnasko,noun,Ziemassvētki,147.0
+625,halti,verb,apstāties,146.6
+626,bruna,adjective,brūns,145.8
+627,posedi,verb,būt īpašniekam (mi posedas – „man pieder”),145.8
+628,diferenco,noun,"atšķirība, starpība",145.4
+629,ia,correlative,kaut kāds,145.2
+630,penso,noun,doma,144.7
+631,promeni,verb,pastaigāties,144.7
+632,krei,verb,radīt,144.4
+633,erari,verb,kļūdīties,144.2
+634,animo,noun,dvēsele,143.9
+635,danki,verb,pateikties,143.7
+636,najbaro,noun,kaimiņš,142.8
+637,ŝanĝiĝi,verb,mainīties,142.5
+638,flanko,noun,"puse, sāns",142.3
+639,malbone,adverb,slikti,142.0
+640,propono,noun,"priekšlikums, piedāvājums",142.0
+641,trakti,verb,izturēties (pret); aplūkot (tematu),141.8
+642,neĝo,noun,sniegs,141.1
+643,malvarma,adjective,auksts,140.8
+644,usona,adjective,"ASV, amerikāņu (no ASV)",140.3
+645,ju,particle,"jo (pirmā daļa: ju pli … des pli – „jo vairāk …, jo vairāk”)",139.2
+646,vilaĝo,noun,ciems,139.1
+647,enlitiĝi,verb,"iet gulēt, likties gultā",138.9
+648,edziĝi,verb,apprecēties (par vīrieti),138.7
+649,ellitiĝi,verb,piecelties (no gultas),138.7
+650,proksime,adverb,"tuvu, netālu",138.6
+651,registaro,noun,valdība,138.6
+652,insulo,noun,sala,138.4
+653,rajto,noun,tiesības,138.2
+654,prefere,adverb,"labāk, drīzāk",137.7
+655,aviadilo,noun,lidmašīna,137.2
+656,boni,verb,būt labam,137.2
+657,ĉapelo,noun,"platmale, cepure (ar malām)",136.7
+658,malmulta,adjective,maz (pie lietvārda),136.3
+659,emi,verb,būt tieksmei (ko darīt),136.2
+660,valori,verb,būt vērtam,136.2
+661,inviti,verb,"ielūgt, uzaicināt",136.0
+662,ĉemizo,noun,krekls,135.8
+663,anstataŭ,preposition,(kā) vietā,135.5
+664,konfesi,verb,atzīties,135.5
+665,malaperi,verb,"pazust, izzust",135.5
+666,klaso,noun,klase,135.1
+667,facila,adjective,viegls (nav grūts),135.0
+668,ĉina,adjective,"ķīniešu, Ķīnas",134.6
+669,robo,noun,kleita,134.6
+670,vesto,noun,apģērbs,134.4
+671,stiri,verb,"stūrēt, vadīt",134.3
+672,terura,adjective,"briesmīgs, šausmīgs",134.1
+673,tuŝi,verb,pieskarties,133.8
+674,diskuti,verb,"apspriest, diskutēt",133.2
+675,afabla,adjective,laipns,133.1
+676,sufiĉi,verb,pietikt,132.9
+677,interesi,verb,interesēt,132.2
+678,romano,noun,romāns,132.2
+679,nuntempe,adverb,"mūsdienās, pašlaik",132.0
+680,proksima,adjective,tuvs,132.0
+681,malsama,adjective,"atšķirīgs, dažāds",131.7
+682,okazo,noun,"gadījums, izdevība",131.5
+683,stelo,noun,zvaigzne,131.4
+684,danĝera,adjective,bīstams,131.2
+685,viando,noun,gaļa,131.0
+686,kuirejo,noun,virtuve,130.8
+687,savi,verb,"glābt, izglābt",130.8
+688,horloĝo,noun,pulkstenis,130.7
+689,malŝati,verb,nepatikt (mi malŝatas – „man nepatīk”),130.3
+690,proksimume,adverb,"apmēram, aptuveni",130.3
+691,relative,adverb,"relatīvi, samērā",130.3
+692,ekiri,verb,doties ceļā,129.8
+693,mateno,noun,rīts,129.3
+694,paco,noun,miers,129.3
+695,vespermanĝo,noun,vakariņas,129.3
+696,ĉie,correlative,visur,129.1
+697,espero,noun,cerība,128.8
+698,kastelo,noun,pils,128.8
+699,naturo,noun,daba,128.6
+700,nombro,noun,"skaitlis, skaits",128.6
+701,sekreto,noun,noslēpums,128.1
+702,kampo,noun,"lauks, tīrums",127.9
+703,konsisti,verb,sastāvēt (no),127.9
+704,malfermita,adjective,atvērts,127.8
+705,inteligenta,adjective,"gudrs, inteliģents",127.6
+706,celi,verb,"mērķēt, tēmēt; tiekties (uz)",127.4
+707,dento,noun,zobs,127.2
+708,vestaĵo,noun,apģērba gabals,127.2
+709,luno,noun,mēness,126.7
+710,leciono,noun,"nodarbība, mācību stunda",126.2
+711,malmulte,adverb,maz (pie darbības vārda),126.0
+712,situi,verb,atrasties (kādā vietā),126.0
+713,aero,noun,gaiss,125.7
+714,doloro,noun,sāpes,125.7
+715,forigi,verb,"aizvākt, likvidēt",125.7
+716,brako,noun,roka (no pleca līdz plaukstai),125.5
+717,arto,noun,māksla,125.4
+718,neniel,correlative,"nekādi, nekādā veidā",125.2
+719,avo,noun,vectēvs,124.5
+720,mesaĝo,noun,"ziņa, vēstījums",124.5
+721,plani,verb,plānot,124.3
+722,aĝi,verb,būt … gadus vecam (mi aĝas 20 jarojn – „man ir 20 gadu”),124.1
+723,informo,noun,"informācija, ziņa",124.1
+724,vespero,noun,vakars,124.1
+725,religio,noun,reliģija,124.0
+726,kutimi,verb,"mēgt, būt pieradušam (mi kutimas – „es mēdzu”)",123.6
+727,ree,adverb,"atkal, vēlreiz (sal. re-)",123.6
+728,flava,adjective,dzeltens,123.3
+729,ago,noun,"rīcība, darbība",123.1
+730,universitato,noun,universitāte,122.9
+731,plezuro,noun,"bauda, patika",122.6
+732,rusa,adjective,"krievu, Krievijas",122.4
+733,sako,noun,"maiss, soma",122.4
+734,revo,noun,"sapnis, sapņojums (nomodā)",121.9
+735,daŭrigi,verb,turpināt,121.7
+736,manĝo,noun,"ēdienreize, maltīte",121.7
+737,biblioteko,noun,bibliotēka,121.6
+738,foje,adverb,"reiz, dažkārt",121.6
+739,interesiĝi,verb,interesēties,121.6
+740,onklo,noun,"tēvocis, onkulis",121.6
+741,mallonga,adjective,īss,121.4
+742,nutraĵo,noun,"barība, uzturs",121.4
+743,fremda,adjective,svešs,121.2
+744,ripari,verb,"salabot, remontēt",120.9
+745,sperto,noun,pieredze,120.5
+746,taso,noun,tase,120.2
+747,ŝajnigi,verb,"izlikties, tēlot",120.0
+748,konduti,verb,uzvesties,119.7
+749,soni,verb,skanēt,119.7
+750,rapidi,verb,steigties,119.5
+751,konservi,verb,"glabāt, saglabāt",119.2
+752,tria,adjective,trešais,119.2
+753,rilato,noun,"attiecības, saistība",119.0
+754,malkovri,verb,atklāt,118.8
+755,vekiĝi,verb,pamosties,118.7
+756,amuza,adjective,"uzjautrinošs, smieklīgs",118.1
+757,pardono,noun,piedošana,117.6
+758,elteni,verb,izturēt,117.5
+759,diversa,adjective,dažāds,117.3
+760,lago,noun,ezers,117.3
+761,partopreni,verb,piedalīties,117.1
+762,koleri,verb,dusmoties,116.9
+763,saĝa,adjective,"gudrs, prātīgs",116.8
+764,dika,adjective,"biezs, resns",116.4
+765,cent,numeral,"simts, simt",116.3
+766,teamo,noun,komanda,116.1
+767,kunveno,noun,"sanāksme, sapulce",115.9
+768,agrabla,adjective,patīkams,115.7
+769,butiko,noun,veikals,115.7
+770,konduto,noun,uzvedība,115.7
+771,eblo,noun,iespēja,115.2
+772,scio,noun,zināšanas,115.2
+773,konsili,verb,"ieteikt, dot padomu",115.1
+774,multekosta,adjective,dārgs (par cenu),115.1
+775,danĝero,noun,briesmas,114.9
+776,pura,adjective,tīrs,114.7
+777,bruo,noun,troksnis,114.5
+778,esprimi,verb,"izteikt, izpaust",114.5
+779,timo,noun,bailes,114.5
+780,deziro,noun,vēlēšanās,114.4
+781,planedo,noun,planēta,114.4
+782,ĉefurbo,noun,galvaspilsēta,114.2
+783,kalkuli,verb,"rēķināt, skaitīt",114.2
+784,mortinta,adjective,miris,114.2
+785,malofte,adverb,reti,114.0
+786,silenti,verb,klusēt,114.0
+787,taŭgi,verb,"derēt, būt piemērotam",113.9
+788,buŝo,noun,mute,113.5
+789,malrapide,adverb,"lēnām, lēni",113.5
+790,dolori,verb,sāpēt,113.3
+791,hejmtasko,noun,mājasdarbs,113.3
+792,estro,noun,"vadītājs, priekšnieks",113.0
+793,renkontiĝi,verb,satikties,113.0
+794,rozo,noun,roze,112.8
+795,orelo,noun,auss,112.7
+796,konata,adjective,pazīstams,112.1
+797,grupo,noun,grupa,112.0
+798,kioma,adjective,kurš pēc kārtas (kioma horo – „cik ir pulkstenis”),112.0
+799,solvo,noun,"risinājums, atrisinājums",112.0
+800,somero,noun,vasara,112.0
+801,ŝerco,noun,joks,111.8
+802,hispana,adjective,"spāņu, Spānijas",111.5
+803,sep,numeral,septiņi,111.3
+804,posteno,noun,"amats, postenis",111.1
+805,sciigi,verb,"paziņot, informēt",111.1
+806,freneza,adjective,"traks, ārprātīgs",110.9
+807,plendi,verb,sūdzēties,110.9
+808,kontroli,verb,"pārbaudīt, kontrolēt",110.4
+809,junulo,noun,"jaunietis, jauneklis",110.1
+810,prezidanto,noun,"prezidents, priekšsēdētājs",110.1
+811,ferio,noun,"brīvdiena; atvaļinājums, brīvlaiks (ferioj)",109.7
+812,kontenta,adjective,apmierināts,109.1
+813,mensogo,noun,meli,109.1
+814,ie,correlative,kaut kur,108.7
+815,neniom,correlative,"necik, nemaz",108.7
+816,stacidomo,noun,dzelzceļa stacija,108.7
+817,ŝtono,noun,akmens,108.7
+818,surmeti,verb,"uzvilkt, uzlikt",108.7
+819,gazeto,noun,"laikraksts, žurnāls",108.5
+820,kruro,noun,kāja (ne tikai pēda),108.5
+821,medikamento,noun,"zāles, medikaments",108.5
+822,malgraŭ,preposition,par spīti (kam),108.4
+823,ĉarma,adjective,"burvīgs, šarmants",107.9
+824,maljunulo,noun,"vecs vīrs, sirmgalvis",107.9
+825,bati,verb,sist,107.7
+826,france,adverb,"franciski, franču valodā",107.7
+827,avino,noun,vecmāmiņa,107.3
+828,jarcento,noun,gadsimts,107.2
+829,levi,verb,"celt, pacelt",107.2
+830,gasto,noun,"viesis, ciemiņš",107.0
+831,meriti,verb,būt pelnījušam,107.0
+832,aliulo,noun,kāds cits,106.8
+833,komenco,noun,sākums,106.8
+834,malfacili,verb,būt grūtam,106.8
+835,belega,adjective,"brīnumskaists, ļoti skaists",106.7
+836,paĉjo,noun,tētis,106.7
+837,posttagmeze,adverb,pēcpusdienā,106.7
+838,edziniĝi,verb,apprecēties (par sievieti),106.5
+839,tranĉilo,noun,nazis,106.5
+840,dependi,verb,būt atkarīgam (no),106.3
+841,menso,noun,prāts,106.3
+842,botelo,noun,pudele,106.0
+843,donaci,verb,dāvināt,106.0
+844,fojfoje,adverb,"retumis, laiku pa laikam",106.0
+845,koramikino,noun,draudzene (mīļotā),106.0
+846,griza,adjective,pelēks,105.8
+847,konscii,verb,apzināties,105.5
+848,ponto,noun,tilts,105.3
+849,rekoni,verb,"atpazīt, pazīt",105.3
+850,batali,verb,cīnīties,104.9
+851,disponi,verb,būt rīcībā (mi disponas – „manā rīcībā ir”),104.9
+852,malsanulejo,noun,slimnīca,104.9
+853,formo,noun,"forma, veidols",104.8
+854,ene,adverb,"iekšā, iekšpusē",104.3
+855,drinki,verb,dzert (alkoholu),103.9
+856,enhavi,verb,saturēt,103.7
+857,klopodi,verb,"pūlēties, censties",103.7
+858,veri,verb,būt patiesam,103.7
+859,ĝustatempe,adverb,"laikus, īstajā laikā",103.6
+860,eskapi,verb,"izbēgt, aizbēgt",103.4
+861,krii,verb,kliegt,103.4
+862,kaŭzo,noun,cēlonis,103.1
+863,ordo,noun,kārtība,103.1
+864,supo,noun,zupa,103.1
+865,okupita,adjective,aizņemts (par vietu),102.9
+866,enamiĝi,verb,iemīlēties,102.7
+867,forte,adverb,stipri,102.7
+868,politiko,noun,politika,102.7
+869,bongusta,adjective,garšīgs,102.4
+870,televido,noun,televīzija,102.4
+871,entrepreno,noun,"pasākums, uzņēmums",102.0
+872,peco,noun,gabals,102.0
+873,turni,verb,"griezt, pagriezt",102.0
+874,klare,adverb,skaidri,101.9
+875,mirinda,adjective,"brīnišķīgs, apbrīnojams",101.7
+876,marŝi,verb,"soļot, maršēt",101.3
+877,rideti,verb,smaidīt,101.3
+878,ĉefa,adjective,galvenais,101.0
+879,fermita,adjective,"aizvērts, slēgts",101.0
+880,observi,verb,novērot,100.8
+881,papero,noun,papīrs,100.8
+882,ties,correlative,"tā, tās (kam kaut kas pieder)",100.8
+883,sonĝo,noun,sapnis (miegā),100.5
+884,teksto,noun,teksts,100.5
+885,demeti,verb,"novilkt, noņemt",100.3
+886,akompani,verb,pavadīt (kādu),100.1
+887,antikva,adjective,"sens, antīks",100.1
+888,aserti,verb,apgalvot,100.1
+889,ŝtato,noun,valsts; štats (ASV u. c.),99.8
+890,elekto,noun,izvēle; vēlēšanas,99.6
+891,ĝojo,noun,prieks,99.6
+892,maltrafi,verb,"netrāpīt; nokavēt, palaist garām",99.6
+893,ok,numeral,astoņi,99.6
+894,traduko,noun,tulkojums,99.6
+895,rimedo,noun,līdzeklis,99.1
+896,ripozi,verb,atpūsties,98.9
+897,malriĉa,adjective,nabadzīgs,98.8
+898,rapida,adjective,ātrs,98.8
+899,regiono,noun,"reģions, apgabals",98.6
+900,banko,noun,banka,97.9
+901,lundo,noun,pirmdiena,97.9
+902,kutimo,noun,"ieradums, paraža",97.6
+903,malsati,verb,būt izsalkušam,97.4
+904,scienco,noun,zinātne,97.2
+905,sekva,adjective,"nākamais, turpmākais",96.5
+906,subteni,verb,"atbalstīt, balstīt",96.4
+907,preĝejo,noun,baznīca,95.7
+908,sistemo,noun,sistēma,95.7
+909,superi,verb,"pārspēt, pārsniegt",95.7
+910,konvinki,verb,pārliecināt,95.5
+911,malproksime,adverb,tālu,95.5
+912,vintro,noun,ziema,95.3
+913,saluto,noun,sveiciens,95.2
+914,miliono,noun,miljons,95.0
+915,matematiko,noun,matemātika,94.8
+916,soldato,noun,karavīrs,94.8
+917,firmao,noun,"firma, uzņēmums",94.7
+918,frapi,verb,"sist, klauvēt",94.7
+919,grandega,adjective,milzīgs,94.7
+920,kompreneble,adverb,protams,94.7
+921,kulturo,noun,kultūra,94.7
+922,mendi,verb,pasūtīt,94.7
+923,supre,adverb,augšā,94.7
+924,kapablo,noun,"spēja, prasme",94.5
+925,raporto,noun,"ziņojums, pārskats",94.3
+926,veki,verb,modināt,94.3
+927,komuna,adjective,"kopīgs, kopējs",94.1
+928,okulvitro,noun,brilles (parasti daudzskaitlī: okulvitroj),94.1
+929,loĝejo,noun,"dzīvoklis, mājoklis",94.0
+930,kara,adjective,"mīļš, dārgs",93.8
+931,paŝo,noun,solis,93.8
+932,sango,noun,asinis,93.8
+933,sorto,noun,liktenis,93.8
+934,homaro,noun,cilvēce,93.6
+935,malhelpi,verb,"kavēt, traucēt",93.6
+936,bileto,noun,biļete,93.1
+937,kinejo,noun,kinoteātris,92.8
+938,eksterlande,adverb,ārzemēs,92.6
+939,sperti,verb,"piedzīvot, pieredzēt",92.6
+940,memoro,noun,atmiņa,92.4
+941,nutri,verb,barot,92.4
+942,serioza,adjective,nopietns,92.4
+943,artikolo,noun,raksts (avīzē); artikuls,92.3
+944,hararo,noun,mati (uz galvas),92.3
+945,kolekti,verb,"vākt, krāt",91.9
+946,libereco,noun,brīvība,91.9
+947,trans,preposition,"viņpus, otrpus; pāri",91.9
+948,mantelo,noun,mētelis,91.7
+949,sukero,noun,cukurs,91.7
+950,samtempe,adverb,"vienlaikus, reizē",91.6
+951,nubo,noun,mākonis,91.2
+952,internacia,adjective,starptautisks,91.1
+953,koncerne,adverb,attiecībā uz,91.1
+954,perfekta,adjective,"nevainojams, perfekts",91.1
+955,sidiĝi,verb,apsēsties,91.1
+956,utili,verb,"noderēt, būt noderīgam",91.1
+957,parolado,noun,"runa, uzruna",90.9
+958,tagmanĝo,noun,pusdienas,90.9
+959,malplena,adjective,tukšs,90.7
+960,rigardo,noun,skatiens,90.7
+961,freŝa,adjective,svaigs,90.5
+962,premi,verb,spiest,90.5
+963,devo,noun,pienākums,90.2
+964,haltigi,verb,apturēt,90.2
+965,malsukcesi,verb,"ciest neveiksmi, neizdoties",90.2
+966,krimo,noun,noziegums,90.0
+967,manko,noun,trūkums,90.0
+968,adreso,noun,adrese,89.9
+969,socio,noun,sabiedrība,89.9
+970,sesa,adjective,sestais,89.7
+971,trompi,verb,"krāpt, mānīt",89.7
+972,ĵurnalo,noun,"avīze, dienas laikraksts",89.5
+973,promeso,noun,solījums,89.5
+974,malsani,verb,"slimot, būt slimam",89.3
+975,nazo,noun,deguns,89.3
+976,utila,adjective,"noderīgs, derīgs",89.3
+977,itala,adjective,"itāļu, Itālijas",89.0
+978,stacio,noun,stacija,89.0
+979,fieri,verb,lepoties,88.7
+980,kurso,noun,kurss,88.5
+981,armilo,noun,ierocis,88.3
+982,prizorgi,verb,"aprūpēt, rūpēties (par)",88.1
+983,advokato,noun,advokāts,88.0
+984,flughaveno,noun,lidosta,88.0
+985,numero,noun,numurs,88.0
+986,dubi,verb,šaubīties,87.8
+987,plenigi,verb,piepildīt,87.8
+988,verko,noun,"darbs (literārs vai mākslas), sacerējums",87.8
+989,eŭropa,adjective,"Eiropas, eiropiešu",87.5
+990,tagmanĝi,verb,pusdienot,87.5
+991,antaŭa,adjective,"iepriekšējais, agrākais",87.1
+992,maltrankviliĝi,verb,"satraukties, kļūt nemierīgam",87.1
+993,protekti,verb,"aizsargāt, sargāt",87.1
+994,redoni,verb,atdot,87.1
+995,malfacilaĵo,noun,"grūtība, sarežģījums",86.8
+996,natura,adjective,"dabisks, dabas",86.8
+997,necesa,adjective,"nepieciešams, vajadzīgs",86.8
+998,taŭga,adjective,"piemērots, derīgs",86.6
+999,malbono,noun,ļaunums,86.4
+1000,fingro,noun,pirksts,86.3

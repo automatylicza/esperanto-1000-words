@@ -24,7 +24,7 @@ ili	they, them
 ĝi	it
 sia	his/her/its/their own
 pri	about, concerning
-fari	to do
+fari	to do, to make
 kio	what
 via	your, yours
 diri	to say, to tell
@@ -106,7 +106,7 @@ nenio	nothing
 hodiaŭ	today
 tro	too, too much
 ankaŭ	also, too
-plu	further, any more
+plu	further, any more (ne plu: no longer)
 helpi	to help
 aĉeti	to buy
 resti	to remain, stay
@@ -156,7 +156,7 @@ problemo	problem, trouble
 viro	man
 hundo	dog
 kia	what kind of
-eble	possibly
+eble	maybe, possibly
 lasi	to let, to leave
 koni	to know (a person or place)
 tia	such, that kind of
@@ -200,7 +200,7 @@ nomo	name
 aspekti	to look, to appear
 demando	question
 kato	cat
-iĝi	to become
+iĝi	to become (cf. -iĝ-)
 viziti	to visit
 kapabli	to be capable of, to be able to
 perdi	to lose
@@ -216,12 +216,12 @@ dormi	to sleep
 longe	for a long time, long
 pordo	door, gate
 knabo	boy
-ĉesi	to stop, to cease
+ĉesi	to cease, to stop (doing something)
 plaĉi	to please, to be liked by
 frato	brother
 esperi	to hope
 okulo	eye
-komenci	to begin, to start
+komenci	to begin, to start (something)
 mano	hand
 vero	truth
 tiam	then, at that time
@@ -243,7 +243,7 @@ vojo	way, road
 meti	to put
 montri	to show
 baldaŭ	soon
-denove	again
+denove	again, once more
 juna	young
 lasta	last
 memori	to remember
@@ -254,7 +254,7 @@ feliĉa	happy
 eraro	mistake, error
 amo	love
 tra	through
-letero	letter
+letero	letter (mail)
 atingi	to reach, to attain
 troviĝi	to be found
 aŭskulti	to listen
@@ -273,13 +273,13 @@ vespere	in the evening
 semajno	week
 propra	own
 certe	certainly, surely
-fojo	time, occasion
+fojo	time (as in three times), occasion
 sama	same
 vera	true
 poste	afterwards, later
 sub	under, below
 familio	family
-fariĝi	to become
+fariĝi	to become, to turn into
 frue	early
 esperanto	Esperanto (the language)
 ĵus	just now
@@ -288,7 +288,7 @@ sidi	to sit
 pagi	to pay
 eniri	to enter
 alta	high, tall
-ŝanĝi	to change
+ŝanĝi	to change (something)
 kafo	coffee
 kvin	five
 kuracisto	doctor
@@ -303,10 +303,10 @@ gravi	to matter, to be important
 tamen	however, nevertheless
 ĉirkaŭ	around, about
 filmo	film, movie
-malnova	old
+malnova	old (of things)
 trajno	train
 rakonti	to tell (a story)
-forlasi	to leave, to abandon
+forlasi	to leave (someone, something), to abandon
 koro	heart
 akcepti	to accept
 tero	earth, ground
@@ -336,7 +336,7 @@ floro	flower
 teni	to hold, to keep
 kune	together
 instrui	to teach
-fini	to end, finish
+fini	to finish, to end (something)
 konsideri	to consider
 gajni	to earn, to win
 filino	daughter
@@ -357,10 +357,10 @@ agi	to act, do something
 historio	history
 ĉielo	sky, heaven
 zorgi	to worry, to care
-finfine	at last, finally
+finfine	at last, at long last
 signifi	to mean
 iomete	a little
-manĝaĵo	food
+manĝaĵo	food (something to eat)
 fali	to fall
 sekvi	to follow
 ege	extremely
@@ -383,7 +383,7 @@ surhavi	to have on, wear
 suno	sun
 naskiĝi	to be born
 elekti	to choose, elect
-plia	further, additional
+plia	additional, further
 kapti	to catch
 malfacila	difficult, hard
 arbaro	forest
@@ -401,7 +401,7 @@ germana	German
 pluvi	to rain
 edzo	husband
 maljuna	old (of people)
-mensogi	to lie
+mensogi	to lie (not tell the truth)
 celo	goal, aim, purpose
 konsenti	to agree
 permesi	to allow, to permit
@@ -413,7 +413,7 @@ vendi	to sell
 kvar	four
 komputilo	computer
 certa	certain, sure
-plori	to cry, weep, mourn
+plori	to cry, to weep
 vino	wine
 ekstere	outside
 novaĵo	news item, novelty
@@ -442,7 +442,7 @@ riĉa	rich
 kaŝi	to hide
 ho	oh
 pomo	apple
-malami	to hate, dislike
+malami	to hate
 lavi	to wash
 maro	sea
 donaco	gift, present
@@ -460,7 +460,7 @@ skatolo	box, container
 fumi	to smoke
 rimarki	to notice
 traduki	to translate
-venki	to conquer
+venki	to defeat, to conquer
 foto	photo
 popolo	people (a nation)
 restoracio	restaurant
@@ -476,7 +476,7 @@ spekti	to watch (a show)
 vojaĝo	journey, trip
 regi	to rule
 multo	a large amount, many
-trafi	to hit, to strike
+trafi	to hit (a target), to strike
 kaŭzi	to cause
 ridi	to laugh
 unue	first, firstly
@@ -536,7 +536,7 @@ sukceso	success
 rifuzi	to refuse
 laca	tired
 glaso	drinking glass
-eta	small, little
+eta	little, tiny
 konstrui	to build
 preta	ready
 verki	to write (a work), to compose
@@ -575,7 +575,7 @@ vento	wind
 kanto	song
 prezo	price
 dolaro	dollar
-des	the (in ju pli … des pli: the more … the more)
+des	the (second part of ju pli … des pli: the more … the more)
 sano	health
 ŝajne	apparently, seemingly
 sinjorino	Mrs, madam, lady
@@ -610,7 +610,7 @@ regulo	rule
 ses	six
 estonteco	future
 farita	done, made
-okupata	busy
+okupata	busy (with something)
 ovo	egg
 projekto	project, plan
 starigi	to set up, to put upright
@@ -618,7 +618,7 @@ starigi	to set up, to put upright
 aldoni	to add
 fama	famous
 prezenti	to present, to perform
-aĝa	old, aged
+aĝa	aged, … years old
 fajro	fire
 bonega	excellent, great
 kristnasko	Christmas
@@ -642,7 +642,7 @@ trakti	to treat, to deal with
 neĝo	snow
 malvarma	cold
 usona	American (of the USA)
-ju	the (in ju pli … des pli: the more … the more)
+ju	the (first part of ju pli … des pli: the more … the more)
 vilaĝo	village
 enlitiĝi	to go to bed
 edziĝi	to marry (of a man)
@@ -667,7 +667,7 @@ klaso	class
 facila	easy, simple
 ĉina	Chinese
 robo	dress
-vesto	garment
+vesto	clothing, garment
 stiri	to steer
 terura	terrible
 tuŝi	to touch
@@ -679,7 +679,7 @@ romano	novel
 nuntempe	nowadays
 proksima	near, close
 malsama	different
-okazo	occasion, chance
+okazo	occasion, case
 stelo	star
 danĝera	dangerous
 viando	meat
@@ -705,7 +705,7 @@ malfermita	open, opened
 inteligenta	intelligent
 celi	to aim at
 dento	tooth
-vestaĵo	garment, piece of clothing
+vestaĵo	piece of clothing, garment
 luno	moon
 leciono	lesson
 malmulte	little, not much
@@ -724,14 +724,14 @@ informo	piece of information
 vespero	evening
 religio	religion
 kutimi	to be in the habit of
-ree	again
+ree	again (cf. re-)
 flava	yellow
 ago	act, action
 universitato	university
 plezuro	pleasure
 rusa	Russian
 sako	bag, sack
-revo	dream
+revo	dream (wish, daydream)
 daŭrigi	to continue (something)
 manĝo	meal
 biblioteko	library
@@ -739,7 +739,7 @@ foje	once, on one occasion
 interesiĝi	to be interested
 onklo	uncle
 mallonga	short
-nutraĵo	food
+nutraĵo	food, nourishment
 fremda	foreign, strange
 ripari	to repair, fix
 sperto	experience
@@ -822,7 +822,7 @@ medikamento	medicine
 malgraŭ	despite, in spite of
 ĉarma	charming
 maljunulo	old man
-bati	to hit, to beat
+bati	to beat, to hit
 france	in French
 avino	grandmother
 jarcento	century
@@ -852,7 +852,7 @@ disponi	to have at one's disposal
 malsanulejo	hospital
 formo	form, shape
 ene	inside, within
-drinki	to drink
+drinki	to drink (alcohol)
 enhavi	to contain, include
 klopodi	to strive, to make an effort
 veri	to be true
@@ -860,9 +860,9 @@ veri	to be true
 eskapi	to escape
 krii	to shout, to cry out
 kaŭzo	cause
-ordo	order
+ordo	order (tidiness, arrangement)
 supo	soup
-okupita	busy
+okupita	occupied, taken (seat); busy
 enamiĝi	to fall in love
 forte	strongly
 politiko	politics
@@ -880,13 +880,13 @@ fermita	closed
 observi	to observe
 papero	paper
 ties	that one's, of that
-sonĝo	dream
+sonĝo	dream (in sleep)
 teksto	text
 demeti	to take off, to put down
 akompani	to accompany
 antikva	ancient
 aserti	to assert, to claim
-ŝtato	state
+ŝtato	state (country)
 elekto	choice, election
 ĝojo	joy
 maltrafi	to miss
@@ -919,7 +919,7 @@ frapi	to hit, to knock
 grandega	huge
 kompreneble	of course, naturally
 kulturo	culture
-mendi	to order
+mendi	to order (goods, food)
 supre	above, up
 kapablo	ability
 raporto	report
@@ -969,7 +969,7 @@ adreso	address
 socio	society
 sesa	sixth
 trompi	to deceive, cheat
-ĵurnalo	newspaper
+ĵurnalo	newspaper (daily)
 promeso	promise
 malsani	to be sick
 nazo	nose

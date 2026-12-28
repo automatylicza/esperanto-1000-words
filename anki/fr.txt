@@ -20,8 +20,8 @@ povi	pouvoir
 kiu	qui, lequel, quel
 havi	avoir
 ili	ils, elles
-ĉi	ci, ici (comme dans *tiu ĉi*)
-ĝi	il, elle (chose, animal)
+ĉi	ci, ici (comme dans tiu ĉi)
+ĝi	il, elle (chose ou animal)
 sia	son, sa, leur (propre)
 pri	au sujet de, sur
 fari	faire
@@ -56,7 +56,7 @@ homo	être humain, personne
 per	au moyen de, avec
 bona	bon
 unu	un
-je	préposition générale (*je la tria* : à trois heures)
+je	préposition générale (je la tria : à trois heures)
 nia	notre, nos
 veni	venir
 dum	pendant, pendant que
@@ -75,7 +75,7 @@ si	se, soi (réfléchi)
 iu	quelqu’un, un certain
 ĉio	tout
 ankoraŭ	encore, toujours
-tempo	temps
+tempo	temps (qui passe)
 ĉiam	toujours
 pensi	penser
 granda	grand
@@ -106,7 +106,7 @@ nenio	rien
 hodiaŭ	aujourd’hui
 tro	trop
 ankaŭ	aussi, également
-plu	plus, davantage, encore
+plu	encore, plus longtemps (ne plu : ne… plus)
 helpi	aider
 aĉeti	acheter
 resti	rester
@@ -117,11 +117,11 @@ amiko	ami
 bela	beau
 nova	nouveau
 tute	tout à fait, complètement
-peti	demander, prier
+peti	demander (quelque chose), prier
 kompreni	comprendre
-eĉ	même
+eĉ	même, voire
 tuta	entier, tout
-bonvoli	avoir la bonté de (*bonvolu* : s’il vous plaît)
+bonvoli	avoir la bonté de (bonvolu : s’il vous plaît)
 laboro	travail
 labori	travailler
 ĝis	jusqu’à
@@ -147,10 +147,10 @@ loĝi	habiter
 horo	heure
 deziri	désirer, souhaiter
 ofte	souvent
-ajn	n’importe (*kiu ajn* : n’importe qui)
+ajn	n’importe (kiu ajn : n’importe qui)
 senti	sentir, ressentir
 sola	seul
-mem	même, soi-même
+mem	soi-même, même (insistance)
 mondo	monde
 problemo	problème
 viro	homme (adulte)
@@ -221,7 +221,7 @@ plaĉi	plaire
 frato	frère
 esperi	espérer
 okulo	œil
-komenci	commencer
+komenci	commencer (quelque chose)
 mano	main
 vero	vérité
 tiam	alors, à ce moment-là
@@ -279,7 +279,7 @@ vera	vrai
 poste	ensuite, plus tard
 sub	sous
 familio	famille
-fariĝi	devenir
+fariĝi	devenir, se faire
 frue	tôt
 esperanto	espéranto (la langue)
 ĵus	à l’instant, tout juste
@@ -288,7 +288,7 @@ sidi	être assis
 pagi	payer
 eniri	entrer
 alta	haut, grand (taille)
-ŝanĝi	changer
+ŝanĝi	changer (quelque chose)
 kafo	café
 kvin	cinq
 kuracisto	médecin
@@ -317,7 +317,7 @@ sendi	envoyer
 sinjoro	monsieur
 blanka	blanc
 malfermi	ouvrir
-manki	manquer
+manki	manquer (faire défaut)
 naĝi	nager
 matene	le matin
 opinio	opinion, avis
@@ -336,7 +336,7 @@ floro	fleur
 teni	tenir, garder
 kune	ensemble
 instrui	enseigner
-fini	finir, terminer
+fini	finir (quelque chose), terminer
 konsideri	considérer
 gajni	gagner
 filino	fille (de quelqu’un)
@@ -354,17 +354,17 @@ kuri	courir
 besto	animal, bête
 festo	fête
 agi	agir
-historio	histoire
+historio	histoire (le passé)
 ĉielo	ciel
 zorgi	se soucier de, prendre soin de
-finfine	enfin, finalement
+finfine	enfin, en fin de compte
 signifi	signifier
 iomete	un petit peu
 manĝaĵo	nourriture
 fali	tomber
 sekvi	suivre
 ege	extrêmement
-rivero	cours d’eau, rivière
+rivero	rivière, fleuve
 respondo	réponse
 kutime	d’habitude
 telefoni	téléphoner
@@ -383,7 +383,7 @@ surhavi	porter (sur soi)
 suno	soleil
 naskiĝi	naître
 elekti	choisir
-plia	supplémentaire, autre
+plia	supplémentaire, de plus
 kapti	attraper
 malfacila	difficile
 arbaro	forêt
@@ -417,7 +417,7 @@ plori	pleurer
 vino	vin
 ekstere	dehors, à l’extérieur
 novaĵo	nouvelle, nouveauté
-ĝia	son, sa (d’une chose)
+ĝia	son, sa (d’une chose, d’un animal)
 malfrue	tard
 temi	s’agir de, concerner
 kvankam	bien que, quoique
@@ -426,7 +426,7 @@ funkcii	fonctionner
 fakte	en fait
 alporti	apporter
 pardoni	pardonner
-for	loin, au loin
+for	au loin, loin d’ici
 ĝuste	justement, exactement
 kies	dont, de qui
 kreski	croître, pousser
@@ -464,7 +464,7 @@ venki	vaincre
 foto	photo
 popolo	peuple
 restoracio	restaurant
-finiĝi	finir, se terminer
+finiĝi	se terminer, finir (prendre fin)
 parko	parc
 tial	c’est pourquoi, donc
 buso	autobus
@@ -531,11 +531,11 @@ voki	appeler
 suferi	souffrir
 fino	fin
 ŝlosilo	clé
-komenciĝi	commencer, débuter
+komenciĝi	commencer (avoir son début), débuter
 sukceso	succès
 rifuzi	refuser
 laca	fatigué
-glaso	verre
+glaso	verre (à boire)
 eta	petit, menu
 konstrui	construire
 preta	prêt
@@ -554,7 +554,7 @@ rezulto	résultat
 ŝipo	navire, bateau
 rakonto	récit, histoire
 telefono	téléphone
-ŝanco	chance
+ŝanco	chance, occasion favorable
 rompi	casser, briser
 ŝteli	voler (dérober)
 aĝo	âge
@@ -575,7 +575,7 @@ vento	vent
 kanto	chanson, chant
 prezo	prix
 dolaro	dollar
-des	…plus (*ju pli… des pli…*)
+des	d’autant (ju pli… des pli : plus… plus)
 sano	santé
 ŝajne	apparemment
 sinjorino	madame, dame
@@ -586,7 +586,7 @@ hotelo	hôtel
 decido	décision
 ĝeni	gêner, déranger
 rezigni	renoncer
-fine	enfin, finalement
+fine	enfin, à la fin
 frukto	fruit
 panjo	maman
 danci	danser
@@ -610,7 +610,7 @@ regulo	règle
 ses	six
 estonteco	avenir
 farita	fait, accompli
-okupata	occupé
+okupata	occupé (à faire quelque chose)
 ovo	œuf
 projekto	projet
 starigi	dresser, mettre debout
@@ -618,7 +618,7 @@ starigi	dresser, mettre debout
 aldoni	ajouter
 fama	célèbre
 prezenti	présenter
-aĝa	âgé
+aĝa	âgé (de … ans)
 fajro	feu
 bonega	excellent, formidable
 kristnasko	Noël
@@ -634,15 +634,15 @@ erari	se tromper
 animo	âme, esprit
 danki	remercier
 najbaro	voisin
-ŝanĝiĝi	changer, se transformer
+ŝanĝiĝi	changer (devenir autre), se transformer
 flanko	côté
-malbone	mal
+malbone	mal (adverbe)
 propono	proposition
 trakti	traiter
 neĝo	neige
 malvarma	froid
 usona	américain (des États-Unis)
-ju	plus… (*ju pli… des pli…*)
+ju	plus (ju pli… des pli : plus… plus)
 vilaĝo	village
 enlitiĝi	se coucher, aller au lit
 edziĝi	se marier (pour un homme)
@@ -685,8 +685,8 @@ danĝera	dangereux
 viando	viande
 kuirejo	cuisine
 savi	sauver
-horloĝo	horloge, pendule
-malŝati	ne pas aimer, détester
+horloĝo	horloge, montre
+malŝati	ne pas aimer, dédaigner
 proksimume	environ, à peu près
 relative	relativement
 ekiri	partir, se mettre en route
@@ -731,7 +731,7 @@ universitato	université
 plezuro	plaisir
 rusa	russe
 sako	sac
-revo	rêve
+revo	rêve (éveillé), rêverie
 daŭrigi	continuer, poursuivre
 manĝo	repas
 biblioteko	bibliothèque
@@ -795,7 +795,7 @@ rozo	rose
 orelo	oreille
 konata	connu
 grupo	groupe
-kioma	quantième, de quel rang
+kioma	quel, de quel rang (kioma horo : quelle heure)
 solvo	solution
 somero	été
 ŝerco	plaisanterie, blague
@@ -809,10 +809,10 @@ kontroli	vérifier, contrôler
 junulo	jeune homme
 prezidanto	président
 ferio	jour férié, congé
-kontenta	content, satisfait
+kontenta	satisfait, content
 mensogo	mensonge
 ie	quelque part
-neniom	pas du tout, rien
+neniom	rien (aucune quantité), pas du tout
 stacidomo	gare
 ŝtono	pierre
 surmeti	enfiler, mettre (sur soi)
@@ -860,9 +860,9 @@ veri	être vrai
 eskapi	s’échapper
 krii	crier
 kaŭzo	cause
-ordo	ordre
+ordo	ordre (rangement)
 supo	soupe
-okupita	occupé
+okupita	occupé (pas libre)
 enamiĝi	tomber amoureux
 forte	fort, fortement
 politiko	politique
@@ -924,7 +924,7 @@ supre	en haut
 kapablo	capacité, aptitude
 raporto	rapport, compte rendu
 veki	réveiller
-komuna	commun
+komuna	commun, partagé
 okulvitro	lunettes
 loĝejo	logement, habitation
 kara	cher, chéri
@@ -987,7 +987,7 @@ dubi	douter
 plenigi	remplir
 verko	œuvre
 eŭropa	européen
-tagmanĝi	déjeuner
+tagmanĝi	déjeuner, prendre le repas de midi
 antaŭa	précédent, antérieur
 maltrankviliĝi	s’inquiéter
 protekti	protéger
@@ -996,5 +996,5 @@ malfacilaĵo	difficulté
 natura	naturel
 necesa	nécessaire
 taŭga	convenable, adapté
-malbono	mal
+malbono	mal (nom), chose mauvaise
 fingro	doigt
